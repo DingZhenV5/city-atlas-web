@@ -1,0 +1,3477 @@
+{
+  "city": "徐州",
+  "is_sample": true,
+  "coordinate_system": "GCJ-02",
+  "study_scope": "【占位】随机生成的演示数据，仅用于搭建界面，不代表徐州真实分布。待 C 交付完整 JSON 后替换。",
+  "collection_date": null,
+  "records": [
+    {
+      "id": "xz:ph-play-001",
+      "name": "徐州占位·汉画像石 001",
+      "resource_type": "play",
+      "original_category": "汉画像石",
+      "standard_category": "博物馆与展览",
+      "longitude": 117.154111,
+      "latitude": 34.250283,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-002",
+      "name": "徐州占位·古迹 002",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 117.140711,
+      "latitude": 34.256346,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-003",
+      "name": "徐州占位·山景 003",
+      "resource_type": "play",
+      "original_category": "山景",
+      "standard_category": "自然景观",
+      "longitude": 117.199708,
+      "latitude": 34.175296,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-004",
+      "name": "徐州占位·湖景 004",
+      "resource_type": "play",
+      "original_category": "湖景",
+      "standard_category": "自然景观",
+      "longitude": 117.161243,
+      "latitude": 34.237597,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-005",
+      "name": "徐州占位·汉画像石 005",
+      "resource_type": "play",
+      "original_category": "汉画像石",
+      "standard_category": "博物馆与展览",
+      "longitude": 117.189259,
+      "latitude": 34.125943,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-006",
+      "name": "徐州占位·古迹 006",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 117.2874,
+      "latitude": 34.212093,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-007",
+      "name": "徐州占位·汉墓 007",
+      "resource_type": "play",
+      "original_category": "汉墓",
+      "standard_category": "历史文化",
+      "longitude": 116.919589,
+      "latitude": 34.768935,
+      "district": "沛县",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-008",
+      "name": "徐州占位·汉墓 008",
+      "resource_type": "play",
+      "original_category": "汉墓",
+      "standard_category": "历史文化",
+      "longitude": 117.268183,
+      "latitude": 34.208957,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-009",
+      "name": "徐州占位·汉文化景区 009",
+      "resource_type": "play",
+      "original_category": "汉文化景区",
+      "standard_category": "历史文化",
+      "longitude": 117.178532,
+      "latitude": 34.163463,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-010",
+      "name": "徐州占位·古迹 010",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 117.170948,
+      "latitude": 34.305817,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-011",
+      "name": "徐州占位·商业街 011",
+      "resource_type": "play",
+      "original_category": "商业街",
+      "standard_category": "商业与娱乐",
+      "longitude": 117.286557,
+      "latitude": 34.230559,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-012",
+      "name": "徐州占位·汉墓 012",
+      "resource_type": "play",
+      "original_category": "汉墓",
+      "standard_category": "历史文化",
+      "longitude": 117.436415,
+      "latitude": 34.370111,
+      "district": "贾汪区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-013",
+      "name": "徐州占位·商业街 013",
+      "resource_type": "play",
+      "original_category": "商业街",
+      "standard_category": "商业与娱乐",
+      "longitude": 117.127312,
+      "latitude": 34.247589,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-014",
+      "name": "徐州占位·汉文化景区 014",
+      "resource_type": "play",
+      "original_category": "汉文化景区",
+      "standard_category": "历史文化",
+      "longitude": 117.273418,
+      "latitude": 34.141614,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-015",
+      "name": "徐州占位·商业街 015",
+      "resource_type": "play",
+      "original_category": "商业街",
+      "standard_category": "商业与娱乐",
+      "longitude": 117.247731,
+      "latitude": 34.226234,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-016",
+      "name": "徐州占位·公园 016",
+      "resource_type": "play",
+      "original_category": "公园",
+      "standard_category": "公园与休闲",
+      "longitude": 117.104727,
+      "latitude": 34.268119,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-017",
+      "name": "徐州占位·公园 017",
+      "resource_type": "play",
+      "original_category": "公园",
+      "standard_category": "公园与休闲",
+      "longitude": 117.252214,
+      "latitude": 34.220665,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-018",
+      "name": "徐州占位·商业街 018",
+      "resource_type": "play",
+      "original_category": "商业街",
+      "standard_category": "商业与娱乐",
+      "longitude": 117.201702,
+      "latitude": 34.218169,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-019",
+      "name": "徐州占位·汉墓 019",
+      "resource_type": "play",
+      "original_category": "汉墓",
+      "standard_category": "历史文化",
+      "longitude": 117.118533,
+      "latitude": 34.26709,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-020",
+      "name": "徐州占位·汉墓 020",
+      "resource_type": "play",
+      "original_category": "汉墓",
+      "standard_category": "历史文化",
+      "longitude": 117.100304,
+      "latitude": 34.351804,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-021",
+      "name": "徐州占位·公园 021",
+      "resource_type": "play",
+      "original_category": "公园",
+      "standard_category": "公园与休闲",
+      "longitude": 117.247764,
+      "latitude": 34.15083,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-022",
+      "name": "徐州占位·湖景 022",
+      "resource_type": "play",
+      "original_category": "湖景",
+      "standard_category": "自然景观",
+      "longitude": 117.153793,
+      "latitude": 34.264087,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-023",
+      "name": "徐州占位·古迹 023",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 117.265954,
+      "latitude": 34.183721,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-024",
+      "name": "徐州占位·山景 024",
+      "resource_type": "play",
+      "original_category": "山景",
+      "standard_category": "自然景观",
+      "longitude": 117.274022,
+      "latitude": 34.214441,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-025",
+      "name": "徐州占位·湖景 025",
+      "resource_type": "play",
+      "original_category": "湖景",
+      "standard_category": "自然景观",
+      "longitude": 117.50583,
+      "latitude": 34.385351,
+      "district": "贾汪区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-026",
+      "name": "徐州占位·湿地公园 026",
+      "resource_type": "play",
+      "original_category": "湿地公园",
+      "standard_category": "公园与休闲",
+      "longitude": 117.270675,
+      "latitude": 34.23398,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-027",
+      "name": "徐州占位·山景 027",
+      "resource_type": "play",
+      "original_category": "山景",
+      "standard_category": "自然景观",
+      "longitude": 117.420528,
+      "latitude": 34.414303,
+      "district": "贾汪区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-028",
+      "name": "徐州占位·公园 028",
+      "resource_type": "play",
+      "original_category": "公园",
+      "standard_category": "公园与休闲",
+      "longitude": 117.163972,
+      "latitude": 34.256993,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-029",
+      "name": "徐州占位·古迹 029",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 117.126735,
+      "latitude": 34.299911,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-030",
+      "name": "徐州占位·湖景 030",
+      "resource_type": "play",
+      "original_category": "湖景",
+      "standard_category": "自然景观",
+      "longitude": 117.157828,
+      "latitude": 34.264964,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-031",
+      "name": "徐州占位·汉墓 031",
+      "resource_type": "play",
+      "original_category": "汉墓",
+      "standard_category": "历史文化",
+      "longitude": 117.489465,
+      "latitude": 34.381469,
+      "district": "贾汪区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-032",
+      "name": "徐州占位·汉墓 032",
+      "resource_type": "play",
+      "original_category": "汉墓",
+      "standard_category": "历史文化",
+      "longitude": 117.189576,
+      "latitude": 34.20029,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-033",
+      "name": "徐州占位·古迹 033",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 117.298703,
+      "latitude": 34.203709,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-034",
+      "name": "徐州占位·山景 034",
+      "resource_type": "play",
+      "original_category": "山景",
+      "standard_category": "自然景观",
+      "longitude": 118.433242,
+      "latitude": 34.255474,
+      "district": "新沂市",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-035",
+      "name": "徐州占位·湿地公园 035",
+      "resource_type": "play",
+      "original_category": "湿地公园",
+      "standard_category": "公园与休闲",
+      "longitude": 117.125244,
+      "latitude": 34.238715,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-036",
+      "name": "徐州占位·商业街 036",
+      "resource_type": "play",
+      "original_category": "商业街",
+      "standard_category": "商业与娱乐",
+      "longitude": 117.154426,
+      "latitude": 34.29008,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-037",
+      "name": "徐州占位·商业街 037",
+      "resource_type": "play",
+      "original_category": "商业街",
+      "standard_category": "商业与娱乐",
+      "longitude": 117.907757,
+      "latitude": 34.346863,
+      "district": "邳州市",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-038",
+      "name": "徐州占位·古迹 038",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 117.124821,
+      "latitude": 34.314339,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-039",
+      "name": "徐州占位·博物馆 039",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 117.84182,
+      "latitude": 34.479857,
+      "district": "邳州市",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-040",
+      "name": "徐州占位·湖景 040",
+      "resource_type": "play",
+      "original_category": "湖景",
+      "standard_category": "自然景观",
+      "longitude": 117.159708,
+      "latitude": 34.272574,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-041",
+      "name": "徐州占位·湖景 041",
+      "resource_type": "play",
+      "original_category": "湖景",
+      "standard_category": "自然景观",
+      "longitude": 117.057464,
+      "latitude": 34.266174,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-042",
+      "name": "徐州占位·商业街 042",
+      "resource_type": "play",
+      "original_category": "商业街",
+      "standard_category": "商业与娱乐",
+      "longitude": 118.364041,
+      "latitude": 34.32501,
+      "district": "新沂市",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-043",
+      "name": "徐州占位·商业街 043",
+      "resource_type": "play",
+      "original_category": "商业街",
+      "standard_category": "商业与娱乐",
+      "longitude": 117.282706,
+      "latitude": 34.21131,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-044",
+      "name": "徐州占位·汉画像石 044",
+      "resource_type": "play",
+      "original_category": "汉画像石",
+      "standard_category": "博物馆与展览",
+      "longitude": 117.849449,
+      "latitude": 33.944625,
+      "district": "睢宁县",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-045",
+      "name": "徐州占位·汉画像石 045",
+      "resource_type": "play",
+      "original_category": "汉画像石",
+      "standard_category": "博物馆与展览",
+      "longitude": 117.882039,
+      "latitude": 34.401305,
+      "district": "邳州市",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-046",
+      "name": "徐州占位·汉墓 046",
+      "resource_type": "play",
+      "original_category": "汉墓",
+      "standard_category": "历史文化",
+      "longitude": 116.881636,
+      "latitude": 34.652922,
+      "district": "沛县",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-047",
+      "name": "徐州占位·山景 047",
+      "resource_type": "play",
+      "original_category": "山景",
+      "standard_category": "自然景观",
+      "longitude": 117.239178,
+      "latitude": 34.188012,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-048",
+      "name": "徐州占位·山景 048",
+      "resource_type": "play",
+      "original_category": "山景",
+      "standard_category": "自然景观",
+      "longitude": 117.290693,
+      "latitude": 34.191921,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-049",
+      "name": "徐州占位·博物馆 049",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 117.162572,
+      "latitude": 34.2506,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-050",
+      "name": "徐州占位·商业街 050",
+      "resource_type": "play",
+      "original_category": "商业街",
+      "standard_category": "商业与娱乐",
+      "longitude": 117.272084,
+      "latitude": 34.246698,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-051",
+      "name": "徐州占位·博物馆 051",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 118.260727,
+      "latitude": 34.231567,
+      "district": "新沂市",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-052",
+      "name": "徐州占位·湿地公园 052",
+      "resource_type": "play",
+      "original_category": "湿地公园",
+      "standard_category": "公园与休闲",
+      "longitude": 117.144124,
+      "latitude": 34.313972,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-053",
+      "name": "徐州占位·汉画像石 053",
+      "resource_type": "play",
+      "original_category": "汉画像石",
+      "standard_category": "博物馆与展览",
+      "longitude": 117.154194,
+      "latitude": 34.258275,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-054",
+      "name": "徐州占位·湖景 054",
+      "resource_type": "play",
+      "original_category": "湖景",
+      "standard_category": "自然景观",
+      "longitude": 117.120979,
+      "latitude": 34.273926,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-055",
+      "name": "徐州占位·汉墓 055",
+      "resource_type": "play",
+      "original_category": "汉墓",
+      "standard_category": "历史文化",
+      "longitude": 117.135254,
+      "latitude": 34.213517,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-056",
+      "name": "徐州占位·湿地公园 056",
+      "resource_type": "play",
+      "original_category": "湿地公园",
+      "standard_category": "公园与休闲",
+      "longitude": 117.281959,
+      "latitude": 34.238686,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-057",
+      "name": "徐州占位·汉文化景区 057",
+      "resource_type": "play",
+      "original_category": "汉文化景区",
+      "standard_category": "历史文化",
+      "longitude": 117.15003,
+      "latitude": 34.295348,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-058",
+      "name": "徐州占位·山景 058",
+      "resource_type": "play",
+      "original_category": "山景",
+      "standard_category": "自然景观",
+      "longitude": 117.17806,
+      "latitude": 34.17182,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-059",
+      "name": "徐州占位·汉文化景区 059",
+      "resource_type": "play",
+      "original_category": "汉文化景区",
+      "standard_category": "历史文化",
+      "longitude": 117.289359,
+      "latitude": 34.21732,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-060",
+      "name": "徐州占位·汉墓 060",
+      "resource_type": "play",
+      "original_category": "汉墓",
+      "standard_category": "历史文化",
+      "longitude": 117.243449,
+      "latitude": 34.185908,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-061",
+      "name": "徐州占位·山景 061",
+      "resource_type": "play",
+      "original_category": "山景",
+      "standard_category": "自然景观",
+      "longitude": 117.26229,
+      "latitude": 34.216066,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-062",
+      "name": "徐州占位·古迹 062",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 117.238032,
+      "latitude": 34.182093,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-063",
+      "name": "徐州占位·汉墓 063",
+      "resource_type": "play",
+      "original_category": "汉墓",
+      "standard_category": "历史文化",
+      "longitude": 117.356191,
+      "latitude": 34.172325,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-064",
+      "name": "徐州占位·汉画像石 064",
+      "resource_type": "play",
+      "original_category": "汉画像石",
+      "standard_category": "博物馆与展览",
+      "longitude": 117.122541,
+      "latitude": 34.24933,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-065",
+      "name": "徐州占位·汉文化景区 065",
+      "resource_type": "play",
+      "original_category": "汉文化景区",
+      "standard_category": "历史文化",
+      "longitude": 117.109222,
+      "latitude": 34.28425,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-066",
+      "name": "徐州占位·汉画像石 066",
+      "resource_type": "play",
+      "original_category": "汉画像石",
+      "standard_category": "博物馆与展览",
+      "longitude": 117.16083,
+      "latitude": 34.300316,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-067",
+      "name": "徐州占位·汉画像石 067",
+      "resource_type": "play",
+      "original_category": "汉画像石",
+      "standard_category": "博物馆与展览",
+      "longitude": 117.288468,
+      "latitude": 34.208014,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-068",
+      "name": "徐州占位·汉墓 068",
+      "resource_type": "play",
+      "original_category": "汉墓",
+      "standard_category": "历史文化",
+      "longitude": 117.15304,
+      "latitude": 34.320173,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-069",
+      "name": "徐州占位·湖景 069",
+      "resource_type": "play",
+      "original_category": "湖景",
+      "standard_category": "自然景观",
+      "longitude": 117.120406,
+      "latitude": 34.262913,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-070",
+      "name": "徐州占位·山景 070",
+      "resource_type": "play",
+      "original_category": "山景",
+      "standard_category": "自然景观",
+      "longitude": 117.141184,
+      "latitude": 34.299505,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-071",
+      "name": "徐州占位·公园 071",
+      "resource_type": "play",
+      "original_category": "公园",
+      "standard_category": "公园与休闲",
+      "longitude": 117.935727,
+      "latitude": 33.942714,
+      "district": "睢宁县",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-072",
+      "name": "徐州占位·汉墓 072",
+      "resource_type": "play",
+      "original_category": "汉墓",
+      "standard_category": "历史文化",
+      "longitude": 117.279523,
+      "latitude": 34.225409,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-073",
+      "name": "徐州占位·古迹 073",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 117.145591,
+      "latitude": 34.304045,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-074",
+      "name": "徐州占位·山景 074",
+      "resource_type": "play",
+      "original_category": "山景",
+      "standard_category": "自然景观",
+      "longitude": 117.142991,
+      "latitude": 34.238038,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-075",
+      "name": "徐州占位·汉画像石 075",
+      "resource_type": "play",
+      "original_category": "汉画像石",
+      "standard_category": "博物馆与展览",
+      "longitude": 118.336532,
+      "latitude": 34.195203,
+      "district": "新沂市",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-076",
+      "name": "徐州占位·公园 076",
+      "resource_type": "play",
+      "original_category": "公园",
+      "standard_category": "公园与休闲",
+      "longitude": 117.23801,
+      "latitude": 34.223623,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-077",
+      "name": "徐州占位·古迹 077",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 117.456469,
+      "latitude": 34.370789,
+      "district": "贾汪区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-078",
+      "name": "徐州占位·汉墓 078",
+      "resource_type": "play",
+      "original_category": "汉墓",
+      "standard_category": "历史文化",
+      "longitude": 117.140236,
+      "latitude": 34.15135,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-079",
+      "name": "徐州占位·汉画像石 079",
+      "resource_type": "play",
+      "original_category": "汉画像石",
+      "standard_category": "博物馆与展览",
+      "longitude": 117.150921,
+      "latitude": 34.242833,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-080",
+      "name": "徐州占位·公园 080",
+      "resource_type": "play",
+      "original_category": "公园",
+      "standard_category": "公园与休闲",
+      "longitude": 116.614458,
+      "latitude": 34.679593,
+      "district": "丰县",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-081",
+      "name": "徐州占位·湖景 081",
+      "resource_type": "play",
+      "original_category": "湖景",
+      "standard_category": "自然景观",
+      "longitude": 117.380875,
+      "latitude": 34.366254,
+      "district": "贾汪区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-082",
+      "name": "徐州占位·湿地公园 082",
+      "resource_type": "play",
+      "original_category": "湿地公园",
+      "standard_category": "公园与休闲",
+      "longitude": 117.353359,
+      "latitude": 34.207891,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-083",
+      "name": "徐州占位·汉画像石 083",
+      "resource_type": "play",
+      "original_category": "汉画像石",
+      "standard_category": "博物馆与展览",
+      "longitude": 117.168637,
+      "latitude": 34.31923,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-084",
+      "name": "徐州占位·汉墓 084",
+      "resource_type": "play",
+      "original_category": "汉墓",
+      "standard_category": "历史文化",
+      "longitude": 117.103812,
+      "latitude": 34.206083,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-085",
+      "name": "徐州占位·博物馆 085",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 117.292667,
+      "latitude": 34.20075,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-play-086",
+      "name": "徐州占位·公园 086",
+      "resource_type": "play",
+      "original_category": "公园",
+      "standard_category": "公园与休闲",
+      "longitude": 118.428162,
+      "latitude": 34.266177,
+      "district": "新沂市",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-001",
+      "name": "徐州占位·羊肉汤 001",
+      "resource_type": "food",
+      "original_category": "羊肉汤",
+      "standard_category": "小吃门店",
+      "longitude": 117.11374,
+      "latitude": 34.184756,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-002",
+      "name": "徐州占位·徐州菜 002",
+      "resource_type": "food",
+      "original_category": "徐州菜",
+      "standard_category": "正餐门店",
+      "longitude": 117.069764,
+      "latitude": 34.211845,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-003",
+      "name": "徐州占位·徐州菜 003",
+      "resource_type": "food",
+      "original_category": "徐州菜",
+      "standard_category": "正餐门店",
+      "longitude": 117.245026,
+      "latitude": 34.197713,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-004",
+      "name": "徐州占位·烙馍 004",
+      "resource_type": "food",
+      "original_category": "烙馍",
+      "standard_category": "小吃门店",
+      "longitude": 117.96423,
+      "latitude": 34.36932,
+      "district": "邳州市",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-005",
+      "name": "徐州占位·茶饮 005",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 117.142188,
+      "latitude": 34.313384,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-006",
+      "name": "徐州占位·烙馍 006",
+      "resource_type": "food",
+      "original_category": "烙馍",
+      "standard_category": "小吃门店",
+      "longitude": 117.189106,
+      "latitude": 34.320517,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-007",
+      "name": "徐州占位·饣它汤 007",
+      "resource_type": "food",
+      "original_category": "饣它汤",
+      "standard_category": "小吃门店",
+      "longitude": 117.867544,
+      "latitude": 34.374323,
+      "district": "邳州市",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-008",
+      "name": "徐州占位·茶饮 008",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 117.158745,
+      "latitude": 34.308366,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-009",
+      "name": "徐州占位·徐州菜 009",
+      "resource_type": "food",
+      "original_category": "徐州菜",
+      "standard_category": "正餐门店",
+      "longitude": 117.175479,
+      "latitude": 34.168171,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-010",
+      "name": "徐州占位·烙馍 010",
+      "resource_type": "food",
+      "original_category": "烙馍",
+      "standard_category": "小吃门店",
+      "longitude": 116.621863,
+      "latitude": 34.722354,
+      "district": "丰县",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-011",
+      "name": "徐州占位·地锅鸡 011",
+      "resource_type": "food",
+      "original_category": "地锅鸡",
+      "standard_category": "正餐门店",
+      "longitude": 117.133497,
+      "latitude": 34.32038,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-012",
+      "name": "徐州占位·烙馍 012",
+      "resource_type": "food",
+      "original_category": "烙馍",
+      "standard_category": "小吃门店",
+      "longitude": 117.14336,
+      "latitude": 34.301678,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-013",
+      "name": "徐州占位·烙馍 013",
+      "resource_type": "food",
+      "original_category": "烙馍",
+      "standard_category": "小吃门店",
+      "longitude": 117.171406,
+      "latitude": 34.194991,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-014",
+      "name": "徐州占位·烙馍 014",
+      "resource_type": "food",
+      "original_category": "烙馍",
+      "standard_category": "小吃门店",
+      "longitude": 117.309947,
+      "latitude": 34.198294,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-015",
+      "name": "徐州占位·徐州菜 015",
+      "resource_type": "food",
+      "original_category": "徐州菜",
+      "standard_category": "正餐门店",
+      "longitude": 117.140651,
+      "latitude": 34.240744,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-016",
+      "name": "徐州占位·地锅鸡 016",
+      "resource_type": "food",
+      "original_category": "地锅鸡",
+      "standard_category": "正餐门店",
+      "longitude": 117.245951,
+      "latitude": 34.128875,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-017",
+      "name": "徐州占位·地锅鸡 017",
+      "resource_type": "food",
+      "original_category": "地锅鸡",
+      "standard_category": "正餐门店",
+      "longitude": 117.242385,
+      "latitude": 34.24572,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-018",
+      "name": "徐州占位·羊方藏鱼 018",
+      "resource_type": "food",
+      "original_category": "羊方藏鱼",
+      "standard_category": "正餐门店",
+      "longitude": null,
+      "latitude": null,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-019",
+      "name": "徐州占位·烧烤 019",
+      "resource_type": "food",
+      "original_category": "烧烤",
+      "standard_category": "其他餐饮门店",
+      "longitude": 117.139414,
+      "latitude": 34.260216,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-020",
+      "name": "徐州占位·地锅鸡 020",
+      "resource_type": "food",
+      "original_category": "地锅鸡",
+      "standard_category": "正餐门店",
+      "longitude": 117.132334,
+      "latitude": 34.281709,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-021",
+      "name": "徐州占位·烙馍 021",
+      "resource_type": "food",
+      "original_category": "烙馍",
+      "standard_category": "小吃门店",
+      "longitude": 117.168152,
+      "latitude": 34.307416,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-022",
+      "name": "徐州占位·茶饮 022",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 117.289014,
+      "latitude": 34.230616,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-023",
+      "name": "徐州占位·茶饮 023",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 117.236523,
+      "latitude": 34.204587,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-024",
+      "name": "徐州占位·烧烤 024",
+      "resource_type": "food",
+      "original_category": "烧烤",
+      "standard_category": "其他餐饮门店",
+      "longitude": 117.9735,
+      "latitude": 34.467718,
+      "district": "邳州市",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-025",
+      "name": "徐州占位·饣它汤 025",
+      "resource_type": "food",
+      "original_category": "饣它汤",
+      "standard_category": "小吃门店",
+      "longitude": 117.13223,
+      "latitude": 34.307156,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-026",
+      "name": "徐州占位·茶饮 026",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 116.861316,
+      "latitude": 34.620423,
+      "district": "沛县",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-027",
+      "name": "徐州占位·徐州菜 027",
+      "resource_type": "food",
+      "original_category": "徐州菜",
+      "standard_category": "正餐门店",
+      "longitude": 117.098073,
+      "latitude": 34.230349,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-028",
+      "name": "徐州占位·茶饮 028",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 117.704973,
+      "latitude": 34.410854,
+      "district": "邳州市",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-029",
+      "name": "徐州占位·把子肉 029",
+      "resource_type": "food",
+      "original_category": "把子肉",
+      "standard_category": "小吃门店",
+      "longitude": 117.1376,
+      "latitude": 34.313222,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-030",
+      "name": "徐州占位·烙馍 030",
+      "resource_type": "food",
+      "original_category": "烙馍",
+      "standard_category": "小吃门店",
+      "longitude": 117.231682,
+      "latitude": 34.163687,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-031",
+      "name": "徐州占位·烧烤 031",
+      "resource_type": "food",
+      "original_category": "烧烤",
+      "standard_category": "其他餐饮门店",
+      "longitude": 118.293483,
+      "latitude": 34.275768,
+      "district": "新沂市",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-032",
+      "name": "徐州占位·羊方藏鱼 032",
+      "resource_type": "food",
+      "original_category": "羊方藏鱼",
+      "standard_category": "正餐门店",
+      "longitude": 117.173678,
+      "latitude": 34.323694,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-033",
+      "name": "徐州占位·徐州菜 033",
+      "resource_type": "food",
+      "original_category": "徐州菜",
+      "standard_category": "正餐门店",
+      "longitude": 117.924582,
+      "latitude": 33.944835,
+      "district": "睢宁县",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-034",
+      "name": "徐州占位·羊方藏鱼 034",
+      "resource_type": "food",
+      "original_category": "羊方藏鱼",
+      "standard_category": "正餐门店",
+      "longitude": 117.149906,
+      "latitude": 34.265136,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-035",
+      "name": "徐州占位·茶饮 035",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 117.140137,
+      "latitude": 34.255026,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-036",
+      "name": "徐州占位·羊方藏鱼 036",
+      "resource_type": "food",
+      "original_category": "羊方藏鱼",
+      "standard_category": "正餐门店",
+      "longitude": 117.934192,
+      "latitude": 34.393563,
+      "district": "邳州市",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-037",
+      "name": "徐州占位·徐州菜 037",
+      "resource_type": "food",
+      "original_category": "徐州菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.407253,
+      "latitude": 34.192476,
+      "district": "新沂市",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-038",
+      "name": "徐州占位·地锅鸡 038",
+      "resource_type": "food",
+      "original_category": "地锅鸡",
+      "standard_category": "正餐门店",
+      "longitude": 118.401642,
+      "latitude": 34.346119,
+      "district": "新沂市",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-039",
+      "name": "徐州占位·烙馍 039",
+      "resource_type": "food",
+      "original_category": "烙馍",
+      "standard_category": "小吃门店",
+      "longitude": 117.163558,
+      "latitude": 34.296077,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-040",
+      "name": "徐州占位·烙馍 040",
+      "resource_type": "food",
+      "original_category": "烙馍",
+      "standard_category": "小吃门店",
+      "longitude": 117.862207,
+      "latitude": 34.34017,
+      "district": "邳州市",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-041",
+      "name": "徐州占位·茶饮 041",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 117.264898,
+      "latitude": 34.228052,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-042",
+      "name": "徐州占位·饣它汤 042",
+      "resource_type": "food",
+      "original_category": "饣它汤",
+      "standard_category": "小吃门店",
+      "longitude": 117.140329,
+      "latitude": 34.305387,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-043",
+      "name": "徐州占位·羊肉汤 043",
+      "resource_type": "food",
+      "original_category": "羊肉汤",
+      "standard_category": "小吃门店",
+      "longitude": 117.910759,
+      "latitude": 34.382175,
+      "district": "邳州市",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-044",
+      "name": "徐州占位·地锅鸡 044",
+      "resource_type": "food",
+      "original_category": "地锅鸡",
+      "standard_category": "正餐门店",
+      "longitude": 117.825094,
+      "latitude": 34.38765,
+      "district": "邳州市",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-045",
+      "name": "徐州占位·茶饮 045",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 117.14518,
+      "latitude": 34.25103,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-046",
+      "name": "徐州占位·羊方藏鱼 046",
+      "resource_type": "food",
+      "original_category": "羊方藏鱼",
+      "standard_category": "正餐门店",
+      "longitude": 117.136247,
+      "latitude": 34.263362,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-047",
+      "name": "徐州占位·茶饮 047",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 117.154412,
+      "latitude": 34.235078,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-048",
+      "name": "徐州占位·徐州菜 048",
+      "resource_type": "food",
+      "original_category": "徐州菜",
+      "standard_category": "正餐门店",
+      "longitude": 117.270356,
+      "latitude": 34.224135,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-049",
+      "name": "徐州占位·烙馍 049",
+      "resource_type": "food",
+      "original_category": "烙馍",
+      "standard_category": "小吃门店",
+      "longitude": 117.11875,
+      "latitude": 34.307924,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-050",
+      "name": "徐州占位·羊肉汤 050",
+      "resource_type": "food",
+      "original_category": "羊肉汤",
+      "standard_category": "小吃门店",
+      "longitude": 117.12183,
+      "latitude": 34.276207,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-051",
+      "name": "徐州占位·饣它汤 051",
+      "resource_type": "food",
+      "original_category": "饣它汤",
+      "standard_category": "小吃门店",
+      "longitude": 117.227173,
+      "latitude": 34.22192,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-052",
+      "name": "徐州占位·地锅鸡 052",
+      "resource_type": "food",
+      "original_category": "地锅鸡",
+      "standard_category": "正餐门店",
+      "longitude": 118.19285,
+      "latitude": 34.295914,
+      "district": "新沂市",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-053",
+      "name": "徐州占位·烧烤 053",
+      "resource_type": "food",
+      "original_category": "烧烤",
+      "standard_category": "其他餐饮门店",
+      "longitude": 117.150955,
+      "latitude": 34.204514,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-054",
+      "name": "徐州占位·茶饮 054",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 117.804263,
+      "latitude": 33.978884,
+      "district": "睢宁县",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-055",
+      "name": "徐州占位·茶饮 055",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 117.103077,
+      "latitude": 34.293806,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-056",
+      "name": "徐州占位·徐州菜 056",
+      "resource_type": "food",
+      "original_category": "徐州菜",
+      "standard_category": "正餐门店",
+      "longitude": 117.279341,
+      "latitude": 34.188784,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-057",
+      "name": "徐州占位·羊肉汤 057",
+      "resource_type": "food",
+      "original_category": "羊肉汤",
+      "standard_category": "小吃门店",
+      "longitude": 117.087289,
+      "latitude": 34.26633,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-058",
+      "name": "徐州占位·地锅鸡 058",
+      "resource_type": "food",
+      "original_category": "地锅鸡",
+      "standard_category": "正餐门店",
+      "longitude": 117.28508,
+      "latitude": 34.195303,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-059",
+      "name": "徐州占位·羊方藏鱼 059",
+      "resource_type": "food",
+      "original_category": "羊方藏鱼",
+      "standard_category": "正餐门店",
+      "longitude": 117.158275,
+      "latitude": 34.267007,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-060",
+      "name": "徐州占位·饣它汤 060",
+      "resource_type": "food",
+      "original_category": "饣它汤",
+      "standard_category": "小吃门店",
+      "longitude": 117.122049,
+      "latitude": 34.305129,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-061",
+      "name": "徐州占位·羊肉汤 061",
+      "resource_type": "food",
+      "original_category": "羊肉汤",
+      "standard_category": "小吃门店",
+      "longitude": 118.243233,
+      "latitude": 34.329956,
+      "district": "新沂市",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-062",
+      "name": "徐州占位·徐州菜 062",
+      "resource_type": "food",
+      "original_category": "徐州菜",
+      "standard_category": "正餐门店",
+      "longitude": null,
+      "latitude": null,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-063",
+      "name": "徐州占位·把子肉 063",
+      "resource_type": "food",
+      "original_category": "把子肉",
+      "standard_category": "小吃门店",
+      "longitude": 117.228027,
+      "latitude": 34.162809,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-064",
+      "name": "徐州占位·把子肉 064",
+      "resource_type": "food",
+      "original_category": "把子肉",
+      "standard_category": "小吃门店",
+      "longitude": 117.157731,
+      "latitude": 34.303879,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-065",
+      "name": "徐州占位·徐州菜 065",
+      "resource_type": "food",
+      "original_category": "徐州菜",
+      "standard_category": "正餐门店",
+      "longitude": 117.877877,
+      "latitude": 34.328409,
+      "district": "邳州市",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-066",
+      "name": "徐州占位·烙馍 066",
+      "resource_type": "food",
+      "original_category": "烙馍",
+      "standard_category": "小吃门店",
+      "longitude": 117.05319,
+      "latitude": 34.16443,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-067",
+      "name": "徐州占位·地锅鸡 067",
+      "resource_type": "food",
+      "original_category": "地锅鸡",
+      "standard_category": "正餐门店",
+      "longitude": 117.129686,
+      "latitude": 34.330709,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-068",
+      "name": "徐州占位·地锅鸡 068",
+      "resource_type": "food",
+      "original_category": "地锅鸡",
+      "standard_category": "正餐门店",
+      "longitude": 117.266295,
+      "latitude": 34.243984,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-069",
+      "name": "徐州占位·茶饮 069",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 117.138472,
+      "latitude": 34.246192,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-070",
+      "name": "徐州占位·把子肉 070",
+      "resource_type": "food",
+      "original_category": "把子肉",
+      "standard_category": "小吃门店",
+      "longitude": 117.169908,
+      "latitude": 34.217402,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-071",
+      "name": "徐州占位·羊方藏鱼 071",
+      "resource_type": "food",
+      "original_category": "羊方藏鱼",
+      "standard_category": "正餐门店",
+      "longitude": 117.239273,
+      "latitude": 34.212804,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-072",
+      "name": "徐州占位·徐州菜 072",
+      "resource_type": "food",
+      "original_category": "徐州菜",
+      "standard_category": "正餐门店",
+      "longitude": 117.169339,
+      "latitude": 34.308962,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-073",
+      "name": "徐州占位·把子肉 073",
+      "resource_type": "food",
+      "original_category": "把子肉",
+      "standard_category": "小吃门店",
+      "longitude": 117.167135,
+      "latitude": 34.25886,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-074",
+      "name": "徐州占位·羊肉汤 074",
+      "resource_type": "food",
+      "original_category": "羊肉汤",
+      "standard_category": "小吃门店",
+      "longitude": 117.182167,
+      "latitude": 34.302812,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-075",
+      "name": "徐州占位·烙馍 075",
+      "resource_type": "food",
+      "original_category": "烙馍",
+      "standard_category": "小吃门店",
+      "longitude": 117.116759,
+      "latitude": 34.291347,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-076",
+      "name": "徐州占位·饣它汤 076",
+      "resource_type": "food",
+      "original_category": "饣它汤",
+      "standard_category": "小吃门店",
+      "longitude": 117.182705,
+      "latitude": 34.307048,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-077",
+      "name": "徐州占位·羊肉汤 077",
+      "resource_type": "food",
+      "original_category": "羊肉汤",
+      "standard_category": "小吃门店",
+      "longitude": 117.431882,
+      "latitude": 34.357975,
+      "district": "贾汪区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-078",
+      "name": "徐州占位·羊肉汤 078",
+      "resource_type": "food",
+      "original_category": "羊肉汤",
+      "standard_category": "小吃门店",
+      "longitude": 117.126465,
+      "latitude": 34.298516,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-079",
+      "name": "徐州占位·羊方藏鱼 079",
+      "resource_type": "food",
+      "original_category": "羊方藏鱼",
+      "standard_category": "正餐门店",
+      "longitude": 117.42224,
+      "latitude": 34.368021,
+      "district": "贾汪区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-080",
+      "name": "徐州占位·饣它汤 080",
+      "resource_type": "food",
+      "original_category": "饣它汤",
+      "standard_category": "小吃门店",
+      "longitude": 117.438562,
+      "latitude": 34.362941,
+      "district": "贾汪区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-081",
+      "name": "徐州占位·饣它汤 081",
+      "resource_type": "food",
+      "original_category": "饣它汤",
+      "standard_category": "小吃门店",
+      "longitude": 117.138585,
+      "latitude": 34.319746,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-082",
+      "name": "徐州占位·徐州菜 082",
+      "resource_type": "food",
+      "original_category": "徐州菜",
+      "standard_category": "正餐门店",
+      "longitude": 117.149248,
+      "latitude": 34.268385,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-083",
+      "name": "徐州占位·地锅鸡 083",
+      "resource_type": "food",
+      "original_category": "地锅鸡",
+      "standard_category": "正餐门店",
+      "longitude": 116.942867,
+      "latitude": 34.606542,
+      "district": "沛县",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-084",
+      "name": "徐州占位·茶饮 084",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 117.136783,
+      "latitude": 34.294321,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-085",
+      "name": "徐州占位·地锅鸡 085",
+      "resource_type": "food",
+      "original_category": "地锅鸡",
+      "standard_category": "正餐门店",
+      "longitude": 117.15348,
+      "latitude": 34.275896,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-086",
+      "name": "徐州占位·把子肉 086",
+      "resource_type": "food",
+      "original_category": "把子肉",
+      "standard_category": "小吃门店",
+      "longitude": 117.154358,
+      "latitude": 34.30126,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-087",
+      "name": "徐州占位·徐州菜 087",
+      "resource_type": "food",
+      "original_category": "徐州菜",
+      "standard_category": "正餐门店",
+      "longitude": 117.148737,
+      "latitude": 34.310521,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-088",
+      "name": "徐州占位·地锅鸡 088",
+      "resource_type": "food",
+      "original_category": "地锅鸡",
+      "standard_category": "正餐门店",
+      "longitude": 117.263552,
+      "latitude": 34.215037,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-089",
+      "name": "徐州占位·羊方藏鱼 089",
+      "resource_type": "food",
+      "original_category": "羊方藏鱼",
+      "standard_category": "正餐门店",
+      "longitude": 117.127977,
+      "latitude": 34.249015,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-090",
+      "name": "徐州占位·把子肉 090",
+      "resource_type": "food",
+      "original_category": "把子肉",
+      "standard_category": "小吃门店",
+      "longitude": 116.925299,
+      "latitude": 34.700444,
+      "district": "沛县",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-091",
+      "name": "徐州占位·烙馍 091",
+      "resource_type": "food",
+      "original_category": "烙馍",
+      "standard_category": "小吃门店",
+      "longitude": 117.160799,
+      "latitude": 34.314206,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-092",
+      "name": "徐州占位·茶饮 092",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 117.154821,
+      "latitude": 34.283313,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-093",
+      "name": "徐州占位·茶饮 093",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 117.221637,
+      "latitude": 34.237147,
+      "district": null,
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-094",
+      "name": "徐州占位·羊方藏鱼 094",
+      "resource_type": "food",
+      "original_category": "羊方藏鱼",
+      "standard_category": "正餐门店",
+      "longitude": 117.24257,
+      "latitude": 34.179222,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-095",
+      "name": "徐州占位·羊方藏鱼 095",
+      "resource_type": "food",
+      "original_category": "羊方藏鱼",
+      "standard_category": "正餐门店",
+      "longitude": 117.157903,
+      "latitude": 34.316116,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-096",
+      "name": "徐州占位·饣它汤 096",
+      "resource_type": "food",
+      "original_category": "饣它汤",
+      "standard_category": "小吃门店",
+      "longitude": 117.119419,
+      "latitude": 34.220964,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-097",
+      "name": "徐州占位·茶饮 097",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 117.239723,
+      "latitude": 34.196984,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-098",
+      "name": "徐州占位·饣它汤 098",
+      "resource_type": "food",
+      "original_category": "饣它汤",
+      "standard_category": "小吃门店",
+      "longitude": 117.944179,
+      "latitude": 33.960136,
+      "district": "睢宁县",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-099",
+      "name": "徐州占位·把子肉 099",
+      "resource_type": "food",
+      "original_category": "把子肉",
+      "standard_category": "小吃门店",
+      "longitude": 117.126325,
+      "latitude": 34.152087,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-100",
+      "name": "徐州占位·茶饮 100",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 117.131415,
+      "latitude": 34.25815,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-101",
+      "name": "徐州占位·羊肉汤 101",
+      "resource_type": "food",
+      "original_category": "羊肉汤",
+      "standard_category": "小吃门店",
+      "longitude": 117.11883,
+      "latitude": 34.308724,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-102",
+      "name": "徐州占位·羊肉汤 102",
+      "resource_type": "food",
+      "original_category": "羊肉汤",
+      "standard_category": "小吃门店",
+      "longitude": 117.828708,
+      "latitude": 34.352842,
+      "district": "邳州市",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-103",
+      "name": "徐州占位·烧烤 103",
+      "resource_type": "food",
+      "original_category": "烧烤",
+      "standard_category": "其他餐饮门店",
+      "longitude": 117.197311,
+      "latitude": 34.321109,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-104",
+      "name": "徐州占位·羊方藏鱼 104",
+      "resource_type": "food",
+      "original_category": "羊方藏鱼",
+      "standard_category": "正餐门店",
+      "longitude": 117.277407,
+      "latitude": 34.220338,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-105",
+      "name": "徐州占位·徐州菜 105",
+      "resource_type": "food",
+      "original_category": "徐州菜",
+      "standard_category": "正餐门店",
+      "longitude": 117.150837,
+      "latitude": 34.301736,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-106",
+      "name": "徐州占位·羊肉汤 106",
+      "resource_type": "food",
+      "original_category": "羊肉汤",
+      "standard_category": "小吃门店",
+      "longitude": 117.297125,
+      "latitude": 34.223112,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-107",
+      "name": "徐州占位·徐州菜 107",
+      "resource_type": "food",
+      "original_category": "徐州菜",
+      "standard_category": "正餐门店",
+      "longitude": 116.915613,
+      "latitude": 34.737301,
+      "district": "沛县",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-108",
+      "name": "徐州占位·地锅鸡 108",
+      "resource_type": "food",
+      "original_category": "地锅鸡",
+      "standard_category": "正餐门店",
+      "longitude": 117.229828,
+      "latitude": 34.239061,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-109",
+      "name": "徐州占位·烧烤 109",
+      "resource_type": "food",
+      "original_category": "烧烤",
+      "standard_category": "其他餐饮门店",
+      "longitude": 117.24231,
+      "latitude": 34.261511,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-110",
+      "name": "徐州占位·地锅鸡 110",
+      "resource_type": "food",
+      "original_category": "地锅鸡",
+      "standard_category": "正餐门店",
+      "longitude": 116.960335,
+      "latitude": 34.591294,
+      "district": "沛县",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-111",
+      "name": "徐州占位·饣它汤 111",
+      "resource_type": "food",
+      "original_category": "饣它汤",
+      "standard_category": "小吃门店",
+      "longitude": 117.255617,
+      "latitude": 34.214414,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-112",
+      "name": "徐州占位·徐州菜 112",
+      "resource_type": "food",
+      "original_category": "徐州菜",
+      "standard_category": "正餐门店",
+      "longitude": 117.159948,
+      "latitude": 34.270566,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-113",
+      "name": "徐州占位·徐州菜 113",
+      "resource_type": "food",
+      "original_category": "徐州菜",
+      "standard_category": "正餐门店",
+      "longitude": 117.101081,
+      "latitude": 34.226289,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-114",
+      "name": "徐州占位·饣它汤 114",
+      "resource_type": "food",
+      "original_category": "饣它汤",
+      "standard_category": "小吃门店",
+      "longitude": 117.149487,
+      "latitude": 34.313834,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-115",
+      "name": "徐州占位·饣它汤 115",
+      "resource_type": "food",
+      "original_category": "饣它汤",
+      "standard_category": "小吃门店",
+      "longitude": 117.236003,
+      "latitude": 34.23512,
+      "district": "云龙区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-116",
+      "name": "徐州占位·烙馍 116",
+      "resource_type": "food",
+      "original_category": "烙馍",
+      "standard_category": "小吃门店",
+      "longitude": 117.257867,
+      "latitude": 34.197755,
+      "district": null,
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-117",
+      "name": "徐州占位·地锅鸡 117",
+      "resource_type": "food",
+      "original_category": "地锅鸡",
+      "standard_category": "正餐门店",
+      "longitude": 117.159603,
+      "latitude": 34.251488,
+      "district": "泉山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "xz:ph-food-118",
+      "name": "徐州占位·把子肉 118",
+      "resource_type": "food",
+      "original_category": "把子肉",
+      "standard_category": "小吃门店",
+      "longitude": 117.083214,
+      "latitude": 34.256404,
+      "district": "铜山区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    }
+  ]
+}

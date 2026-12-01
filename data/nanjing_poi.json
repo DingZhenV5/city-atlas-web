@@ -1,0 +1,4327 @@
+{
+  "city": "南京",
+  "is_sample": true,
+  "coordinate_system": "GCJ-02",
+  "study_scope": "【占位】随机生成的演示数据，仅用于搭建界面，不代表南京真实分布。待 B 交付完整 JSON 后替换。",
+  "collection_date": null,
+  "records": [
+    {
+      "id": "nj:ph-play-001",
+      "name": "南京占位·古迹 001",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 118.799602,
+      "latitude": 32.010082,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-002",
+      "name": "南京占位·山景 002",
+      "resource_type": "play",
+      "original_category": "山景",
+      "standard_category": "自然景观",
+      "longitude": 118.836241,
+      "latitude": 32.063482,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-003",
+      "name": "南京占位·博物馆 003",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 118.854833,
+      "latitude": 32.195577,
+      "district": "栖霞区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-004",
+      "name": "南京占位·古迹 004",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 118.79072,
+      "latitude": 32.006305,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-005",
+      "name": "南京占位·古迹 005",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 118.825757,
+      "latitude": 32.053465,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-006",
+      "name": "南京占位·文创园 006",
+      "resource_type": "play",
+      "original_category": "文创园",
+      "standard_category": "商业与娱乐",
+      "longitude": 118.766792,
+      "latitude": 32.057685,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-007",
+      "name": "南京占位·植物园 007",
+      "resource_type": "play",
+      "original_category": "植物园",
+      "standard_category": "公园与休闲",
+      "longitude": 118.719611,
+      "latitude": 32.008028,
+      "district": "建邺区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-008",
+      "name": "南京占位·山景 008",
+      "resource_type": "play",
+      "original_category": "山景",
+      "standard_category": "自然景观",
+      "longitude": 118.865259,
+      "latitude": 32.073827,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-009",
+      "name": "南京占位·城墙 009",
+      "resource_type": "play",
+      "original_category": "城墙",
+      "standard_category": "历史文化",
+      "longitude": 118.782597,
+      "latitude": 32.018086,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-010",
+      "name": "南京占位·寺庙 010",
+      "resource_type": "play",
+      "original_category": "寺庙",
+      "standard_category": "历史文化",
+      "longitude": 118.735223,
+      "latitude": 31.937057,
+      "district": "雨花台区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-011",
+      "name": "南京占位·城墙 011",
+      "resource_type": "play",
+      "original_category": "城墙",
+      "standard_category": "历史文化",
+      "longitude": 118.674874,
+      "latitude": 31.92726,
+      "district": "雨花台区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-012",
+      "name": "南京占位·城墙 012",
+      "resource_type": "play",
+      "original_category": "城墙",
+      "standard_category": "历史文化",
+      "longitude": 118.754132,
+      "latitude": 31.874102,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-013",
+      "name": "南京占位·城墙 013",
+      "resource_type": "play",
+      "original_category": "城墙",
+      "standard_category": "历史文化",
+      "longitude": 118.546648,
+      "latitude": 32.016706,
+      "district": "浦口区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-014",
+      "name": "南京占位·博物馆 014",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": null,
+      "latitude": null,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-015",
+      "name": "南京占位·山景 015",
+      "resource_type": "play",
+      "original_category": "山景",
+      "standard_category": "自然景观",
+      "longitude": 118.791215,
+      "latitude": 32.01094,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-016",
+      "name": "南京占位·纪念馆 016",
+      "resource_type": "play",
+      "original_category": "纪念馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 118.525969,
+      "latitude": 32.082221,
+      "district": "浦口区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-017",
+      "name": "南京占位·山景 017",
+      "resource_type": "play",
+      "original_category": "山景",
+      "standard_category": "自然景观",
+      "longitude": 118.967505,
+      "latitude": 31.33037,
+      "district": "高淳区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-018",
+      "name": "南京占位·历史街区 018",
+      "resource_type": "play",
+      "original_category": "历史街区",
+      "standard_category": "历史文化",
+      "longitude": 118.825396,
+      "latitude": 32.019096,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-019",
+      "name": "南京占位·植物园 019",
+      "resource_type": "play",
+      "original_category": "植物园",
+      "standard_category": "公园与休闲",
+      "longitude": 118.838623,
+      "latitude": 32.072622,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-020",
+      "name": "南京占位·博物馆 020",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 118.773482,
+      "latitude": 32.077676,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-021",
+      "name": "南京占位·古迹 021",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 118.826527,
+      "latitude": 31.901476,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-022",
+      "name": "南京占位·纪念馆 022",
+      "resource_type": "play",
+      "original_category": "纪念馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 118.685809,
+      "latitude": 31.984169,
+      "district": "建邺区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-023",
+      "name": "南京占位·山景 023",
+      "resource_type": "play",
+      "original_category": "山景",
+      "standard_category": "自然景观",
+      "longitude": 118.786762,
+      "latitude": 32.013212,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-024",
+      "name": "南京占位·寺庙 024",
+      "resource_type": "play",
+      "original_category": "寺庙",
+      "standard_category": "历史文化",
+      "longitude": 118.773618,
+      "latitude": 32.077935,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-025",
+      "name": "南京占位·古迹 025",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 118.822422,
+      "latitude": 32.043636,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-026",
+      "name": "南京占位·公园 026",
+      "resource_type": "play",
+      "original_category": "公园",
+      "standard_category": "公园与休闲",
+      "longitude": 118.881571,
+      "latitude": 32.465058,
+      "district": "六合区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-027",
+      "name": "南京占位·城墙 027",
+      "resource_type": "play",
+      "original_category": "城墙",
+      "standard_category": "历史文化",
+      "longitude": 119.053357,
+      "latitude": 31.603568,
+      "district": "溧水区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-028",
+      "name": "南京占位·湿地 028",
+      "resource_type": "play",
+      "original_category": "湿地",
+      "standard_category": "自然景观",
+      "longitude": 119.020579,
+      "latitude": 32.104862,
+      "district": "栖霞区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-029",
+      "name": "南京占位·古迹 029",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 118.709164,
+      "latitude": 31.999297,
+      "district": "建邺区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-030",
+      "name": "南京占位·历史街区 030",
+      "resource_type": "play",
+      "original_category": "历史街区",
+      "standard_category": "历史文化",
+      "longitude": 118.980609,
+      "latitude": 31.360006,
+      "district": "高淳区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-031",
+      "name": "南京占位·公园 031",
+      "resource_type": "play",
+      "original_category": "公园",
+      "standard_category": "公园与休闲",
+      "longitude": 118.698041,
+      "latitude": 32.028681,
+      "district": "建邺区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-032",
+      "name": "南京占位·公园 032",
+      "resource_type": "play",
+      "original_category": "公园",
+      "standard_category": "公园与休闲",
+      "longitude": 118.75814,
+      "latitude": 32.081858,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-033",
+      "name": "南京占位·公园 033",
+      "resource_type": "play",
+      "original_category": "公园",
+      "standard_category": "公园与休闲",
+      "longitude": 118.83545,
+      "latitude": 32.06006,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-034",
+      "name": "南京占位·山景 034",
+      "resource_type": "play",
+      "original_category": "山景",
+      "standard_category": "自然景观",
+      "longitude": 118.721699,
+      "latitude": 32.014385,
+      "district": "建邺区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-035",
+      "name": "南京占位·古迹 035",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 118.748209,
+      "latitude": 32.069576,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-036",
+      "name": "南京占位·湖景 036",
+      "resource_type": "play",
+      "original_category": "湖景",
+      "standard_category": "自然景观",
+      "longitude": 118.761079,
+      "latitude": 32.102465,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-037",
+      "name": "南京占位·公园 037",
+      "resource_type": "play",
+      "original_category": "公园",
+      "standard_category": "公园与休闲",
+      "longitude": 118.858882,
+      "latitude": 32.411323,
+      "district": "六合区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-038",
+      "name": "南京占位·寺庙 038",
+      "resource_type": "play",
+      "original_category": "寺庙",
+      "standard_category": "历史文化",
+      "longitude": 118.825553,
+      "latitude": 32.0086,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-039",
+      "name": "南京占位·植物园 039",
+      "resource_type": "play",
+      "original_category": "植物园",
+      "standard_category": "公园与休闲",
+      "longitude": 118.861968,
+      "latitude": 32.060764,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-040",
+      "name": "南京占位·城墙 040",
+      "resource_type": "play",
+      "original_category": "城墙",
+      "standard_category": "历史文化",
+      "longitude": 118.775765,
+      "latitude": 31.883829,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-041",
+      "name": "南京占位·城墙 041",
+      "resource_type": "play",
+      "original_category": "城墙",
+      "standard_category": "历史文化",
+      "longitude": 118.833559,
+      "latitude": 32.01352,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-042",
+      "name": "南京占位·商业街 042",
+      "resource_type": "play",
+      "original_category": "商业街",
+      "standard_category": "商业与娱乐",
+      "longitude": 118.855174,
+      "latitude": 32.072102,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-043",
+      "name": "南京占位·城墙 043",
+      "resource_type": "play",
+      "original_category": "城墙",
+      "standard_category": "历史文化",
+      "longitude": 118.79774,
+      "latitude": 32.01995,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-044",
+      "name": "南京占位·历史街区 044",
+      "resource_type": "play",
+      "original_category": "历史街区",
+      "standard_category": "历史文化",
+      "longitude": 118.794678,
+      "latitude": 31.997733,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-045",
+      "name": "南京占位·植物园 045",
+      "resource_type": "play",
+      "original_category": "植物园",
+      "standard_category": "公园与休闲",
+      "longitude": 118.863479,
+      "latitude": 32.064545,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-046",
+      "name": "南京占位·博物馆 046",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 118.841886,
+      "latitude": 32.074288,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-047",
+      "name": "南京占位·城墙 047",
+      "resource_type": "play",
+      "original_category": "城墙",
+      "standard_category": "历史文化",
+      "longitude": null,
+      "latitude": null,
+      "district": "建邺区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-048",
+      "name": "南京占位·博物馆 048",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 118.843411,
+      "latitude": 32.080967,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-049",
+      "name": "南京占位·湖景 049",
+      "resource_type": "play",
+      "original_category": "湖景",
+      "standard_category": "自然景观",
+      "longitude": 118.946966,
+      "latitude": 32.173598,
+      "district": "栖霞区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-050",
+      "name": "南京占位·博物馆 050",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 118.555287,
+      "latitude": 32.064451,
+      "district": "浦口区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-051",
+      "name": "南京占位·历史街区 051",
+      "resource_type": "play",
+      "original_category": "历史街区",
+      "standard_category": "历史文化",
+      "longitude": 118.798997,
+      "latitude": 31.813185,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-052",
+      "name": "南京占位·博物馆 052",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 118.987205,
+      "latitude": 32.179242,
+      "district": "栖霞区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-053",
+      "name": "南京占位·山景 053",
+      "resource_type": "play",
+      "original_category": "山景",
+      "standard_category": "自然景观",
+      "longitude": 118.993298,
+      "latitude": 31.317916,
+      "district": "高淳区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-054",
+      "name": "南京占位·历史街区 054",
+      "resource_type": "play",
+      "original_category": "历史街区",
+      "standard_category": "历史文化",
+      "longitude": 118.844247,
+      "latitude": 32.058806,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-055",
+      "name": "南京占位·寺庙 055",
+      "resource_type": "play",
+      "original_category": "寺庙",
+      "standard_category": "历史文化",
+      "longitude": 118.880604,
+      "latitude": 32.152671,
+      "district": "栖霞区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-056",
+      "name": "南京占位·寺庙 056",
+      "resource_type": "play",
+      "original_category": "寺庙",
+      "standard_category": "历史文化",
+      "longitude": 118.529466,
+      "latitude": 32.054471,
+      "district": "浦口区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-057",
+      "name": "南京占位·纪念馆 057",
+      "resource_type": "play",
+      "original_category": "纪念馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 118.844138,
+      "latitude": 31.829749,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-058",
+      "name": "南京占位·公园 058",
+      "resource_type": "play",
+      "original_category": "公园",
+      "standard_category": "公园与休闲",
+      "longitude": 118.918702,
+      "latitude": 31.872818,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-059",
+      "name": "南京占位·古迹 059",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": null,
+      "latitude": null,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-060",
+      "name": "南京占位·湿地 060",
+      "resource_type": "play",
+      "original_category": "湿地",
+      "standard_category": "自然景观",
+      "longitude": 118.726385,
+      "latitude": 31.841412,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-061",
+      "name": "南京占位·历史街区 061",
+      "resource_type": "play",
+      "original_category": "历史街区",
+      "standard_category": "历史文化",
+      "longitude": 118.536241,
+      "latitude": 32.016464,
+      "district": "浦口区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-062",
+      "name": "南京占位·古迹 062",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 118.828474,
+      "latitude": 32.380039,
+      "district": "六合区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-063",
+      "name": "南京占位·历史街区 063",
+      "resource_type": "play",
+      "original_category": "历史街区",
+      "standard_category": "历史文化",
+      "longitude": 118.877753,
+      "latitude": 31.86909,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-064",
+      "name": "南京占位·寺庙 064",
+      "resource_type": "play",
+      "original_category": "寺庙",
+      "standard_category": "历史文化",
+      "longitude": 118.683729,
+      "latitude": 31.939784,
+      "district": "雨花台区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-065",
+      "name": "南京占位·商业街 065",
+      "resource_type": "play",
+      "original_category": "商业街",
+      "standard_category": "商业与娱乐",
+      "longitude": 119.02107,
+      "latitude": 31.344466,
+      "district": "高淳区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-066",
+      "name": "南京占位·公园 066",
+      "resource_type": "play",
+      "original_category": "公园",
+      "standard_category": "公园与休闲",
+      "longitude": 118.843018,
+      "latitude": 32.02214,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-067",
+      "name": "南京占位·纪念馆 067",
+      "resource_type": "play",
+      "original_category": "纪念馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 118.948758,
+      "latitude": 32.144109,
+      "district": "栖霞区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-068",
+      "name": "南京占位·城墙 068",
+      "resource_type": "play",
+      "original_category": "城墙",
+      "standard_category": "历史文化",
+      "longitude": 118.816285,
+      "latitude": 32.078257,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-069",
+      "name": "南京占位·寺庙 069",
+      "resource_type": "play",
+      "original_category": "寺庙",
+      "standard_category": "历史文化",
+      "longitude": 118.848161,
+      "latitude": 32.058835,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-070",
+      "name": "南京占位·寺庙 070",
+      "resource_type": "play",
+      "original_category": "寺庙",
+      "standard_category": "历史文化",
+      "longitude": 118.498861,
+      "latitude": 32.105909,
+      "district": "浦口区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-071",
+      "name": "南京占位·植物园 071",
+      "resource_type": "play",
+      "original_category": "植物园",
+      "standard_category": "公园与休闲",
+      "longitude": 118.857395,
+      "latitude": 31.819904,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-072",
+      "name": "南京占位·山景 072",
+      "resource_type": "play",
+      "original_category": "山景",
+      "standard_category": "自然景观",
+      "longitude": 118.821251,
+      "latitude": 32.001161,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-073",
+      "name": "南京占位·公园 073",
+      "resource_type": "play",
+      "original_category": "公园",
+      "standard_category": "公园与休闲",
+      "longitude": 118.782445,
+      "latitude": 32.090547,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-074",
+      "name": "南京占位·古迹 074",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 118.931003,
+      "latitude": 32.155179,
+      "district": "栖霞区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-075",
+      "name": "南京占位·纪念馆 075",
+      "resource_type": "play",
+      "original_category": "纪念馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 118.818462,
+      "latitude": 32.024916,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-076",
+      "name": "南京占位·城墙 076",
+      "resource_type": "play",
+      "original_category": "城墙",
+      "standard_category": "历史文化",
+      "longitude": 118.917703,
+      "latitude": 32.165074,
+      "district": "栖霞区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-077",
+      "name": "南京占位·历史街区 077",
+      "resource_type": "play",
+      "original_category": "历史街区",
+      "standard_category": "历史文化",
+      "longitude": 118.7219,
+      "latitude": 32.01817,
+      "district": "建邺区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-078",
+      "name": "南京占位·纪念馆 078",
+      "resource_type": "play",
+      "original_category": "纪念馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 118.562497,
+      "latitude": 32.025141,
+      "district": "浦口区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-079",
+      "name": "南京占位·湖景 079",
+      "resource_type": "play",
+      "original_category": "湖景",
+      "standard_category": "自然景观",
+      "longitude": 118.741123,
+      "latitude": 32.081834,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-080",
+      "name": "南京占位·城墙 080",
+      "resource_type": "play",
+      "original_category": "城墙",
+      "standard_category": "历史文化",
+      "longitude": 118.802273,
+      "latitude": 32.016329,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-081",
+      "name": "南京占位·湖景 081",
+      "resource_type": "play",
+      "original_category": "湖景",
+      "standard_category": "自然景观",
+      "longitude": 118.835095,
+      "latitude": 32.065451,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-082",
+      "name": "南京占位·湖景 082",
+      "resource_type": "play",
+      "original_category": "湖景",
+      "standard_category": "自然景观",
+      "longitude": 118.718707,
+      "latitude": 32.017426,
+      "district": "建邺区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-083",
+      "name": "南京占位·纪念馆 083",
+      "resource_type": "play",
+      "original_category": "纪念馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 118.84202,
+      "latitude": 32.391756,
+      "district": "六合区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-084",
+      "name": "南京占位·博物馆 084",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 118.821844,
+      "latitude": 32.062324,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-085",
+      "name": "南京占位·商业街 085",
+      "resource_type": "play",
+      "original_category": "商业街",
+      "standard_category": "商业与娱乐",
+      "longitude": null,
+      "latitude": null,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-086",
+      "name": "南京占位·商业街 086",
+      "resource_type": "play",
+      "original_category": "商业街",
+      "standard_category": "商业与娱乐",
+      "longitude": 118.761835,
+      "latitude": 32.094737,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-087",
+      "name": "南京占位·城墙 087",
+      "resource_type": "play",
+      "original_category": "城墙",
+      "standard_category": "历史文化",
+      "longitude": 118.812322,
+      "latitude": 32.008827,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-088",
+      "name": "南京占位·湿地 088",
+      "resource_type": "play",
+      "original_category": "湿地",
+      "standard_category": "自然景观",
+      "longitude": 118.792145,
+      "latitude": 32.020323,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-089",
+      "name": "南京占位·山景 089",
+      "resource_type": "play",
+      "original_category": "山景",
+      "standard_category": "自然景观",
+      "longitude": 118.864191,
+      "latitude": 31.934318,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-090",
+      "name": "南京占位·公园 090",
+      "resource_type": "play",
+      "original_category": "公园",
+      "standard_category": "公园与休闲",
+      "longitude": 118.804937,
+      "latitude": 32.012597,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-091",
+      "name": "南京占位·商业街 091",
+      "resource_type": "play",
+      "original_category": "商业街",
+      "standard_category": "商业与娱乐",
+      "longitude": 118.699024,
+      "latitude": 31.939312,
+      "district": "雨花台区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-092",
+      "name": "南京占位·城墙 092",
+      "resource_type": "play",
+      "original_category": "城墙",
+      "standard_category": "历史文化",
+      "longitude": 118.745314,
+      "latitude": 31.937711,
+      "district": "雨花台区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-093",
+      "name": "南京占位·博物馆 093",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 118.826176,
+      "latitude": 32.309686,
+      "district": "六合区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-094",
+      "name": "南京占位·古迹 094",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 118.85264,
+      "latitude": 32.063019,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-095",
+      "name": "南京占位·植物园 095",
+      "resource_type": "play",
+      "original_category": "植物园",
+      "standard_category": "公园与休闲",
+      "longitude": 118.813525,
+      "latitude": 32.005491,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-096",
+      "name": "南京占位·纪念馆 096",
+      "resource_type": "play",
+      "original_category": "纪念馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 118.78808,
+      "latitude": 32.023012,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-097",
+      "name": "南京占位·古迹 097",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 118.842099,
+      "latitude": 32.033877,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-098",
+      "name": "南京占位·纪念馆 098",
+      "resource_type": "play",
+      "original_category": "纪念馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 118.999305,
+      "latitude": 31.50504,
+      "district": "溧水区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-099",
+      "name": "南京占位·公园 099",
+      "resource_type": "play",
+      "original_category": "公园",
+      "standard_category": "公园与休闲",
+      "longitude": 118.931326,
+      "latitude": 32.170236,
+      "district": "栖霞区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-100",
+      "name": "南京占位·寺庙 100",
+      "resource_type": "play",
+      "original_category": "寺庙",
+      "standard_category": "历史文化",
+      "longitude": 118.85176,
+      "latitude": 32.333612,
+      "district": "六合区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-101",
+      "name": "南京占位·公园 101",
+      "resource_type": "play",
+      "original_category": "公园",
+      "standard_category": "公园与休闲",
+      "longitude": 118.808385,
+      "latitude": 32.016464,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-102",
+      "name": "南京占位·山景 102",
+      "resource_type": "play",
+      "original_category": "山景",
+      "standard_category": "自然景观",
+      "longitude": 118.76028,
+      "latitude": 32.089235,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-103",
+      "name": "南京占位·山景 103",
+      "resource_type": "play",
+      "original_category": "山景",
+      "standard_category": "自然景观",
+      "longitude": 118.649671,
+      "latitude": 31.945744,
+      "district": "雨花台区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-104",
+      "name": "南京占位·纪念馆 104",
+      "resource_type": "play",
+      "original_category": "纪念馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 118.774389,
+      "latitude": 31.835263,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-105",
+      "name": "南京占位·历史街区 105",
+      "resource_type": "play",
+      "original_category": "历史街区",
+      "standard_category": "历史文化",
+      "longitude": 118.827003,
+      "latitude": 32.008543,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-106",
+      "name": "南京占位·湿地 106",
+      "resource_type": "play",
+      "original_category": "湿地",
+      "standard_category": "自然景观",
+      "longitude": 118.833867,
+      "latitude": 32.019835,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-107",
+      "name": "南京占位·寺庙 107",
+      "resource_type": "play",
+      "original_category": "寺庙",
+      "standard_category": "历史文化",
+      "longitude": 118.908797,
+      "latitude": 32.412899,
+      "district": "六合区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-play-108",
+      "name": "南京占位·山景 108",
+      "resource_type": "play",
+      "original_category": "山景",
+      "standard_category": "自然景观",
+      "longitude": 118.840671,
+      "latitude": 32.090347,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-001",
+      "name": "南京占位·汤包 001",
+      "resource_type": "food",
+      "original_category": "汤包",
+      "standard_category": null,
+      "longitude": 118.707463,
+      "latitude": 32.014956,
+      "district": "建邺区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-002",
+      "name": "南京占位·茶饮 002",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 118.676712,
+      "latitude": 31.945888,
+      "district": "雨花台区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-003",
+      "name": "南京占位·皮肚面 003",
+      "resource_type": "food",
+      "original_category": "皮肚面",
+      "standard_category": "小吃门店",
+      "longitude": 118.831967,
+      "latitude": 32.01892,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-004",
+      "name": "南京占位·火锅 004",
+      "resource_type": "food",
+      "original_category": "火锅",
+      "standard_category": "正餐门店",
+      "longitude": 118.844536,
+      "latitude": 32.011214,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-005",
+      "name": "南京占位·糕团甜品 005",
+      "resource_type": "food",
+      "original_category": "糕团甜品",
+      "standard_category": "饮品甜品门店",
+      "longitude": 118.68497,
+      "latitude": 31.945576,
+      "district": "雨花台区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-006",
+      "name": "南京占位·糕团甜品 006",
+      "resource_type": "food",
+      "original_category": "糕团甜品",
+      "standard_category": "饮品甜品门店",
+      "longitude": 118.837565,
+      "latitude": 32.020125,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-007",
+      "name": "南京占位·金陵菜 007",
+      "resource_type": "food",
+      "original_category": "金陵菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.823729,
+      "latitude": 32.00988,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-008",
+      "name": "南京占位·淮扬菜 008",
+      "resource_type": "food",
+      "original_category": "淮扬菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.763287,
+      "latitude": 32.087767,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-009",
+      "name": "南京占位·锅贴 009",
+      "resource_type": "food",
+      "original_category": "锅贴",
+      "standard_category": "小吃门店",
+      "longitude": 118.809739,
+      "latitude": 31.856392,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-010",
+      "name": "南京占位·汤包 010",
+      "resource_type": "food",
+      "original_category": "汤包",
+      "standard_category": "小吃门店",
+      "longitude": 118.59898,
+      "latitude": 32.008524,
+      "district": "浦口区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-011",
+      "name": "南京占位·鸭血粉丝汤 011",
+      "resource_type": "food",
+      "original_category": "鸭血粉丝汤",
+      "standard_category": "小吃门店",
+      "longitude": 118.747159,
+      "latitude": 32.080505,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-012",
+      "name": "南京占位·茶饮 012",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 118.684922,
+      "latitude": 31.926949,
+      "district": "雨花台区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-013",
+      "name": "南京占位·皮肚面 013",
+      "resource_type": "food",
+      "original_category": "皮肚面",
+      "standard_category": "小吃门店",
+      "longitude": 118.831088,
+      "latitude": 31.903415,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-014",
+      "name": "南京占位·淮扬菜 014",
+      "resource_type": "food",
+      "original_category": "淮扬菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.792489,
+      "latitude": 32.017379,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-015",
+      "name": "南京占位·鸭血粉丝汤 015",
+      "resource_type": "food",
+      "original_category": "鸭血粉丝汤",
+      "standard_category": "小吃门店",
+      "longitude": 118.805371,
+      "latitude": 31.863732,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-016",
+      "name": "南京占位·鸭血粉丝汤 016",
+      "resource_type": "food",
+      "original_category": "鸭血粉丝汤",
+      "standard_category": "小吃门店",
+      "longitude": 118.805339,
+      "latitude": 32.028453,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-017",
+      "name": "南京占位·汤包 017",
+      "resource_type": "food",
+      "original_category": "汤包",
+      "standard_category": null,
+      "longitude": 118.911467,
+      "latitude": 31.882096,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-018",
+      "name": "南京占位·糕团甜品 018",
+      "resource_type": "food",
+      "original_category": "糕团甜品",
+      "standard_category": "饮品甜品门店",
+      "longitude": 118.826614,
+      "latitude": 32.00911,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-019",
+      "name": "南京占位·淮扬菜 019",
+      "resource_type": "food",
+      "original_category": "淮扬菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.828838,
+      "latitude": 32.007113,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-020",
+      "name": "南京占位·茶饮 020",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 118.753142,
+      "latitude": 32.074226,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-021",
+      "name": "南京占位·锅贴 021",
+      "resource_type": "food",
+      "original_category": "锅贴",
+      "standard_category": "小吃门店",
+      "longitude": 118.767559,
+      "latitude": 32.076187,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-022",
+      "name": "南京占位·锅贴 022",
+      "resource_type": "food",
+      "original_category": "锅贴",
+      "standard_category": "小吃门店",
+      "longitude": 118.744584,
+      "latitude": 32.088172,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-023",
+      "name": "南京占位·皮肚面 023",
+      "resource_type": "food",
+      "original_category": "皮肚面",
+      "standard_category": "小吃门店",
+      "longitude": 118.829489,
+      "latitude": 32.075324,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-024",
+      "name": "南京占位·金陵菜 024",
+      "resource_type": "food",
+      "original_category": "金陵菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.842572,
+      "latitude": 32.060501,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-025",
+      "name": "南京占位·烘焙 025",
+      "resource_type": "food",
+      "original_category": "烘焙",
+      "standard_category": "其他餐饮门店",
+      "longitude": 118.710199,
+      "latitude": 31.993878,
+      "district": "建邺区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-026",
+      "name": "南京占位·金陵菜 026",
+      "resource_type": "food",
+      "original_category": "金陵菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.763726,
+      "latitude": 32.10616,
+      "district": null,
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-027",
+      "name": "南京占位·淮扬菜 027",
+      "resource_type": "food",
+      "original_category": "淮扬菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.82844,
+      "latitude": 32.071493,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-028",
+      "name": "南京占位·金陵菜 028",
+      "resource_type": "food",
+      "original_category": "金陵菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.832257,
+      "latitude": 31.882548,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-029",
+      "name": "南京占位·皮肚面 029",
+      "resource_type": "food",
+      "original_category": "皮肚面",
+      "standard_category": "小吃门店",
+      "longitude": 118.852064,
+      "latitude": 31.851206,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-030",
+      "name": "南京占位·盐水鸭 030",
+      "resource_type": "food",
+      "original_category": "盐水鸭",
+      "standard_category": "小吃门店",
+      "longitude": 118.708994,
+      "latitude": 31.992913,
+      "district": "建邺区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-031",
+      "name": "南京占位·汤包 031",
+      "resource_type": "food",
+      "original_category": "汤包",
+      "standard_category": "小吃门店",
+      "longitude": 118.766425,
+      "latitude": 32.078229,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-032",
+      "name": "南京占位·盐水鸭 032",
+      "resource_type": "food",
+      "original_category": "盐水鸭",
+      "standard_category": "小吃门店",
+      "longitude": 118.790262,
+      "latitude": 32.011728,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-033",
+      "name": "南京占位·金陵菜 033",
+      "resource_type": "food",
+      "original_category": "金陵菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.839182,
+      "latitude": 32.048668,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-034",
+      "name": "南京占位·茶饮 034",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 118.751262,
+      "latitude": 32.085814,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-035",
+      "name": "南京占位·火锅 035",
+      "resource_type": "food",
+      "original_category": "火锅",
+      "standard_category": "正餐门店",
+      "longitude": 118.830581,
+      "latitude": 32.009412,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-036",
+      "name": "南京占位·盐水鸭 036",
+      "resource_type": "food",
+      "original_category": "盐水鸭",
+      "standard_category": "小吃门店",
+      "longitude": 118.974623,
+      "latitude": 32.153618,
+      "district": "栖霞区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-037",
+      "name": "南京占位·茶饮 037",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 118.56235,
+      "latitude": 32.016825,
+      "district": "浦口区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-038",
+      "name": "南京占位·糕团甜品 038",
+      "resource_type": "food",
+      "original_category": "糕团甜品",
+      "standard_category": "饮品甜品门店",
+      "longitude": 118.840617,
+      "latitude": 32.064772,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-039",
+      "name": "南京占位·茶饮 039",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 118.796256,
+      "latitude": 32.005216,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-040",
+      "name": "南京占位·汤包 040",
+      "resource_type": "food",
+      "original_category": "汤包",
+      "standard_category": "小吃门店",
+      "longitude": 118.819767,
+      "latitude": 32.01446,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-041",
+      "name": "南京占位·鸭血粉丝汤 041",
+      "resource_type": "food",
+      "original_category": "鸭血粉丝汤",
+      "standard_category": "小吃门店",
+      "longitude": 118.695659,
+      "latitude": 31.998178,
+      "district": "建邺区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-042",
+      "name": "南京占位·火锅 042",
+      "resource_type": "food",
+      "original_category": "火锅",
+      "standard_category": "正餐门店",
+      "longitude": 118.864725,
+      "latitude": 31.875416,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-043",
+      "name": "南京占位·鸭血粉丝汤 043",
+      "resource_type": "food",
+      "original_category": "鸭血粉丝汤",
+      "standard_category": "小吃门店",
+      "longitude": 118.795135,
+      "latitude": 31.824884,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-044",
+      "name": "南京占位·淮扬菜 044",
+      "resource_type": "food",
+      "original_category": "淮扬菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.693074,
+      "latitude": 31.951834,
+      "district": "雨花台区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-045",
+      "name": "南京占位·糕团甜品 045",
+      "resource_type": "food",
+      "original_category": "糕团甜品",
+      "standard_category": "饮品甜品门店",
+      "longitude": 118.69045,
+      "latitude": 31.935749,
+      "district": "雨花台区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-046",
+      "name": "南京占位·火锅 046",
+      "resource_type": "food",
+      "original_category": "火锅",
+      "standard_category": "正餐门店",
+      "longitude": 118.662722,
+      "latitude": 31.928874,
+      "district": "雨花台区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-047",
+      "name": "南京占位·盐水鸭 047",
+      "resource_type": "food",
+      "original_category": "盐水鸭",
+      "standard_category": "小吃门店",
+      "longitude": null,
+      "latitude": null,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-048",
+      "name": "南京占位·汤包 048",
+      "resource_type": "food",
+      "original_category": "汤包",
+      "standard_category": "小吃门店",
+      "longitude": 118.731492,
+      "latitude": 32.059516,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-049",
+      "name": "南京占位·汤包 049",
+      "resource_type": "food",
+      "original_category": "汤包",
+      "standard_category": "小吃门店",
+      "longitude": 118.83738,
+      "latitude": 32.0223,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-050",
+      "name": "南京占位·锅贴 050",
+      "resource_type": "food",
+      "original_category": "锅贴",
+      "standard_category": "小吃门店",
+      "longitude": 118.919874,
+      "latitude": 32.172099,
+      "district": "栖霞区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-051",
+      "name": "南京占位·金陵菜 051",
+      "resource_type": "food",
+      "original_category": "金陵菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.758615,
+      "latitude": 31.881557,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-052",
+      "name": "南京占位·烘焙 052",
+      "resource_type": "food",
+      "original_category": "烘焙",
+      "standard_category": "其他餐饮门店",
+      "longitude": 118.711302,
+      "latitude": 31.97275,
+      "district": "建邺区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-053",
+      "name": "南京占位·淮扬菜 053",
+      "resource_type": "food",
+      "original_category": "淮扬菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.842214,
+      "latitude": 32.056204,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-054",
+      "name": "南京占位·淮扬菜 054",
+      "resource_type": "food",
+      "original_category": "淮扬菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.703199,
+      "latitude": 31.984754,
+      "district": "建邺区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-055",
+      "name": "南京占位·汤包 055",
+      "resource_type": "food",
+      "original_category": "汤包",
+      "standard_category": "小吃门店",
+      "longitude": 118.816206,
+      "latitude": 31.788805,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-056",
+      "name": "南京占位·火锅 056",
+      "resource_type": "food",
+      "original_category": "火锅",
+      "standard_category": "正餐门店",
+      "longitude": 118.880668,
+      "latitude": 32.450291,
+      "district": "六合区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-057",
+      "name": "南京占位·淮扬菜 057",
+      "resource_type": "food",
+      "original_category": "淮扬菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.825752,
+      "latitude": 32.027085,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-058",
+      "name": "南京占位·淮扬菜 058",
+      "resource_type": "food",
+      "original_category": "淮扬菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.751686,
+      "latitude": 32.086888,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-059",
+      "name": "南京占位·火锅 059",
+      "resource_type": "food",
+      "original_category": "火锅",
+      "standard_category": "正餐门店",
+      "longitude": 118.814623,
+      "latitude": 31.988611,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-060",
+      "name": "南京占位·汤包 060",
+      "resource_type": "food",
+      "original_category": "汤包",
+      "standard_category": "小吃门店",
+      "longitude": 118.668642,
+      "latitude": 31.913656,
+      "district": "雨花台区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-061",
+      "name": "南京占位·金陵菜 061",
+      "resource_type": "food",
+      "original_category": "金陵菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.806824,
+      "latitude": 32.026574,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-062",
+      "name": "南京占位·汤包 062",
+      "resource_type": "food",
+      "original_category": "汤包",
+      "standard_category": "小吃门店",
+      "longitude": 118.673057,
+      "latitude": 31.945701,
+      "district": "雨花台区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-063",
+      "name": "南京占位·茶饮 063",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 118.955474,
+      "latitude": 32.16216,
+      "district": "栖霞区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-064",
+      "name": "南京占位·金陵菜 064",
+      "resource_type": "food",
+      "original_category": "金陵菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.825727,
+      "latitude": 31.986996,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-065",
+      "name": "南京占位·皮肚面 065",
+      "resource_type": "food",
+      "original_category": "皮肚面",
+      "standard_category": "小吃门店",
+      "longitude": 118.688211,
+      "latitude": 31.977773,
+      "district": "建邺区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-066",
+      "name": "南京占位·火锅 066",
+      "resource_type": "food",
+      "original_category": "火锅",
+      "standard_category": "正餐门店",
+      "longitude": 118.720679,
+      "latitude": 32.385076,
+      "district": "六合区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-067",
+      "name": "南京占位·淮扬菜 067",
+      "resource_type": "food",
+      "original_category": "淮扬菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.72958,
+      "latitude": 32.0113,
+      "district": "建邺区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-068",
+      "name": "南京占位·金陵菜 068",
+      "resource_type": "food",
+      "original_category": "金陵菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.802899,
+      "latitude": 32.086254,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-069",
+      "name": "南京占位·汤包 069",
+      "resource_type": "food",
+      "original_category": "汤包",
+      "standard_category": "小吃门店",
+      "longitude": 118.85739,
+      "latitude": 32.313837,
+      "district": "六合区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-070",
+      "name": "南京占位·金陵菜 070",
+      "resource_type": "food",
+      "original_category": "金陵菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.688504,
+      "latitude": 31.978375,
+      "district": "建邺区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-071",
+      "name": "南京占位·汤包 071",
+      "resource_type": "food",
+      "original_category": "汤包",
+      "standard_category": "小吃门店",
+      "longitude": 118.808696,
+      "latitude": 32.069966,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-072",
+      "name": "南京占位·烘焙 072",
+      "resource_type": "food",
+      "original_category": "烘焙",
+      "standard_category": "其他餐饮门店",
+      "longitude": 118.98792,
+      "latitude": 32.12243,
+      "district": "栖霞区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-073",
+      "name": "南京占位·盐水鸭 073",
+      "resource_type": "food",
+      "original_category": "盐水鸭",
+      "standard_category": "小吃门店",
+      "longitude": 118.832648,
+      "latitude": 32.053433,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-074",
+      "name": "南京占位·糕团甜品 074",
+      "resource_type": "food",
+      "original_category": "糕团甜品",
+      "standard_category": "饮品甜品门店",
+      "longitude": 118.839286,
+      "latitude": 32.028306,
+      "district": null,
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-075",
+      "name": "南京占位·烘焙 075",
+      "resource_type": "food",
+      "original_category": "烘焙",
+      "standard_category": "其他餐饮门店",
+      "longitude": 118.825249,
+      "latitude": 32.016016,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-076",
+      "name": "南京占位·淮扬菜 076",
+      "resource_type": "food",
+      "original_category": "淮扬菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.863465,
+      "latitude": 32.091821,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-077",
+      "name": "南京占位·糕团甜品 077",
+      "resource_type": "food",
+      "original_category": "糕团甜品",
+      "standard_category": "饮品甜品门店",
+      "longitude": 118.938118,
+      "latitude": 32.13409,
+      "district": "栖霞区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-078",
+      "name": "南京占位·锅贴 078",
+      "resource_type": "food",
+      "original_category": "锅贴",
+      "standard_category": "小吃门店",
+      "longitude": 118.864489,
+      "latitude": 31.805395,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-079",
+      "name": "南京占位·汤包 079",
+      "resource_type": "food",
+      "original_category": "汤包",
+      "standard_category": "小吃门店",
+      "longitude": null,
+      "latitude": null,
+      "district": "浦口区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-080",
+      "name": "南京占位·锅贴 080",
+      "resource_type": "food",
+      "original_category": "锅贴",
+      "standard_category": "小吃门店",
+      "longitude": 118.750529,
+      "latitude": 32.094522,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-081",
+      "name": "南京占位·鸭血粉丝汤 081",
+      "resource_type": "food",
+      "original_category": "鸭血粉丝汤",
+      "standard_category": null,
+      "longitude": 118.739324,
+      "latitude": 32.019569,
+      "district": "建邺区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-082",
+      "name": "南京占位·汤包 082",
+      "resource_type": "food",
+      "original_category": "汤包",
+      "standard_category": null,
+      "longitude": 118.811752,
+      "latitude": 31.997425,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-083",
+      "name": "南京占位·盐水鸭 083",
+      "resource_type": "food",
+      "original_category": "盐水鸭",
+      "standard_category": "小吃门店",
+      "longitude": 118.856669,
+      "latitude": 32.058843,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-084",
+      "name": "南京占位·淮扬菜 084",
+      "resource_type": "food",
+      "original_category": "淮扬菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.798787,
+      "latitude": 32.019756,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-085",
+      "name": "南京占位·鸭血粉丝汤 085",
+      "resource_type": "food",
+      "original_category": "鸭血粉丝汤",
+      "standard_category": "小吃门店",
+      "longitude": 119.019221,
+      "latitude": 31.622803,
+      "district": "溧水区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-086",
+      "name": "南京占位·火锅 086",
+      "resource_type": "food",
+      "original_category": "火锅",
+      "standard_category": "正餐门店",
+      "longitude": 118.670692,
+      "latitude": 31.948901,
+      "district": "雨花台区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-087",
+      "name": "南京占位·糕团甜品 087",
+      "resource_type": "food",
+      "original_category": "糕团甜品",
+      "standard_category": "饮品甜品门店",
+      "longitude": 118.798974,
+      "latitude": 31.996287,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-088",
+      "name": "南京占位·盐水鸭 088",
+      "resource_type": "food",
+      "original_category": "盐水鸭",
+      "standard_category": "小吃门店",
+      "longitude": 118.714975,
+      "latitude": 32.012492,
+      "district": "建邺区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-089",
+      "name": "南京占位·鸭血粉丝汤 089",
+      "resource_type": "food",
+      "original_category": "鸭血粉丝汤",
+      "standard_category": "小吃门店",
+      "longitude": 118.854594,
+      "latitude": 32.014274,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-090",
+      "name": "南京占位·茶饮 090",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 118.88885,
+      "latitude": 32.11961,
+      "district": "栖霞区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-091",
+      "name": "南京占位·淮扬菜 091",
+      "resource_type": "food",
+      "original_category": "淮扬菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.834619,
+      "latitude": 32.006603,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-092",
+      "name": "南京占位·茶饮 092",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 118.703139,
+      "latitude": 32.014711,
+      "district": "建邺区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-093",
+      "name": "南京占位·金陵菜 093",
+      "resource_type": "food",
+      "original_category": "金陵菜",
+      "standard_category": null,
+      "longitude": 118.825178,
+      "latitude": 32.006463,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-094",
+      "name": "南京占位·皮肚面 094",
+      "resource_type": "food",
+      "original_category": "皮肚面",
+      "standard_category": "小吃门店",
+      "longitude": 118.845266,
+      "latitude": 32.069411,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-095",
+      "name": "南京占位·鸭血粉丝汤 095",
+      "resource_type": "food",
+      "original_category": "鸭血粉丝汤",
+      "standard_category": "小吃门店",
+      "longitude": 118.76056,
+      "latitude": 31.834243,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-096",
+      "name": "南京占位·金陵菜 096",
+      "resource_type": "food",
+      "original_category": "金陵菜",
+      "standard_category": null,
+      "longitude": 118.622927,
+      "latitude": 32.058738,
+      "district": "浦口区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-097",
+      "name": "南京占位·汤包 097",
+      "resource_type": "food",
+      "original_category": "汤包",
+      "standard_category": "小吃门店",
+      "longitude": 118.856673,
+      "latitude": 32.047871,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-098",
+      "name": "南京占位·汤包 098",
+      "resource_type": "food",
+      "original_category": "汤包",
+      "standard_category": "小吃门店",
+      "longitude": 118.675531,
+      "latitude": 31.921919,
+      "district": "雨花台区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-099",
+      "name": "南京占位·烘焙 099",
+      "resource_type": "food",
+      "original_category": "烘焙",
+      "standard_category": "其他餐饮门店",
+      "longitude": 118.749514,
+      "latitude": 31.952962,
+      "district": "雨花台区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-100",
+      "name": "南京占位·鸭血粉丝汤 100",
+      "resource_type": "food",
+      "original_category": "鸭血粉丝汤",
+      "standard_category": "小吃门店",
+      "longitude": 118.829084,
+      "latitude": 32.057647,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-101",
+      "name": "南京占位·盐水鸭 101",
+      "resource_type": "food",
+      "original_category": "盐水鸭",
+      "standard_category": "小吃门店",
+      "longitude": 118.844961,
+      "latitude": 32.080998,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-102",
+      "name": "南京占位·金陵菜 102",
+      "resource_type": "food",
+      "original_category": "金陵菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.869336,
+      "latitude": 32.088823,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-103",
+      "name": "南京占位·盐水鸭 103",
+      "resource_type": "food",
+      "original_category": "盐水鸭",
+      "standard_category": "小吃门店",
+      "longitude": 119.064755,
+      "latitude": 31.571861,
+      "district": "溧水区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-104",
+      "name": "南京占位·火锅 104",
+      "resource_type": "food",
+      "original_category": "火锅",
+      "standard_category": "正餐门店",
+      "longitude": 118.839544,
+      "latitude": 31.921429,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-105",
+      "name": "南京占位·金陵菜 105",
+      "resource_type": "food",
+      "original_category": "金陵菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.809206,
+      "latitude": 32.013581,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-106",
+      "name": "南京占位·锅贴 106",
+      "resource_type": "food",
+      "original_category": "锅贴",
+      "standard_category": "小吃门店",
+      "longitude": 118.795928,
+      "latitude": 32.01071,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-107",
+      "name": "南京占位·火锅 107",
+      "resource_type": "food",
+      "original_category": "火锅",
+      "standard_category": "正餐门店",
+      "longitude": 118.801424,
+      "latitude": 32.007574,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-108",
+      "name": "南京占位·糕团甜品 108",
+      "resource_type": "food",
+      "original_category": "糕团甜品",
+      "standard_category": "饮品甜品门店",
+      "longitude": 118.864927,
+      "latitude": 32.077861,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-109",
+      "name": "南京占位·火锅 109",
+      "resource_type": "food",
+      "original_category": "火锅",
+      "standard_category": "正餐门店",
+      "longitude": 118.7208,
+      "latitude": 32.01766,
+      "district": "建邺区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-110",
+      "name": "南京占位·淮扬菜 110",
+      "resource_type": "food",
+      "original_category": "淮扬菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.740172,
+      "latitude": 31.997047,
+      "district": "建邺区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-111",
+      "name": "南京占位·金陵菜 111",
+      "resource_type": "food",
+      "original_category": "金陵菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.839438,
+      "latitude": 32.067476,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-112",
+      "name": "南京占位·鸭血粉丝汤 112",
+      "resource_type": "food",
+      "original_category": "鸭血粉丝汤",
+      "standard_category": "小吃门店",
+      "longitude": 118.889971,
+      "latitude": 32.121199,
+      "district": "栖霞区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-113",
+      "name": "南京占位·金陵菜 113",
+      "resource_type": "food",
+      "original_category": "金陵菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.833226,
+      "latitude": 32.052321,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-114",
+      "name": "南京占位·烘焙 114",
+      "resource_type": "food",
+      "original_category": "烘焙",
+      "standard_category": "其他餐饮门店",
+      "longitude": 118.957643,
+      "latitude": 32.355982,
+      "district": "六合区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-115",
+      "name": "南京占位·糕团甜品 115",
+      "resource_type": "food",
+      "original_category": "糕团甜品",
+      "standard_category": "饮品甜品门店",
+      "longitude": 118.810187,
+      "latitude": 31.997174,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-116",
+      "name": "南京占位·汤包 116",
+      "resource_type": "food",
+      "original_category": "汤包",
+      "standard_category": "小吃门店",
+      "longitude": 118.809411,
+      "latitude": 32.02633,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-117",
+      "name": "南京占位·金陵菜 117",
+      "resource_type": "food",
+      "original_category": "金陵菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.827224,
+      "latitude": 32.075893,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-118",
+      "name": "南京占位·汤包 118",
+      "resource_type": "food",
+      "original_category": "汤包",
+      "standard_category": "小吃门店",
+      "longitude": 118.897535,
+      "latitude": 31.932124,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-119",
+      "name": "南京占位·皮肚面 119",
+      "resource_type": "food",
+      "original_category": "皮肚面",
+      "standard_category": "小吃门店",
+      "longitude": 118.860337,
+      "latitude": 32.058631,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-120",
+      "name": "南京占位·金陵菜 120",
+      "resource_type": "food",
+      "original_category": "金陵菜",
+      "standard_category": "正餐门店",
+      "longitude": 119.017637,
+      "latitude": 31.574961,
+      "district": "溧水区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-121",
+      "name": "南京占位·汤包 121",
+      "resource_type": "food",
+      "original_category": "汤包",
+      "standard_category": "小吃门店",
+      "longitude": 118.988096,
+      "latitude": 32.177741,
+      "district": "栖霞区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-122",
+      "name": "南京占位·金陵菜 122",
+      "resource_type": "food",
+      "original_category": "金陵菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.726186,
+      "latitude": 32.024726,
+      "district": "建邺区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-123",
+      "name": "南京占位·汤包 123",
+      "resource_type": "food",
+      "original_category": "汤包",
+      "standard_category": "小吃门店",
+      "longitude": 118.764425,
+      "latitude": 32.075164,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-124",
+      "name": "南京占位·金陵菜 124",
+      "resource_type": "food",
+      "original_category": "金陵菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.770283,
+      "latitude": 32.0902,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-125",
+      "name": "南京占位·火锅 125",
+      "resource_type": "food",
+      "original_category": "火锅",
+      "standard_category": null,
+      "longitude": 118.69537,
+      "latitude": 31.938939,
+      "district": "雨花台区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-126",
+      "name": "南京占位·皮肚面 126",
+      "resource_type": "food",
+      "original_category": "皮肚面",
+      "standard_category": "小吃门店",
+      "longitude": 118.807781,
+      "latitude": 32.009832,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-127",
+      "name": "南京占位·金陵菜 127",
+      "resource_type": "food",
+      "original_category": "金陵菜",
+      "standard_category": "正餐门店",
+      "longitude": 119.018097,
+      "latitude": 32.13658,
+      "district": "栖霞区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-128",
+      "name": "南京占位·汤包 128",
+      "resource_type": "food",
+      "original_category": "汤包",
+      "standard_category": "小吃门店",
+      "longitude": 118.818967,
+      "latitude": 32.016253,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-129",
+      "name": "南京占位·淮扬菜 129",
+      "resource_type": "food",
+      "original_category": "淮扬菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.950351,
+      "latitude": 32.159503,
+      "district": "栖霞区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-130",
+      "name": "南京占位·金陵菜 130",
+      "resource_type": "food",
+      "original_category": "金陵菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.8482,
+      "latitude": 31.853426,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-131",
+      "name": "南京占位·淮扬菜 131",
+      "resource_type": "food",
+      "original_category": "淮扬菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.884919,
+      "latitude": 31.874631,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-132",
+      "name": "南京占位·皮肚面 132",
+      "resource_type": "food",
+      "original_category": "皮肚面",
+      "standard_category": "小吃门店",
+      "longitude": 118.59075,
+      "latitude": 32.032928,
+      "district": "浦口区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-133",
+      "name": "南京占位·火锅 133",
+      "resource_type": "food",
+      "original_category": "火锅",
+      "standard_category": "正餐门店",
+      "longitude": 118.761072,
+      "latitude": 32.089451,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-134",
+      "name": "南京占位·鸭血粉丝汤 134",
+      "resource_type": "food",
+      "original_category": "鸭血粉丝汤",
+      "standard_category": null,
+      "longitude": 118.871956,
+      "latitude": 32.05441,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-135",
+      "name": "南京占位·汤包 135",
+      "resource_type": "food",
+      "original_category": "汤包",
+      "standard_category": "小吃门店",
+      "longitude": 118.740157,
+      "latitude": 32.036036,
+      "district": "建邺区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-136",
+      "name": "南京占位·盐水鸭 136",
+      "resource_type": "food",
+      "original_category": "盐水鸭",
+      "standard_category": "小吃门店",
+      "longitude": 118.824248,
+      "latitude": 32.015952,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-137",
+      "name": "南京占位·火锅 137",
+      "resource_type": "food",
+      "original_category": "火锅",
+      "standard_category": "正餐门店",
+      "longitude": 118.816698,
+      "latitude": 32.005873,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-138",
+      "name": "南京占位·盐水鸭 138",
+      "resource_type": "food",
+      "original_category": "盐水鸭",
+      "standard_category": "小吃门店",
+      "longitude": 118.762967,
+      "latitude": 32.067504,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-139",
+      "name": "南京占位·烘焙 139",
+      "resource_type": "food",
+      "original_category": "烘焙",
+      "standard_category": "其他餐饮门店",
+      "longitude": 118.763499,
+      "latitude": 32.077843,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-140",
+      "name": "南京占位·淮扬菜 140",
+      "resource_type": "food",
+      "original_category": "淮扬菜",
+      "standard_category": "正餐门店",
+      "longitude": 118.583046,
+      "latitude": 32.054676,
+      "district": "浦口区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-141",
+      "name": "南京占位·汤包 141",
+      "resource_type": "food",
+      "original_category": "汤包",
+      "standard_category": "小吃门店",
+      "longitude": 118.848626,
+      "latitude": 32.008835,
+      "district": "秦淮区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-142",
+      "name": "南京占位·茶饮 142",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": null,
+      "longitude": 118.79914,
+      "latitude": 31.824632,
+      "district": "江宁区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-143",
+      "name": "南京占位·茶饮 143",
+      "resource_type": "food",
+      "original_category": "茶饮",
+      "standard_category": "饮品甜品门店",
+      "longitude": 118.746037,
+      "latitude": 32.080086,
+      "district": "鼓楼区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-144",
+      "name": "南京占位·鸭血粉丝汤 144",
+      "resource_type": "food",
+      "original_category": "鸭血粉丝汤",
+      "standard_category": "小吃门店",
+      "longitude": 118.886133,
+      "latitude": 32.056727,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-145",
+      "name": "南京占位·糕团甜品 145",
+      "resource_type": "food",
+      "original_category": "糕团甜品",
+      "standard_category": "饮品甜品门店",
+      "longitude": 118.720867,
+      "latitude": 32.022823,
+      "district": "建邺区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    },
+    {
+      "id": "nj:ph-food-146",
+      "name": "南京占位·火锅 146",
+      "resource_type": "food",
+      "original_category": "火锅",
+      "standard_category": "正餐门店",
+      "longitude": 118.813469,
+      "latitude": 32.071477,
+      "district": "玄武区",
+      "source": [
+        {
+          "label": "占位数据（随机生成，待替换）",
+          "url": null
+        }
+      ],
+      "checked_at": null
+    }
+  ]
+}

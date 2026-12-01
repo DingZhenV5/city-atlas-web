@@ -1,0 +1,33 @@
+﻿id,resource_type,name,district,original_category,coordinate_system,coordinate_precision,reason
+hz:jiuxi-18,play,九溪十八涧,西湖区,溪谷,GCJ-02,route-section,沿线或区域代表点，统计粒度与地点 POI 不一致
+hz:longjing-village,play,龙井村,西湖区,茶山,GCJ-02,village-entrance,沿线或区域代表点，统计粒度与地点 POI 不一致
+hz:shihanlu,play,石函路,西湖区,历史街巷,GCJ-02,street,沿线或区域代表点，统计粒度与地点 POI 不一致
+hz:zhongshan,play,中山公园（孤山）,西湖区,园林,GCJ-02,park,沿线或区域代表点，统计粒度与地点 POI 不一致
+hz:sudi,play,苏堤,西湖区,湖景,GCJ-02,route-section,沿线或区域代表点，统计粒度与地点 POI 不一致
+hz:baoshi-lane-exit,play,宝石山下一弄出口,西湖区,登山出入口,GCJ-02,poi,纯路线出入口
+hz:mini-shili-entrance,play,龙井村牌坊侧入口,西湖区,登山出入口,未明确（与高德底图视觉接近）,source-track-endpoint,轨迹端点的原坐标系未确认
+hz:mini-shili-exit,play,梅家坞牌坊侧出口,西湖区,登山出入口,未明确（与高德底图视觉接近）,source-track-endpoint,轨迹端点的原坐标系未确认
+hz:beigaofeng-loop-entrance,play,灵隐侧登山入口,西湖区,登山出入口,未明确（与高德底图视觉接近）,source-track-endpoint,轨迹端点的原坐标系未确认
+hz:beigaofeng-loop-exit,play,法云弄侧下山口,西湖区,登山出入口,未明确（与高德底图视觉接近）,source-track-endpoint,轨迹端点的原坐标系未确认
+hz:children-liuhe-entrance,play,儿童公园侧登山口,西湖区,登山出入口,未明确（与高德底图视觉接近）,source-track-endpoint,轨迹端点的原坐标系未确认
+hz:children-liuhe-exit,play,六和塔侧下山口,西湖区,登山出入口,未明确（与高德底图视觉接近）,source-track-endpoint,轨迹端点的原坐标系未确认
+hz:wansong-fantian-entrance,play,万松书院侧登山口,西湖区,登山出入口,未明确（与高德底图视觉接近）,source-track-endpoint,轨迹端点的原坐标系未确认
+hz:wansong-fantian-exit,play,梵天寺侧下山口,西湖区,登山出入口,未明确（与高德底图视觉接近）,source-track-endpoint,轨迹端点的原坐标系未确认
+hz:siyanjing-nanping-entrance,play,四眼井侧登山口,西湖区,登山出入口,未明确（与高德底图视觉接近）,source-track-endpoint,轨迹端点的原坐标系未确认
+hz:siyanjing-nanping-exit,play,南屏山侧下山口,西湖区,登山出入口,未明确（与高德底图视觉接近）,source-track-endpoint,轨迹端点的原坐标系未确认
+hz:yuquan-laoheshan-entrance,play,玉泉山侧入口,西湖区,登山出入口,未明确（与高德底图视觉接近）,source-track-endpoint,轨迹端点的原坐标系未确认
+hz:yuquan-laoheshan-exit,play,古荡老和山侧出口,西湖区,登山出入口,未明确（与高德底图视觉接近）,source-track-endpoint,轨迹端点的原坐标系未确认
+hz:longjing-tea-museum-entrance,play,龙井寺侧入口,西湖区,登山出入口,未明确（与高德底图视觉接近）,source-track-endpoint,轨迹端点的原坐标系未确认
+hz:longjing-tea-museum-exit,play,茶叶博物馆侧出口,西湖区,登山出入口,未明确（与高德底图视觉接近）,source-track-endpoint,轨迹端点的原坐标系未确认
+hz:manjuelong-santaishan-entrance,play,上满觉陇侧入口,西湖区,登山出入口,未明确（与高德底图视觉接近）,source-track-endpoint,轨迹端点的原坐标系未确认
+hz:manjuelong-santaishan-exit,play,三台山侧出口,西湖区,登山出入口,未明确（与高德底图视觉接近）,source-track-endpoint,轨迹端点的原坐标系未确认
+hz:shili-langdang-track-entrance,play,上天竺侧入口,西湖区,登山出入口,未明确（与高德底图视觉接近）,source-track-endpoint,轨迹端点的原坐标系未确认
+hz:shili-langdang-track-exit,play,九溪口侧出口,西湖区,登山出入口,未明确（与高德底图视觉接近）,source-track-endpoint,轨迹端点的原坐标系未确认
+hz:xixigu-walk-entrance,play,古荡双口井侧起点,西湖区,登山出入口,未明确（与高德底图视觉接近）,source-track-endpoint,轨迹端点的原坐标系未确认
+hz:xixigu-walk-exit,play,留下西穆坞侧终点,西湖区,登山出入口,未明确（与高德底图视觉接近）,source-track-endpoint,轨迹端点的原坐标系未确认
+hz:hengdu-village-anchor,play,横渡村徒步起点（横渡桥附近）,临安区,古村,GCJ-02,route-section,沿线或区域代表点，统计粒度与地点 POI 不一致
+hz:linchuan-trail-guide,play,临川古道·指南村段,临安区,古道,GCJ-02,route-section,沿线或区域代表点，统计粒度与地点 POI 不一致
+hz:zhinan-tangding-anchor,play,指南村塘顶段,临安区,村落,GCJ-02,route-section,沿线或区域代表点，统计粒度与地点 POI 不一致
+hz:zhinan-tianchi,play,指南村天池,临安区,自然风景,GCJ-02,route-section,沿线或区域代表点，统计粒度与地点 POI 不一致
+hz:xhs-youshi-shipmen,play,猷溪·石门段（沿溪代表点）,临安区,溪谷,GCJ-02,route-section,沿线或区域代表点，统计粒度与地点 POI 不一致
+hz:food-amap-b0kra76qrs,food,一把野火WILD FIRE,临平区,小吃,GCJ-02,poi,榜单推荐内容与高德门店类型不一致，待核对身份

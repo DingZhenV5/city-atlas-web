@@ -1,0 +1,27 @@
+{
+  "repository": "https://github.com/DingZhenV5/hangzhou-atlas",
+  "commit": "0ca6df2454804519bacffa02a460fcae95e41299",
+  "food_subcategory_reviewed_at": "2026-11-29",
+  "food_source_note": "food.json 以该提交为底稿，加入逐店细分类和补查来源。",
+  "source_files_sha256": {
+    "food.json": "82fe484141cadfc15d803c8a225367e60ca59368a505259693d7c8a9d11876a3",
+    "places.json": "1820aa6bb9210b4fd06f6598e7111dbba310c420cdf7f6eb52d483f4e5cf16f6",
+    "routes.json": "8b707a4132566bdf1b99efd9d11f01bd9d6af36c16fe6b92aa2c246f5df39b41"
+  },
+  "raw_counts": {
+    "play": 153,
+    "food": 136,
+    "routes": 42
+  },
+  "included_counts": {
+    "play": 122,
+    "food": 135
+  },
+  "excluded_by_reason": {
+    "沿线或区域代表点，统计粒度与地点 POI 不一致": 10,
+    "纯路线出入口": 1,
+    "轨迹端点的原坐标系未确认": 20,
+    "榜单推荐内容与高德门店类型不一致，待核对身份": 1
+  },
+  "joint_sampling_boundary": null
+}

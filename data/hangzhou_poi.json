@@ -1,0 +1,5784 @@
+{
+  "city": "杭州",
+  "is_sample": false,
+  "coordinate_system": "GCJ-02",
+  "study_scope": "游玩和美食样本均在杭州市12个区县有记录。两类样本来源不同，实际共同采集边界未确认。",
+  "collection_date": null,
+  "records": [
+    {
+      "id": "hz:jiuxi-yanshu",
+      "name": "九溪烟树",
+      "resource_type": "play",
+      "original_category": "溪谷",
+      "standard_category": "自然景观",
+      "longitude": 120.11335,
+      "latitude": 30.202395,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B0FFHMH4J8"
+        },
+        {
+          "label": "杭州网｜清凉徒步路线（引述杭州市体育局）",
+          "url": "https://travel.hangzhou.com.cn/lyzx/content/2024-07/08/content_8755702.html"
+        },
+        {
+          "label": "小红书地点候选参考（名称匹配，内容待核）｜九溪烟树",
+          "url": "https://www.xiaohongshu.com/explore/69dcc1dd000000001a0260eb"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:longjing-bajing",
+      "name": "龙井八景",
+      "resource_type": "play",
+      "original_category": "人文",
+      "standard_category": "历史文化",
+      "longitude": 120.114284,
+      "latitude": 30.223854,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B023B09LZQ"
+        },
+        {
+          "label": "杭州网｜清凉徒步路线（引述杭州市体育局）",
+          "url": "https://travel.hangzhou.com.cn/lyzx/content/2024-07/08/content_8755702.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:yunqi",
+      "name": "云栖竹径",
+      "resource_type": "play",
+      "original_category": "竹林",
+      "standard_category": "自然景观",
+      "longitude": 120.087147,
+      "latitude": 30.189233,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/BZA3QP00CL"
+        },
+        {
+          "label": "杭州网｜清凉徒步路线（引述杭州市体育局）",
+          "url": "https://travel.hangzhou.com.cn/lyzx/content/2024-07/08/content_8755702.html"
+        },
+        {
+          "label": "小红书地点候选参考（名称匹配，内容待核）｜云栖竹径",
+          "url": "https://www.xiaohongshu.com/explore/69dcc1dd000000001a0260eb"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:zhenji",
+      "name": "真际院",
+      "resource_type": "play",
+      "original_category": "人文",
+      "standard_category": "历史文化",
+      "longitude": 120.100099,
+      "latitude": 30.195736,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B0FFK8L543"
+        },
+        {
+          "label": "杭州网｜清凉徒步路线（引述杭州市体育局）",
+          "url": "https://travel.hangzhou.com.cn/lyzx/content/2024-07/08/content_8755702.html"
+        },
+        {
+          "label": "小红书地点候选参考（名称匹配，内容待核）｜真际院",
+          "url": "https://www.xiaohongshu.com/explore/6a9544400000000004028ed6"
+        },
+        {
+          "label": "小红书地点候选参考（异写“真迹院”，合并至正式“真际院”）",
+          "url": "https://www.xiaohongshu.com/explore/6aa0c346000000002802c08a"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:liaowang",
+      "name": "瞭望亭",
+      "resource_type": "play",
+      "original_category": "观景",
+      "standard_category": "自然景观",
+      "longitude": 120.098943,
+      "latitude": 30.208842,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B0FFKDFLZD"
+        },
+        {
+          "label": "杭州网｜清凉徒步路线（引述杭州市体育局）",
+          "url": "https://travel.hangzhou.com.cn/lyzx/content/2024-07/08/content_8755702.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:faxi",
+      "name": "法喜寺",
+      "resource_type": "play",
+      "original_category": "寺庙",
+      "standard_category": "历史文化",
+      "longitude": 120.095362,
+      "latitude": 30.227208,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B023B02054"
+        },
+        {
+          "label": "杭州网｜清凉徒步路线（引述杭州市体育局）",
+          "url": "https://travel.hangzhou.com.cn/lyzx/content/2024-07/08/content_8755702.html"
+        },
+        {
+          "label": "小红书地点候选参考（名称匹配，内容待核）｜法喜寺",
+          "url": "https://www.xiaohongshu.com/explore/6a8ffe98000000001803c111"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:yangmeiling",
+      "name": "杨梅岭",
+      "resource_type": "play",
+      "original_category": "茶山",
+      "standard_category": "自然景观",
+      "longitude": 120.11722,
+      "latitude": 30.209764,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B0IA3GN5HN"
+        },
+        {
+          "label": "杭州网｜清凉徒步路线（引述杭州市体育局）",
+          "url": "https://travel.hangzhou.com.cn/lyzx/content/2024-07/08/content_8755702.html"
+        },
+        {
+          "label": "小红书地点候选参考（名称匹配，内容待核）｜杨梅岭",
+          "url": "https://www.xiaohongshu.com/explore/6ab4aa0b000000001a023917"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:shili",
+      "name": "十里琅珰",
+      "resource_type": "play",
+      "original_category": "山脊",
+      "standard_category": "自然景观",
+      "longitude": 120.099351,
+      "latitude": 30.207115,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B0FFFAFFBT"
+        },
+        {
+          "label": "杭州网｜清凉徒步路线（引述杭州市体育局）",
+          "url": "https://travel.hangzhou.com.cn/lyzx/content/2024-07/08/content_8755702.html"
+        },
+        {
+          "label": "小红书地点候选参考（名称匹配，内容待核）｜十里琅珰",
+          "url": "https://www.xiaohongshu.com/explore/6a9544400000000004028ed6"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:meijiawu",
+      "name": "梅家坞",
+      "resource_type": "play",
+      "original_category": "茶山",
+      "standard_category": "自然景观",
+      "longitude": 120.087925,
+      "latitude": 30.203525,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B0FFHRUTTW"
+        },
+        {
+          "label": "杭州网｜清凉徒步路线（引述杭州市体育局）",
+          "url": "https://travel.hangzhou.com.cn/lyzx/content/2024-07/08/content_8755702.html"
+        },
+        {
+          "label": "小红书地点候选参考（名称匹配，内容待核）｜梅家坞",
+          "url": "https://www.xiaohongshu.com/explore/69a1510d0000000028008d30"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:fahua",
+      "name": "法华寺",
+      "resource_type": "play",
+      "original_category": "寺庙",
+      "standard_category": "历史文化",
+      "longitude": 120.093959,
+      "latitude": 30.248278,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B023B0BI1X"
+        },
+        {
+          "label": "杭州网｜西山游步道路线",
+          "url": "https://travel.hangzhou.com.cn/lyzx/content/2022-01/26/content_8155458.htm"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:beigaofeng",
+      "name": "北高峰",
+      "resource_type": "play",
+      "original_category": "山峰",
+      "standard_category": "自然景观",
+      "longitude": 120.097914,
+      "latitude": 30.245493,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B023B01E9A"
+        },
+        {
+          "label": "杭州网｜西山游步道路线",
+          "url": "https://travel.hangzhou.com.cn/lyzx/content/2022-01/26/content_8155458.htm"
+        },
+        {
+          "label": "小红书地点候选参考（名称匹配，内容待核）｜北高峰",
+          "url": "https://www.xiaohongshu.com/explore/69c39a300000000023025469"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:meirenfeng",
+      "name": "美人峰",
+      "resource_type": "play",
+      "original_category": "山峰",
+      "standard_category": "自然景观",
+      "longitude": 120.092477,
+      "latitude": 30.242055,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B023B01FF8"
+        },
+        {
+          "label": "杭州网｜西山游步道路线",
+          "url": "https://travel.hangzhou.com.cn/lyzx/content/2022-01/26/content_8155458.htm"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:shaoniangong",
+      "name": "少年宫广场",
+      "resource_type": "play",
+      "original_category": "城市",
+      "standard_category": "公园与休闲",
+      "longitude": 120.155558,
+      "latitude": 30.260903,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B0FFH15ESB"
+        },
+        {
+          "label": "杭州市体育局｜杭州十大登山徒步线路",
+          "url": "https://ty.hangzhou.gov.cn/art/2020/1/2/art_1694286_41423254.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:baochuta",
+      "name": "保俶塔",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 120.148084,
+      "latitude": 30.260999,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B023B14B8Q"
+        },
+        {
+          "label": "杭州市体育局｜杭州十大登山徒步线路",
+          "url": "https://ty.hangzhou.gov.cn/art/2020/1/2/art_1694286_41423254.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:hamafeng",
+      "name": "蛤蟆峰",
+      "resource_type": "play",
+      "original_category": "观景",
+      "standard_category": "自然景观",
+      "longitude": 120.145916,
+      "latitude": 30.259943,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B023B17WVV"
+        },
+        {
+          "label": "杭州市体育局｜杭州十大登山徒步线路",
+          "url": "https://ty.hangzhou.gov.cn/art/2020/1/2/art_1694286_41423254.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:geling",
+      "name": "葛岭",
+      "resource_type": "play",
+      "original_category": "山坡",
+      "standard_category": "自然景观",
+      "longitude": 120.145248,
+      "latitude": 30.257668,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B023B09LTQ"
+        },
+        {
+          "label": "杭州市体育局｜杭州十大登山徒步线路",
+          "url": "https://ty.hangzhou.gov.cn/art/2020/1/2/art_1694286_41423254.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:baopu",
+      "name": "抱朴道院",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 120.142999,
+      "latitude": 30.259974,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B023B09M08"
+        },
+        {
+          "label": "杭州市体育局｜杭州十大登山徒步线路",
+          "url": "https://ty.hangzhou.gov.cn/art/2020/1/2/art_1694286_41423254.html"
+        },
+        {
+          "label": "小红书地点候选参考（名称匹配，内容待核）｜抱朴道院",
+          "url": "https://www.xiaohongshu.com/explore/69c39a300000000023025469"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:mituosi",
+      "name": "弥陀寺公园",
+      "resource_type": "play",
+      "original_category": "园林",
+      "standard_category": "公园与休闲",
+      "longitude": 120.150049,
+      "latitude": 30.267009,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B0FFH151QO"
+        },
+        {
+          "label": "杭州市体育局｜杭州十大登山徒步线路",
+          "url": "https://ty.hangzhou.gov.cn/art/2020/1/2/art_1694286_41423254.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:xiaohe-park",
+      "name": "小河公园",
+      "resource_type": "play",
+      "original_category": "公园",
+      "standard_category": "公园与休闲",
+      "longitude": 120.136978,
+      "latitude": 30.309091,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B0I1YM63JB"
+        },
+        {
+          "label": "杭州市文化广电旅游局｜城市·漫步",
+          "url": "https://wgly.hangzhou.gov.cn/cw/cn/index.html"
+        },
+        {
+          "label": "杭州网｜小河公园与周边街区",
+          "url": "https://travel.hangzhou.com.cn/lyzx/content/2022-10/21/content_8380475_0.htm"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:xiaohe-street",
+      "name": "小河直街",
+      "resource_type": "play",
+      "original_category": "历史街区",
+      "standard_category": "历史文化",
+      "longitude": 120.135337,
+      "latitude": 30.308302,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B0FFFWQ8DS"
+        },
+        {
+          "label": "杭州市文化广电旅游局｜城市·漫步",
+          "url": "https://wgly.hangzhou.gov.cn/cw/cn/index.html"
+        },
+        {
+          "label": "杭州网｜小河公园与周边街区",
+          "url": "https://travel.hangzhou.com.cn/lyzx/content/2022-10/21/content_8380475_0.htm"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:gongchen",
+      "name": "拱宸桥",
+      "resource_type": "play",
+      "original_category": "古桥",
+      "standard_category": "历史文化",
+      "longitude": 120.139844,
+      "latitude": 30.318101,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B023B1BGM6"
+        },
+        {
+          "label": "杭州市文化广电旅游局｜城市·漫步",
+          "url": "https://wgly.hangzhou.gov.cn/cw/cn/index.html"
+        },
+        {
+          "label": "杭州网｜小河公园与周边街区",
+          "url": "https://travel.hangzhou.com.cn/lyzx/content/2022-10/21/content_8380475_0.htm"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:qiaoxi",
+      "name": "桥西历史文化街区",
+      "resource_type": "play",
+      "original_category": "历史街区",
+      "standard_category": "历史文化",
+      "longitude": 120.137752,
+      "latitude": 30.316781,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B0FFFFZRBD"
+        },
+        {
+          "label": "杭州市文化广电旅游局｜城市·漫步",
+          "url": "https://wgly.hangzhou.gov.cn/cw/cn/index.html"
+        },
+        {
+          "label": "杭州网｜小河公园与周边街区",
+          "url": "https://travel.hangzhou.com.cn/lyzx/content/2022-10/21/content_8380475_0.htm"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:hefang",
+      "name": "河坊街",
+      "resource_type": "play",
+      "original_category": "历史街区",
+      "standard_category": "历史文化",
+      "longitude": 120.16863,
+      "latitude": 30.2401,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B0FFGQ772L"
+        },
+        {
+          "label": "杭州市文化广电旅游局｜清河坊步行街",
+          "url": "https://wgly.hangzhou.gov.cn/art/2021/3/5/art_1229471480_58930940.html"
+        },
+        {
+          "label": "杭州网｜馒头山 Citywalk",
+          "url": "https://travel.hangzhou.com.cn/content/2023-08/11/content_8598840_0.htm"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:nansong",
+      "name": "南宋御街",
+      "resource_type": "play",
+      "original_category": "历史街区",
+      "standard_category": "历史文化",
+      "longitude": 120.170779,
+      "latitude": 30.242479,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B0IA368WAJ"
+        },
+        {
+          "label": "杭州市文化广电旅游局｜清河坊步行街",
+          "url": "https://wgly.hangzhou.gov.cn/art/2021/3/5/art_1229471480_58930940.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:gulou",
+      "name": "鼓楼",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 120.171386,
+      "latitude": 30.237994,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B023B015D8"
+        },
+        {
+          "label": "杭州市文化广电旅游局｜清河坊步行街",
+          "url": "https://wgly.hangzhou.gov.cn/art/2021/3/5/art_1229471480_58930940.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:huqing",
+      "name": "胡庆余堂",
+      "resource_type": "play",
+      "original_category": "人文",
+      "standard_category": "历史文化",
+      "longitude": 120.168961,
+      "latitude": 30.239832,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B023B1FJ8J"
+        },
+        {
+          "label": "杭州市文化广电旅游局｜清河坊步行街",
+          "url": "https://wgly.hangzhou.gov.cn/art/2021/3/5/art_1229471480_58930940.html"
+        },
+        {
+          "label": "杭州网｜馒头山 Citywalk",
+          "url": "https://travel.hangzhou.com.cn/content/2023-08/11/content_8598840_0.htm"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:beishan",
+      "name": "北山街",
+      "resource_type": "play",
+      "original_category": "历史街区",
+      "standard_category": "历史文化",
+      "longitude": 120.154585,
+      "latitude": 30.26001,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B0FFGQ4OWE"
+        },
+        {
+          "label": "杭州市体育局｜杭州十大登山徒步线路",
+          "url": "https://ty.hangzhou.gov.cn/art/2020/1/2/art_1694286_41423254.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:xiling",
+      "name": "西泠桥",
+      "resource_type": "play",
+      "original_category": "古桥",
+      "standard_category": "历史文化",
+      "longitude": 120.138493,
+      "latitude": 30.251888,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B023B0A6IY"
+        },
+        {
+          "label": "杭州市体育局｜杭州十大登山徒步线路",
+          "url": "https://ty.hangzhou.gov.cn/art/2020/1/2/art_1694286_41423254.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:baidi",
+      "name": "白堤",
+      "resource_type": "play",
+      "original_category": "湖景",
+      "standard_category": "自然景观",
+      "longitude": 120.149189,
+      "latitude": 30.255701,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B0FFFTYEG4"
+        },
+        {
+          "label": "杭州市体育局｜杭州十大登山徒步线路",
+          "url": "https://ty.hangzhou.gov.cn/art/2020/1/2/art_1694286_41423254.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:duanqiao",
+      "name": "断桥",
+      "resource_type": "play",
+      "original_category": "湖景",
+      "standard_category": "自然景观",
+      "longitude": 120.151347,
+      "latitude": 30.258151,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B023B01EE6"
+        },
+        {
+          "label": "杭州市体育局｜杭州十大登山徒步线路",
+          "url": "https://ty.hangzhou.gov.cn/art/2020/1/2/art_1694286_41423254.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:wanghulou",
+      "name": "望湖楼",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 120.153702,
+      "latitude": 30.259989,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B0FFFH9IRJ"
+        },
+        {
+          "label": "杭州市体育局｜杭州十大登山徒步线路",
+          "url": "https://ty.hangzhou.gov.cn/art/2020/1/2/art_1694286_41423254.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:liuyiquan",
+      "name": "六一泉",
+      "resource_type": "play",
+      "original_category": "人文",
+      "standard_category": "历史文化",
+      "longitude": 120.139607,
+      "latitude": 30.250676,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B023B17X48"
+        },
+        {
+          "label": "杭州市体育局｜杭州十大登山徒步线路",
+          "url": "https://ty.hangzhou.gov.cn/art/2020/1/2/art_1694286_41423254.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:sudongpo",
+      "name": "苏东坡纪念馆",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 120.144024,
+      "latitude": 30.228939,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B023B04G1C"
+        },
+        {
+          "label": "杭州市体育局｜杭州十大登山徒步线路",
+          "url": "https://ty.hangzhou.gov.cn/art/2020/1/2/art_1694286_41423254.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:shiwukui",
+      "name": "十五奎巷",
+      "resource_type": "play",
+      "original_category": "历史街巷",
+      "standard_category": "历史文化",
+      "longitude": 120.171421,
+      "latitude": 30.23765,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/BZA3QQ01S5"
+        },
+        {
+          "label": "杭州市文化广电旅游局｜晓霞弄 Citywalk",
+          "url": "https://wgly.hangzhou.gov.cn/art/2025/7/22/art_1229505585_58964270.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:xiaoxianong",
+      "name": "晓霞弄",
+      "resource_type": "play",
+      "original_category": "历史街巷",
+      "standard_category": "历史文化",
+      "longitude": 120.169858,
+      "latitude": 30.237603,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B0IAVN9P4G"
+        },
+        {
+          "label": "杭州市文化广电旅游局｜晓霞弄 Citywalk",
+          "url": "https://wgly.hangzhou.gov.cn/art/2025/7/22/art_1229505585_58964270.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:wugongmiao",
+      "name": "伍公庙",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 120.170471,
+      "latitude": 30.238329,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B023B17WUD"
+        },
+        {
+          "label": "杭州市文化广电旅游局｜晓霞弄 Citywalk",
+          "url": "https://wgly.hangzhou.gov.cn/art/2025/7/22/art_1229505585_58964270.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:wushandguan",
+      "name": "吴山大观",
+      "resource_type": "play",
+      "original_category": "观景",
+      "standard_category": "自然景观",
+      "longitude": 120.165499,
+      "latitude": 30.236853,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B023B1D0GD"
+        },
+        {
+          "label": "杭州市文化广电旅游局｜晓霞弄 Citywalk",
+          "url": "https://wgly.hangzhou.gov.cn/art/2025/7/22/art_1229505585_58964270.html"
+        },
+        {
+          "label": "小红书地点候选参考（名称匹配，内容待核）｜吴山大观",
+          "url": "https://www.xiaohongshu.com/explore/6a086053000000003802086f"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:chenghuangge",
+      "name": "城隍阁",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 120.164726,
+      "latitude": 30.236413,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B0FFG49JKW"
+        },
+        {
+          "label": "杭州市文化广电旅游局｜晓霞弄 Citywalk",
+          "url": "https://wgly.hangzhou.gov.cn/art/2025/7/22/art_1229505585_58964270.html"
+        },
+        {
+          "label": "小红书地点候选参考（名称匹配，内容待核）｜城隍阁",
+          "url": "https://www.xiaohongshu.com/explore/69ef47da0000000022025398"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:mantou",
+      "name": "馒头山社区",
+      "resource_type": "play",
+      "original_category": "街区",
+      "standard_category": "历史文化",
+      "longitude": 120.168072,
+      "latitude": 30.218267,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B023B09LIH"
+        },
+        {
+          "label": "杭州网｜馒头山 Citywalk",
+          "url": "https://travel.hangzhou.com.cn/content/2023-08/11/content_8598840_0.htm"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:fenghuang-road",
+      "name": "凤凰山脚路",
+      "resource_type": "play",
+      "original_category": "街巷",
+      "standard_category": "历史文化",
+      "longitude": 120.168316,
+      "latitude": 30.223529,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/BZA3QQ01N8"
+        },
+        {
+          "label": "杭州网｜馒头山 Citywalk",
+          "url": "https://travel.hangzhou.com.cn/content/2023-08/11/content_8598840_0.htm"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:fengshan",
+      "name": "凤山·拾遗创意园",
+      "resource_type": "play",
+      "original_category": "文创",
+      "standard_category": "商业与娱乐",
+      "longitude": 120.168992,
+      "latitude": 30.217818,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B0FFIQRNFE"
+        },
+        {
+          "label": "杭州网｜馒头山 Citywalk",
+          "url": "https://travel.hangzhou.com.cn/content/2023-08/11/content_8598840_0.htm"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:fenghuang-society",
+      "name": "凤凰公社文化创意园",
+      "resource_type": "play",
+      "original_category": "文创",
+      "standard_category": "商业与娱乐",
+      "longitude": 120.167247,
+      "latitude": 30.224527,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置）",
+          "url": "https://ditu.amap.com/place/B0FFFDPO84"
+        },
+        {
+          "label": "杭州网｜馒头山 Citywalk",
+          "url": "https://travel.hangzhou.com.cn/content/2023-08/11/content_8598840_0.htm"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:hangzhou-museum",
+      "name": "杭州博物馆",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 120.166525,
+      "latitude": 30.239091,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0FFFWQGI8"
+        },
+        {
+          "label": "杭州市文旅局｜杭州博物馆",
+          "url": "https://wgly.hangzhou.gov.cn/art/2022/11/9/art_1229696394_58942372.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:deshou-museum",
+      "name": "南宋德寿宫遗址博物馆",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 120.173273,
+      "latitude": 30.238678,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0HGNGK3FG"
+        },
+        {
+          "label": "杭州市文旅局｜宋韵线路",
+          "url": "https://wgly.hangzhou.gov.cn/attach/538/2307051510367229.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:silk-museum",
+      "name": "中国丝绸博物馆",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 120.151292,
+      "latitude": 30.22287,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B09JLL"
+        },
+        {
+          "label": "中国丝绸博物馆｜馆况介绍",
+          "url": "https://chinasilkmuseum.com/bwggk/index_3.aspx"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:zhejiang-museum-gushan",
+      "name": "浙江省博物馆孤山馆区",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 120.143778,
+      "latitude": 30.251243,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B06XVX"
+        },
+        {
+          "label": "浙江省博物馆｜孤山馆区",
+          "url": "https://www.zjmuseum.com.cn/cn/msp/"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:fan-museum",
+      "name": "中国扇博物馆",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 120.138026,
+      "latitude": 30.318968,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B0BDU2"
+        },
+        {
+          "label": "杭州市文旅局｜杭州工艺美术博物馆群",
+          "url": "https://wgly.hangzhou.gov.cn/art/2024/3/6/art_1229733881_58953479.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:umbrella-museum",
+      "name": "中国伞博物馆",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 120.137712,
+      "latitude": 30.315991,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B09XH8"
+        },
+        {
+          "label": "杭州市文旅局｜杭州工艺美术博物馆群",
+          "url": "https://wgly.hangzhou.gov.cn/art/2024/3/6/art_1229733881_58953479.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:blade-museum",
+      "name": "中国刀剪剑博物馆",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 120.137682,
+      "latitude": 30.316137,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B09XH9"
+        },
+        {
+          "label": "杭州市文旅局｜杭州工艺美术博物馆群",
+          "url": "https://wgly.hangzhou.gov.cn/art/2024/3/6/art_1229733881_58953479.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:craft-museum",
+      "name": "杭州工艺美术博物馆",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 120.13693,
+      "latitude": 30.315645,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B0I02U"
+        },
+        {
+          "label": "杭州市文旅局｜杭州工艺美术博物馆群",
+          "url": "https://wgly.hangzhou.gov.cn/art/2024/3/6/art_1229733881_58953479.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:canal-museum",
+      "name": "中国京杭大运河博物馆",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 120.14133,
+      "latitude": 30.317404,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B07XI3"
+        },
+        {
+          "label": "杭州市文旅局｜运河文化旅游精品线路",
+          "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:liangzhu-museum",
+      "name": "良渚博物院",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 120.028083,
+      "latitude": 30.377474,
+      "district": "余杭区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B0A45Y"
+        },
+        {
+          "label": "杭州市文旅局｜杭州文旅导览",
+          "url": "https://wgly.hangzhou.gov.cn/attach/538/2307051510367229.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:liangzhu-park",
+      "name": "良渚古城遗址公园",
+      "resource_type": "play",
+      "original_category": "遗址公园",
+      "standard_category": "历史文化",
+      "longitude": 119.991005,
+      "latitude": 30.389549,
+      "district": "余杭区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B14O96"
+        },
+        {
+          "label": "杭州市文旅局｜杭州文旅导览",
+          "url": "https://wgly.hangzhou.gov.cn/attach/538/2307051510367229.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:kuahuqiao-museum",
+      "name": "跨湖桥遗址博物馆",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 120.222341,
+      "latitude": 30.14159,
+      "district": "萧山区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B17X6U"
+        },
+        {
+          "label": "杭州市文旅局｜运河文化旅游精品线路",
+          "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:guan-kiln-museum",
+      "name": "南宋官窑博物馆",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 120.155048,
+      "latitude": 30.209606,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B09JLI"
+        },
+        {
+          "label": "杭州市文旅局｜宋韵线路",
+          "url": "https://wgly.hangzhou.gov.cn/attach/538/2307051510367229.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:song-ruins-gallery",
+      "name": "南宋遗址陈列馆",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 120.16987,
+      "latitude": 30.229836,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B06F6K"
+        },
+        {
+          "label": "杭州市文旅局｜宋韵线路",
+          "url": "https://wgly.hangzhou.gov.cn/attach/538/2307051510367229.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:hubin-in77",
+      "name": "湖滨银泰in77",
+      "resource_type": "play",
+      "original_category": "商场",
+      "standard_category": "商业与娱乐",
+      "longitude": 120.163749,
+      "latitude": 30.25283,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0FFIMEKW0"
+        },
+        {
+          "label": "杭州市文旅局｜湖滨商圈",
+          "url": "https://wgly.hangzhou.gov.cn/art/2024/12/27/art_1229734166_58958826.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:mixc-qianjiang",
+      "name": "杭州万象城",
+      "resource_type": "play",
+      "original_category": "商场",
+      "standard_category": "商业与娱乐",
+      "longitude": 120.215513,
+      "latitude": 30.251753,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B0A4ZD"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:tianmuli",
+      "name": "天目里",
+      "resource_type": "play",
+      "original_category": "文创空间",
+      "standard_category": "商业与娱乐",
+      "longitude": 120.099378,
+      "latitude": 30.266388,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0LKVH3MZP"
+        },
+        {
+          "label": "杭州市文旅局｜城市漫步线路",
+          "url": "https://wgly.hangzhou.gov.cn/cw/cn/index.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:gonglian-cc",
+      "name": "工联CC",
+      "resource_type": "play",
+      "original_category": "商场",
+      "standard_category": "商业与娱乐",
+      "longitude": 120.164607,
+      "latitude": 30.254675,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0G1G1PS4M"
+        },
+        {
+          "label": "杭州市文旅局｜湖滨商圈",
+          "url": "https://wgly.hangzhou.gov.cn/art/2024/12/27/art_1229734166_58958826.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:raffles-hangzhou",
+      "name": "杭州来福士",
+      "resource_type": "play",
+      "original_category": "商场",
+      "standard_category": "商业与娱乐",
+      "longitude": 120.213032,
+      "latitude": 30.248772,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0FFH2VWTH"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:hangzhou-botanical",
+      "name": "杭州植物园",
+      "resource_type": "play",
+      "original_category": "植物园",
+      "standard_category": "公园与休闲",
+      "longitude": 120.117009,
+      "latitude": 30.25291,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B09LTB"
+        },
+        {
+          "label": "杭州市文旅局｜杭州植物园赏梅",
+          "url": "https://wgly.hangzhou.gov.cn/art/2021/7/26/art_1229505585_58936886.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:hangzhou-zoo",
+      "name": "杭州动物园",
+      "resource_type": "play",
+      "original_category": "动物园",
+      "standard_category": "公园与休闲",
+      "longitude": 120.133159,
+      "latitude": 30.212281,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B02349"
+        },
+        {
+          "label": "杭州市文旅局｜杭州动物园主题游线",
+          "url": "https://wgly.hangzhou.gov.cn/art/2025/2/11/art_1229505585_58959107.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:children-park",
+      "name": "杭州少年儿童公园",
+      "resource_type": "play",
+      "original_category": "游乐园",
+      "standard_category": "商业与娱乐",
+      "longitude": 120.132938,
+      "latitude": 30.216132,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B02056"
+        },
+        {
+          "label": "西湖风景名胜区管委会｜少年儿童公园",
+          "url": "https://westlake.hangzhou.gov.cn/art/2018/9/12/art_1639433_34208443.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:hangzhou-paradise",
+      "name": "杭州乐园",
+      "resource_type": "play",
+      "original_category": "游乐园",
+      "standard_category": "商业与娱乐",
+      "longitude": 120.244865,
+      "latitude": 30.16085,
+      "district": "萧山区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B07SF4"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:songcheng",
+      "name": "杭州宋城",
+      "resource_type": "play",
+      "original_category": "主题乐园",
+      "standard_category": "商业与娱乐",
+      "longitude": 120.098741,
+      "latitude": 30.169795,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B025FB"
+        },
+        {
+          "label": "杭州市文旅局｜白蛇传主题游线（含宋城）",
+          "url": "https://wgly.hangzhou.gov.cn/art/2025/2/11/art_1229505585_58959107.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:hubin-pedestrian",
+      "name": "湖滨步行街",
+      "resource_type": "play",
+      "original_category": "商业街",
+      "standard_category": "商业与娱乐",
+      "longitude": 120.162923,
+      "latitude": 30.254158,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0FFL9RQ5O"
+        },
+        {
+          "label": "杭州市文旅局｜湖滨商圈",
+          "url": "https://wgly.hangzhou.gov.cn/art/2024/12/27/art_1229734166_58958826.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:laohuling",
+      "name": "老虎岭遗址公园",
+      "resource_type": "play",
+      "original_category": "遗址公园",
+      "standard_category": "历史文化",
+      "longitude": 119.913004,
+      "latitude": 30.412432,
+      "district": "余杭区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0I23UYUTU"
+        },
+        {
+          "label": "杭州市文旅局｜杭州文旅导览",
+          "url": "https://wgly.hangzhou.gov.cn/attach/538/2307051510367229.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:animation-museum",
+      "name": "中国动漫博物馆",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 120.205558,
+      "latitude": 30.16208,
+      "district": "滨江区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B18961"
+        },
+        {
+          "label": "杭州市文旅局｜文旅发展规划",
+          "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=218522b1453549f98aac503e17c50568.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:baima-park",
+      "name": "白马湖公园",
+      "resource_type": "play",
+      "original_category": "公园",
+      "standard_category": "公园与休闲",
+      "longitude": 120.209234,
+      "latitude": 30.160328,
+      "district": "滨江区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0FFKON70E"
+        },
+        {
+          "label": "杭州市文旅局｜文旅发展规划",
+          "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=218522b1453549f98aac503e17c50568.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:low-carbon-museum",
+      "name": "中国杭州低碳科技馆",
+      "resource_type": "play",
+      "original_category": "科技馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 120.201967,
+      "latitude": 30.209358,
+      "district": "滨江区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B1944R"
+        },
+        {
+          "label": "杭州市文旅局｜文化设施专项规划",
+          "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=dbc1b08ef03e4e2ebe5477d78df83d14.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:xixing-street",
+      "name": "西兴老街历史文化街区",
+      "resource_type": "play",
+      "original_category": "历史街区",
+      "standard_category": "历史文化",
+      "longitude": 120.22101,
+      "latitude": 30.19121,
+      "district": "滨江区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0FFJRXCP7"
+        },
+        {
+          "label": "杭州市文旅局｜滨江西兴片区规划",
+          "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=e6850bee130e4bc78ba1d1a8f76c2311.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:xixing-wharf",
+      "name": "西兴过塘行码头",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 120.222425,
+      "latitude": 30.191161,
+      "district": "滨江区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0FFG4JEY1"
+        },
+        {
+          "label": "杭州市文旅局｜滨江西兴片区规划",
+          "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=e6850bee130e4bc78ba1d1a8f76c2311.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:guanshan-park",
+      "name": "冠山公园",
+      "resource_type": "play",
+      "original_category": "公园",
+      "standard_category": "公园与休闲",
+      "longitude": 120.187401,
+      "latitude": 30.161868,
+      "district": "滨江区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0JDCHTJ4B"
+        },
+        {
+          "label": "杭州市文旅局｜冠山公园",
+          "url": "https://wgly.hangzhou.gov.cn/art/2023/12/15/art_1229734126_58951885.html"
+        },
+        {
+          "label": "小红书地点候选参考（名称匹配，内容待核）｜冠山公园",
+          "url": "https://www.xiaohongshu.com/explore/67f0a50a000000000f031530"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:binjiang-tianjie",
+      "name": "龙湖杭州滨江天街",
+      "resource_type": "play",
+      "original_category": "商场",
+      "standard_category": "商业与娱乐",
+      "longitude": 120.203853,
+      "latitude": 30.200758,
+      "district": "滨江区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0FFI31CNG"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:fuchun-hall",
+      "name": "富阳博物馆(富春山馆)",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 119.93799,
+      "latitude": 30.021281,
+      "district": "富阳区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0FFKITKQQ"
+        },
+        {
+          "label": "杭州市文旅局｜城市漫步线路",
+          "url": "https://wgly.hangzhou.gov.cn/cw/cn/index.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:huang-gongwang",
+      "name": "黄公望隐居地",
+      "resource_type": "play",
+      "original_category": "景区",
+      "standard_category": "历史文化",
+      "longitude": 120.011553,
+      "latitude": 30.087764,
+      "district": "富阳区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B1990G"
+        },
+        {
+          "label": "杭州市文旅局｜城市漫步线路",
+          "url": "https://wgly.hangzhou.gov.cn/cw/cn/index.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:guanshan-fuyang",
+      "name": "鹳山景区",
+      "resource_type": "play",
+      "original_category": "公园",
+      "standard_category": "公园与休闲",
+      "longitude": 119.964008,
+      "latitude": 30.046052,
+      "district": "富阳区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B073N7"
+        },
+        {
+          "label": "杭州市文旅局｜文化旅游精品线路",
+          "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:dongziguan",
+      "name": "东梓关村",
+      "resource_type": "play",
+      "original_category": "村落",
+      "standard_category": "历史文化",
+      "longitude": 119.822374,
+      "latitude": 29.886231,
+      "district": "富阳区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0FFG97B2K"
+        },
+        {
+          "label": "杭州市文旅局｜城市漫步线路",
+          "url": "https://wgly.hangzhou.gov.cn/cw/cn/index.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:longmen-town",
+      "name": "龙门古镇",
+      "resource_type": "play",
+      "original_category": "古镇",
+      "standard_category": "历史文化",
+      "longitude": 119.950754,
+      "latitude": 29.900962,
+      "district": "富阳区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B07UHW"
+        },
+        {
+          "label": "杭州市文旅局｜文化旅游精品线路",
+          "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:sunquan-home",
+      "name": "龙门古镇-孙权故里",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 119.950171,
+      "latitude": 29.901917,
+      "district": "富阳区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B17X8D"
+        },
+        {
+          "label": "杭州市文旅局｜文化旅游精品线路",
+          "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:yangpi-lake",
+      "name": "阳陂湖",
+      "resource_type": "play",
+      "original_category": "湿地",
+      "standard_category": "自然景观",
+      "longitude": 119.913864,
+      "latitude": 30.075331,
+      "district": "富阳区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0G3F5JLJS"
+        },
+        {
+          "label": "杭州市文旅局｜阳陂湖",
+          "url": "https://wgly.hangzhou.gov.cn/art/2023/8/26/art_1229738474_58949447.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:xinsha-island",
+      "name": "新沙岛旅游度假区",
+      "resource_type": "play",
+      "original_category": "景区",
+      "standard_category": "自然景观",
+      "longitude": 119.984939,
+      "latitude": 30.046813,
+      "district": "富阳区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0FFKCPL7N"
+        },
+        {
+          "label": "杭州市文旅局｜临安青山湖露营介绍",
+          "url": "https://wgly.hangzhou.gov.cn/art/2019/7/22/art_1229471480_58928234.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:fuyang-wildlife",
+      "name": "杭州野生动物世界",
+      "resource_type": "play",
+      "original_category": "动物园",
+      "standard_category": "公园与休闲",
+      "longitude": 119.985301,
+      "latitude": 30.15337,
+      "district": "富阳区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B02366"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:xianghu",
+      "name": "湘湖国家旅游度假区",
+      "resource_type": "play",
+      "original_category": "景区",
+      "standard_category": "自然景观",
+      "longitude": 120.217125,
+      "latitude": 30.13226,
+      "district": "萧山区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B07SNT"
+        },
+        {
+          "label": "杭州市文旅局｜萧山主题旅游线路",
+          "url": "https://wgly.hangzhou.gov.cn/en/tg/sc/agttrxd.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:yuewang-hill",
+      "name": "城山广场-越王城山",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 120.229526,
+      "latitude": 30.151553,
+      "district": "萧山区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B151BI"
+        },
+        {
+          "label": "杭州市文旅局｜文化旅游精品线路",
+          "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf"
+        },
+        {
+          "label": "小红书地点候选参考（名称匹配，内容待核）｜城山广场",
+          "url": "https://www.xiaohongshu.com/explore/69e9a3d8000000002200c185"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:xiasun-village",
+      "name": "湘湖国家旅游度假区-下孙文化村",
+      "resource_type": "play",
+      "original_category": "村落",
+      "standard_category": "历史文化",
+      "longitude": 120.234033,
+      "latitude": 30.156619,
+      "district": "萧山区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B1AG5A"
+        },
+        {
+          "label": "杭州市文旅局｜文化旅游精品线路",
+          "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:polar-ocean",
+      "name": "杭州长乔极地海洋公园",
+      "resource_type": "play",
+      "original_category": "游乐园",
+      "standard_category": "商业与娱乐",
+      "longitude": 120.225664,
+      "latitude": 30.140851,
+      "district": "萧山区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B0ACZG"
+        },
+        {
+          "label": "杭州市文旅局｜萧山主题旅游线路",
+          "url": "https://wgly.hangzhou.gov.cn/en/tg/sc/agttrxd.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:heshang-town",
+      "name": "河上古镇",
+      "resource_type": "play",
+      "original_category": "古镇",
+      "standard_category": "历史文化",
+      "longitude": 120.166026,
+      "latitude": 29.938239,
+      "district": "萧山区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0FFKNPY0A"
+        },
+        {
+          "label": "杭州市文旅局｜文化旅游精品线路",
+          "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:tourism-hall",
+      "name": "世界旅游博览馆",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 120.214488,
+      "latitude": 30.11801,
+      "district": "萧山区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0G2CU854A"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:jingshan-temple",
+      "name": "径山寺",
+      "resource_type": "play",
+      "original_category": "寺庙",
+      "standard_category": "历史文化",
+      "longitude": 119.764982,
+      "latitude": 30.379809,
+      "district": "余杭区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B07SGS"
+        },
+        {
+          "label": "杭州市文旅局｜杭州文旅导览",
+          "url": "https://wgly.hangzhou.gov.cn/attach/538/2307051510367229.pdf"
+        },
+        {
+          "label": "小红书地点候选参考（名称匹配，内容待核）｜径山寺(余杭区)",
+          "url": "https://www.xiaohongshu.com/explore/6a9e812600000000110320f1"
+        },
+        {
+          "label": "小红书地点候选参考（名称匹配，内容待核）｜径山寺",
+          "url": "https://www.xiaohongshu.com/explore/69a1510d0000000028008d30"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:jingshan-trail",
+      "name": "径山古道",
+      "resource_type": "play",
+      "original_category": "古道",
+      "standard_category": "历史文化",
+      "longitude": 119.780266,
+      "latitude": 30.38162,
+      "district": "余杭区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B0A9F4"
+        },
+        {
+          "label": "杭州市文旅局｜杭州文旅导览",
+          "url": "https://wgly.hangzhou.gov.cn/attach/538/2307051510367229.pdf"
+        },
+        {
+          "label": "小红书地点候选参考（名称匹配，内容待核）｜径山古道",
+          "url": "https://www.xiaohongshu.com/explore/69fc6464000000001f00496f"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:luyu-spring",
+      "name": "陆羽泉",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 119.8341,
+      "latitude": 30.400125,
+      "district": "余杭区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B17WXZ"
+        },
+        {
+          "label": "杭州市文旅局｜杭州文旅导览",
+          "url": "https://wgly.hangzhou.gov.cn/attach/538/2307051510367229.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:jingshan-academy",
+      "name": "径山书院",
+      "resource_type": "play",
+      "original_category": "书院",
+      "standard_category": "历史文化",
+      "longitude": 119.812859,
+      "latitude": 30.345197,
+      "district": "余杭区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0G26GJUBX"
+        },
+        {
+          "label": "杭州市文旅局｜杭州文旅导览",
+          "url": "https://wgly.hangzhou.gov.cn/attach/538/2307051510367229.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:dream-town",
+      "name": "梦想小镇",
+      "resource_type": "play",
+      "original_category": "园区",
+      "standard_category": "商业与娱乐",
+      "longitude": 120.002426,
+      "latitude": 30.290077,
+      "district": "余杭区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0FFJ86KIQ"
+        },
+        {
+          "label": "杭州市文旅局｜文化旅游精品线路",
+          "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:qingshan-lake",
+      "name": "青山湖景区",
+      "resource_type": "play",
+      "original_category": "景区",
+      "standard_category": "自然景观",
+      "longitude": 119.775061,
+      "latitude": 30.235356,
+      "district": "临安区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B07SJV"
+        },
+        {
+          "label": "杭州市文旅局｜青山湖国家森林公园",
+          "url": "https://wgly.hangzhou.gov.cn/art/2022/11/4/art_1229495371_58942163.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:qingshan-forest",
+      "name": "青山湖水上森林",
+      "resource_type": "play",
+      "original_category": "湿地",
+      "standard_category": "自然景观",
+      "longitude": 119.764545,
+      "latitude": 30.254528,
+      "district": "临安区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0FFMHGE2W"
+        },
+        {
+          "label": "杭州市文旅局｜青山湖国家森林公园",
+          "url": "https://wgly.hangzhou.gov.cn/art/2022/11/4/art_1229495371_58942163.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:qianwang-mausoleum",
+      "name": "钱王陵公园",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 119.725328,
+      "latitude": 30.236765,
+      "district": "临安区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0FFFDHRYI"
+        },
+        {
+          "label": "杭州市文旅局｜杭州文旅导览",
+          "url": "https://wgly.hangzhou.gov.cn/attach/538/2307051510367229.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:daming-mountain",
+      "name": "大明山风景区",
+      "resource_type": "play",
+      "original_category": "景区",
+      "standard_category": "自然景观",
+      "longitude": 118.990282,
+      "latitude": 30.038978,
+      "district": "临安区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B07SDD"
+        },
+        {
+          "label": "杭州市文旅局｜临安青山湖露营介绍",
+          "url": "https://wgly.hangzhou.gov.cn/art/2019/7/22/art_1229471480_58928234.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:linan-museum",
+      "name": "临安博物馆",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 119.730415,
+      "latitude": 30.22562,
+      "district": "临安区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0FFI7SJO7"
+        },
+        {
+          "label": "杭州市文旅局｜杭州文旅导览",
+          "url": "https://wgly.hangzhou.gov.cn/attach/538/2307051510367229.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:tonglu-museum",
+      "name": "桐庐博物馆",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 119.699605,
+      "latitude": 29.795813,
+      "district": "桐庐县",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0L1A6H4OR"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:yaolin-cave",
+      "name": "瑶琳仙境",
+      "resource_type": "play",
+      "original_category": "景区",
+      "standard_category": "自然景观",
+      "longitude": 119.538153,
+      "latitude": 29.885801,
+      "district": "桐庐县",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B07SP3"
+        },
+        {
+          "label": "杭州市文旅局｜杭州文旅导览",
+          "url": "https://wgly.hangzhou.gov.cn/attach/538/2307051510367229.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:shenao-village",
+      "name": "深澳古村景区",
+      "resource_type": "play",
+      "original_category": "古村",
+      "standard_category": "历史文化",
+      "longitude": 119.839215,
+      "latitude": 29.851168,
+      "district": "桐庐县",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0FFJ0DTAE"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:yan-ziling",
+      "name": "严子陵钓台",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 119.648389,
+      "latitude": 29.696498,
+      "district": "桐庐县",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B07SOU"
+        },
+        {
+          "label": "杭州市文旅局｜杭州文旅导览",
+          "url": "https://wgly.hangzhou.gov.cn/attach/538/2307051510367229.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:qiandao-center",
+      "name": "千岛湖风景区中心湖区",
+      "resource_type": "play",
+      "original_category": "景区",
+      "standard_category": "自然景观",
+      "longitude": 119.005926,
+      "latitude": 29.596547,
+      "district": "淳安县",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0FFFAFA73"
+        },
+        {
+          "label": "杭州市文旅局｜文化旅游精品线路",
+          "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:qiandao-tianyu",
+      "name": "千岛湖天屿景区",
+      "resource_type": "play",
+      "original_category": "观景",
+      "standard_category": "自然景观",
+      "longitude": 119.046159,
+      "latitude": 29.630697,
+      "district": "淳安县",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0I1R76JNZ"
+        },
+        {
+          "label": "杭州市文旅局｜千岛湖旅游介绍",
+          "url": "https://wgly.hangzhou.gov.cn/art/2024/1/30/art_1229505585_58952823.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:wenyuan-lion",
+      "name": "文渊狮城旅游度假区",
+      "resource_type": "play",
+      "original_category": "古镇",
+      "standard_category": "历史文化",
+      "longitude": 118.668976,
+      "latitude": 29.47141,
+      "district": "淳安县",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0FFGIA3B8"
+        },
+        {
+          "label": "杭州市文旅局｜文化旅游精品线路",
+          "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:longchuan-bay",
+      "name": "千岛湖龙川湾",
+      "resource_type": "play",
+      "original_category": "景区",
+      "standard_category": "自然景观",
+      "longitude": 118.678365,
+      "latitude": 29.460643,
+      "district": "淳安县",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B1FR93"
+        },
+        {
+          "label": "杭州市文旅局｜千岛湖旅游介绍",
+          "url": "https://wgly.hangzhou.gov.cn/art/2024/1/30/art_1229505585_58952823.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:zhejiang-nature",
+      "name": "浙江自然博物院",
+      "resource_type": "play",
+      "original_category": "博物馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 120.164581,
+      "latitude": 30.276814,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B15DKJ"
+        },
+        {
+          "label": "杭州市文旅局｜浙江省科技馆",
+          "url": "https://wgly.hangzhou.gov.cn/art/2023/6/28/art_1229733703_58947093.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:zhejiang-science",
+      "name": "浙江省科技馆",
+      "resource_type": "play",
+      "original_category": "科技馆",
+      "standard_category": "博物馆与展览",
+      "longitude": 120.164936,
+      "latitude": 30.276404,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B0A1BX"
+        },
+        {
+          "label": "杭州市文旅局｜浙江省科技馆",
+          "url": "https://wgly.hangzhou.gov.cn/art/2023/6/28/art_1229733703_58947093.html"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:jinsha-lake",
+      "name": "金沙湖公园",
+      "resource_type": "play",
+      "original_category": "公园",
+      "standard_category": "公园与休闲",
+      "longitude": 120.319745,
+      "latitude": 30.308018,
+      "district": "钱塘区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0FFFDHT0S"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:xixi-hongyuan",
+      "name": "西溪国家湿地公园洪园",
+      "resource_type": "play",
+      "original_category": "湿地",
+      "standard_category": "自然景观",
+      "longitude": 120.050588,
+      "latitude": 30.261234,
+      "district": "余杭区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B1DNZH"
+        },
+        {
+          "label": "杭州市文旅局｜文化旅游精品线路",
+          "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:tangqi-town",
+      "name": "运河·塘栖古镇",
+      "resource_type": "play",
+      "original_category": "古镇",
+      "standard_category": "历史文化",
+      "longitude": 120.183536,
+      "latitude": 30.477368,
+      "district": "临平区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0FFGJQ68E"
+        },
+        {
+          "label": "杭州市文旅局｜文化旅游精品线路",
+          "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:chaoshan",
+      "name": "超山风景名胜区",
+      "resource_type": "play",
+      "original_category": "景区",
+      "standard_category": "自然景观",
+      "longitude": 120.212949,
+      "latitude": 30.437376,
+      "district": "临平区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0FFF3O4I1"
+        },
+        {
+          "label": "杭州市文旅局｜文化旅游精品线路",
+          "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:huanglong-cave",
+      "name": "黄龙洞",
+      "resource_type": "play",
+      "original_category": "山景",
+      "standard_category": "自然景观",
+      "longitude": 120.138594,
+      "latitude": 30.264511,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B18XEX"
+        },
+        {
+          "label": "hangzhou_mountain｜杭州登山路线整理",
+          "url": "https://github.com/smasterfree/hangzhou_mountain"
+        },
+        {
+          "label": "小红书地点候选参考（名称匹配，内容待核）｜黄龙洞",
+          "url": "https://www.xiaohongshu.com/explore/69c39a300000000023025469"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:hupao-park",
+      "name": "虎跑公园",
+      "resource_type": "play",
+      "original_category": "公园",
+      "standard_category": "公园与休闲",
+      "longitude": 120.1299,
+      "latitude": 30.208087,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B08Q06"
+        },
+        {
+          "label": "hangzhou_mountain｜杭州登山路线整理",
+          "url": "https://github.com/smasterfree/hangzhou_mountain"
+        },
+        {
+          "label": "小红书地点候选参考（名称匹配，内容待核）｜虎跑公园",
+          "url": "https://www.xiaohongshu.com/explore/69e76fca00000000220273c8"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:guiren-pavilion",
+      "name": "贵人阁",
+      "resource_type": "play",
+      "original_category": "山顶观景",
+      "standard_category": "自然景观",
+      "longitude": 120.125755,
+      "latitude": 30.211098,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0FFJEV3II"
+        },
+        {
+          "label": "hangzhou_mountain｜杭州登山路线整理",
+          "url": "https://github.com/smasterfree/hangzhou_mountain"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:liuhe-pagoda",
+      "name": "六和塔文化公园",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 120.131487,
+      "latitude": 30.196338,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B08SQK"
+        },
+        {
+          "label": "hangzhou_mountain｜杭州登山路线整理",
+          "url": "https://github.com/smasterfree/hangzhou_mountain"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:wansong-academy",
+      "name": "万松书院",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 120.160498,
+      "latitude": 30.226809,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B015D9"
+        },
+        {
+          "label": "hangzhou_mountain｜杭州登山路线整理",
+          "url": "https://github.com/smasterfree/hangzhou_mountain"
+        },
+        {
+          "label": "小红书地点候选参考（名称匹配，内容待核）｜万松书院",
+          "url": "https://www.xiaohongshu.com/explore/69ef47da0000000022025398"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:fantian-pagodas",
+      "name": "梵天寺经幢",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 120.167159,
+      "latitude": 30.21764,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0FFF342AY"
+        },
+        {
+          "label": "hangzhou_mountain｜杭州登山路线整理",
+          "url": "https://github.com/smasterfree/hangzhou_mountain"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:lian-temple",
+      "name": "理安寺",
+      "resource_type": "play",
+      "original_category": "古迹",
+      "standard_category": "历史文化",
+      "longitude": 120.112958,
+      "latitude": 30.207319,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B0FFFDE5LV"
+        },
+        {
+          "label": "浙江在线·钱江晚报｜杭州十大登山徒步线路（2020）",
+          "url": "https://zjnews.zjol.com.cn/zjnews/hznews/202001/t20200102_11533749_ext.shtml"
+        },
+        {
+          "label": "小红书地点候选参考（名称匹配，内容待核）｜杭州西湖风景名胜区-理安寺",
+          "url": "https://www.xiaohongshu.com/explore/6a488d330000000021016fac"
+        },
+        {
+          "label": "小红书地点候选参考（名称匹配，内容待核）｜理安寺",
+          "url": "https://www.xiaohongshu.com/explore/6ab4aa0b000000001a023917"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:baita-park",
+      "name": "杭州白塔公园",
+      "resource_type": "play",
+      "original_category": "公园",
+      "standard_category": "公园与休闲",
+      "longitude": 120.141759,
+      "latitude": 30.199481,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图 POI（位置与评分）",
+          "url": "https://ditu.amap.com/place/B023B08YX1"
+        },
+        {
+          "label": "浙江在线·钱江晚报｜杭州十大登山徒步线路（2020）",
+          "url": "https://zjnews.zjol.com.cn/zjnews/hznews/202001/t20200102_11533749_ext.shtml"
+        }
+      ],
+      "checked_at": "2026-09-29"
+    },
+    {
+      "id": "hz:food-huifei-yucai",
+      "name": "慧斐小吃(育才巷店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.168054,
+      "latitude": 30.287833,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德地图｜拱墅区烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330105"
+        },
+        {
+          "label": "杭州网｜朝晖早餐店报道",
+          "url": "https://hznews.hangzhou.com.cn/chengshi/content/2024-08/18/content_8775159_0.htm"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "早点与小吃",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-aying-taiheyuan",
+      "name": "阿英小吃(泰和苑店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.186089,
+      "latitude": 30.260171,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德地图｜拱墅区烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330105"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "家常与土菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-laonitou-lianhe",
+      "name": "老倪头面馆(联合新苑店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.240129,
+      "latitude": 30.351546,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图｜杭州烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "面食与米粉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-qunle-xincheng",
+      "name": "群乐饭店(信诚路店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.174707,
+      "latitude": 30.183901,
+      "district": "滨江区",
+      "source": [
+        {
+          "label": "高德地图｜杭州 2025 状元榜",
+          "url": "https://www.amap.com/ranking/hangzhou"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "家常与土菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-laotouer-yaoyuansi",
+      "name": "老头儿油爆虾(姚园寺店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.177582,
+      "latitude": 30.240286,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德地图｜上城区 2025 状元榜",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330102"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "鱼鲜与海鲜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-tiaotai-chengxiyintai",
+      "name": "条态小馆·台州排档(城西银泰店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.105977,
+      "latitude": 30.301913,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "杭州网｜报道城西银泰店入选 2026 状元榜",
+          "url": "https://ori.hangzhou.com.cn/ornews/content/2026-09/10/content_9303553.htm"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "杭帮与江浙菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0jdrair3l",
+      "name": "红帽叔叔包子",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.147861,
+      "latitude": 30.266575,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "早点与小吃",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0fffyww7v",
+      "name": "径乡缘土菜馆",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 119.873234,
+      "latitude": 30.382738,
+      "district": "余杭区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330110"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou/shop"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "家常与土菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0g14xfx3h",
+      "name": "汪氏美食",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.084551,
+      "latitude": 30.253661,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330106"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou/shop"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0G14XFX3H"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "面食与米粉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffg9vq5h",
+      "name": "徐氏面馆(临平店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.301342,
+      "latitude": 30.420443,
+      "district": "临平区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330113"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou/shop"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFG9VQ5H"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "面食与米粉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffgpuqo9",
+      "name": "芳明小吃",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.170286,
+      "latitude": 30.25254,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFGPUQO9"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "家常与土菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b023b1d56y",
+      "name": "蕙心小吃店",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.161055,
+      "latitude": 30.301283,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330105"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou/shop"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B023B1D56Y"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "早点与小吃",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0gk1hxcjm",
+      "name": "闽南王记牛肉",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.108276,
+      "latitude": 30.286458,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330106"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou/shop"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0GK1HXCJM"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "饭食与快餐",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffg9vnlm",
+      "name": "大美乐抓饭(华星路店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.116709,
+      "latitude": 30.279057,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330106"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou/shop"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFG9VNLM"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "饭食与快餐",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ju2z9vvz",
+      "name": "福碗",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.148574,
+      "latitude": 30.31858,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0JU2Z9VVZ"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "饭食与快餐",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0fffa6ikc",
+      "name": "文武王氏烧饼·无矾油条(西溪路店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.143103,
+      "latitude": 30.269925,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330106"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou/shop"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "早点与小吃",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffg18n63",
+      "name": "职高饭团",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.313025,
+      "latitude": 30.411618,
+      "district": "临平区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330113"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou/shop"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "早点与小吃",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b023b05soo",
+      "name": "别饮居餐厅",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.167198,
+      "latitude": 30.251844,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330102"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou/shop"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "家常与土菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0h2o4a41y",
+      "name": "川塘风乐山冷锅鱼美蛙鱼头",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.104255,
+      "latitude": 30.27141,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330106"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou/shop"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0H2O4A41Y"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "火锅与锅煲",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffhs84hx",
+      "name": "盐蘸牛肉",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.203411,
+      "latitude": 30.269936,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFHS84HX"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "家常与土菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffgdzm1j",
+      "name": "楠哥煎饺",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.180719,
+      "latitude": 30.253217,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330102"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou/shop"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "早点与小吃",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0j0syesz5",
+      "name": "范喜喜渣渣牛肉火锅",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.336154,
+      "latitude": 30.316937,
+      "district": "钱塘区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330114"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou/shop"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "火锅与锅煲",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b023b1dqw0",
+      "name": "小白餐馆",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.170919,
+      "latitude": 30.249204,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330102"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou/shop"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B023B1DQW0"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "家常与土菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0fflm3dow",
+      "name": "王继莲小笼(塘萍分店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.110895,
+      "latitude": 30.304392,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330105"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou/shop"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "早点与小吃",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b023b0839v",
+      "name": "裘裘饭店(秋涛路店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.177485,
+      "latitude": 30.220863,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330102"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "鱼鲜与海鲜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b023b14bmh",
+      "name": "华仙面馆(采东路店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.2018,
+      "latitude": 30.255568,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330102"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B023B14BMH"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "面食与米粉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b023b1h5he",
+      "name": "澳华美食",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.170585,
+      "latitude": 30.25204,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330102"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B023B1H5HE"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "家常与土菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0fffgviuo",
+      "name": "周萍粽子店(南宋市井街店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.170418,
+      "latitude": 30.235216,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330102"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFFGVIUO"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "早点与小吃",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffg4dan7",
+      "name": "文利小吃店(大学路店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.182404,
+      "latitude": 30.25192,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330102"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFG4DAN7"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "家常与土菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffg8g7ep",
+      "name": "釜山小吃",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.169397,
+      "latitude": 30.235384,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330102"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFG8G7EP"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "早点与小吃",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0fffbul4b",
+      "name": "冯味面馆(三坝雅苑店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.100715,
+      "latitude": 30.305599,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330106"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFFBUL4B"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "面食与米粉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffmcmg9i",
+      "name": "香乡菜馆",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.052197,
+      "latitude": 30.343214,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330106"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFMCMG9I"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "家常与土菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ha2os8lt",
+      "name": "佬黔贝遵义羊肉粉(颐高广场店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.133428,
+      "latitude": 30.27495,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330106"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0HA2OS8LT"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "面食与米粉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0fffouua7",
+      "name": "新窑小吃(翠园路小区店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 119.973375,
+      "latitude": 30.392757,
+      "district": "余杭区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330110"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFFOUUA7"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "家常与土菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffgaqwja",
+      "name": "夫妻面馆(仓前塘路店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 119.998256,
+      "latitude": 30.288962,
+      "district": "余杭区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330110"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFGAQWJA"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "面食与米粉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffhigbfz",
+      "name": "南渠街铁板烧烤",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 119.938334,
+      "latitude": 30.270125,
+      "district": "余杭区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330110"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFHIGBFZ"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "烧烤与烤肉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffkoajgv",
+      "name": "老高面馆",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 119.973209,
+      "latitude": 30.342287,
+      "district": "余杭区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330110"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFKOAJGV"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "面食与米粉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0h1ml1iuj",
+      "name": "老陶面馆(七贤山居店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.008696,
+      "latitude": 30.34904,
+      "district": "余杭区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330110"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0H1ML1IUJ"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "面食与米粉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0i0xad6ne",
+      "name": "恰得好江西饭店",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.089781,
+      "latitude": 30.341552,
+      "district": "余杭区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330110"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "异地与融合菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0id77sbp4",
+      "name": "哥俩好土菜馆(何家坝店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.051359,
+      "latitude": 30.28591,
+      "district": "余杭区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330110"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "家常与土菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0jaoavcwz",
+      "name": "铁岭小串(西溪北苑北区店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.039396,
+      "latitude": 30.293188,
+      "district": "余杭区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330110"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0JAOAVCWZ"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "烧烤与烤肉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0jdszuj2e",
+      "name": "阜阳格拉条(金家渡店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.094122,
+      "latitude": 30.337897,
+      "district": "余杭区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330110"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0JDSZUJ2E"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "面食与米粉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffgan07z",
+      "name": "新元素养生小厨(潘水苑北区店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.264933,
+      "latitude": 30.149765,
+      "district": "萧山区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330109"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFGAN07Z"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "家常与土菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffhpzxao",
+      "name": "爱芳面店",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.292603,
+      "latitude": 30.02616,
+      "district": "萧山区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330109"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFHPZXAO"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "面食与米粉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffi1b11w",
+      "name": "高民面馆",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.198122,
+      "latitude": 30.012374,
+      "district": "萧山区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330109"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFI1B11W"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "面食与米粉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffjcz0xs",
+      "name": "锋口味面馆(天香华庭店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.273797,
+      "latitude": 30.128924,
+      "district": "萧山区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330109"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFJCZ0XS"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "面食与米粉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffkdor8t",
+      "name": "阿旺面馆(晨悦湾店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.283411,
+      "latitude": 30.138564,
+      "district": "萧山区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330109"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFKDOR8T"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "面食与米粉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffkfvgky",
+      "name": "李记烧烤龙虾万州烤鱼",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.319668,
+      "latitude": 30.204167,
+      "district": "萧山区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330109"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFKFVGKY"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "烧烤与烤肉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffleqkhx",
+      "name": "诚信小吃(山阴路店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.275247,
+      "latitude": 30.177759,
+      "district": "萧山区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330109"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFLEQKHX"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "早点与小吃",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0gddau7it",
+      "name": "贵州小舅妈牛肉馆(解放路店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.398148,
+      "latitude": 30.21539,
+      "district": "萧山区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330109"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0GDDAU7IT"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "火锅与锅煲",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0h1t7jk6v",
+      "name": "阿宏面馆",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.200433,
+      "latitude": 30.01342,
+      "district": "萧山区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330109"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0H1T7JK6V"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "面食与米粉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0h3rsezrc",
+      "name": "进化土鸡面馆",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.288473,
+      "latitude": 30.150792,
+      "district": "萧山区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330109"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0H3RSEZRC"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "面食与米粉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0fff6atqr",
+      "name": "么么哒串串",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.142475,
+      "latitude": 30.293842,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330105"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFF6ATQR"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "火锅与锅煲",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffg9w1fm",
+      "name": "小河无名面馆",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.1369,
+      "latitude": 30.307386,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330105"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFG9W1FM"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "面食与米粉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffhupjmu",
+      "name": "潮汕小吃(锦秀文澜店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.133931,
+      "latitude": 30.325762,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330105"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFHUPJMU"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "早点与小吃",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0hbf7yvbr",
+      "name": "正宗淮南牛肉汤",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.151485,
+      "latitude": 30.281462,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330105"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0HBF7YVBR"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "早点与小吃",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0id7arl5c",
+      "name": "36号小锅米线",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.136,
+      "latitude": 30.306151,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330105"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0ID7ARL5C"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "面食与米粉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0j0k72tuy",
+      "name": "辣白菜小吃(都市水乡·水映苑店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.094006,
+      "latitude": 30.327847,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330105"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0J0K72TUY"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "饭食与快餐",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffhj90xf",
+      "name": "酸菜鱼馆(荷花小区南区店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.292007,
+      "latitude": 30.430781,
+      "district": "临平区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330113"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFHJ90XF"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "鱼鲜与海鲜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffmbovye",
+      "name": "四川土菜馆",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.29543,
+      "latitude": 30.347993,
+      "district": "临平区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330113"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "异地与融合菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0h0ozxry3",
+      "name": "云味云南特色夜宵",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.304947,
+      "latitude": 30.426747,
+      "district": "临平区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330113"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0H0OZXRY3"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "异地与融合菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0h1luhgp4",
+      "name": "塘北烧烤",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.204114,
+      "latitude": 30.493863,
+      "district": "临平区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330113"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0H1LUHGP4"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "烧烤与烤肉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0iu6zdm57",
+      "name": "阿康饭店(港园路店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.309493,
+      "latitude": 30.435724,
+      "district": "临平区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330113"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "家常与土菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffffyzsu",
+      "name": "运河土菜馆(西兴店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.223105,
+      "latitude": 30.191301,
+      "district": "滨江区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330108"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "家常与土菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffkpp6dk",
+      "name": "邬妈妈面馆(滨兴东苑店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.200506,
+      "latitude": 30.193728,
+      "district": "滨江区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330108"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFKPP6DK"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "面食与米粉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffkrnfz8",
+      "name": "黄姑姑螺蛳粉·桂林米粉(滨康小区店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.207492,
+      "latitude": 30.179485,
+      "district": "滨江区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330108"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFKRNFZ8"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "面食与米粉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0g33uy3ew",
+      "name": "云南小吃",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.148167,
+      "latitude": 30.157601,
+      "district": "滨江区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330108"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0G33UY3EW"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "异地与融合菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0h1lugdys",
+      "name": "林泉早餐(新浦路店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.150457,
+      "latitude": 30.158975,
+      "district": "滨江区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330108"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "早点与小吃",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0haumrrzb",
+      "name": "安吉面馆(滨康小区店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.207496,
+      "latitude": 30.179374,
+      "district": "滨江区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330108"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0HAUMRRZB"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "面食与米粉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b023b05xrh",
+      "name": "福家煲店",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.337052,
+      "latitude": 30.315487,
+      "district": "钱塘区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330114"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B023B05XRH"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "火锅与锅煲",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0fffa971y",
+      "name": "罗丝面馆(上沙路店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.328419,
+      "latitude": 30.31681,
+      "district": "钱塘区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330114"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFFA971Y"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "面食与米粉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0fffzjumb",
+      "name": "家常小炒(高沙小区店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.337287,
+      "latitude": 30.314618,
+      "district": "钱塘区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330114"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFFZJUMB"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "家常与土菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0j0tzx3dr",
+      "name": "湖南益阳麻辣烫·鸭霸王热卤",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.336415,
+      "latitude": 30.316972,
+      "district": "钱塘区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330114"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0J0TZX3DR"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "火锅与锅煲",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ld67bm82",
+      "name": "铜香记.火锅鸡(华元十六街区店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.352216,
+      "latitude": 30.309137,
+      "district": "钱塘区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330114"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "火锅与锅煲",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ldtz4zi3",
+      "name": "东北刘记自助盒饭",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.336206,
+      "latitude": 30.317884,
+      "district": "钱塘区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330114"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0LDTZ4ZI3"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "饭食与快餐",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b023b1a1lg",
+      "name": "林木面馆(唐昌街182号店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 119.222637,
+      "latitude": 30.165894,
+      "district": "临安区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330112"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B023B1A1LG"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "面食与米粉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffg4d5v4",
+      "name": "飞飞鸡蛋饼(新车站老字号)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 119.71708,
+      "latitude": 30.225536,
+      "district": "临安区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330112"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFG4D5V4"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "早点与小吃",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffg5ber4",
+      "name": "周燃面",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 119.688577,
+      "latitude": 30.210668,
+      "district": "临安区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330112"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFG5BER4"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "面食与米粉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0g0cpsk7s",
+      "name": "贵州德食芳干锅牛肉馆",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 119.780125,
+      "latitude": 30.184475,
+      "district": "临安区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330112"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0G0CPSK7S"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "火锅与锅煲",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffgnu967",
+      "name": "妈妈的味道•燕子烧饼(迎春社区店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 119.678786,
+      "latitude": 29.805813,
+      "district": "桐庐县",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330122"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "早点与小吃",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffgy4h8n",
+      "name": "老街煎包店",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 119.680755,
+      "latitude": 29.80655,
+      "district": "桐庐县",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330122"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFGY4H8N"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "早点与小吃",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffg4da4x",
+      "name": "江边面馆",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 119.960754,
+      "latitude": 30.046144,
+      "district": "富阳区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330111"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFG4DA4X"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "面食与米粉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffjfbf8d",
+      "name": "桥头胖子砂锅",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.010906,
+      "latitude": 30.004389,
+      "district": "富阳区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330111"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFJFBF8D"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "火锅与锅煲",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0hamd2uzc",
+      "name": "阿爸头·牛杂饭·牛杂面·牛杂粉",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 119.931747,
+      "latitude": 30.053031,
+      "district": "富阳区",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330111"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0HAMD2UZC"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "饭食与快餐",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffkdp32x",
+      "name": "胖子鱼馆(新安南路店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 119.053015,
+      "latitude": 29.599129,
+      "district": "淳安县",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330127"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFKDP32X"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "鱼鲜与海鲜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0j6gkdddr",
+      "name": "章记酒酿馒头(碧湖阁店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 119.029675,
+      "latitude": 29.596837,
+      "district": "淳安县",
+      "source": [
+        {
+          "label": "高德网页｜烟火小店",
+          "url": "https://www.amap.com/ranking/hangzhou/shop/330127"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0J6GKDDDR"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "早点与小吃",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0huozdvvm",
+      "name": "肉本家·炭烤肉(杭州浙大总店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.092541,
+      "latitude": 30.306813,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0HUOZDVVM"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "烧烤与烤肉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0jas5555g",
+      "name": "老秦凉都黄牛肉馆(滨江总店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.159466,
+      "latitude": 30.185122,
+      "district": "滨江区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330108"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0JAS5555G"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "火锅与锅煲",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b023b1994h",
+      "name": "杭州酒家(延安路店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.164014,
+      "latitude": 30.251744,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330102"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B023B1994H"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "杭帮与江浙菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffh154x7",
+      "name": "知味观(湖滨总店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.163591,
+      "latitude": 30.252629,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330102"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFH154X7"
+        },
+        {
+          "label": "品牌资料｜湖滨总店及经营概况",
+          "url": "https://static.sse.com.cn/bond/bridge2/disclosure/announcement/c/202502/9e1068_20250218_RD0U.pdf"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "早点与小吃",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0gkvz1o4t",
+      "name": "庆春朴门(灵隐店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.109073,
+      "latitude": 30.244621,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0GKVZ1O4T"
+        },
+        {
+          "label": "城报｜白乐桥庆春朴门素食",
+          "url": "https://hzdaily.hangzhou.com.cn/cb/2025/10/30/article_detail_4_20251030A044.html"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "素食",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0fff6v2ky",
+      "name": "湘香蒸菜馆(湘湖路店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.247219,
+      "latitude": 30.15821,
+      "district": "萧山区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330109"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFF6V2KY"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "异地与融合菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0hgprtulc",
+      "name": "乔村二十八道(未来科技城店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.00817,
+      "latitude": 30.281973,
+      "district": "余杭区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330110"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0HGPRTULC"
+        },
+        {
+          "label": "钱江世纪城｜乔村品牌创意菜",
+          "url": "https://www.qjcbd.com/contents/331/29795.html"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "异地与融合菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b023b1drg3",
+      "name": "黄龙海鲜大排档(杭州总店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.131407,
+      "latitude": 30.269103,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330106"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B023B1DRG3"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "鱼鲜与海鲜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0layu04b8",
+      "name": "入江南·金奖杭帮菜·浙江菜(虎跑店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.136067,
+      "latitude": 30.216913,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "杭帮与江浙菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0kdvls4sv",
+      "name": "杨记肴.精致浙菜(丰收时代店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.274421,
+      "latitude": 30.323431,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0KDVLS4SV"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "杭帮与江浙菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0k6h69pdu",
+      "name": "赵府私厨·老杭帮菜(河坊街店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.168733,
+      "latitude": 30.240555,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "杭帮与江浙菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b023b1am4m",
+      "name": "盛邦肥牛(春城大厦店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 119.937774,
+      "latitude": 30.050396,
+      "district": "富阳区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330111"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B023B1AM4M"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "火锅与锅煲",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0fflf3u69",
+      "name": "丹粤阁·顺德菜(清泰街店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.174943,
+      "latitude": 30.247399,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFLF3U69"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "异地与融合菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b023b0bcmw",
+      "name": "绿茶餐厅(龙井路店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.123486,
+      "latitude": 30.232349,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330106"
+        },
+        {
+          "label": "高德网页｜推荐理由来源",
+          "url": "https://www.amap.com/ranking/hangzhou"
+        },
+        {
+          "label": "绿茶餐厅官网｜品牌与新浙菜",
+          "url": "https://www.china-greentea.com.cn/"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "杭帮与江浙菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b023b16zsc",
+      "name": "张功馆·地道桐庐菜(景芳店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.203656,
+      "latitude": 30.26672,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330102"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B023B16ZSC"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "杭帮与江浙菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b023b1ai0q",
+      "name": "碧桃小馆(西湖大道店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.165664,
+      "latitude": 30.246276,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330102"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B023B1AI0Q"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "家常与土菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0fff4xzmx",
+      "name": "新周记·巷子里的江南味(鼓楼店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.170957,
+      "latitude": 30.23769,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330102"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFF4XZMX"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "杭帮与江浙菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffjcr27x",
+      "name": "泮芳春煎饺·米其林餐厅(中山南路店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.171034,
+      "latitude": 30.237205,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330102"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "早点与小吃",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffjlr50t",
+      "name": "外婆家(西湖天地涌金店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.158771,
+      "latitude": 30.246277,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330102"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFJLR50T"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "杭帮与江浙菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffk0iph0",
+      "name": "月龙吟(悦坊商场店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.213225,
+      "latitude": 30.251446,
+      "district": "上城区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330102"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFK0IPH0"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "鱼鲜与海鲜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b023b13ygd",
+      "name": "马灯部落-杭帮创意菜(杭州西湖虎跑店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.138161,
+      "latitude": 30.216354,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330106"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B023B13YGD"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "杭帮与江浙菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b023b15c1w",
+      "name": "桂语山房(满觉陇店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.130207,
+      "latitude": 30.218954,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330106"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B023B15C1W"
+        },
+        {
+          "label": "杭州市餐饮评定公示｜桂语山房",
+          "url": "https://www.chacewang.com/newsdetail/news459710.html"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "杭帮与江浙菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b023b17023",
+      "name": "藏鲜工坊(莲花店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.099492,
+      "latitude": 30.270019,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330106"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B023B17023"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "鱼鲜与海鲜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0fff5r93k",
+      "name": "杭州西子湖四季酒店金沙厅",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.129637,
+      "latitude": 30.251887,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330106"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFF5R93K"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "杭帮与江浙菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0fff9rfld",
+      "name": "茶人村·西湖醋鱼(西湖龙井店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.119946,
+      "latitude": 30.228327,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330106"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFF9RFLD"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "杭帮与江浙菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffiir74n",
+      "name": "传家(骆家庄西苑一区店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.092815,
+      "latitude": 30.286583,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330106"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFIIR74N"
+        },
+        {
+          "label": "杭州日报｜传家衢州菜",
+          "url": "https://mdaily.hangzhou.com.cn/hzrb/2025/06/01/article_detail_1_20250601A018.html"
+        },
+        {
+          "label": "每日商报｜文一西路传家门店报道",
+          "url": "https://mdaily.hangzhou.com.cn/mrsb/2026/01/16/article_detail_3_20260116A091.html"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "杭帮与江浙菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffjoism2",
+      "name": "西溪别院(西溪天堂店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.08919,
+      "latitude": 30.26557,
+      "district": "西湖区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330106"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFJOISM2"
+        },
+        {
+          "label": "携程｜西溪别院西溪天堂同址餐厅与菜单",
+          "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/24583450.html"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "杭帮与江浙菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffkmcpvb",
+      "name": "发酵食堂",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.168261,
+      "latitude": 30.267063,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330105"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFKMCPVB"
+        },
+        {
+          "label": "澎湃新闻｜发酵食堂甜品",
+          "url": "https://www.thepaper.cn/newsDetail_forward_20049859"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "烘焙与甜品",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0gk6dqpgs",
+      "name": "庆春里(杭州嘉里中心店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.162823,
+      "latitude": 30.261527,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330105"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0GK6DQPGS"
+        },
+        {
+          "label": "羊城晚报｜庆春系素食门店采访",
+          "url": "https://ep.ycwb.com/epaper/ycwb/resfile/2024-06-07/A10/ycwb20240607A10.pdf"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "素食",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0gkn45yr8",
+      "name": "绝美嘉海鲜馄饨(杭州总店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 120.159829,
+      "latitude": 30.269715,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330105"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "面食与米粉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0hava9q62",
+      "name": "汉巴味德(杭州大悦城店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.130959,
+      "latitude": 30.301514,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330105"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0HAVA9Q62"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "烧烤与烤肉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0hrr5tga2",
+      "name": "金猪",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.160761,
+      "latitude": 30.262217,
+      "district": "拱墅区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330105"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0HRR5TGA2"
+        },
+        {
+          "label": "杭州网｜金猪家常菜馆报道",
+          "url": "https://fashion.hangzhou.com.cn/content/2021-09/16/content_8055442.htm"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "家常与土菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffm45qt6",
+      "name": "杭州博奥开元名都臻品之选酒店·厨艺全日西餐厅",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.242379,
+      "latitude": 30.183308,
+      "district": "萧山区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330109"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "鱼鲜与海鲜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0i0tcqrsw",
+      "name": "桐湾大院·桐庐菜(明星路店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.245572,
+      "latitude": 30.205729,
+      "district": "萧山区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330109"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0I0TCQRSW"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "杭帮与江浙菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0i6bzejze",
+      "name": "桐湾大院·桐庐菜·夜宵烧烤(滨康路店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.227812,
+      "latitude": 30.181526,
+      "district": "萧山区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330109"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0I6BZEJZE"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "杭帮与江浙菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0jaf9x80u",
+      "name": "大俺徽地锅鸡(御金台)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.24192,
+      "latitude": 30.237788,
+      "district": "萧山区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330109"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "火锅与锅煲",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0k2lln7el",
+      "name": "鸟鸟好吃店·成都土砂锅串串(杭州总店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.242368,
+      "latitude": 30.24173,
+      "district": "萧山区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330109"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0K2LLN7EL"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "火锅与锅煲",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffhs5m8f",
+      "name": "竹哩(滨江店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.20228,
+      "latitude": 30.208622,
+      "district": "滨江区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330108"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFHS5M8F"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "鱼鲜与海鲜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0i1l7nmif",
+      "name": "小牛滚滚贵州黄牛肉火锅(中财店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.214101,
+      "latitude": 30.20928,
+      "district": "滨江区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330108"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "火锅与锅煲",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0iuts1vyq",
+      "name": "牛New寿喜烧(滨江银泰店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.221735,
+      "latitude": 30.202019,
+      "district": "滨江区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330108"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0IUTS1VYQ"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "火锅与锅煲",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0fff0084f",
+      "name": "全乐鱼馆·淳鱼直供",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 119.044976,
+      "latitude": 29.612984,
+      "district": "淳安县",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330127"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFF0084F"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "鱼鲜与海鲜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffhlvrlx",
+      "name": "丰乐餐厅(千岛湖老店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 119.030639,
+      "latitude": 29.595592,
+      "district": "淳安县",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330127"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "鱼鲜与海鲜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0j2k71dtl",
+      "name": "宝荣鱼馆临湖之宴(千岛湖店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 119.056855,
+      "latitude": 29.636487,
+      "district": "淳安县",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330127"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0J2K71DTL"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "鱼鲜与海鲜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffjlu9je",
+      "name": "牛表妹烤肉(杭州旗舰店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.334545,
+      "latitude": 30.315273,
+      "district": "钱塘区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330114"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFJLU9JE"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "烧烤与烤肉",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffk71i2s",
+      "name": "吃饭皇帝大·土家民族菜(龙湖下沙天街店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.326944,
+      "latitude": 30.309986,
+      "district": "钱塘区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330114"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFK71I2S"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "异地与融合菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0hacrxcn1",
+      "name": "芳芳跷脚牛肉 (高沙店)",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 120.336655,
+      "latitude": 30.315664,
+      "district": "钱塘区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330114"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0HACRXCN1"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "火锅与锅煲",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0fffq0qqv",
+      "name": "山里湾妈妈菜",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 119.941262,
+      "latitude": 30.058903,
+      "district": "富阳区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330111"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFFQ0QQV"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "家常与土菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0jgr58oou",
+      "name": "BAN SUCRÉ半甜不甜(金汇之星店)",
+      "resource_type": "food",
+      "original_category": "小吃",
+      "standard_category": "小吃门店",
+      "longitude": 119.930823,
+      "latitude": 30.058652,
+      "district": "富阳区",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330111"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0JGR58OOU"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "烘焙与甜品",
+      "food_subcategory_checked_at": "2026-11-29"
+    },
+    {
+      "id": "hz:food-amap-b0ffk7rit0",
+      "name": "一味大院·桐庐菜传承店",
+      "resource_type": "food",
+      "original_category": "正餐",
+      "standard_category": "正餐门店",
+      "longitude": 119.692085,
+      "latitude": 29.801584,
+      "district": "桐庐县",
+      "source": [
+        {
+          "label": "高德网页｜2025 状元榜·美食",
+          "url": "https://www.amap.com/ranking/hangzhou/food/330122"
+        },
+        {
+          "label": "高德地图｜门店信息",
+          "url": "https://www.amap.com/place/B0FFK7RIT0"
+        }
+      ],
+      "checked_at": "2026-11-16",
+      "food_subcategory": "杭帮与江浙菜",
+      "food_subcategory_checked_at": "2026-11-29"
+    }
+  ]
+}

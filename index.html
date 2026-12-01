@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三城文旅图册 · 杭州 南京 徐州</title>
+<link rel="stylesheet" href="lib/leaflet.css">
+<link rel="stylesheet" href="css/style.css?v=hangzhou-paper">
+</head>
+<body>
+<header class="masthead">
+  <div class="brand">
+    <div class="eyebrow">信息可视化课程作业 · 文旅资源图册</div>
+    <h1>三城文旅图册</h1>
+    <p class="question">三份项目样本中的游玩与美食资源，在类别结构、空间分布及空间关联上有哪些差异？</p>
+  </div>
+  <div class="version" id="version"></div>
+  <nav class="tabs" id="tabs">
+    <a href="#hangzhou" data-view="hangzhou"><span class="num">03</span>杭州</a>
+    <a href="#nanjing" data-view="nanjing"><span class="num">04</span>南京</a>
+    <a href="#xuzhou" data-view="xuzhou"><span class="num">05</span>徐州</a>
+    <a href="#compare" data-view="compare"><span class="num">06</span>横向比较</a>
+    <a href="#method" data-view="method"><span class="num">02</span>数据与方法</a>
+  </nav>
+</header>
+
+<main>
+  <!-- ============ 城市专题（第 3–5 章共用模板） ============ -->
+  <section id="view-city" class="view">
+    <div class="city-head">
+      <div>
+        <div class="eyebrow" id="city-chapter"></div>
+        <h2 id="city-name"></h2>
+        <p id="city-scope"></p>
+      </div>
+      <div class="kpis" id="kpis"></div>
+    </div>
+    <div class="ph-banner" id="ph-banner" hidden></div>
+
+    <div class="city-grid">
+      <div class="card map-card">
+        <div class="map-toolbar">
+          <div class="seg" id="seg-layer">
+            <button data-v="base" class="on">资源分布</button>
+            <button data-v="topic">专题图层</button>
+          </div>
+          <div class="toggles" id="type-toggles"></div>
+          <span class="grow"></span>
+          <div class="seg" id="seg-extent">
+            <button data-v="core" class="on">主城</button>
+            <button data-v="all">全市</button>
+          </div>
+          <div class="seg" id="seg-base">
+            <button data-v="amap" class="on">浅灰底图</button>
+            <button data-v="none">仅区界</button>
+          </div>
+        </div>
+        <div class="map-wrap">
+          <div id="map"></div>
+          <div class="chips" id="chips"></div>
+          <div class="map-legend" id="map-legend"></div>
+        </div>
+      </div>
+      <div class="side">
+        <figure id="card-cat"></figure>
+        <figure id="card-dist"></figure>
+      </div>
+    </div>
+
+    <section class="topic">
+      <div class="topic-head">
+        <div>
+          <div class="eyebrow">特色专题</div>
+          <h2 id="topic-title"></h2>
+          <p id="topic-desc"></p>
+        </div>
+        <button class="btn" id="btn-topic-map">在地图上查看专题图层 ↑</button>
+      </div>
+      <div class="topic-grid" id="topic-grid"></div>
+    </section>
+
+    <section class="topic report-analysis" id="hangzhou-analysis" aria-labelledby="hangzhou-analysis-title" hidden>
+      <div class="topic-head">
+        <div>
+          <h2 id="hangzhou-analysis-title">杭州专题分析</h2>
+          <p>比较路线共站关系、游玩与美食的空间邻近性，以及榜单品类差异。</p>
+        </div>
+      </div>
+      <div class="topic-grid">
+        <figure class="card report-chart">
+          <div class="card-head">
+            <div class="card-titles">
+              <div class="kicker">图 3.6 · 路线共站</div>
+              <h3>老城、九溪和西湖北线有各自的共站关系</h3>
+            </div>
+            <div class="card-tools">
+              <a class="ex" href="hangzhou_figures/analysis/shared-route-stops.svg?v=paper" download aria-label="下载路线共站 SVG">SVG</a>
+              <a class="ex" href="hangzhou_figures/analysis/shared-route-stops.png?v=paper" download aria-label="下载路线共站 PNG">PNG</a>
+            </div>
+          </div>
+          <img src="hangzhou_figures/analysis/shared-route-stops.svg?v=paper" width="1735" height="1357" loading="lazy"
+               alt="路线弦图显示四组共站关系，清河坊到鼓楼与南宋博物馆与老城共享三站。">
+          <figcaption>42 条路线中，有 13 条构成 11 对共站关系。弦宽对应两条路线共享的站点数，按站点 ID 匹配。</figcaption>
+        </figure>
+        <figure class="card report-chart">
+          <div class="card-head">
+            <div class="card-titles">
+              <div class="kicker">图 3.7 · 路线美食邻近性</div>
+              <h3>阈值从 1 到 3 千米，确认邻近的路线增加 10 条</h3>
+            </div>
+            <div class="card-tools">
+              <a class="ex" href="hangzhou_figures/analysis/route-proximity-thresholds.svg?v=layers" download aria-label="下载路线美食邻近性 SVG">SVG</a>
+              <a class="ex" href="hangzhou_figures/analysis/route-proximity-thresholds.png?v=layers" download aria-label="下载路线美食邻近性 PNG">PNG</a>
+            </div>
+          </div>
+          <img src="hangzhou_figures/analysis/route-proximity-thresholds.svg?v=layers" width="1823" height="1112" loading="lazy"
+               alt="双层阶梯图。1 千米内有 16 条路线至少一站达标，其中 12 条至少两站达标。3 千米内这两个数字分别是 26 条、21 条。">
+          <figcaption>按 42 条路线中可匹配的站点统计。深蓝表示至少两站距收录门店在阈值内，浅蓝表示仅一站达标。两层相加为至少一站达标的路线数。</figcaption>
+        </figure>
+        <figure class="card report-chart">
+          <div class="card-head">
+            <div class="card-titles">
+              <div class="kicker">图 3.8 · 双向最近邻</div>
+              <h3>游玩点到最近美食样本的中位距离是 1.12 千米</h3>
+            </div>
+            <div class="card-tools">
+              <a class="ex" href="hangzhou_figures/analysis/nearest-neighbor.svg?v=paper" download aria-label="下载双向最近邻 SVG">SVG</a>
+              <a class="ex" href="hangzhou_figures/analysis/nearest-neighbor.png?v=paper" download aria-label="下载双向最近邻 PNG">PNG</a>
+            </div>
+          </div>
+          <img src="hangzhou_figures/analysis/nearest-neighbor.svg?v=paper" width="1924" height="972" loading="lazy"
+               alt="镜像密度图对比游玩到美食与美食到游玩两个方向的最近邻距离，中位数分别约为 1.12 与 1.85 千米。">
+          <figcaption>从美食门店反向计算，中位数约为 1.85 千米。两方向分别以 122 个游玩点和 135 家美食门店为起点，横轴使用对数刻度。</figcaption>
+        </figure>
+        <figure class="card report-chart">
+          <div class="card-head">
+            <div class="card-titles">
+              <div class="kicker">图 3.9 · 榜单与品类</div>
+              <h3>烟火小店多见面食，必吃榜更偏杭帮与江浙菜</h3>
+            </div>
+            <div class="card-tools">
+              <a class="ex" href="hangzhou_figures/analysis/food-list-composition.svg?v=paper" download aria-label="下载榜单与品类 SVG">SVG</a>
+              <a class="ex" href="hangzhou_figures/analysis/food-list-composition.png?v=paper" download aria-label="下载榜单与品类 PNG">PNG</a>
+            </div>
+          </div>
+          <img src="hangzhou_figures/analysis/food-list-composition.svg?v=paper" width="2132" height="1482" loading="lazy"
+               alt="流向图对比两类榜单的门店品类，区县内置换的品类差异均低于观测值 62.4%。">
+          <figcaption>烟火小店 83 家，必吃榜 52 家。流带宽度表示门店数。保留各区县的榜单样本量置换标签 9,999 次，观测到的品类差异高于所有置换结果。</figcaption>
+        </figure>
+      </div>
+    </section>
+  </section>
+
+  <!-- ============ 第 6 章 横向比较 ============ -->
+  <section id="view-compare" class="view">
+    <div class="city-head">
+      <div>
+        <div class="eyebrow">第 6 章 · 横向比较</div>
+        <h2>三城比较</h2>
+        <p>三联图固定按杭州、南京、徐州排列；比例的分母均为本城该资源类型的纳入样本量。比较的是<b>项目样本</b>，差异需结合各城选点来源解读。</p>
+      </div>
+    </div>
+    <div class="ph-banner" id="cmp-banner"></div>
+    <div class="cmp-grid">
+      <div class="card span-12" id="card-src"></div>
+      <figure class="span-5" id="card-comp"></figure>
+      <figure class="span-7" id="card-matrix"></figure>
+      <figure class="span-12" id="card-tri"></figure>
+      <figure class="span-6" id="card-lorenz"></figure>
+      <figure class="span-6" id="card-near"></figure>
+    </div>
+  </section>
+
+  <!-- ============ 第 2 章 数据与方法 ============ -->
+  <section id="view-method" class="view">
+    <div class="city-head">
+      <div>
+        <div class="eyebrow">第 2 章 · 数据与方法</div>
+        <h2>数据与方法</h2>
+        <p>样本口径、对账、排除记录、分类映射与空间指标的适用性检查。网页中的所有图与此处的表来自同一份构建数据。</p>
+      </div>
+    </div>
+    <div class="method-grid" id="method"></div>
+  </section>
+</main>
+
+<div id="tip" class="tip"></div>
+
+<script src="lib/d3.min.js"></script>
+<script src="lib/leaflet.js"></script>
+<script src="data/atlas.js"></script>
+<script src="js/core.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/app.js?v=hangzhou-paper"></script>
+</body>
+</html>
