@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>三城文旅图册 · 杭州 南京 徐州</title>
 <link rel="stylesheet" href="lib/leaflet.css">
-<link rel="stylesheet" href="css/style.css?v=hangzhou-paper">
+<link rel="stylesheet" href="css/style.css?v=atlas-interaction-1">
 </head>
 <body>
 <header class="masthead">
@@ -15,7 +15,7 @@
     <p class="question">三份项目样本中的游玩与美食资源，在类别结构、空间分布及空间关联上有哪些差异？</p>
   </div>
   <div class="version" id="version"></div>
-  <nav class="tabs" id="tabs">
+  <nav class="tabs" id="tabs" aria-label="图册章节">
     <a href="#hangzhou" data-view="hangzhou"><span class="num">03</span>杭州</a>
     <a href="#nanjing" data-view="nanjing"><span class="num">04</span>南京</a>
     <a href="#xuzhou" data-view="xuzhou"><span class="num">05</span>徐州</a>
@@ -54,6 +54,14 @@
             <button data-v="amap" class="on">浅灰底图</button>
             <button data-v="none">仅区界</button>
           </div>
+        </div>
+        <div class="map-search">
+          <label class="search-field" for="map-query">
+            <span aria-hidden="true">⌕</span>
+            <input id="map-query" type="search" aria-label="搜索地点、区县或类别" placeholder="搜索地点、区县或类别" autocomplete="off">
+          </label>
+          <span id="map-search-status" class="search-status" role="status" aria-live="polite"></span>
+          <button id="reset-map" class="reset-map" type="button">重置筛选</button>
         </div>
         <div class="map-wrap">
           <div id="map"></div>
@@ -189,8 +197,8 @@
 <script src="lib/d3.min.js"></script>
 <script src="lib/leaflet.js"></script>
 <script src="data/atlas.js"></script>
-<script src="js/core.js"></script>
+<script src="js/core.js?v=atlas-interaction-1"></script>
 <script src="js/charts.js"></script>
-<script src="js/app.js?v=hangzhou-paper"></script>
+<script src="js/app.js?v=atlas-interaction-1"></script>
 </body>
 </html>

@@ -130,13 +130,20 @@ function chartCard(fig, cfg) {
 }
 function segBind(root, sel, onPick) {
   const seg = typeof sel === 'string' ? root.querySelector(sel) : sel;
+  seg.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.classList.contains('on')));
   seg.querySelectorAll('button').forEach(b => (b.onclick = () => {
-    seg.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
+    seg.querySelectorAll('button').forEach(x => {
+      x.classList.toggle('on', x === b);
+      x.setAttribute('aria-pressed', x === b);
+    });
     onPick(b.dataset.v);
   }));
 }
 function segSet(sel, v) {
-  document.querySelectorAll(`${sel} button`).forEach(b => b.classList.toggle('on', b.dataset.v === v));
+  document.querySelectorAll(`${sel} button`).forEach(b => {
+    b.classList.toggle('on', b.dataset.v === v);
+    b.setAttribute('aria-pressed', b.dataset.v === v);
+  });
 }
 
 /* ---------------- 导出：SVG / 300 dpi PNG（160 mm ≈ 1890 px） ---------------- */

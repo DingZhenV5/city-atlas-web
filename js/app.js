@@ -8,6 +8,7 @@
     extent: 'core',      // core | all
     basemap: 'amap',     // amap | none
     catMode: 'standard', // standard | original | subcat
+    query: '',
     filter: { district: null, cat: null, spot: null }, // cat: {type,key,mode}
     cmpExtent: 'core',
   };
@@ -34,6 +35,7 @@
     segSet('#seg-base', v);
     if (v === 'amap') { if (!map.hasLayer(amapTile)) amapTile.addTo(map); }
     else { if (map.hasLayer(amapTile)) map.removeLayer(amapTile); }
+    drawMap();
   }
 
   function fitExtent(extent) {
@@ -57,6 +59,8 @@
 
   function matchRecord(r) {
     if (!S.types[r.resource_type]) return false;
+    if (S.query && ![r.name, r.district, r.original_category, r.standard_category, r.food_subcategory]
+      .some(value => String(value || '').toLocaleLowerCase().includes(S.query))) return false;
     if (S.filter.district) {
       if (S.filter.district === '__unknown__') { if (r.district != null) return false; }
       else if (r.district !== S.filter.district) return false;
@@ -74,16 +78,16 @@
     const items = [];
     if (S.filter.district) {
       const lbl = S.filter.district === '__unknown__' ? '区县未知' : S.filter.district;
-      items.push(`<span class="chip" data-clear="district">区县：${esc(lbl)} ×</span>`);
+      items.push(`<button type="button" class="chip" data-clear="district" aria-label="清除区县筛选">区县：${esc(lbl)} ×</button>`);
     }
     if (S.filter.cat) {
       const lbl = S.filter.cat.key === '__null__' ? '待核验 / 未分类' : S.filter.cat.key;
-      items.push(`<span class="chip" data-clear="cat">${TYPE[S.filter.cat.type].label}·${esc(lbl)} ×</span>`);
+      items.push(`<button type="button" class="chip" data-clear="cat" aria-label="清除类别筛选">${TYPE[S.filter.cat.type].label}·${esc(lbl)} ×</button>`);
     }
     if (S.filter.spot) {
-      items.push(`<span class="chip" data-clear="spot">焦点：${esc(S.filter.spot.name)} ×</span>`);
+      items.push(`<button type="button" class="chip" data-clear="spot" aria-label="清除焦点">焦点：${esc(S.filter.spot.name)} ×</button>`);
     }
-    if (items.length > 1) items.push('<span class="chip" data-clear="all">清除全部</span>');
+    if (items.length > 1) items.push('<button type="button" class="chip" data-clear="all">清除全部</button>');
     el.innerHTML = items.join('');
     el.querySelectorAll('.chip').forEach(ch => {
       ch.onclick = () => {
@@ -161,7 +165,12 @@
     }).addTo(gDist);
 
     const legend = document.getElementById('map-legend');
-    const hasFilter = !!(S.filter.district || S.filter.cat);
+    const hasFilter = !!(S.filter.district || S.filter.cat || S.query);
+    const search = document.getElementById('map-query');
+    const searchStatus = document.getElementById('map-search-status');
+    search.disabled = S.layer === 'topic';
+    search.placeholder = S.layer === 'topic' ? '切换到资源分布后搜索' : '搜索地点、区县或类别';
+    searchStatus.textContent = '';
 
     if (S.layer === 'topic' && c.key === 'hangzhou' && c.routes) {
       drawHangzhouRoutesOnMap(c, legend);
@@ -176,6 +185,7 @@
     const pts = c.records.filter(hasXY);
     const shown = { play: 0, food: 0 };
     pts.forEach(r => {
+      if (!S.types[r.resource_type]) return;
       const ok = matchRecord(r);
       if (ok) shown[r.resource_type]++;
       const dim = hasFilter && !ok;
@@ -190,6 +200,7 @@
     });
 
     const miss = c.records.length - pts.length;
+    if (S.query) searchStatus.textContent = `匹配 ${shown.play + shown.food} 个地点`;
     legend.innerHTML = `
       <div class="row"><span class="dot"></span><span>游玩（有效坐标 ${shown.play} / ${c.byType.play.filter(hasXY).length}）</span></div>
       <div class="row"><span class="dia"></span><span>美食（有效坐标 ${shown.food} / ${c.byType.food.filter(hasXY).length}）</span></div>
@@ -335,6 +346,8 @@
     S.filter = { district: null, cat: null, spot: null };
     S.layer = 'base';
     S.types = { play: true, food: true };
+    S.query = '';
+    document.getElementById('map-query').value = '';
     if (S.catMode === 'subcat' && !hasSubcat(S.city)) S.catMode = 'standard';
     segSet('#seg-layer', 'base');
 
@@ -364,12 +377,13 @@
     `;
 
     const tg = document.getElementById('type-toggles');
-    tg.innerHTML = TYPES.map(t => `<span class="toggle" data-t="${t}"><span class="${t === 'play' ? 'dot' : 'dia'}"></span>${TYPE[t].label} <span class="n">${c.byType[t].length}</span></span>`).join('');
+    tg.innerHTML = TYPES.map(t => `<button type="button" class="toggle" data-t="${t}" aria-pressed="true"><span class="${t === 'play' ? 'dot' : 'dia'}"></span>${TYPE[t].label} <span class="n">${c.byType[t].length}</span></button>`).join('');
     tg.querySelectorAll('.toggle').forEach(el => {
       el.onclick = () => {
         const t = el.dataset.t;
         S.types[t] = !S.types[t];
         el.classList.toggle('off', !S.types[t]);
+        el.setAttribute('aria-pressed', S.types[t]);
         drawMap();
       };
     });
@@ -1142,7 +1156,12 @@
   function switchView(v) {
     if (!['hangzhou', 'nanjing', 'xuzhou', 'compare', 'method'].includes(v)) v = 'hangzhou';
     S.view = v;
-    document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.view === v));
+    document.querySelectorAll('#tabs a').forEach(a => {
+      const selected = a.dataset.view === v;
+      a.classList.toggle('on', selected);
+      if (selected) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
+    });
     const isCity = ['hangzhou', 'nanjing', 'xuzhou'].includes(v);
     document.getElementById('view-city').classList.toggle('on', isCity);
     document.getElementById('view-compare').classList.toggle('on', v === 'compare');
@@ -1158,6 +1177,24 @@
 
   document.getElementById('version').innerHTML = `<div>${esc(A.version)}</div><span class="pill">杭州实数(含11美食细类) · 南京/徐州占位</span>`;
 
+  document.getElementById('map-query').addEventListener('input', event => {
+    S.query = event.target.value.trim().toLocaleLowerCase();
+    drawMap();
+  });
+  document.getElementById('reset-map').addEventListener('click', () => {
+    S.filter = { district: null, cat: null, spot: null };
+    S.query = '';
+    document.getElementById('map-query').value = '';
+    S.types = { play: true, food: true };
+    document.querySelectorAll('#type-toggles .toggle').forEach(button => {
+      button.classList.remove('off');
+      button.setAttribute('aria-pressed', 'true');
+    });
+    S.layer = 'base';
+    segSet('#seg-layer', 'base');
+    refreshCityViews();
+    fitExtent('core');
+  });
   segBind(document, '#seg-layer', v => { S.layer = v; drawMap(); });
   segBind(document, '#seg-extent', v => fitExtent(v));
   segBind(document, '#seg-base', v => setBasemap(v));
