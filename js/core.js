@@ -23,8 +23,6 @@ A.cities.forEach(c => {
     food: c.records.filter(r => r.resource_type === 'food'),
   };
   c.districtNames = c.geo.features.map(f => f.properties.name);
-  // 分类缺口：来源本身不含的统一大类显示为「未采样」，而不是 0
-  c.catGaps = { play: [], food: c.key === 'hangzhou' ? ['饮品甜品门店', '其他餐饮门店'] : [] };
   c.label = c.placeholder ? `${c.city}（占位）` : c.city;
   c.extras = c.extras || {};
 });

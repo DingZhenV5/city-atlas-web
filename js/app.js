@@ -426,12 +426,10 @@
           } else if (mode === 'standard' || (mode === 'subcat' && t === 'play')) {
             titleSuffix = '统一大类';
             const cnt = d3.rollup(recs, v => v.length, r => r.standard_category || '__null__');
-            const gaps = new Set(c.catGaps[t] || []);
-            rows = catsOf(t).map(k => {
-              if (gaps.has(k)) return { key: k, label: k, n: 0, share: 0, na: true, naText: '未采样' };
-              const n = cnt.get(k) || 0;
-              return { key: k, label: k, n, share: n / denom };
-            }).sort((a, b) => (a.na ? 1 : 0) - (b.na ? 1 : 0) || b.n - a.n);
+            rows = catsOf(t)
+              .filter(k => cnt.has(k))
+              .map(k => ({ key: k, label: k, n: cnt.get(k), share: cnt.get(k) / denom }))
+              .sort((a, b) => b.n - a.n);
             const un = cnt.get('__null__') || 0;
             if (un > 0) rows.push({ key: '__null__', label: '待核验', n: un, share: un / denom, hatch: true });
           } else {
@@ -468,7 +466,9 @@
         });
         return {
           kicker: `图 ${c.chapter}.2 · 类别结构`,
-          title: `${c.city}游玩以${topP.label}为主（${pct(topP.share)}），美食中${topF.label}占 ${pct(topF.share)}`,
+          title: topP && topF
+            ? `${c.city}游玩以${topP.label}为主（${pct(topP.share)}），美食中${topF.label}占 ${pct(topF.share)}`
+            : `${c.city}游玩与美食类别构成`,
           sub: '点击任意横条在左侧地图高亮对应点位；杭州可切换「美食复核细类(11)」查看逐店复核结果。',
           caption: `<b>口径</b>：${c.label}主表（游玩 n = ${c.byType.play.length}，美食 n = ${c.byType.food.length}），比例 = 类别条数 ÷ 本城该资源类型样本量。${c.key === 'hangzhou' ? '杭州原分类仅正餐(83)/小吃(52)，经 2026-11-29 逐店复核拆分为 11 个细分类。' : ''} 版本：${A.version}。`,
           file: `fig_${c.chapter}_2_${c.key}_category_${mode}`,
@@ -487,7 +487,8 @@
         const rows = c.districtNames.map(d => {
           const p = pCnt.get(d) || 0, f = fCnt.get(d) || 0;
           return { key: d, label: d, play: p, food: f, ps: p / nP, fs: f / nF, status: p + f === 0 ? 'none' : 'ok' };
-        }).sort((a, b) => (b.status === 'ok') - (a.status === 'ok') || (b.play + b.food) - (a.play + a.food));
+        }).filter(row => row.play + row.food > 0)
+          .sort((a, b) => (b.play + b.food) - (a.play + a.food));
         const unkP = pCnt.get('__unknown__') || 0, unkF = fCnt.get('__unknown__') || 0;
         if (unkP + unkF > 0) {
           rows.push({ key: '__unknown__', label: '区县未知', play: unkP, food: unkF, ps: unkP / nP, fs: unkF / nF, status: 'unknown' });
@@ -502,7 +503,7 @@
           kicker: `图 ${c.chapter}.3 · 区域分布`,
           title: `${top.label}样本量居首（游玩 ${top.play}、美食 ${top.food}）`,
           sub: '按总样本量降序；每行依次显示游玩（蓝）与美食（橙）条数及占本城该类比例。点击行联动地图。',
-          caption: `<b>口径</b>：行政区划共 ${c.districtNames.length} 个；无记录区县标灰斜纹以区分「覆盖未知」与「已核实零值」。${unkP + unkF ? `区县未知共 ${unkP + unkF} 条单列。` : '全部记录均已核实区县。'}`,
+          caption: `<b>口径</b>：仅展示有记录的区县。${unkP + unkF ? `区县未知共 ${unkP + unkF} 条单列。` : '全部记录均已核实区县。'}`,
           file: `fig_${c.chapter}_3_${c.key}_district`,
         };
       },
@@ -780,7 +781,8 @@
             fmt: v => (v.n ? `${v.n} (${pct(v.v, 0)})` : '0'),
             panels: [{
               rows: dists.map(d => ({ key: d, label: d })),
-              cols: A.food_cats.map(cat => ({ key: cat, label: cat.replace('门店', '') })),
+              cols: A.food_cats.filter(cat => foods.some(r => r.standard_category === cat))
+                .map(cat => ({ key: cat, label: cat.replace('门店', '') })),
               value: (r, col) => {
                 const n = byDC.get(r.key)?.get(col.key) || 0;
                 const tot = dTot.get(r.key) || 1;
@@ -858,7 +860,8 @@
       render: (el, W) => {
         const cols = A.cities.map(c => ({ key: c.key, label: c.city, placeholder: c.placeholder }));
         const buildPanel = (type, title) => {
-          const cats = catsOf(type);
+          const cats = catsOf(type).filter(k =>
+            A.cities.some(c => c.byType[type].some(r => r.standard_category === k)));
           const hasNull = A.cities.some(c => c.byType[type].some(r => !r.standard_category));
           const rows = cats.map(k => ({ key: k, label: k }));
           if (hasNull) rows.push({ key: '__null__', label: '待核验', muted: true });
@@ -867,11 +870,8 @@
             value: (r, col) => {
               const c = A.byKey[col.key];
               const recs = c.byType[type];
-              if ((c.catGaps[type] || []).includes(r.key)) {
-                return { na: true, tip: `<b>${c.city} · ${r.label}</b><br>原分类未单列（逐店复核中有 2 家烘焙与甜品，详见杭州专题图 3.6）` };
-              }
               const n = recs.filter(x => (x.standard_category || '__null__') === r.key).length;
-              const v = n / recs.length;
+              const v = recs.length ? n / recs.length : 0;
               return { v, n, tip: `<b>${c.label} · ${r.label}</b><br>${n} / ${recs.length} = ${pct(v)}` };
             },
           };
@@ -880,15 +880,14 @@
           max: 0.65,
           cellH: 26,
           legend: '同色标占比',
-          naLegend: '原分类未单列（非 0）',
-          fmt: v => (v.na ? '未采样' : pct(v.v, 0)),
+          fmt: v => pct(v.v, 0),
           panels: [buildPanel('play', '游玩'), buildPanel('food', '美食')],
         });
         return {
           kicker: '图 6.2 · 类别结构热力矩阵',
           title: '历史文化居三城游玩首位；杭州原美食分类仅正餐与小吃',
           sub: '游玩与美食两面板共用同一百分比色标；杭州 11 个复核细分类可在三城对齐规则后进一步横向比较。',
-          caption: `<b>口径</b>：每格 = 本城该统一大类条数 ÷ 本城该资源类型样本量。南京、徐州当前为占位样本。`,
+          caption: `<b>口径</b>：每格 = 本城该统一大类条数 ÷ 本城该资源类型样本量；未收录的类别留空。南京、徐州当前为占位样本。`,
           file: 'fig_6_2_category_matrix',
         };
       },

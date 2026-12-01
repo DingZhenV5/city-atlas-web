@@ -5,7 +5,7 @@
  *  o.sel: {type,key} | null   o.onClick(type,row) */
 function barPanels(el, W, o) {
   const all = o.panels.flatMap(p => p.rows);
-  const labelW = Math.min(132, Math.max(70, d3.max(all, r => r.label.length) * 11.5 + 12));
+  const labelW = Math.min(132, Math.max(70, (d3.max(all, r => r.label.length) || 0) * 11.5 + 12));
   const valW = 84, rowH = 21, headH = 26, gap = 12;
   const H = o.panels.reduce((s, p) => s + headH + p.rows.length * rowH + gap, 0);
   const svg = makeSvg(el, W, H);
@@ -122,11 +122,11 @@ function stacked100(el, W, o) {
  *  o.max  o.fmt(cell)  o.rotate  o.legend  o.onClick(r,c) */
 function heatmapPanels(el, W, o) {
   const horiz = o.panels.length > 1 && W >= 640, gapP = 26, cellH = o.cellH || 27;
-  const labelW = d3.max(o.panels, p => d3.max(p.rows, r => r.label.length)) * 11.5 + 14;
+  const labelW = (d3.max(o.panels, p => d3.max(p.rows, r => r.label.length)) || 0) * 11.5 + 14;
   const colLabH = o.rotate ? 64 : 22, titleH = o.panels.some(p => p.title) ? 22 : 0, legendH = 40;
   const totalCols = d3.sum(o.panels, p => p.cols.length);
   const avail = horiz ? W - labelW * o.panels.length - gapP * (o.panels.length - 1) : W - labelW;
-  const cellW = Math.min(o.maxCellW || 120, horiz ? avail / totalCols : avail / d3.max(o.panels, p => p.cols.length));
+  const cellW = Math.min(o.maxCellW || 120, horiz ? avail / (totalCols || 1) : avail / (d3.max(o.panels, p => p.cols.length) || 1));
   const blockH = p => titleH + colLabH + p.rows.length * cellH;
   const H = (horiz ? d3.max(o.panels, blockH) : d3.sum(o.panels, p => blockH(p) + 16)) + legendH;
   const svg = makeSvg(el, W, H);
@@ -150,6 +150,7 @@ function heatmapPanels(el, W, o) {
         .attr('fill', r.muted ? C.sub : C.ink).text(r.label);
       p.cols.forEach((c, j) => {
         const v = p.value(r, c), x = labelW + j * cellW;
+        if (v.na || v.n === 0) return;
         const cell = g.append('g').style('cursor', o.onClick ? 'pointer' : 'default');
         cell.append('rect').attr('x', x + 1).attr('y', y + 1).attr('width', cellW - 2).attr('height', cellH - 2).attr('rx', 2)
           .attr('fill', v.na ? svg.hatch : color(v.v || 0));
@@ -175,8 +176,12 @@ function heatmapPanels(el, W, o) {
   lg.append('rect').attr('x', lx).attr('y', 0).attr('width', 150).attr('height', 10).attr('fill', `url(#${gid})`);
   [0, 0.5, 1].forEach(t => lg.append('text').attr('x', lx + t * 150).attr('y', 22).attr('text-anchor', 'middle')
     .attr('font-size', 9.5).attr('fill', C.sub).text(pct(o.max * t, 0)));
-  lg.append('rect').attr('x', lx + 172).attr('y', 0).attr('width', 16).attr('height', 10).attr('fill', svg.hatch);
-  lg.append('text').attr('x', lx + 194).attr('y', 9).attr('font-size', 10).attr('fill', C.sub).text(o.naLegend || '缺测 / 未采样 / 样本不足');
+  const hasWeak = o.panels.some(p => p.rows.some(r =>
+    p.cols.some(c => { const value = p.value(r, c); return value.weak && !value.na && value.n !== 0; })));
+  if (hasWeak) {
+    lg.append('rect').attr('x', lx + 172).attr('y', 0).attr('width', 16).attr('height', 10).attr('fill', svg.hatch);
+    lg.append('text').attr('x', lx + 194).attr('y', 9).attr('font-size', 10).attr('fill', C.sub).text(o.naLegend || '样本不足');
+  }
 }
 
 /* ========== 5. 三联点位图（D3 投影，各自比例尺） ========== */
