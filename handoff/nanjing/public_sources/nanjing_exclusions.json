@@ -1,0 +1,487 @@
+{
+  "counts": {
+    "下载矩形": 3384,
+    "区界外": 421,
+    "落在南京区界内": 2963,
+    "类别不在选取范围": 1825,
+    "无明确实体名称或为出入口等": 40,
+    "与官方位置冲突": 1,
+    "同区同名游玩点去重": 21,
+    "同名近距离门店去重": 2,
+    "最终纳入": 1074
+  },
+  "candidate_exclusions": [
+    {
+      "id": "nj:overture-84ef1173-35a8-44d0-a2fd-f260bd1286d7",
+      "name": "江寧區",
+      "district": "江宁区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-8b244f0a-eede-4afe-a2f6-c0da081d3df7",
+      "name": "Nanjing Communications Institute of Technology Station",
+      "district": "江宁区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-639de2c4-a4e7-4cb0-bcff-0ccf2e461133",
+      "name": "Nanjing Communications Institute of Technology Station",
+      "district": "江宁区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-c509a508-fb1e-4e28-95b7-f1a46295cc62",
+      "name": "Good Partner POS",
+      "district": "浦口区",
+      "resource_type": "food",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-bfe6a3c0-efb8-4aac-a076-bd647f5a21f4",
+      "name": "托乐嘉街区",
+      "district": "江宁区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-903b890b-81f1-495d-a49c-d935471cb714",
+      "name": "托乐嘉街区",
+      "district": "江宁区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-aeefcea6-0aa3-4bc6-9453-f2a7082e9e66",
+      "name": "China Nanjing",
+      "district": "雨花台区",
+      "resource_type": "food",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-262f1e51-6229-4eaf-b0ed-3883080ad592",
+      "name": "时光车站-百家湖站",
+      "district": "江宁区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-391a430b-b8d9-4666-8c9b-91507f9e4c97",
+      "name": "孵鷹大廈人才公寓",
+      "district": "浦口区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-68dec63b-2926-4e82-af1d-cec6ff839235",
+      "name": "南京市浦口區",
+      "district": "浦口区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-5420d04a-d200-474c-9e96-c151a8ae9a1b",
+      "name": "江湾城",
+      "district": "建邺区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-6775645e-cf2d-4a9c-82d3-143f9017ef63",
+      "name": "金马骊城",
+      "district": "建邺区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-e663ec35-fa91-4805-8b78-a201484a2e49",
+      "name": "留学生公寓 NUIST International Student Apartment",
+      "district": "浦口区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-d87a9172-2176-4a56-b63b-915feb6c7afe",
+      "name": "世茂滨江新城",
+      "district": "鼓楼区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-c2018c0b-c19e-4632-9e98-5082f380dc80",
+      "name": "世茂滨江新城",
+      "district": "鼓楼区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-91e4e6d7-1d27-486c-8f66-b78e2bd0c1e7",
+      "name": "仁恒G53公寓",
+      "district": "建邺区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-c689a46d-6c16-4488-b6fc-9e9f6f46335f",
+      "name": "西桥花苑",
+      "district": "鼓楼区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-de0da9da-83c9-490d-8653-9cddbcc050bf",
+      "name": "南京工业职业技术学院",
+      "district": "鼓楼区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-c6a10507-6f76-4281-8304-c6ee4ac8dfca",
+      "name": "Nanjing International Center 3",
+      "district": "玄武区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-1be92743-5530-42ee-aee0-ac2531602d27",
+      "name": "南京夫子廟",
+      "district": "玄武区",
+      "resource_type": "play",
+      "reason": "点位区县与官方地址冲突",
+      "source": "https://www.njqh.gov.cn/dmqh/yzqh/fzmzlg/"
+    },
+    {
+      "id": "nj:overture-efc8e6c0-45df-4741-9a4e-f936ea992aba",
+      "name": "江苏南京",
+      "district": "鼓楼区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-774b045e-acae-420e-bbb2-734c86e8fc07",
+      "name": "雨花台风景区东大门(The Rain Flower Terrace East Entrance)",
+      "district": "雨花台区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-3aea1899-9aae-4406-a836-b1cd52c377ff",
+      "name": "Qinhuai District",
+      "district": "秦淮区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-404c6af4-ec33-4a12-b29f-8c2eaf652ebf",
+      "name": "红山动物园站",
+      "district": "玄武区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-359ac651-9434-4a4a-9c85-3c9260816b4f",
+      "name": "地铁红山动物园站 HONGSHAN Zoo Station",
+      "district": "玄武区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-7afd266b-f6dc-44bd-ae23-efd310425291",
+      "name": "南京玄武湖公园宿舍",
+      "district": "玄武区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-d04282b9-f4bb-4f07-acef-f524e3fda498",
+      "name": "银城东苑",
+      "district": "玄武区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-8f2f36d1-288c-4447-8dc2-f39371371843",
+      "name": "南京理工大学体育场",
+      "district": "玄武区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-6266339d-63ea-49ac-bfb5-fdca08a646a9",
+      "name": "麒麟科技创新园",
+      "district": "江宁区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-ecb9d377-1327-41bc-9fcd-befc3c99dce9",
+      "name": "香樟园小区",
+      "district": "栖霞区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-4b30dc02-6153-4443-9fe7-ad05c26c045d",
+      "name": "紫金东郡",
+      "district": "栖霞区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-5bd5a8d8-63db-47aa-8461-9cf4d91c9d8a",
+      "name": "兴智科技园",
+      "district": "栖霞区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-9bcd2b20-7b70-41df-b6fd-c2c156af100c",
+      "name": "凤凰山公园站",
+      "district": "六合区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-3985f2ed-7956-464e-aaa9-25eac1bdc991",
+      "name": "Port of Nanjing",
+      "district": "栖霞区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-bf9b921e-f932-4d3f-93df-8ac3cc3d22aa",
+      "name": "诚品城 Eslite Town",
+      "district": "栖霞区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-24cc14cb-f7cf-4539-bcde-68ba598e1cf4",
+      "name": "香樟园小区",
+      "district": "栖霞区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-f77fb88a-c243-46a2-8092-7dbff2a9492c",
+      "name": "Golden Eagle Mall Pond",
+      "district": "栖霞区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-fb7a5ad4-1988-4d80-b76f-29f77ce1faf4",
+      "name": "南大和园",
+      "district": "栖霞区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-f23068b5-8189-4798-9839-2fe3e843dc91",
+      "name": "南大和园",
+      "district": "栖霞区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-3fc3e06a-9748-41ea-af51-1f5a5c8f708a",
+      "name": "高科荣境",
+      "district": "栖霞区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-643dd9a0-9bb6-4b25-8e8c-80224bc9b9c1",
+      "name": "高科荣境",
+      "district": "栖霞区",
+      "resource_type": "play",
+      "reason": "无明确实体名称或为出入口等"
+    },
+    {
+      "id": "nj:overture-c0028a8a-c54f-4a05-bd80-c6b22ce10584",
+      "name": "南京市江宁区博物馆",
+      "district": "江宁区",
+      "resource_type": "play",
+      "reason": "同区同名游玩点",
+      "kept_id": "nj:overture-218fc135-afd1-42ec-9b32-70b310069146"
+    },
+    {
+      "id": "nj:overture-f52bfde0-8dba-4388-ba58-3cea06ca8083",
+      "name": "銀杏湖高爾夫球場",
+      "district": "江宁区",
+      "resource_type": "play",
+      "reason": "同区同名游玩点",
+      "kept_id": "nj:overture-64eb20c6-2b94-45cd-8129-e13a9b7f37d8"
+    },
+    {
+      "id": "nj:overture-d1b0b5eb-31f7-45c7-86b0-452f3d986f1f",
+      "name": "Zhongshan Mountain National Park",
+      "district": "玄武区",
+      "resource_type": "play",
+      "reason": "同区同名游玩点",
+      "kept_id": "nj:overture-21915fe6-4afb-4549-b018-dbfbf5fbf7c7"
+    },
+    {
+      "id": "nj:overture-ea597d87-c3a7-4b1c-85b8-1322c940e38a",
+      "name": "銀杏湖高爾夫球場",
+      "district": "江宁区",
+      "resource_type": "play",
+      "reason": "同区同名游玩点",
+      "kept_id": "nj:overture-64eb20c6-2b94-45cd-8129-e13a9b7f37d8"
+    },
+    {
+      "id": "nj:overture-cdcc3219-9c6b-4d64-8dbd-6546e932ea1e",
+      "name": "Nanjing Laoshan National Forest Park",
+      "district": "浦口区",
+      "resource_type": "play",
+      "reason": "同区同名游玩点",
+      "kept_id": "nj:overture-9b3e1848-2334-41b5-b8ce-daeff73a5968"
+    },
+    {
+      "id": "nj:overture-3d9dc82e-5eb4-4e43-9c93-73ac4fc4266d",
+      "name": "Porcelain Tower of Nanjing",
+      "district": "鼓楼区",
+      "resource_type": "play",
+      "reason": "同区同名游玩点",
+      "kept_id": "nj:overture-29d0b921-2505-4371-b2f3-68b8a7a882a3"
+    },
+    {
+      "id": "nj:overture-de4699e9-4ccf-4031-a88a-41f51970b232",
+      "name": "江苏南京广播电视塔",
+      "district": "鼓楼区",
+      "resource_type": "play",
+      "reason": "同区同名游玩点",
+      "kept_id": "nj:overture-5ee17154-a398-4414-8e52-2aac7f324c08"
+    },
+    {
+      "id": "nj:overture-e1be6570-82e1-4fe4-a02a-ae9c3e2a81d8",
+      "name": "南京雨花台",
+      "district": "雨花台区",
+      "resource_type": "play",
+      "reason": "同区同名游玩点",
+      "kept_id": "nj:overture-b681fda7-afe4-4500-8871-aa3e7e1092df"
+    },
+    {
+      "id": "nj:overture-e7149476-36ae-48b2-ba53-303cb6f7e228",
+      "name": "Ming Xiaoling Mausoleum",
+      "district": "玄武区",
+      "resource_type": "play",
+      "reason": "同区同名游玩点",
+      "kept_id": "nj:overture-9f370aef-0de7-4eb5-9f17-681268c070ce"
+    },
+    {
+      "id": "nj:overture-9be2baf8-505d-4526-900f-2b69b89331f3",
+      "name": "雨花西善橋舊集市",
+      "district": "雨花台区",
+      "resource_type": "play",
+      "reason": "同区同名游玩点",
+      "kept_id": "nj:overture-115c2919-762f-4628-89c5-e6079ae76dfa"
+    },
+    {
+      "id": "nj:overture-7033fbf7-07ae-4bd4-b037-34b3b5ab96fc",
+      "name": "雨花西善橋舊集市",
+      "district": "雨花台区",
+      "resource_type": "play",
+      "reason": "同区同名游玩点",
+      "kept_id": "nj:overture-115c2919-762f-4628-89c5-e6079ae76dfa"
+    },
+    {
+      "id": "nj:overture-51585f3e-4a2a-4254-87c6-cb1662294ff0",
+      "name": "南京江寧區楊柳村",
+      "district": "江宁区",
+      "resource_type": "play",
+      "reason": "同区同名游玩点",
+      "kept_id": "nj:overture-33d83944-1f14-4515-a8c2-2dcc855903ca"
+    },
+    {
+      "id": "nj:overture-f1e3bc1b-1e09-41fa-a75b-05425804f68b",
+      "name": "Blue Frog蓝蛙",
+      "district": "鼓楼区",
+      "resource_type": "food",
+      "reason": "同区同名门店相距不超过45米",
+      "kept_id": "nj:overture-e8e073ed-688a-4428-aed9-ee122e110ce0"
+    },
+    {
+      "id": "nj:overture-db565878-ac6f-4ec8-a240-eaecaa4bf907",
+      "name": "東水關",
+      "district": "秦淮区",
+      "resource_type": "play",
+      "reason": "同区同名游玩点",
+      "kept_id": "nj:overture-e732de78-1ab9-454f-9aae-70f4a41317ab"
+    },
+    {
+      "id": "nj:overture-2de17cf0-c9b5-48b8-bcf0-94e0a2fb5214",
+      "name": "南京老山森林遊樂區",
+      "district": "浦口区",
+      "resource_type": "play",
+      "reason": "同区同名游玩点",
+      "kept_id": "nj:overture-870c6597-05d3-4dcf-9a8e-e2d47fa34b46"
+    },
+    {
+      "id": "nj:overture-c3fe6011-f7e4-4f15-9954-bf398b551a29",
+      "name": "Jiangsu Nanjing TV Tower",
+      "district": "鼓楼区",
+      "resource_type": "play",
+      "reason": "同区同名游玩点",
+      "kept_id": "nj:overture-75c585c1-c486-442e-a57f-2bfec28b3ad7"
+    },
+    {
+      "id": "nj:overture-fa8d11ca-79a2-4b13-8c52-df6b67060bd2",
+      "name": "银杏湖休闲度假景区",
+      "district": "江宁区",
+      "resource_type": "play",
+      "reason": "同区同名游玩点",
+      "kept_id": "nj:overture-8540a29c-972e-424b-9551-ecba0906121d"
+    },
+    {
+      "id": "nj:overture-fd8d53d0-d677-4300-93b6-91e4c604fcd6",
+      "name": "郑和公园",
+      "district": "秦淮区",
+      "resource_type": "play",
+      "reason": "同区同名游玩点",
+      "kept_id": "nj:overture-4e8319fe-ecdd-46d4-a0f6-16b1b796c750"
+    },
+    {
+      "id": "nj:overture-9bffb1a7-d2a0-41c0-a073-cc7ffa361168",
+      "name": "清真韩復兴",
+      "district": "鼓楼区",
+      "resource_type": "food",
+      "reason": "同区同名门店相距不超过45米",
+      "kept_id": "nj:overture-baaf943c-c95d-4476-a652-531e8edb2ca0"
+    },
+    {
+      "id": "nj:overture-fbde380c-831e-4a4f-ae52-af5044e6a8cf",
+      "name": "清凉山公园",
+      "district": "鼓楼区",
+      "resource_type": "play",
+      "reason": "同区同名游玩点",
+      "kept_id": "nj:overture-054399fe-0821-4e3b-8099-5c5ae8ea3153"
+    },
+    {
+      "id": "nj:overture-89ba1d38-85c4-4f4c-91a4-15eb6c6493f0",
+      "name": "民俗博物馆",
+      "district": "秦淮区",
+      "resource_type": "play",
+      "reason": "同区同名游玩点",
+      "kept_id": "nj:overture-dca77fa4-e079-4333-98eb-f081a1bf097c"
+    },
+    {
+      "id": "nj:overture-8eeacb9a-d982-4d96-bd75-8e118006e094",
+      "name": "利濟巷“慰安所”（ いあんじょ）舊址 Ruins of  the Comfort Women Centers",
+      "district": "秦淮区",
+      "resource_type": "play",
+      "reason": "同区同名游玩点",
+      "kept_id": "nj:overture-fd6f95c2-900e-4225-8032-33ec47d93108"
+    },
+    {
+      "id": "nj:overture-629c38c6-0ddb-4a1e-95e0-71974e6d879c",
+      "name": "中影国际影城",
+      "district": "建邺区",
+      "resource_type": "play",
+      "reason": "同区同名游玩点",
+      "kept_id": "nj:overture-3e16d1b3-eb67-4050-8c43-c2f7a8b0914f"
+    }
+  ]
+}

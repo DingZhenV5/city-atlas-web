@@ -1,0 +1,3475 @@
+{
+ "source": "高德地图 PC 端城市榜单页(服务端渲染)",
+ "city": "南京",
+ "fetched_at": "2026-12-01",
+ "note": "榜单卡片含 POI ID、店名、全年综合分、特色标签与推荐语;页面不含地址与坐标。详情接口 /detail/get/detail 有反爬验证,未取。",
+ "pages": [
+  {
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "全市",
+   "url": "https://www.amap.com/ranking/nanjing/shop",
+   "title": "南京市烟火小店 - 高德地图",
+   "description": "油渍斑驳的桌角，盛着最滚烫的人间烟火",
+   "year_in_title": null,
+   "n_cards": 20,
+   "fetched_at": "2026-12-01",
+   "intro": []
+  },
+  {
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "玄武区",
+   "url": "https://www.amap.com/ranking/nanjing/shop/320102",
+   "title": "南京市烟火小店 - 烟火小店 - 高德地图",
+   "description": "南京烟火小店精选推荐",
+   "year_in_title": null,
+   "n_cards": 10,
+   "fetched_at": "2026-12-01",
+   "intro": []
+  },
+  {
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "秦淮区",
+   "url": "https://www.amap.com/ranking/nanjing/shop/320104",
+   "title": "南京市烟火小店 - 烟火小店 - 高德地图",
+   "description": "南京烟火小店精选推荐",
+   "year_in_title": null,
+   "n_cards": 10,
+   "fetched_at": "2026-12-01",
+   "intro": []
+  },
+  {
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "建邺区",
+   "url": "https://www.amap.com/ranking/nanjing/shop/320105",
+   "title": "南京市烟火小店 - 烟火小店 - 高德地图",
+   "description": "南京烟火小店精选推荐",
+   "year_in_title": null,
+   "n_cards": 10,
+   "fetched_at": "2026-12-01",
+   "intro": []
+  },
+  {
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "鼓楼区",
+   "url": "https://www.amap.com/ranking/nanjing/shop/320106",
+   "title": "南京市烟火小店 - 烟火小店 - 高德地图",
+   "description": "南京烟火小店精选推荐",
+   "year_in_title": null,
+   "n_cards": 10,
+   "fetched_at": "2026-12-01",
+   "intro": []
+  },
+  {
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "浦口区",
+   "url": "https://www.amap.com/ranking/nanjing/shop/320111",
+   "title": "南京市烟火小店 - 烟火小店 - 高德地图",
+   "description": "南京烟火小店精选推荐",
+   "year_in_title": null,
+   "n_cards": 7,
+   "fetched_at": "2026-12-01",
+   "intro": []
+  },
+  {
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "栖霞区",
+   "url": "https://www.amap.com/ranking/nanjing/shop/320113",
+   "title": "南京市烟火小店 - 烟火小店 - 高德地图",
+   "description": "南京烟火小店精选推荐",
+   "year_in_title": null,
+   "n_cards": 6,
+   "fetched_at": "2026-12-01",
+   "intro": []
+  },
+  {
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "雨花台区",
+   "url": "https://www.amap.com/ranking/nanjing/shop/320114",
+   "title": "南京市烟火小店 - 烟火小店 - 高德地图",
+   "description": "南京烟火小店精选推荐",
+   "year_in_title": null,
+   "n_cards": 4,
+   "fetched_at": "2026-12-01",
+   "intro": []
+  },
+  {
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "江宁区",
+   "url": "https://www.amap.com/ranking/nanjing/shop/320115",
+   "title": "南京市烟火小店 - 烟火小店 - 高德地图",
+   "description": "南京烟火小店精选推荐",
+   "year_in_title": null,
+   "n_cards": 10,
+   "fetched_at": "2026-12-01",
+   "intro": []
+  },
+  {
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "六合区",
+   "url": "https://www.amap.com/ranking/nanjing/shop/320116",
+   "title": "南京市烟火小店 - 烟火小店 - 高德地图",
+   "description": "南京烟火小店精选推荐",
+   "year_in_title": null,
+   "n_cards": 5,
+   "fetched_at": "2026-12-01",
+   "intro": []
+  },
+  {
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "溧水区",
+   "url": "https://www.amap.com/ranking/nanjing/shop/320117",
+   "title": "南京市烟火小店 - 烟火小店 - 高德地图",
+   "description": "南京烟火小店精选推荐",
+   "year_in_title": null,
+   "n_cards": 4,
+   "fetched_at": "2026-12-01",
+   "intro": []
+  },
+  {
+   "url": "https://www.amap.com/ranking/nanjing/shop/320118",
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "全市",
+   "url": "https://www.amap.com/ranking/nanjing/food",
+   "title": "南京市2025高德状元榜·美食 - 高德地图",
+   "description": "一座城市的味觉名片，藏在这些被反复回味的餐桌之上",
+   "year_in_title": "2025",
+   "n_cards": 20,
+   "fetched_at": "2026-12-01",
+   "intro": []
+  },
+  {
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "玄武区",
+   "url": "https://www.amap.com/ranking/nanjing/food/320102",
+   "title": "南京市2025高德状元榜·美食 - 必吃美食 - 高德地图",
+   "description": "南京必吃美食精选推荐",
+   "year_in_title": "2025",
+   "n_cards": 7,
+   "fetched_at": "2026-12-01",
+   "intro": []
+  },
+  {
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "秦淮区",
+   "url": "https://www.amap.com/ranking/nanjing/food/320104",
+   "title": "南京市2025高德状元榜·美食 - 必吃美食 - 高德地图",
+   "description": "南京必吃美食精选推荐",
+   "year_in_title": "2025",
+   "n_cards": 10,
+   "fetched_at": "2026-12-01",
+   "intro": []
+  },
+  {
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "建邺区",
+   "url": "https://www.amap.com/ranking/nanjing/food/320105",
+   "title": "南京市2025高德状元榜·美食 - 必吃美食 - 高德地图",
+   "description": "南京必吃美食精选推荐",
+   "year_in_title": "2025",
+   "n_cards": 3,
+   "fetched_at": "2026-12-01",
+   "intro": []
+  },
+  {
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "鼓楼区",
+   "url": "https://www.amap.com/ranking/nanjing/food/320106",
+   "title": "南京市2025高德状元榜·美食 - 必吃美食 - 高德地图",
+   "description": "南京必吃美食精选推荐",
+   "year_in_title": "2025",
+   "n_cards": 8,
+   "fetched_at": "2026-12-01",
+   "intro": []
+  },
+  {
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "浦口区",
+   "url": "https://www.amap.com/ranking/nanjing/food/320111",
+   "title": "南京市2025高德状元榜·美食 - 必吃美食 - 高德地图",
+   "description": "南京必吃美食精选推荐",
+   "year_in_title": "2025",
+   "n_cards": 7,
+   "fetched_at": "2026-12-01",
+   "intro": []
+  },
+  {
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "栖霞区",
+   "url": "https://www.amap.com/ranking/nanjing/food/320113",
+   "title": "南京市2025高德状元榜·美食 - 必吃美食 - 高德地图",
+   "description": "南京必吃美食精选推荐",
+   "year_in_title": "2025",
+   "n_cards": 1,
+   "fetched_at": "2026-12-01",
+   "intro": []
+  },
+  {
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "雨花台区",
+   "url": "https://www.amap.com/ranking/nanjing/food/320114",
+   "title": "南京市2025高德状元榜·美食 - 必吃美食 - 高德地图",
+   "description": "南京必吃美食精选推荐",
+   "year_in_title": "2025",
+   "n_cards": 3,
+   "fetched_at": "2026-12-01",
+   "intro": []
+  },
+  {
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "江宁区",
+   "url": "https://www.amap.com/ranking/nanjing/food/320115",
+   "title": "南京市2025高德状元榜·美食 - 必吃美食 - 高德地图",
+   "description": "南京必吃美食精选推荐",
+   "year_in_title": "2025",
+   "n_cards": 5,
+   "fetched_at": "2026-12-01",
+   "intro": []
+  },
+  {
+   "url": "https://www.amap.com/ranking/nanjing/food/320116",
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://www.amap.com/ranking/nanjing/food/320117",
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://www.amap.com/ranking/nanjing/food/320118",
+   "error": "HTTP Error 404: Not Found"
+  }
+ ],
+ "entries": [
+  {
+   "amap_poi_id": "B001906WDQ",
+   "name": "李记清真馆(打钉巷店)",
+   "score": 4.85,
+   "tags": [
+    "牛油爆汁锅贴",
+    "现熬牛骨牛杂",
+    "老城烟火氛围",
+    "用料扎实管饱"
+   ],
+   "recommendation": "刚出锅的牛肉锅贴金黄酥脆，咬下去滚烫的牛油汁瞬间迸发，牛肉馅肥瘦适中，带着微微葱姜甜香，是金陵老味道的灵魂一击。",
+   "place_url": "https://www.amap.com/place/B001906WDQ",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "全市",
+   "position": 1,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFL3C7R2",
+   "name": "无名老卤面(中华门店)",
+   "score": 4.75,
+   "tags": [
+    "大肉软糯入味",
+    "手擀面劲道足",
+    "市井烟火氛围",
+    "老板主动服务"
+   ],
+   "recommendation": "一定要试试他们家的大肉面，肥瘦相间的五花大肉炖得软糯入味，手擀面裹满甜咸适中的老卤，每一口都是地道的南京味道。",
+   "place_url": "https://www.amap.com/place/B0FFL3C7R2",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "全市",
+   "position": 2,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0GKHC0TJD",
+   "name": "味波小馆(新街口店)",
+   "score": 4.74,
+   "tags": [
+    "茶香解腻",
+    "舌尖导演打卡",
+    "酥糯小土豆",
+    "份量扎实",
+    "下饭泡椒蛙",
+    "朋友小聚首选"
+   ],
+   "recommendation": "这道茶香肉真的特别，用铁观音茶叶和五花肉大火爆炒，茶叶酥香不苦，肉外焦里嫩，茶香巧妙化解油腻，吃一口就记住这个味道。",
+   "place_url": "https://www.amap.com/place/B0GKHC0TJD",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "全市",
+   "position": 3,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFF90OUQ",
+   "name": "叶新小吃店(来凤小区总店)",
+   "score": 4.74,
+   "tags": [
+    "小区老店",
+    "料足味正",
+    "贴心推荐",
+    "现烤烧饼"
+   ],
+   "recommendation": "汤头是真功夫，老鸭慢炖出的醇厚鲜香，喝一口就知道是每天熬的底子，配上鸭肠鸭肝，每一口都是地道南京味。",
+   "place_url": "https://www.amap.com/place/B0FFF90OUQ",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "全市",
+   "position": 4,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFF3AKXW",
+   "name": "夏记早点",
+   "score": 4.73,
+   "tags": [
+    "咸甜可选",
+    "现磨豆香",
+    "巷子烟火",
+    "量大管饱",
+    "人情温度"
+   ],
+   "recommendation": "招牌麻团乌米饭，外层麻团酥脆，内里乌米软糯有嚼劲，搭配油条和雪菜，口感层次丰富，是碳水爱好者的理想早餐。",
+   "place_url": "https://www.amap.com/place/B0FFF3AKXW",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "全市",
+   "position": 5,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFFEBCUH",
+   "name": "秦虹汤包鸭血粉丝(乔虹苑小区店)",
+   "score": 4.7,
+   "tags": [
+    "地道老味道",
+    "老板很亲切",
+    "巷子里宝藏"
+   ],
+   "recommendation": "汤包皮薄汁多，一口咬下满嘴鲜香，搭配的鸭血粉丝汤底浓郁，是老南京人从小吃到大的地道味道。",
+   "place_url": "https://www.amap.com/place/B0FFFEBCUH",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "全市",
+   "position": 6,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B001906F36",
+   "name": "翠竹小馆",
+   "score": 4.7,
+   "tags": [
+    "分量实在",
+    "小馆大空间",
+    "本地人常来"
+   ],
+   "recommendation": "招牌酱骨牛蛙一上桌就香到坐不住，牛蛙腿超大块，肉质弹嫩，酱香浓郁带微甜，配的酱骨也入味，两个人吃一份都吃不完，绝对是来南京必打卡的硬菜。",
+   "place_url": "https://www.amap.com/place/B001906F36",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "全市",
+   "position": 7,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFF3AJF4",
+   "name": "大树小吃店",
+   "score": 4.68,
+   "tags": [
+    "浇头堆成山",
+    "大排厚实软烂",
+    "巷口大树烟火",
+    "酱香酸辣开胃",
+    "赠暖心面汤"
+   ],
+   "recommendation": "必点荤凉面，浇头堆得冒尖，鸭胗鸭肠海带丝青椒肉丝全都有，一口下去层次感拉满，是那种能吃出诚意的扎实味道。",
+   "place_url": "https://www.amap.com/place/B0FFF3AJF4",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "全市",
+   "position": 8,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFKPP6AH",
+   "name": "金陵杨家馄饨店(总店)",
+   "score": 4.68,
+   "tags": [
+    "皮薄馅大",
+    "香辣点睛",
+    "巷子老味",
+    "分量实在"
+   ],
+   "recommendation": "一定要加鸭血！这碗馄饨的灵魂搭配，汤鲜味美，鸭血软嫩入味，是南京本地人都认可的经典吃法。",
+   "place_url": "https://www.amap.com/place/B0FFKPP6AH",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "全市",
+   "position": 9,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFJCCCSU",
+   "name": "福州人铭小吃",
+   "score": 4.67,
+   "tags": [
+    "芋泥浓如膏",
+    "海蛎鲜嫩无腥",
+    "炒粉料足焦香",
+    "现点现做看得见",
+    "肉燕皮脆汤鲜"
+   ],
+   "recommendation": "芋泥口感厚实绵密，像固体奶油一样浓郁，每一口都能吃到真材实料的香浓芋香，吃完还会惦记的那种。",
+   "place_url": "https://www.amap.com/place/B0FFJCCCSU",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "全市",
+   "position": 10,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0H6HXMAO2",
+   "name": "戴君华面馆",
+   "score": 4.66,
+   "tags": [
+    "爆汁皮肚面",
+    "三十年老味道",
+    "必加灵魂辣油",
+    "整洁烟火气",
+    "熟客如归"
+   ],
+   "recommendation": "南京人心中TOP1的皮肚面，大块皮肚吸饱辣油，一口爆汁，面条劲道弹牙，吃完只觉得鲜香满足。",
+   "place_url": "https://www.amap.com/place/B0H6HXMAO2",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "全市",
+   "position": 11,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B00190AM6T",
+   "name": "成诚酥烧饼(西街头小区店)",
+   "score": 4.66,
+   "tags": [
+    "现烤酥到掉渣",
+    "街坊老味道",
+    "鲜肉爆香",
+    "景区顺路打卡"
+   ],
+   "recommendation": "刚出炉的烧饼一口下去满嘴掉渣，外皮酥得像千层，葱油香瞬间在嘴里炸开，这才是老南京人从小吃到大的味道。",
+   "place_url": "https://www.amap.com/place/B00190AM6T",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "全市",
+   "position": 12,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0J3OAS2XP",
+   "name": "致和老鸭粉丝汤(建康新村店)",
+   "score": 4.66,
+   "tags": [
+    "锅巴泡汤一绝",
+    "料足汤鲜无腥",
+    "巷子里的宝藏",
+    "辣油拌汤上瘾",
+    "上菜快服务暖"
+   ],
+   "recommendation": "一定要试试他们家的锅巴，泡在鸭血粉丝汤里，吸饱汤汁后外脆内软，糯米香气和鲜汤融合，是本地食客私藏的吃法秘诀。",
+   "place_url": "https://www.amap.com/place/B0J3OAS2XP",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "全市",
+   "position": 13,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFJ58TF8",
+   "name": "罗子龙罗家桂花汤圆(曹都巷小区店)",
+   "score": 4.66,
+   "tags": [
+    "现包大汤圆",
+    "热锅慢熬香",
+    "份大量足",
+    "街坊人情味",
+    "巷子里老店"
+   ],
+   "recommendation": "汤圆都是现场手工包的，个头大到一个就顶半碗，皮子软糯有弹性，咬开是滚烫香浓的芝麻馅，看得见的用心制作。",
+   "place_url": "https://www.amap.com/place/B0FFJ58TF8",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "全市",
+   "position": 14,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFJ4XIFP",
+   "name": "管记皮肚面",
+   "score": 4.66,
+   "tags": [
+    "汤鲜面劲道",
+    "市井烟火气",
+    "分量超足",
+    "火车经过",
+    "本地人认可"
+   ],
+   "recommendation": "一碗面能让你记住南京的味道，皮肚酥软吸汁，肉丝铺满碗面，面条劲道弹牙，汤底鲜得让人想连喝三碗。",
+   "place_url": "https://www.amap.com/place/B0FFJ4XIFP",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "全市",
+   "position": 15,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFGCB9AT",
+   "name": "又见炊烟柴火馄饨爱心小吃店",
+   "score": 4.65,
+   "tags": [
+    "柴火慢煮老味道",
+    "老巷烟火气",
+    "老夫妇亲制",
+    "馄饨配萝卜饼"
+   ],
+   "recommendation": "藏在老门东深巷里的柴火馄饨，用炭火慢煮出三十多年不变的老味道，汤清却越喝越香，是南京人记忆里的家常滋味。",
+   "place_url": "https://www.amap.com/place/B0FFGCB9AT",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "全市",
+   "position": 16,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFF9ZSXZ",
+   "name": "赵明鸡蛋馅饼(锁金村店)",
+   "score": 4.65,
+   "tags": [
+    "现擀酥脆皮",
+    "土豆丝清脆",
+    "配料自由加",
+    "韭菜加烤肠",
+    "街边排队王"
+   ],
+   "recommendation": "现擀面皮用菜籽油煎得金黄酥脆，咬一口咔滋响，趁热吃最香，是这家店最让人上头的口感秘诀。",
+   "place_url": "https://www.amap.com/place/B0FFF9ZSXZ",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "全市",
+   "position": 17,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B001911H9G",
+   "name": "笑云开汤包店(网巾路店)",
+   "score": 4.64,
+   "tags": [
+    "现蒸爆汁汤包",
+    "倪妮同款老店",
+    "免费豆浆暖心",
+    "门洞小院烟火"
+   ],
+   "recommendation": "汤包现包现蒸，皮薄到透光，一咬爆汁，肉馅鲜甜不腻，是地道南京老味道的代表作。",
+   "place_url": "https://www.amap.com/place/B001911H9G",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "全市",
+   "position": 18,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFKPFSQM",
+   "name": "大潘记鸭血粉丝(香铺营小区店)",
+   "score": 4.64,
+   "tags": [
+    "汤头真材实料",
+    "原味加辣双吃",
+    "干净高效"
+   ],
+   "recommendation": "汤头清鲜不腻，喝得出是真材实料慢熬的功底，每一口都带着鸭骨与香料融合的醇香，配上Q弹粉丝，是那种让人想一喝再喝的地道南京味。",
+   "place_url": "https://www.amap.com/place/B0FFKPFSQM",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "全市",
+   "position": 19,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFHI8V01",
+   "name": "澳门轩(狮子桥店)",
+   "score": 4.64,
+   "tags": [
+    "澳门老味道",
+    "巷弄烟火气",
+    "现炸柠檬鸭",
+    "牛腩煲实在"
+   ],
+   "recommendation": "黑椒猪扒饭是这里的灵魂，猪扒厚实多汁，搭配洋葱土豆，浇上浓郁黑椒汁拌饭，每一口都充满满足感，是老食客反复打卡的理由。",
+   "place_url": "https://www.amap.com/place/B0FFHI8V01",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "全市",
+   "position": 20,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B001905G7S",
+   "name": "焦记太平洋面馆(香铺营小区店)",
+   "score": 4.38,
+   "tags": [
+    "用料丰富",
+    "大肉入味",
+    "干净整洁",
+    "街坊老店"
+   ],
+   "recommendation": "六鲜皮肚牛杂面用料实在，西红柿、肉丝、猪肝、青菜、榨菜、皮肚、牛杂一应俱全，牛杂卤得软烂入味，每一口都是满足。",
+   "place_url": "https://www.amap.com/place/B001905G7S",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "玄武区",
+   "position": 1,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320102",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B00190ABHC",
+   "name": "潮粥馆(长江花园南区店)",
+   "score": 4.52,
+   "tags": [
+    "海鲜粥鲜香",
+    "生腌虾地道",
+    "老店宵夜首选",
+    "炸肉饼香酥"
+   ],
+   "recommendation": "南京少有的正宗潮汕海鲜粥，虾的鲜香和米粥融合得恰到好处，每一口都能喝到丰富的海鲜料，暖胃又满足。",
+   "place_url": "https://www.amap.com/place/B00190ABHC",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "玄武区",
+   "position": 2,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320102",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B001911H9G",
+   "name": "笑云开汤包店(网巾路店)",
+   "score": 4.64,
+   "tags": [
+    "现蒸爆汁汤包",
+    "倪妮同款老店",
+    "免费豆浆暖心",
+    "门洞小院烟火"
+   ],
+   "recommendation": "汤包现包现蒸，皮薄到透光，一咬爆汁，肉馅鲜甜不腻，是地道南京老味道的代表作。",
+   "place_url": "https://www.amap.com/place/B001911H9G",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "玄武区",
+   "position": 3,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320102",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0019124DR",
+   "name": "四川老牛麻辣烫(长江花园北区1号楼店)",
+   "score": 4.51,
+   "tags": [
+    "老式川味汤底",
+    "食材新鲜舍得放料",
+    "油条吸汁一绝"
+   ],
+   "recommendation": "红油猪脑和小酥肉是必点双绝，猪脑滑嫩入味，小酥肉外酥里嫩，蘸着汤底吃，每一口都是地道川味的诚意。",
+   "place_url": "https://www.amap.com/place/B0019124DR",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "玄武区",
+   "position": 4,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320102",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFF90T6E",
+   "name": "宝鸡张记凉皮(文德里小区店)",
+   "score": 4.34,
+   "tags": [
+    "十年老店",
+    "凉皮地道",
+    "分量扎实",
+    "老板亲切"
+   ],
+   "recommendation": "凉皮筋道入味，酱料调配得恰到好处，一碗下去酸辣过瘾，是回头客吃了还想来的地道风味。",
+   "place_url": "https://www.amap.com/place/B0FFF90T6E",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "玄武区",
+   "position": 5,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320102",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFF9ZSXZ",
+   "name": "赵明鸡蛋馅饼(锁金村店)",
+   "score": 4.65,
+   "tags": [
+    "现擀酥脆皮",
+    "土豆丝清脆",
+    "配料自由加",
+    "韭菜加烤肠",
+    "街边排队王"
+   ],
+   "recommendation": "现擀面皮用菜籽油煎得金黄酥脆，咬一口咔滋响，趁热吃最香，是这家店最让人上头的口感秘诀。",
+   "place_url": "https://www.amap.com/place/B0FFF9ZSXZ",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "玄武区",
+   "position": 6,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320102",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFHTMV3L",
+   "name": "施荆小吃店",
+   "score": 4.49,
+   "tags": [
+    "酸脆土豆丝"
+   ],
+   "recommendation": "辣子鸡炸得干香酥脆，每一口都带着锅气，是下饭一绝，来这儿必点。",
+   "place_url": "https://www.amap.com/place/B0FFHTMV3L",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "玄武区",
+   "position": 7,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320102",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFHTQESP",
+   "name": "刘姨鸭血粉丝店",
+   "score": 4.49,
+   "tags": [
+    "全家福料足",
+    "自制香辣油",
+    "市井烟火气",
+    "汤头真熬制",
+    "阿姨超热情"
+   ],
+   "recommendation": "全家福鸭血粉丝用料太实在了，鸭血、鸭肠、鸭肝、鸭胗一应俱全，粉丝滑嫩，汤头清澈却极鲜，完全没有鸭腥味，一碗下肚特别满足。",
+   "place_url": "https://www.amap.com/place/B0FFHTQESP",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "玄武区",
+   "position": 8,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320102",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFKPFSQM",
+   "name": "大潘记鸭血粉丝(香铺营小区店)",
+   "score": 4.64,
+   "tags": [
+    "汤头真材实料",
+    "原味加辣双吃",
+    "干净高效"
+   ],
+   "recommendation": "汤头清鲜不腻，喝得出是真材实料慢熬的功底，每一口都带着鸭骨与香料融合的醇香，配上Q弹粉丝，是那种让人想一喝再喝的地道南京味。",
+   "place_url": "https://www.amap.com/place/B0FFKPFSQM",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "玄武区",
+   "position": 9,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320102",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0GKSRNLC1",
+   "name": "高裕兴港式烧腊(红庙小区店)",
+   "score": 4.53,
+   "tags": [
+    "蜜汁叉烧绝了",
+    "脆皮烧肉扛把子",
+    "米饭汤水自助",
+    "一人食天堂",
+    "软糯隆江猪脚"
+   ],
+   "recommendation": "他家的叉烧是真功夫，蜜汁甜咸平衡，肉质紧实不柴，每一口都浸满卤香，拌上自助米饭能连吃两碗，是我在南京吃过最像老广味道的叉烧。",
+   "place_url": "https://www.amap.com/place/B0GKSRNLC1",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "玄武区",
+   "position": 10,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320102",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0019057NQ",
+   "name": "四川傻儿活兔火锅",
+   "score": 4.52,
+   "tags": [
+    "24年老店",
+    "整颗土豆"
+   ],
+   "recommendation": "开了24年的老店，一口红油锅底煮着整颗大土豆，兔肉紧实越煮越香，是南京人私藏的市井烟火味。",
+   "place_url": "https://www.amap.com/place/B0019057NQ",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "秦淮区",
+   "position": 1,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320104",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B001906BSN",
+   "name": "八八餐厅(升州路)",
+   "score": 4.56,
+   "tags": [
+    "鸡翅酥香抢手",
+    "本地人私藏",
+    "酸菜鱼下饭王",
+    "油渣香脆怀旧"
+   ],
+   "recommendation": "椒盐鸡翅外皮酥脆干香，鸡肉鲜嫩多汁，是本地人来了必点的头牌小吃，去晚了可就卖光了。",
+   "place_url": "https://www.amap.com/place/B001906BSN",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "秦淮区",
+   "position": 2,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320104",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B001906F36",
+   "name": "翠竹小馆",
+   "score": 4.7,
+   "tags": [
+    "分量实在",
+    "小馆大空间",
+    "本地人常来"
+   ],
+   "recommendation": "招牌酱骨牛蛙一上桌就香到坐不住，牛蛙腿超大块，肉质弹嫩，酱香浓郁带微甜，配的酱骨也入味，两个人吃一份都吃不完，绝对是来南京必打卡的硬菜。",
+   "place_url": "https://www.amap.com/place/B001906F36",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "秦淮区",
+   "position": 3,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320104",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B001906MJU",
+   "name": "浩伟排档",
+   "score": 4.49,
+   "tags": [
+    "人气老排档"
+   ],
+   "recommendation": "每天限量供应的咸猪头是这里的头牌，带皮带耳，咸香入味，去晚了真的一口都吃不到，必须提前订位。",
+   "place_url": "https://www.amap.com/place/B001906MJU",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "秦淮区",
+   "position": 4,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320104",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B001906NMV",
+   "name": "红利面馆(张公桥小区店)",
+   "score": 4.32,
+   "tags": [
+    "素菜免费任盛",
+    "分量扎实"
+   ],
+   "recommendation": "开了很多年的社区老店，什么都有，从面到快餐都能做，附近居民和上班族常来，是那种会让人记住的街坊食堂。",
+   "place_url": "https://www.amap.com/place/B001906NMV",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "秦淮区",
+   "position": 5,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320104",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B001906WDQ",
+   "name": "李记清真馆(打钉巷店)",
+   "score": 4.85,
+   "tags": [
+    "牛油爆汁锅贴",
+    "现熬牛骨牛杂",
+    "老城烟火氛围",
+    "用料扎实管饱"
+   ],
+   "recommendation": "刚出锅的牛肉锅贴金黄酥脆，咬下去滚烫的牛油汁瞬间迸发，牛肉馅肥瘦适中，带着微微葱姜甜香，是金陵老味道的灵魂一击。",
+   "place_url": "https://www.amap.com/place/B001906WDQ",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "秦淮区",
+   "position": 6,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320104",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B001906YUV",
+   "name": "梦影食园(王府园小区东苑店)",
+   "score": 4.42,
+   "tags": [
+    "现炖砂锅",
+    "街坊老店",
+    "干净肥肠",
+    "老友聚会",
+    "酥香油爆虾"
+   ],
+   "recommendation": "一锅一锅现炖的砂锅菜，热腾腾上桌，冬天吃特别暖胃，是街坊老饕都知道的过冬暖食。",
+   "place_url": "https://www.amap.com/place/B001906YUV",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "秦淮区",
+   "position": 7,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320104",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0019075FX",
+   "name": "舒雅土菜馆(三元巷店)",
+   "score": 4.59,
+   "tags": [
+    "深夜食堂",
+    "田鸡拌饭",
+    "量大实在",
+    "秘制白切肚",
+    "酥香美极虾"
+   ],
+   "recommendation": "招牌特色田鸡几乎是每桌必点，红烧酱香浓郁，田鸡肉紧实鲜嫩，微微辣口越吃越上瘾，汤汁拌饭堪称一绝，是别处吃不到的地道南京味。",
+   "place_url": "https://www.amap.com/place/B0019075FX",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "秦淮区",
+   "position": 8,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320104",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0019075MT",
+   "name": "双喜牛肉板筋面殷高巷总店",
+   "score": 4.41,
+   "tags": [
+    "牛肉实在",
+    "板筋入味",
+    "辣椒油香",
+    "分量扎实",
+    "碱面劲道"
+   ],
+   "recommendation": "牛肉给得特别实在，大块炖得软烂入味，嚼起来香韧有劲，吃完唇齿留香，是这碗面的灵魂所在。",
+   "place_url": "https://www.amap.com/place/B0019075MT",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "秦淮区",
+   "position": 9,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320104",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B001907691",
+   "name": "四川无名麻辣烫(西武学园店)",
+   "score": 4.53,
+   "tags": [
+    "巷弄烟火气"
+   ],
+   "recommendation": "藏在新街口小巷二十年的老味道，老板坚持用四川大料现炒红油锅底，香而不燥，吃完不口渴，是回头客吃的就是这口没变过的地道川味。",
+   "place_url": "https://www.amap.com/place/B001907691",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "秦淮区",
+   "position": 10,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320104",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B001906W1E",
+   "name": "老华友面馆",
+   "score": 4.51,
+   "tags": [
+    "老店地道味",
+    "大肉面扎实",
+    "分量超足",
+    "人情味服务"
+   ],
+   "recommendation": "南京老店的味道就是不一样，这碗大肉面汤头鲜、肉块大块入味，每一口都是地道的本地风味。",
+   "place_url": "https://www.amap.com/place/B001906W1E",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "建邺区",
+   "position": 1,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320105",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B00190AL63",
+   "name": "华丽砂锅店(南湖东路店)",
+   "score": 4.56,
+   "tags": [
+    "锅气炒酿皮",
+    "新鲜豆芽",
+    "南湖老味道",
+    "用料扎实",
+    "上菜快"
+   ],
+   "recommendation": "虽然是砂锅店，但每桌都在吃的炒酿皮才是隐藏王牌，锅气十足，酿皮软糯，豆芽新鲜饱满，吃得出是精心挑选的好食材。",
+   "place_url": "https://www.amap.com/place/B00190AL63",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "建邺区",
+   "position": 2,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320105",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B00190ALZN",
+   "name": "肥肠面馆(文体路总店)",
+   "score": 4.41,
+   "tags": [
+    "肥肠炒面天花板",
+    "免费真骨汤",
+    "流心煎蛋",
+    "出餐快环境好"
+   ],
+   "recommendation": "每份面都免费配一碗真骨头熬制的排骨莲藕汤，汤头浓郁，料足味鲜，喝得出是长时间熬煮的诚意。",
+   "place_url": "https://www.amap.com/place/B00190ALZN",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "建邺区",
+   "position": 3,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320105",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B00190AM6T",
+   "name": "成诚酥烧饼(西街头小区店)",
+   "score": 4.66,
+   "tags": [
+    "现烤酥到掉渣",
+    "街坊老味道",
+    "鲜肉爆香",
+    "景区顺路打卡"
+   ],
+   "recommendation": "刚出炉的烧饼一口下去满嘴掉渣，外皮酥得像千层，葱油香瞬间在嘴里炸开，这才是老南京人从小吃到大的味道。",
+   "place_url": "https://www.amap.com/place/B00190AM6T",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "建邺区",
+   "position": 4,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320105",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFF4S26X",
+   "name": "小沈排档(贡园小区店)",
+   "score": 4.45,
+   "tags": [
+    "老板亲烹",
+    "徐州老味道",
+    "烟火家常味",
+    "人气要排队"
+   ],
+   "recommendation": "老板亲自掌勺，每一道菜都带着手作的诚意，吃得出来是用心在做菜，不是流水线的味道。",
+   "place_url": "https://www.amap.com/place/B0FFF4S26X",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "建邺区",
+   "position": 5,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320105",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFF90URR",
+   "name": "味真馄饨(兆园西小区店)",
+   "score": 4.49,
+   "tags": [
+    "烟火气浓",
+    "清爽炒面",
+    "辣油点睛",
+    "贴心服务"
+   ],
+   "recommendation": "本地人排队吃的馄饨店，碗大料足，一口下去肉香四溢，是南湖一带少见的大颗饱满馄饨，吃得过瘾。",
+   "place_url": "https://www.amap.com/place/B0FFF90URR",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "建邺区",
+   "position": 6,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320105",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFFP9X53",
+   "name": "品味特色大馄饨(福园街店)",
+   "score": 4.55,
+   "tags": [
+    "现包大馄饨",
+    "市井烟火气",
+    "原汤鲜甜",
+    "阿姨手作"
+   ],
+   "recommendation": "每颗都包着一整颗咸蛋黄，沙沙的绵密口感在嘴里化开，配上鲜肉和薄皮，一口下去特别满足，是别处少见的扎实用料。",
+   "place_url": "https://www.amap.com/place/B0FFFP9X53",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "建邺区",
+   "position": 7,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320105",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFFPATRB",
+   "name": "胖子砂锅(南湖店)",
+   "score": 4.53,
+   "tags": [
+    "三鲜砂锅醇厚",
+    "南湖老店情怀",
+    "市井烟火氛围"
+   ],
+   "recommendation": "三鲜砂锅汤底醇厚，食材新鲜分量足，一口下去满是家常的满足感，是老客反复回头的核心原因。",
+   "place_url": "https://www.amap.com/place/B0FFFPATRB",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "建邺区",
+   "position": 8,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320105",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFHE080R",
+   "name": "三胞油炸串(福园街店)",
+   "score": 4.52,
+   "tags": [
+    "甜辣炸串一绝",
+    "素鸡海带结绝",
+    "街边夜宵圣地",
+    "阿姨服务贴心"
+   ],
+   "recommendation": "甜辣口的炸金针菇和玉米粒一绝，每次来都必点，香气扑鼻，外酥里嫩，是让人一周不吃就馋的地道味道。",
+   "place_url": "https://www.amap.com/place/B0FFHE080R",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "建邺区",
+   "position": 9,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320105",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFK6EB9W",
+   "name": "大东北家常菜馆(恒山花苑店)",
+   "score": 4.47,
+   "tags": [
+    "锅包肉大份量",
+    "拔丝地瓜拉丝",
+    "老板娘热情",
+    "小区里的东北味"
+   ],
+   "recommendation": "锅包肉端上来就是一桌C位，酸甜酥脆的外皮裹着嫩肉，分量足到两人分食都吃不完，这才是地道东北味。",
+   "place_url": "https://www.amap.com/place/B0FFK6EB9W",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "建邺区",
+   "position": 10,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320105",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B001907FNE",
+   "name": "永宝小馆(四卫头35号楼店)",
+   "score": 4.47,
+   "tags": [
+    "现炒锅气",
+    "份大量足",
+    "巷子里的烟火",
+    "南京味招牌"
+   ],
+   "recommendation": "每道菜都是现炒上桌，锅气十足，尤其是小炒肉和鱼香肉丝，吃得出是手工现做的家常味道，完全没有预制菜的工业感。",
+   "place_url": "https://www.amap.com/place/B001907FNE",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "鼓楼区",
+   "position": 1,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320106",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B001909F4G",
+   "name": "贵州辣子鸡面菜馆",
+   "score": 4.53,
+   "tags": [
+    "分量扎实"
+   ],
+   "recommendation": "他家的尖椒辣子鸡用的全是鸡腿肉，几乎没有骨头，肉质嫩到入口即化，香辣味直冲天灵盖，不是那种人工辣，爱吃辣的人一吃就懂，绝对是进店必点的头牌。",
+   "place_url": "https://www.amap.com/place/B001909F4G",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "鼓楼区",
+   "position": 2,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320106",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B00190B1L6",
+   "name": "正清牛肉锅贴店",
+   "score": 4.47,
+   "tags": [
+    "锅贴爆汁",
+    "早餐黄金搭",
+    "干净透亮"
+   ],
+   "recommendation": "早上现割鲜牛肉，清真小店的诚意全在这一口汤和锅贴里，吃得放心也踏实。",
+   "place_url": "https://www.amap.com/place/B00190B1L6",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "鼓楼区",
+   "position": 3,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320106",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFF90PMR",
+   "name": "胡劲松汤包",
+   "score": 4.57,
+   "tags": [
+    "现包现蒸汤包",
+    "料足汤清",
+    "巷子里的人情味",
+    "用料扎实"
+   ],
+   "recommendation": "汤包都是现包现蒸，皮薄有韧性，咬一口汤汁四溢，微甜鲜香，配上醋和辣油，是地道南京老味道。",
+   "place_url": "https://www.amap.com/place/B0FFF90PMR",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "鼓楼区",
+   "position": 4,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320106",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFFLIYBK",
+   "name": "滕家面馆(红山店)",
+   "score": 4.64,
+   "tags": [
+    "大肉肥而不腻",
+    "份量足用料实",
+    "三鲜配料丰富"
+   ],
+   "recommendation": "逛完红山动物园，直接过马路就能吃到这碗卤香四溢的大排面，肉块扎实入味，汤头浓郁，是本地人和游客都认可的‘逛完必吃’。",
+   "place_url": "https://www.amap.com/place/B0FFFLIYBK",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "鼓楼区",
+   "position": 5,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320106",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFFO5PD5",
+   "name": "杆子馄饨",
+   "score": 4.49,
+   "tags": [
+    "街坊式服务"
+   ],
+   "recommendation": "清晨五点半就排起长队的老南京味道，一碗热腾腾的手工馄饨，吃的是几十年不变的市井烟火气。",
+   "place_url": "https://www.amap.com/place/B0FFFO5PD5",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "鼓楼区",
+   "position": 6,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320106",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFHEPME6",
+   "name": "月星餐厅",
+   "score": 4.41,
+   "tags": [
+    "酸菜鱼一绝",
+    "市井烟火气",
+    "份大量足",
+    "老店有讲究"
+   ],
+   "recommendation": "只做酸菜鱼的街坊老店，汤底香得能单拌三碗饭，用草鱼刺少肉嫩，两人份量吃到撑。",
+   "place_url": "https://www.amap.com/place/B0FFHEPME6",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "鼓楼区",
+   "position": 7,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320106",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFHI8V01",
+   "name": "澳门轩(狮子桥店)",
+   "score": 4.64,
+   "tags": [
+    "澳门老味道",
+    "巷弄烟火气",
+    "现炸柠檬鸭",
+    "牛腩煲实在"
+   ],
+   "recommendation": "黑椒猪扒饭是这里的灵魂，猪扒厚实多汁，搭配洋葱土豆，浇上浓郁黑椒汁拌饭，每一口都充满满足感，是老食客反复打卡的理由。",
+   "place_url": "https://www.amap.com/place/B0FFHI8V01",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "鼓楼区",
+   "position": 8,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320106",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFIIRNW3",
+   "name": "五塘臭干店",
+   "score": 4.57,
+   "tags": [
+    "现炸现刷",
+    "街巷烟火",
+    "干净有序"
+   ],
+   "recommendation": "炸完会压掉多余油分，阿姨现刷甜酱辣酱还让你先尝一口，每一串都刷得均匀入味，吃得放心又满足。",
+   "place_url": "https://www.amap.com/place/B0FFIIRNW3",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "鼓楼区",
+   "position": 9,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320106",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFJ5M1WS",
+   "name": "安徽小炒(锦绣江山花园南苑店)",
+   "score": 4.45,
+   "tags": [
+    "徽味干锅花菜",
+    "现点现炒",
+    "份量实在",
+    "社区烟火味"
+   ],
+   "recommendation": "干锅花菜用的是地道徽派腊肉，现炒出锅香气扑鼻，一口就吃出老安徽的味道。",
+   "place_url": "https://www.amap.com/place/B0FFJ5M1WS",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "鼓楼区",
+   "position": 10,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320106",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFFE6G1C",
+   "name": "宁川菜馆",
+   "score": 4.45,
+   "tags": [
+    "居民楼宝藏",
+    "腰果鸡丁王",
+    "回锅肉一绝",
+    "分量足过瘾",
+    "时光老巷味"
+   ],
+   "recommendation": "腰果鸡丁是这里的灵魂菜，鸡丁嫩滑、腰果酥脆，搭配蒜片和辣椒笋片，清爽中带香辣，每桌必点不是吹的。",
+   "place_url": "https://www.amap.com/place/B0FFFE6G1C",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "浦口区",
+   "position": 1,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320111",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFFRJMYA",
+   "name": "老韩柴火馄饨",
+   "score": 4.39,
+   "tags": [
+    "柴火味泡泡馄饨",
+    "灵魂辣油点睛",
+    "巷子烟火氛围",
+    "夫妻店上菜快"
+   ],
+   "recommendation": "藏在菜场边的巷子里，一碗热腾腾的泡泡馄饨刚上桌，皮薄得透光，汤面浮着红亮辣油，咬开瞬间鲜汁迸发，有记忆里的柴火味。",
+   "place_url": "https://www.amap.com/place/B0FFFRJMYA",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "浦口区",
+   "position": 2,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320111",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFIPE5NO",
+   "name": "蚌全面(亚东滨江和园店)",
+   "score": 4.38,
+   "tags": [
+    "手擀面筋道",
+    "炸蛋吸饱汤",
+    "老食客惦记",
+    "现点现做"
+   ],
+   "recommendation": "靠一碗肉丝面打出名堂的小店，手擀面又粗又筋道，汤头咸淡适中、浓郁入味，出锅撒上蒜叶，香气扑鼻，是老南京人念念不忘的实在滋味。",
+   "place_url": "https://www.amap.com/place/B0FFIPE5NO",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "浦口区",
+   "position": 3,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320111",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFKN0UPU",
+   "name": "虾鲜鱼美",
+   "score": 4.61,
+   "tags": [
+    "招牌大锅菜",
+    "现煎锅贴香",
+    "市井烟火味",
+    "手掌大罗氏虾",
+    "服务响应快"
+   ],
+   "recommendation": "一锅端上桌的‘虾鲜鱼美’是这里的灵魂，鱼肉鲜嫩，虾头饱满带黄，汤底浓郁下饭，适合三四人以上聚餐共享，热气腾腾间全是家常烟火味。",
+   "place_url": "https://www.amap.com/place/B0FFKN0UPU",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "浦口区",
+   "position": 4,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320111",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFM6ZY3W",
+   "name": "老浦口胡杨根馄饨(珍珠雅苑店)",
+   "score": 4.42,
+   "tags": [
+    "汤鲜馅足",
+    "锅贴超值",
+    "地道家常味",
+    "明厨安心"
+   ],
+   "recommendation": "口味家常实在，没有花哨调味，就是记忆里老南京早点该有的味道。",
+   "place_url": "https://www.amap.com/place/B0FFM6ZY3W",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "浦口区",
+   "position": 5,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320111",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFMH5UGQ",
+   "name": "老焦化酸菜鱼(盘金华府店)",
+   "score": 4.49,
+   "tags": [
+    "酸菜鱼专精",
+    "大厂人都知道",
+    "分量足实诚",
+    "小菜也出彩"
+   ],
+   "recommendation": "酸菜鱼是真材实料的主角，鱼肉嫩滑，酸菜够味，辣度可调，吃得出是专门做这道菜的行家手艺。",
+   "place_url": "https://www.amap.com/place/B0FFMH5UGQ",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "浦口区",
+   "position": 6,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320111",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0H1HCU1MS",
+   "name": "叶虎小吃(盘龙山庄店)",
+   "score": 4.59,
+   "tags": [
+    "鸡菜量大味足",
+    "家庭聚餐首选"
+   ],
+   "recommendation": "他家的土豆烧鸡是真扎实，两个人吃都吃不完，味道醇厚下饭，吃完还能打包带回家，是那种能当家常菜反复吃的实在味道。",
+   "place_url": "https://www.amap.com/place/B0H1HCU1MS",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "浦口区",
+   "position": 7,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320111",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B001913QGJ",
+   "name": "城东第一锅面馆(金尧路店)",
+   "score": 4.43,
+   "tags": [
+    "面条筋道爽滑",
+    "浇头份量足",
+    "口味始终如一"
+   ],
+   "recommendation": "干挑面配腰花汤是老食客都认可的黄金搭配，面条根根劲道，汤头暖胃，吃完浑身舒坦。",
+   "place_url": "https://www.amap.com/place/B001913QGJ",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "栖霞区",
+   "position": 1,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320113",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFJ2347Y",
+   "name": "羊角村(水平方美食广场店)",
+   "score": 4.51,
+   "tags": [
+    "鸡腿肉三杯鸡",
+    "绵密虾仁豆腐",
+    "家人经营暖心",
+    "用料扎实",
+    "贴心服务"
+   ],
+   "recommendation": "三杯鸡全是大块鸡腿肉，酱汁浓郁入味，朋友每次来必点，吃出了家常菜的用心和满足感。",
+   "place_url": "https://www.amap.com/place/B0FFJ2347Y",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "栖霞区",
+   "position": 2,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320113",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0GKHMYETH",
+   "name": "江中壹角饭店",
+   "score": 4.38,
+   "tags": [
+    "地锅鸡配饼",
+    "手切厚片肥牛",
+    "软烂脱骨汤",
+    "菜量扎实",
+    "停车方便"
+   ],
+   "recommendation": "地锅鸡是这里的头牌，鸡肉炖得软烂入味，锅边贴的面饼吸饱了汤汁，外脆里糯，一上桌就香气四溢，是地道的农家风味。",
+   "place_url": "https://www.amap.com/place/B0GKHMYETH",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "栖霞区",
+   "position": 3,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320113",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0GR3OMEZY",
+   "name": "龙冉百姓菜馆(迈皋桥店)",
+   "score": 4.3,
+   "tags": [
+    "妈妈的味道",
+    "用料实在",
+    "街坊烟火气"
+   ],
+   "recommendation": "地道的南京家常味，每道菜都像是妈妈亲手做的，热乎又踏实。",
+   "place_url": "https://www.amap.com/place/B0GR3OMEZY",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "栖霞区",
+   "position": 4,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320113",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0IUHZN94Z",
+   "name": "小齐面馆",
+   "score": 4.47,
+   "tags": [
+    "招牌拌面配腰汤",
+    "每碗送煎蛋"
+   ],
+   "recommendation": "招牌赤油拌面韧劲十足，搭配整颗猪腰熬制的腰子汤，是本地人念念不忘的一餐地道组合。",
+   "place_url": "https://www.amap.com/place/B0IUHZN94Z",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "栖霞区",
+   "position": 5,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320113",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0KKUAFUYO",
+   "name": "恒洁菜馆(华三路店)",
+   "score": 4.5,
+   "tags": [
+    "脆嫩土豆丝",
+    "醇厚牛肉汤",
+    "整洁用餐区",
+    "服务响应快",
+    "家常搭配稳"
+   ],
+   "recommendation": "酸辣土豆丝酸甜适中，口感脆嫩，每一口都有丰富的层次感，是下饭的绝佳选择。",
+   "place_url": "https://www.amap.com/place/B0KKUAFUYO",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "栖霞区",
+   "position": 6,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320113",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFG15HBQ",
+   "name": "炳生面馆(小行路店)",
+   "score": 4.43,
+   "tags": [
+    "猪蹄大块足料",
+    "一碗两人分食",
+    "干拌劲道入味",
+    "本地人用脚投票"
+   ],
+   "recommendation": "猪蹄焖面是真材实料的代表，猪蹄大块软糯，配菜也毫不含糊，吃一次就记住这口扎实的满足感。",
+   "place_url": "https://www.amap.com/place/B0FFG15HBQ",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "雨花台区",
+   "position": 1,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320114",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0HRCRN7S8",
+   "name": "福州小馆(紫悦广场店)",
+   "score": 4.59,
+   "tags": [
+    "章鱼饼惊艳",
+    "炒粉干料足",
+    "芋泥暖心",
+    "本地人常去",
+    "食材新鲜实",
+    "服务有温度"
+   ],
+   "recommendation": "章鱼饼外皮酥脆，内馅软糯，能吃到大块Q弹的章鱼肉，是每桌必点的招牌小吃，吃过就忘不掉。",
+   "place_url": "https://www.amap.com/place/B0HRCRN7S8",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "雨花台区",
+   "position": 2,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320114",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0IDO58IY9",
+   "name": "铁路王小笼包店",
+   "score": 4.57,
+   "tags": [
+    "现蒸汤汁包",
+    "松子烧麦香",
+    "真材实料蒸",
+    "明厨看得见"
+   ],
+   "recommendation": "小笼包现点现蒸，皮薄到透光，咬一口汤汁四溢，肉馅咸甜适中，是那种能吃出师傅手上功夫的老味道。",
+   "place_url": "https://www.amap.com/place/B0IDO58IY9",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "雨花台区",
+   "position": 3,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320114",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0K2HPIAXZ",
+   "name": "芜湖小高麻辣烫",
+   "score": 4.46,
+   "tags": [
+    "汤底可喝",
+    "用料扎实",
+    "街坊人情味"
+   ],
+   "recommendation": "汤底清爽能喝，一锅一煮保证原汁原味，吃麻辣烫也能吃得安心又满足。",
+   "place_url": "https://www.amap.com/place/B0K2HPIAXZ",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "雨花台区",
+   "position": 4,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320114",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B00190CVMF",
+   "name": "红玫瑰餐厅",
+   "score": 4.56,
+   "tags": [
+    "土菜现做",
+    "点菜省心",
+    "用料扎实",
+    "熟客老店",
+    "小炒惊艳"
+   ],
+   "recommendation": "酱猪手软糯入味，鱼圆肉圆汤鲜得像刚出锅，每一口都是老南京土菜的扎实功夫，食材新鲜，现点现做，吃得出的用心。",
+   "place_url": "https://www.amap.com/place/B00190CVMF",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "江宁区",
+   "position": 1,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320115",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFFO5OYC",
+   "name": "金鼎记镇江锅盖面(通淮街店)",
+   "score": 4.37,
+   "tags": [
+    "镇江人手艺",
+    "老板亲上菜",
+    "街坊老店",
+    "浇头足分量"
+   ],
+   "recommendation": "老板是地道镇江人，做的锅盖面汤清面弹，浇头给得实在，一口下去就能吃出那份传承的手艺。",
+   "place_url": "https://www.amap.com/place/B0FFFO5OYC",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "江宁区",
+   "position": 2,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320115",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFG7FSIB",
+   "name": "东北小厨(翰香苑店)",
+   "score": 4.59,
+   "tags": [
+    "外酥里嫩锅包肉",
+    "块块拉丝甜品",
+    "学生党食堂",
+    "锅气十足现炒",
+    "烟火气小馆"
+   ],
+   "recommendation": "锅包肉真正做到外酥里嫩，酸香浓郁，葱蒜提香，是我在南京吃过最接近东北老家味道的一道。",
+   "place_url": "https://www.amap.com/place/B0FFG7FSIB",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "江宁区",
+   "position": 3,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320115",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFGIF9K6",
+   "name": "丁丁面馆(天印大道-999号院店)",
+   "score": 4.48,
+   "tags": [
+    "肥肠软弹回甘",
+    "现煮筋道面条",
+    "用料扎实管饱",
+    "人气火爆排队",
+    "免费小菜解腻"
+   ],
+   "recommendation": "肥肠处理得极好，软弹不腻，嚼完回甘，是目前我吃过最好吃的肥肠面，大肉也香软入味，卤香浓郁。",
+   "place_url": "https://www.amap.com/place/B0FFGIF9K6",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "江宁区",
+   "position": 4,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320115",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFGVYFGX",
+   "name": "刘福记私房面馆(碧水湾西园店)",
+   "score": 4.49,
+   "tags": [
+    "浇头足可加面",
+    "地道甜辣口"
+   ],
+   "recommendation": "招牌爆腰花面是必点项，腰花嫩滑大肠软烂，一锅炒出的浇头酱香浓郁，甜辣口非常上头，吃过就忘不掉。",
+   "place_url": "https://www.amap.com/place/B0FFGVYFGX",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "江宁区",
+   "position": 5,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320115",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFHRBFAE",
+   "name": "屠大厨餐厅",
+   "score": 4.41,
+   "tags": [
+    "清蒸仔鸡绝",
+    "巷藏土菜香",
+    "家常菜扎实",
+    "用料实在足"
+   ],
+   "recommendation": "必点清蒸仔鸡，肉质软烂脱骨，汤汁清鲜浓郁，一口下去满是家常炖煮的温暖滋味，是这顿饭最难忘的记忆。",
+   "place_url": "https://www.amap.com/place/B0FFHRBFAE",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "江宁区",
+   "position": 6,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320115",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFHUZ1LZ",
+   "name": "家乡柴火灶(银凤街)",
+   "score": 4.4,
+   "tags": [
+    "柴火灶地锅鸡",
+    "实在饼子配菜",
+    "秘制辣椒酱",
+    "亲切人情味"
+   ],
+   "recommendation": "一定要试试他们家用柴火灶炖的地锅鸡，鸡肉炖得软烂入味，锅边贴的饼子吸饱了汤汁，一口下去满是家的味道。",
+   "place_url": "https://www.amap.com/place/B0FFHUZ1LZ",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "江宁区",
+   "position": 7,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320115",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFJCCCSU",
+   "name": "福州人铭小吃",
+   "score": 4.67,
+   "tags": [
+    "芋泥浓如膏",
+    "海蛎鲜嫩无腥",
+    "炒粉料足焦香",
+    "现点现做看得见",
+    "肉燕皮脆汤鲜"
+   ],
+   "recommendation": "芋泥口感厚实绵密，像固体奶油一样浓郁，每一口都能吃到真材实料的香浓芋香，吃完还会惦记的那种。",
+   "place_url": "https://www.amap.com/place/B0FFJCCCSU",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "江宁区",
+   "position": 8,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320115",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFKV58TZ",
+   "name": "童扬馄饨",
+   "score": 4.5,
+   "tags": [
+    "冬日暖身汤",
+    "现熬辣油香",
+    "本地人从小吃"
+   ],
+   "recommendation": "南京人冬天的救命汤——泡泡馄饨轻如云朵，一口下去汤鲜馄饨滑，辣油香得地道，榨菜给得大方，一碗下肚寒气全消。",
+   "place_url": "https://www.amap.com/place/B0FFKV58TZ",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "江宁区",
+   "position": 9,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320115",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0GU51WAJ8",
+   "name": "川巴适",
+   "score": 4.45,
+   "tags": [
+    "地道川味",
+    "分量扎实"
+   ],
+   "recommendation": "每一道菜都透着川渝街头的麻辣鲜香，辣子鸡丁和麻婆豆腐一口入魂，是老四川人认证的地道味道。",
+   "place_url": "https://www.amap.com/place/B0GU51WAJ8",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "江宁区",
+   "position": 10,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320115",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0019184ME",
+   "name": "海棠花园麻辣烫",
+   "score": 4.44,
+   "tags": [
+    "小区烟火老店",
+    "自选分量足",
+    "汤底层次香辣"
+   ],
+   "recommendation": "每串都现刷浓郁酱汁，是这家开了多年的小区麻辣烫最独特的灵魂所在，口味层层渗透，吃得出的老手艺。",
+   "place_url": "https://www.amap.com/place/B0019184ME",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "六合区",
+   "position": 1,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320116",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFF4TYV5",
+   "name": "新集乃林老母鸡(新集店)",
+   "score": 4.44,
+   "tags": [
+    "汤浓味鲜",
+    "真材实料",
+    "免费加汤",
+    "吃得实在"
+   ],
+   "recommendation": "这锅老母鸡汤真的惊艳，汤色清亮却味道浓郁，喝一口就能尝出是长时间炖出来的真功夫，鸡肉也炖得恰到好处，软嫩不柴，是那种能让人记住的家常好味。",
+   "place_url": "https://www.amap.com/place/B0FFF4TYV5",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "六合区",
+   "position": 2,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320116",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFFZDSVW",
+   "name": "西厂门老字号大个子小肠面",
+   "score": 4.47,
+   "tags": [
+    "鲜香小肠面",
+    "深夜热面",
+    "工友聚餐",
+    "用心好面"
+   ],
+   "recommendation": "小肠面做得鲜香爽口，用料实在，吃完还想打包一份带走。",
+   "place_url": "https://www.amap.com/place/B0FFFZDSVW",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "六合区",
+   "position": 3,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320116",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFKTD3DE",
+   "name": "古棠顺心面馆(钻石华府店)",
+   "score": 4.53,
+   "tags": [
+    "腰花嫩滑无腥",
+    "手擀面劲道弹牙",
+    "骨汤醇厚回甘",
+    "浇头多分量足",
+    "24小时可嗦面"
+   ],
+   "recommendation": "招牌腰花面是必点，腰花处理得非常干净，嫩滑无腥，搭配手擀劲道的面条，第一口汤就鲜到让人惊艳。",
+   "place_url": "https://www.amap.com/place/B0FFKTD3DE",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "六合区",
+   "position": 4,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320116",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0G1G9P2BZ",
+   "name": "冬梅酸菜鱼(凤滨路店)",
+   "score": 4.46,
+   "tags": [
+    "酸辣够味",
+    "街坊老店",
+    "用料扎实",
+    "烟火气足"
+   ],
+   "recommendation": "本地人常来的酸菜鱼老店，酸菜够味，鱼肉现片嫩滑，一口酸辣直击味蕾，吃得就是这口地道劲儿。",
+   "place_url": "https://www.amap.com/place/B0G1G9P2BZ",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "六合区",
+   "position": 5,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320116",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFHSSJI6",
+   "name": "羊羊羊肉馆(宏泰花苑西区店)",
+   "score": 4.44,
+   "tags": [
+    "清汤锅真材实料",
+    "外焦里嫩羊腿",
+    "亲子啃骨乐趣",
+    "冬日暖心之选"
+   ],
+   "recommendation": "清汤羊肉锅是必点招牌，羊肉、粉丝、大白菜、油豆腐果满满一锅，食材丰富超满足，还能按喜好在小料台加胡椒粉提味。",
+   "place_url": "https://www.amap.com/place/B0FFHSSJI6",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "溧水区",
+   "position": 1,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320117",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0FFKEQR9V",
+   "name": "云来面馆",
+   "score": 4.5,
+   "tags": [
+    "咸辣过瘾",
+    "人气爆棚"
+   ],
+   "recommendation": "不是甜口是咸口的，辣辣的很过瘾，吃过就忘不掉的地道老味道，学生时代常来的面馆。",
+   "place_url": "https://www.amap.com/place/B0FFKEQR9V",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "溧水区",
+   "position": 2,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320117",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0GKZH8GKN",
+   "name": "方应进面馆",
+   "score": 4.42,
+   "tags": [
+    "烟火气浓",
+    "用料扎实"
+   ],
+   "recommendation": "码子用料特别实在，腰花猪肝现点现炒，新鲜度一眼看得见，大块软烂的大肉面也毫不含糊，是靠食材本味取胜的扎实味道。",
+   "place_url": "https://www.amap.com/place/B0GKZH8GKN",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "溧水区",
+   "position": 3,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320117",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0HAC7WWVH",
+   "name": "小四川排档(宏进锦绣家园店)",
+   "score": 4.44,
+   "tags": [
+    "分量扎实",
+    "锅气十足",
+    "自由选菜",
+    "街坊认可"
+   ],
+   "recommendation": "分量实在，一人来吃不浪费，两人来吃能吃饱，菜盘一上桌就感觉没点少。",
+   "place_url": "https://www.amap.com/place/B0HAC7WWVH",
+   "list_kind": "shop",
+   "list_name": "烟火小店",
+   "scope": "溧水区",
+   "position": 4,
+   "source_url": "https://www.amap.com/ranking/nanjing/shop/320117",
+   "fetched_at": "2026-12-01",
+   "year_in_title": null
+  },
+  {
+   "amap_poi_id": "B0K64HOM2O",
+   "name": "许阿姨糕团店(南京总店)",
+   "score": 4.86,
+   "tags": [
+    "招牌咸蛋黄青团",
+    "豆沙细腻不腻",
+    "黑芝麻香浓",
+    "艾草清香软糯",
+    "本地人常购老店",
+    "口味丰富多样"
+   ],
+   "recommendation": "一定要试试咸蛋黄肉松青团，外皮软糯拉丝，内馅是整颗咸蛋黄加满肉松，咸香浓郁，吃一口就懂为什么它是招牌。",
+   "place_url": "https://www.amap.com/place/B0K64HOM2O",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "全市",
+   "position": 1,
+   "source_url": "https://www.amap.com/ranking/nanjing/food",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFFLIXZE",
+   "name": "牛总店·贵州黄牛肉馆(板桥红太阳总店)",
+   "score": 4.84,
+   "tags": [
+    "现切黄牛肉",
+    "必点吊龙",
+    "聚餐不愁位",
+    "份量超足",
+    "贴心提醒涮肉"
+   ],
+   "recommendation": "每一片牛肉都是现场现切，纹理清晰、色泽红润，涮几秒就熟，入口鲜嫩带嚼劲，能吃出贵州黄牛肉特有的醇香，不蘸料都好吃。",
+   "place_url": "https://www.amap.com/place/B0FFFLIXZE",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "全市",
+   "position": 2,
+   "source_url": "https://www.amap.com/ranking/nanjing/food",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B00190YOQM",
+   "name": "清真·西北桥头拉面大王(丁家桥店)",
+   "score": 4.83,
+   "tags": [
+    "爆汁牛肉锅贴",
+    "排队验证美味"
+   ],
+   "recommendation": "他家的牛肉锅贴真的值得专门跑一趟，外皮煎得金黄酥脆，一咬就爆汁，肉馅饱满还带着恰到好处的甜味，五个就能吃得特别满足。",
+   "place_url": "https://www.amap.com/place/B00190YOQM",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "全市",
+   "position": 3,
+   "source_url": "https://www.amap.com/ranking/nanjing/food",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFIIK685",
+   "name": "紫腾大院(江宁店)",
+   "score": 4.81,
+   "tags": [
+    "活鱼现炖汤鲜",
+    "梅干菜烧饼必点",
+    "明档可视安心",
+    "家常菜有诚意",
+    "服务细致周到"
+   ],
+   "recommendation": "他们家的鱼头汤是真功夫，选用活鱼现炖，汤色奶白浓郁，喝一口鲜到心里，是很多人专程前来的原因。",
+   "place_url": "https://www.amap.com/place/B0FFIIK685",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "全市",
+   "position": 4,
+   "source_url": "https://www.amap.com/ranking/nanjing/food",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0JU35336G",
+   "name": "滨寿司(新街口中央商场店)",
+   "score": 4.78,
+   "tags": [
+    "i人友好",
+    "鹅肝爆香"
+   ],
+   "recommendation": "鹅肝寿司搭配照烧酱，肥美浓郁一口爆香，还有火炙焦糖三文鱼外焦里嫩，每一口都是满足。",
+   "place_url": "https://www.amap.com/place/B0JU35336G",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "全市",
+   "position": 5,
+   "source_url": "https://www.amap.com/ranking/nanjing/food",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0GRNS7ETE",
+   "name": "广东阿生鱼捞·斑鱼海鲜粥火锅(新街口店)",
+   "score": 4.78,
+   "tags": [
+    "现切薄鱼片",
+    "现熬鱼鲜粥",
+    "暖心周到服务",
+    "食材新鲜实在"
+   ],
+   "recommendation": "0.5毫米现切斑鱼片，薄如蝉翼，涮3秒即熟，嫩滑无刺，蘸上秘制酱料鲜香直冲味蕾，每一口都是对鲜鱼品质的极致呈现。",
+   "place_url": "https://www.amap.com/place/B0GRNS7ETE",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "全市",
+   "position": 6,
+   "source_url": "https://www.amap.com/ranking/nanjing/food",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0H22UIR78",
+   "name": "南京大牌档(老门东店)",
+   "score": 4.77,
+   "tags": [
+    "头牌烤鸭包",
+    "独有美龄粥",
+    "窗边听评弹",
+    "最美门店",
+    "秋日桂花蟹",
+    "酥香虾端子",
+    "聚餐优选"
+   ],
+   "recommendation": "天王烤鸭包皮薄馅足，酱香浓郁，鸭肉鲜嫩多汁，一口咬下汤汁四溢，是来店必点的头牌美味。",
+   "place_url": "https://www.amap.com/place/B0H22UIR78",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "全市",
+   "position": 7,
+   "source_url": "https://www.amap.com/ranking/nanjing/food",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0HK7AK4QA",
+   "name": "百串烧烤城(鼓楼店)",
+   "score": 4.77,
+   "tags": [
+    "秘制鸡翅脱骨",
+    "蒜蓉扇贝爆汁",
+    "烟火气聚餐地"
+   ],
+   "recommendation": "他们家的烤秘制鸡中翅真的绝了，外皮酥脆一咬就脱骨，秘制酱料咸香微甜，越啃越上头，是每次来都必点的招牌。",
+   "place_url": "https://www.amap.com/place/B0HK7AK4QA",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "全市",
+   "position": 8,
+   "source_url": "https://www.amap.com/ranking/nanjing/food",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B00190CWZ0",
+   "name": "胖鱼头(秦淮河夫子庙店)",
+   "score": 4.76,
+   "tags": [
+    "红烧鱼头一绝",
+    "秦淮河畔用餐",
+    "份量扎实",
+    "腰花无腥嫩滑"
+   ],
+   "recommendation": "红烧鱼头是这里的灵魂菜，鱼肉嫩滑入味，搭配豆腐、粉皮和鱼泡，汤汁浓郁下饭，一锅端上来热气腾腾，能吃出老南京家常炖煮的扎实功夫。",
+   "place_url": "https://www.amap.com/place/B00190CWZ0",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "全市",
+   "position": 9,
+   "source_url": "https://www.amap.com/ranking/nanjing/food",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFJ4JWV2",
+   "name": "La Mia Casa意式小馆(南北秀村小区店)",
+   "score": 4.76,
+   "tags": [
+    "现烤黑松露披萨",
+    "草莓提拉米苏",
+    "小巷意式情调",
+    "蜜瓜火腿组合",
+    "主理人严选出品",
+    "双口感餐前面包"
+   ],
+   "recommendation": "一定要点黑松露火腿蘑菇披萨，饼底薄脆有嚼劲，芝士浓郁，蘑菇和黑松露香气十足，现点现烤能看到制作过程，是店里毫无争议的招牌。",
+   "place_url": "https://www.amap.com/place/B0FFJ4JWV2",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "全市",
+   "position": 10,
+   "source_url": "https://www.amap.com/ranking/nanjing/food",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFIARZOY",
+   "name": "刘长兴(鼓楼店)",
+   "score": 4.76,
+   "tags": [
+    "秧草蒸饺惊艳",
+    "百年老字号",
+    "赤豆元宵扎实",
+    "本地人烟火气"
+   ],
+   "recommendation": "一定要试试他们家的秧草蒸饺，皮薄馅大，咬一口满嘴都是秧草的清甜与汁水，鲜嫩多汁，是我在南京吃过最惊艳的素馅点心。",
+   "place_url": "https://www.amap.com/place/B0FFIARZOY",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "全市",
+   "position": 11,
+   "source_url": "https://www.amap.com/ranking/nanjing/food",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFHGN4O3",
+   "name": "安家桂花汤圆(茶南店)",
+   "score": 4.76,
+   "tags": [
+    "手工现包",
+    "双拼香浓",
+    "醪糟暖汤",
+    "街巷烟火",
+    "个大扎实"
+   ],
+   "recommendation": "每一颗汤圆都是现场手工包制，皮薄馅多，软糯不粘牙，能吃出米香和手作的诚意，不是冷冻品能比的。",
+   "place_url": "https://www.amap.com/place/B0FFHGN4O3",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "全市",
+   "position": 12,
+   "source_url": "https://www.amap.com/ranking/nanjing/food",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0HK57KKQG",
+   "name": "马鸿兴·川小馆(新街口店)",
+   "score": 4.76,
+   "tags": [
+    "香辣牛肉拌饭",
+    "整块梅干菜扣肉",
+    "青椒味毛血旺",
+    "超大颗宫保虾球",
+    "巴蜀烟火氛围",
+    "服务热情周到"
+   ],
+   "recommendation": "冰川茄子是每桌必点的招牌，外皮微脆内里软糯，甜酸辣平衡得恰到好处，吃辣时来一口，清爽解腻又停不下来。",
+   "place_url": "https://www.amap.com/place/B0HK57KKQG",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "全市",
+   "position": 13,
+   "source_url": "https://www.amap.com/ranking/nanjing/food",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0I3U5NH40",
+   "name": "昊来了寿司(秣陵路店)",
+   "score": 4.75,
+   "tags": [
+    "川味创意寿司",
+    "厚实大份一口饭",
+    "山洞吧台氛围",
+    "现捏现吃直达"
+   ],
+   "recommendation": "皮蛋配三文鱼，脑花裹脆皮，川味寿司的脑洞太惊艳了，每一口都是意想不到的融合风味，喜欢猎奇口味的一定不能错过。",
+   "place_url": "https://www.amap.com/place/B0I3U5NH40",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "全市",
+   "position": 14,
+   "source_url": "https://www.amap.com/ranking/nanjing/food",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFJP1MR9",
+   "name": "逆鳞",
+   "score": 4.76,
+   "tags": [
+    "溏心蛋拌饭",
+    "一口爆汁",
+    "赠品超用心",
+    "肥牛蘸蛋",
+    "服务很周到"
+   ],
+   "recommendation": "烧肉丼一定要趁热拌开，溏心蛋液裹着甜香烧肉和米饭，一口下去满足感拉满，是很多人专程跑来就为这一口的招牌主食。",
+   "place_url": "https://www.amap.com/place/B0FFJP1MR9",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "全市",
+   "position": 15,
+   "source_url": "https://www.amap.com/ranking/nanjing/food",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0JGN92SLM",
+   "name": "西子湖畔·江浙菜(龙江新城市广场店)",
+   "score": 4.76,
+   "tags": [
+    "现烤现片烤鸭",
+    "红烧肉配米饭",
+    "请客有面子",
+    "手工点心惊艳",
+    "大厨现做黄鱼"
+   ],
+   "recommendation": "他家的烤鸭是现烤现片的，皮脆肉香，搭配哈密瓜条和特制酱料卷饼，仪式感十足，吃一次就记住这个味道。",
+   "place_url": "https://www.amap.com/place/B0JGN92SLM",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "全市",
+   "position": 16,
+   "source_url": "https://www.amap.com/ranking/nanjing/food",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFHHW7RU",
+   "name": "和记·北京烤鸭(明发新城店)",
+   "score": 4.75,
+   "tags": [
+    "分量足",
+    "服务贴心",
+    "聚餐优选",
+    "羊蝎子香浓"
+   ],
+   "recommendation": "烤鸭现烤现片，皮脆肉香，刚出炉那口酥嫩感特别惊艳，配上秘制酱料，地道的京味儿一下就上来了。",
+   "place_url": "https://www.amap.com/place/B0FFHHW7RU",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "全市",
+   "position": 17,
+   "source_url": "https://www.amap.com/ranking/nanjing/food",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0G13L38VC",
+   "name": "冯三孃跷脚牛肉(新街口直营店)",
+   "score": 4.75,
+   "tags": [
+    "汤鲜肉嫩",
+    "锅气爆炒",
+    "现烤牛肉饼",
+    "份量感人",
+    "新街口排队王"
+   ],
+   "recommendation": "来南京不吃这一口跷脚牛肉等于白来，汤底清澈却鲜得惊人，大片牛肉铺满锅面，蘸上干碟香辣过瘾，吃完浑身暖乎。",
+   "place_url": "https://www.amap.com/place/B0G13L38VC",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "全市",
+   "position": 18,
+   "source_url": "https://www.amap.com/ranking/nanjing/food",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFHXHP11",
+   "name": "鲍师傅糕点(新街口店)",
+   "score": 4.75,
+   "tags": [
+    "海苔小贝封神",
+    "芋泥控必试",
+    "明厨看得见",
+    "地铁口即达",
+    "芝士控福音"
+   ],
+   "recommendation": "海苔肉松小贝是当之无愧的镇店之宝，外皮酥脆、内馅绵密，肉松与海苔的咸香搭配恰到好处，每一口都充满满足感，是来店必买的经典之选。",
+   "place_url": "https://www.amap.com/place/B0FFHXHP11",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "全市",
+   "position": 19,
+   "source_url": "https://www.amap.com/ranking/nanjing/food",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0GR4CIR5Y",
+   "name": "南京人家·南京菜",
+   "score": 4.75,
+   "tags": [
+    "鳝段嫩如豆腐",
+    "懂菜的服务",
+    "创意融合菜"
+   ],
+   "recommendation": "他们家的臭鳜鱼是真功夫，选用自然发酵的鱼，闻着微臭，入口却是咸鲜带辣，酱汁浓郁，鱼肉紧实嫩滑，一口下去发酵的‘臭味’瞬间转化成独特香味，是敢吃重口味食客的必点招牌。",
+   "place_url": "https://www.amap.com/place/B0GR4CIR5Y",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "全市",
+   "position": 20,
+   "source_url": "https://www.amap.com/ranking/nanjing/food",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B001909GJV",
+   "name": "西来顺(小卫街总店)",
+   "score": 4.68,
+   "tags": [
+    "牛肉堆成山",
+    "街坊老味道",
+    "现赶筋道面",
+    "暖身清鲜汤",
+    "爆汁大锅贴"
+   ],
+   "recommendation": "一碗面堆得冒尖的牛肉，取餐时看着厨师抓起大把牛肉盖在面上，视觉冲击力十足，吃的就是这份实在。",
+   "place_url": "https://www.amap.com/place/B001909GJV",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "玄武区",
+   "position": 1,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320102",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFHFMEID",
+   "name": "同庆楼(常发广场店)",
+   "score": 4.72,
+   "tags": [
+    "红烧肉必点",
+    "聚餐有面子",
+    "份大量足",
+    "服务贴心"
+   ],
+   "recommendation": "每桌几乎都点的红烧肉，酥软入味却不腻口，是家人聚餐时必打包一份带回家的经典味道。",
+   "place_url": "https://www.amap.com/place/B0FFHFMEID",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "玄武区",
+   "position": 2,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320102",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFIARZOY",
+   "name": "刘长兴(鼓楼店)",
+   "score": 4.76,
+   "tags": [
+    "秧草蒸饺惊艳",
+    "百年老字号",
+    "赤豆元宵扎实",
+    "本地人烟火气"
+   ],
+   "recommendation": "一定要试试他们家的秧草蒸饺，皮薄馅大，咬一口满嘴都是秧草的清甜与汁水，鲜嫩多汁，是我在南京吃过最惊艳的素馅点心。",
+   "place_url": "https://www.amap.com/place/B0FFIARZOY",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "玄武区",
+   "position": 3,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320102",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFKHKG90",
+   "name": "COMMUNE幻师(总统府1912店)",
+   "score": 4.73,
+   "tags": [
+    "必点金沙翅",
+    "电影感出片",
+    "创意融合披萨",
+    "爆浆熔岩蛋糕",
+    "宽敞聚餐地"
+   ],
+   "recommendation": "每桌几乎都点的脆脆金沙翅，外皮酥脆不腻，内里多汁鲜嫩，一上桌就香气扑鼻，是朋友聚会必点的开场王。",
+   "place_url": "https://www.amap.com/place/B0FFKHKG90",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "玄武区",
+   "position": 4,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320102",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFMGPGZO",
+   "name": "悦金陵·南京菜",
+   "score": 4.7,
+   "tags": [
+    "景区旁顺路美食"
+   ],
+   "recommendation": "鱼头都是现杀的，配上刚出炉的手工大饼，泡在浓汤里吸饱汁水，一口下去比泡馍还过瘾，这道鱼头泡饼是来店必点。",
+   "place_url": "https://www.amap.com/place/B0FFMGPGZO",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "玄武区",
+   "position": 5,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320102",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0H04K5Q1Q",
+   "name": "小厨娘民国会客厅 (总统府1912店)",
+   "score": 4.73,
+   "tags": [
+    "沉浸民国风",
+    "梅花糕必打卡",
+    "脆皮烤鸭香酥",
+    "带娃超贴心",
+    "桂花拉糕拉丝",
+    "总统府旁步行即达"
+   ],
+   "recommendation": "一进门就被民国风装潢深深吸引，老式冲水马桶、服务员佩戴簪子的统一造型，连背景音乐都带着旧时光的韵味，仿佛穿越回1912年的南京，特别适合拍照打卡和沉浸式用餐。",
+   "place_url": "https://www.amap.com/place/B0H04K5Q1Q",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "玄武区",
+   "position": 6,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320102",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0HRX5RHTC",
+   "name": "稻满湘(北门桥店)",
+   "score": 4.7,
+   "tags": [
+    "金钱蛋一绝",
+    "锅气小炒",
+    "香糯米饭",
+    "爆香土鸡",
+    "回头客多"
+   ],
+   "recommendation": "金钱蛋外皮酥香，内里软糯，甜咸辣交融，是我在南京吃过最上头的下饭神菜，每次来必点。",
+   "place_url": "https://www.amap.com/place/B0HRX5RHTC",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "玄武区",
+   "position": 7,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320102",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0019056XY",
+   "name": "芳婆糕团店(王府大街店)",
+   "score": 4.74,
+   "tags": [
+    "桂花酒酿元宵",
+    "本地人情怀老店",
+    "八宝饭配牛奶"
+   ],
+   "recommendation": "乌饭团是这里的灵魂，只有早上能吃到，糯米扎实有嚼劲，夹着酥脆老油条和咸香肉松，一口咬下层次分明，香气四溢，难怪有人专程飞来就为这一口。",
+   "place_url": "https://www.amap.com/place/B0019056XY",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "秦淮区",
+   "position": 1,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320104",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B001905NKV",
+   "name": "调鼎居淮扬菜·老字号",
+   "score": 4.73,
+   "tags": [
+    "软兜必点",
+    "老店功夫",
+    "贴心提醒",
+    "用料扎实"
+   ],
+   "recommendation": "来南京吃淮扬菜，这道淮安软兜一定要点。鳝丝肥厚新鲜，酱汁浓郁微甜，黑胡椒提香恰到好处，入口即化却有嚼劲，连吃三口都不腻，是真正能让人记住的味道。",
+   "place_url": "https://www.amap.com/place/B001905NKV",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "秦淮区",
+   "position": 2,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320104",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B001906F36",
+   "name": "翠竹小馆",
+   "score": 4.7,
+   "tags": [
+    "酱骨牛蛙大块",
+    "二十年老店",
+    "份量超足",
+    "道道不踩雷",
+    "服务贴心"
+   ],
+   "recommendation": "招牌酱骨牛蛙一上桌就让人食欲大开，牛蛙腿超大块，肉质紧实弹牙，酱香浓郁带一丝回甜，搭配的大骨也炖得入味，戴上手套直接上手啃，吃得酣畅淋漓，是朋友聚餐必点的硬菜。",
+   "place_url": "https://www.amap.com/place/B001906F36",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "秦淮区",
+   "position": 3,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320104",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B00190AENL",
+   "name": "徐家鸭子店(秦虹南路总店)",
+   "score": 4.74,
+   "tags": [
+    "老城南烤鸭",
+    "本地人排队买",
+    "鸭货选择多",
+    "可真空寄送"
+   ],
+   "recommendation": "从小吃到大的南京味道，烤鸭外皮酥脆，肉质鲜嫩多汁，尤其是后腿部位油亮诱人，每一口都带着老城南的香甜卤韵，拌饭面条都绝配。",
+   "place_url": "https://www.amap.com/place/B00190AENL",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "秦淮区",
+   "position": 4,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320104",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B00190CWZ0",
+   "name": "胖鱼头(秦淮河夫子庙店)",
+   "score": 4.76,
+   "tags": [
+    "红烧鱼头一绝",
+    "秦淮河畔用餐",
+    "份量扎实",
+    "腰花无腥嫩滑"
+   ],
+   "recommendation": "红烧鱼头是这里的灵魂菜，鱼肉嫩滑入味，搭配豆腐、粉皮和鱼泡，汤汁浓郁下饭，一锅端上来热气腾腾，能吃出老南京家常炖煮的扎实功夫。",
+   "place_url": "https://www.amap.com/place/B00190CWZ0",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "秦淮区",
+   "position": 5,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320104",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B001911NHC",
+   "name": "天汉亭韩国拌饭(南京抄纸巷总店)",
+   "score": 4.73,
+   "tags": [
+    "排队送年糕",
+    "料足海鲜饼",
+    "芝士拉丝拌饭"
+   ],
+   "recommendation": "进店就送免费豆腐，排队超过五分钟还加送一份炒年糕，老板这份心意让平价美食吃出了人情味。",
+   "place_url": "https://www.amap.com/place/B001911NHC",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "秦淮区",
+   "position": 6,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320104",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFF3AKXW",
+   "name": "夏记早点",
+   "score": 4.73,
+   "tags": [
+    "口味可选",
+    "现磨豆浆",
+    "量大管饱"
+   ],
+   "recommendation": "招牌麻团乌米饭，外层麻团酥脆，内里乌米软糯有嚼劲，搭配油条和雪菜，一口下去层次感十足，是碳水爱好者的理想早餐。",
+   "place_url": "https://www.amap.com/place/B0FFF3AKXW",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "秦淮区",
+   "position": 7,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320104",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFGBEN8G",
+   "name": "小李汤包",
+   "score": 4.72,
+   "tags": [
+    "本地人首选",
+    "汤汁四溢",
+    "市井烟火气",
+    "料足味鲜",
+    "软糯扎实"
+   ],
+   "recommendation": "本地人从小吃到大的汤包老味道，甜口肉馅越吃越上头，一笼下肚才算是真正来过南京。",
+   "place_url": "https://www.amap.com/place/B0FFGBEN8G",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "秦淮区",
+   "position": 8,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320104",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFHXHP11",
+   "name": "鲍师傅糕点(新街口店)",
+   "score": 4.75,
+   "tags": [
+    "海苔小贝封神",
+    "芋泥控必试",
+    "明厨看得见",
+    "地铁口即达",
+    "芝士控福音"
+   ],
+   "recommendation": "海苔肉松小贝是当之无愧的镇店之宝，外皮酥脆、内馅绵密，肉松与海苔的咸香搭配恰到好处，每一口都充满满足感，是来店必买的经典之选。",
+   "place_url": "https://www.amap.com/place/B0FFHXHP11",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "秦淮区",
+   "position": 9,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320104",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFIPSYY6",
+   "name": "聚宝南京盐水鸭(南京总店)",
+   "score": 4.7,
+   "tags": [
+    "桂花盐水鸭",
+    "现烤南京烤鸭",
+    "可真空外带",
+    "服务热情周到"
+   ],
+   "recommendation": "三十年老店，本地人排队买的鸭子，现杀现做，老卤腌制，吃得出的南京老味道。",
+   "place_url": "https://www.amap.com/place/B0FFIPSYY6",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "秦淮区",
+   "position": 10,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320104",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFHGN4O3",
+   "name": "安家桂花汤圆(茶南店)",
+   "score": 4.76,
+   "tags": [
+    "手工现包",
+    "双拼香浓",
+    "醪糟暖汤",
+    "街巷烟火",
+    "个大扎实"
+   ],
+   "recommendation": "每一颗汤圆都是现场手工包制，皮薄馅多，软糯不粘牙，能吃出米香和手作的诚意，不是冷冻品能比的。",
+   "place_url": "https://www.amap.com/place/B0FFHGN4O3",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "建邺区",
+   "position": 1,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320105",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0GR4CIR5Y",
+   "name": "南京人家·南京菜",
+   "score": 4.75,
+   "tags": [
+    "鳝段嫩如豆腐",
+    "懂菜的服务",
+    "创意融合菜"
+   ],
+   "recommendation": "他们家的臭鳜鱼是真功夫，选用自然发酵的鱼，闻着微臭，入口却是咸鲜带辣，酱汁浓郁，鱼肉紧实嫩滑，一口下去发酵的‘臭味’瞬间转化成独特香味，是敢吃重口味食客的必点招牌。",
+   "place_url": "https://www.amap.com/place/B0GR4CIR5Y",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "建邺区",
+   "position": 2,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320105",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0HKU5XCTF",
+   "name": "细雨江南·南京菜(奥体博览中心店)",
+   "score": 4.71,
+   "tags": [
+    "童年味道",
+    "明档现炒",
+    "贴心服务",
+    "用料扎实"
+   ],
+   "recommendation": "招牌鱼头泡饼用大份量呈现，鱼头鲜嫩入味，汤汁浓郁微辣，泡饼吸饱精华后酥软香浓，是桌桌必点的硬菜。",
+   "place_url": "https://www.amap.com/place/B0HKU5XCTF",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "建邺区",
+   "position": 3,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320105",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B00190YOQM",
+   "name": "清真·西北桥头拉面大王(丁家桥店)",
+   "score": 4.83,
+   "tags": [
+    "爆汁牛肉锅贴",
+    "排队验证美味"
+   ],
+   "recommendation": "他家的牛肉锅贴真的值得专门跑一趟，外皮煎得金黄酥脆，一咬就爆汁，肉馅饱满还带着恰到好处的甜味，五个就能吃得特别满足。",
+   "place_url": "https://www.amap.com/place/B00190YOQM",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "鼓楼区",
+   "position": 1,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320106",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFFLIYBK",
+   "name": "滕家面馆(红山店)",
+   "score": 4.64,
+   "tags": [
+    "动物园对面",
+    "大肉肥而不腻",
+    "三鲜配料丰富",
+    "米线酸香开胃",
+    "份量扎实管饱"
+   ],
+   "recommendation": "招牌大肉面里的大肉是整块卤制的，皮炸过后再炖，肥而不腻，瘦而不柴，筷子一夹就断，老卤入味到芯里。",
+   "place_url": "https://www.amap.com/place/B0FFFLIYBK",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "鼓楼区",
+   "position": 2,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320106",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFFRR5WN",
+   "name": "陈记一牛火锅(星河广场店)",
+   "score": 4.66,
+   "tags": [
+    "爆汁牛肉丸",
+    "泉水煮牛骨",
+    "酥脆炸豆腐",
+    "十年老店"
+   ],
+   "recommendation": "老板娘会贴心劝你别先吃炒饭，怕你吃撑错过好牛肉，这种为客人着想的服务太少见了。",
+   "place_url": "https://www.amap.com/place/B0FFFRR5WN",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "鼓楼区",
+   "position": 3,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320106",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFJ4JWV2",
+   "name": "La Mia Casa意式小馆(南北秀村小区店)",
+   "score": 4.76,
+   "tags": [
+    "现烤黑松露披萨",
+    "草莓提拉米苏",
+    "小巷意式情调",
+    "蜜瓜火腿组合",
+    "主理人严选出品",
+    "双口感餐前面包"
+   ],
+   "recommendation": "一定要点黑松露火腿蘑菇披萨，饼底薄脆有嚼劲，芝士浓郁，蘑菇和黑松露香气十足，现点现烤能看到制作过程，是店里毫无争议的招牌。",
+   "place_url": "https://www.amap.com/place/B0FFJ4JWV2",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "鼓楼区",
+   "position": 4,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320106",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0HAY1ZBDI",
+   "name": "牛New寿喜烧(金茂览秀城店)",
+   "score": 4.74,
+   "tags": [
+    "牛肉无限续加",
+    "甜品用料扎实",
+    "服务主动剥虾",
+    "适合朋友小聚"
+   ],
+   "recommendation": "牛肉现点现上，牛肩和肥牛都特别嫩滑，吃完还能无限续加，肉质新鲜看得见，吃得过瘾。",
+   "place_url": "https://www.amap.com/place/B0HAY1ZBDI",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "鼓楼区",
+   "position": 5,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320106",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0HK57KKQG",
+   "name": "马鸿兴·川小馆(新街口店)",
+   "score": 4.76,
+   "tags": [
+    "香辣牛肉拌饭",
+    "整块梅干菜扣肉",
+    "青椒味毛血旺",
+    "超大颗宫保虾球",
+    "巴蜀烟火氛围",
+    "服务热情周到"
+   ],
+   "recommendation": "冰川茄子是每桌必点的招牌，外皮微脆内里软糯，甜酸辣平衡得恰到好处，吃辣时来一口，清爽解腻又停不下来。",
+   "place_url": "https://www.amap.com/place/B0HK57KKQG",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "鼓楼区",
+   "position": 6,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320106",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0HK7AK4QA",
+   "name": "百串烧烤城(鼓楼店)",
+   "score": 4.77,
+   "tags": [
+    "秘制鸡翅脱骨",
+    "蒜蓉扇贝爆汁",
+    "烟火气聚餐地"
+   ],
+   "recommendation": "他们家的烤秘制鸡中翅真的绝了，外皮酥脆一咬就脱骨，秘制酱料咸香微甜，越啃越上头，是每次来都必点的招牌。",
+   "place_url": "https://www.amap.com/place/B0HK7AK4QA",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "鼓楼区",
+   "position": 7,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320106",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0JGN92SLM",
+   "name": "西子湖畔·江浙菜(龙江新城市广场店)",
+   "score": 4.76,
+   "tags": [
+    "现烤现片烤鸭",
+    "红烧肉配米饭",
+    "请客有面子",
+    "手工点心惊艳",
+    "大厨现做黄鱼"
+   ],
+   "recommendation": "他家的烤鸭是现烤现片的，皮脆肉香，搭配哈密瓜条和特制酱料卷饼，仪式感十足，吃一次就记住这个味道。",
+   "place_url": "https://www.amap.com/place/B0JGN92SLM",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "鼓楼区",
+   "position": 8,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320106",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFFDPG17",
+   "name": "香山湖南京山里菜(老山店)",
+   "score": 4.66,
+   "tags": [
+    "鱼头汤鲜浓",
+    "山居世外桃源",
+    "时令槐花炒蛋",
+    "包间服务贴心"
+   ],
+   "recommendation": "爬完老山，躲进这家山脚小院喝上一碗乳白鲜香的鱼头汤，鱼肉细嫩、汤头浓而不腻，两三个人能喝完一锅，小孩都能连喝五碗，这才是南京味道的精髓。",
+   "place_url": "https://www.amap.com/place/B0FFFDPG17",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "浦口区",
+   "position": 1,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320111",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFFEFCCZ",
+   "name": "香山湖家家宴(象山路店)",
+   "score": 4.66,
+   "tags": [
+    "鱼头汤鲜浓",
+    "街坊老字号",
+    "聚餐停车方便",
+    "熟客式服务"
+   ],
+   "recommendation": "招牌天目湖鱼头汤汁浓郁，入口鲜而不腥，是许多老客专程前来的原因，一锅分量足，适合多人分享。",
+   "place_url": "https://www.amap.com/place/B0FFFEFCCZ",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "浦口区",
+   "position": 2,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320111",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFHHW7RU",
+   "name": "和记·北京烤鸭(明发新城店)",
+   "score": 4.75,
+   "tags": [
+    "分量足",
+    "服务贴心",
+    "聚餐优选",
+    "羊蝎子香浓"
+   ],
+   "recommendation": "烤鸭现烤现片，皮脆肉香，刚出炉那口酥嫩感特别惊艳，配上秘制酱料，地道的京味儿一下就上来了。",
+   "place_url": "https://www.amap.com/place/B0FFHHW7RU",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "浦口区",
+   "position": 3,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320111",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFJ7ZSY9",
+   "name": "和记•北京烤鸭店(悦峰时光里店)",
+   "score": 4.74,
+   "tags": [
+    "贴心服务细节",
+    "典雅聚餐环境",
+    "份量扎实",
+    "多道招牌菜"
+   ],
+   "recommendation": "招牌北京烤鸭现点现片，皮脆肉嫩，每一口都能吃出火候的讲究，是专程前往也值得的地道风味。",
+   "place_url": "https://www.amap.com/place/B0FFJ7ZSY9",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "浦口区",
+   "position": 4,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320111",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFKZT9A8",
+   "name": "锅立方炭火蛙锅(桥北店)",
+   "score": 4.71,
+   "tags": [
+    "三层铜锅堆成山",
+    "椰香奶冻必点",
+    "配菜堆尖管饱",
+    "夜宵聚餐首选",
+    "西瓜球创意足"
+   ],
+   "recommendation": "三层炭火铜锅一上桌，牛蛙、鸭掌、鲜虾层层堆叠，肉量多到快溢出来，烧得越久越入味，朋友聚餐点一份就能吃得超满足。",
+   "place_url": "https://www.amap.com/place/B0FFKZT9A8",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "浦口区",
+   "position": 5,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320111",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0H63D8WEH",
+   "name": "香山湖渔家大院(新浦路店)",
+   "score": 4.74,
+   "tags": [
+    "鱼头汤一绝",
+    "院落包间宴请",
+    "免费停车省心",
+    "文火牛肉醇香",
+    "服务细致入微"
+   ],
+   "recommendation": "他们家的鱼头汤真是喝过就忘不了，汤色乳白浓郁，鱼肉鲜嫩入味，每一口都是熬足火候的鲜香，来一次就懂为什么老客都说‘一绝’。",
+   "place_url": "https://www.amap.com/place/B0H63D8WEH",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "浦口区",
+   "position": 6,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320111",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0H6JRD5IW",
+   "name": "香山湖尊品酒楼(白马生活广场店)",
+   "score": 4.74,
+   "tags": [
+    "鱼头汤配手工豆腐",
+    "食材新鲜无预制",
+    "包间聚餐佳选",
+    "服务细致周到",
+    "景观位停车便"
+   ],
+   "recommendation": "花亭湖鱼头汤汤色乳白浓郁，入口鲜香醇厚，搭配手工老豆腐，能吃出食材本真的好味道。",
+   "place_url": "https://www.amap.com/place/B0H6JRD5IW",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "浦口区",
+   "position": 7,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320111",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFJAJ84W",
+   "name": "香山湖家家宴(马群花港路店)",
+   "score": 4.46,
+   "tags": [
+    "地道烙馍茶馓",
+    "家庭聚餐优选",
+    "生日温馨布置",
+    "菜量实在够吃",
+    "招牌鱼头推荐"
+   ],
+   "recommendation": "每次来都必点的烙馍茶馓，薄馍裹着酥脆茶馓，加上土豆丝、黄瓜和面酱，一口下去层次丰富，香得停不下来，是这里最地道的烟火味道。",
+   "place_url": "https://www.amap.com/place/B0FFJAJ84W",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "栖霞区",
+   "position": 1,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320113",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFFLIXZE",
+   "name": "牛总店·贵州黄牛肉馆(板桥红太阳总店)",
+   "score": 4.84,
+   "tags": [
+    "现切黄牛肉",
+    "必点吊龙",
+    "聚餐不愁位",
+    "份量超足",
+    "贴心提醒涮肉"
+   ],
+   "recommendation": "每一片牛肉都是现场现切，纹理清晰、色泽红润，涮几秒就熟，入口鲜嫩带嚼劲，能吃出贵州黄牛肉特有的醇香，不蘸料都好吃。",
+   "place_url": "https://www.amap.com/place/B0FFFLIXZE",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "雨花台区",
+   "position": 1,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320114",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0H67X3U70",
+   "name": "馬伍旺川菜(安德门店)",
+   "score": 4.74,
+   "tags": [
+    "辣子鸡超大份",
+    "鸡爪软糯脱骨",
+    "土豆丝巨下饭"
+   ],
+   "recommendation": "进店必点辣子鸡，比脸还大的盆端上来，红辣椒堆里找鸡块，干香酥脆不柴，辣得过瘾还不腻，爱吃辣的人根本停不下筷子。",
+   "place_url": "https://www.amap.com/place/B0H67X3U70",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "雨花台区",
+   "position": 2,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320114",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0HKJSZDQR",
+   "name": "Bco豆库(雨花客厅店)",
+   "score": 4.69,
+   "tags": [
+    "爆汁鲜虾馅饼",
+    "阳光外摆打卡",
+    "抹茶生巧口感",
+    "用料实在管饱",
+    "服务贴心周到"
+   ],
+   "recommendation": "来这家店一定要试试招牌辣味鲜虾馅饼，外皮酥脆，内馅是大颗鲜虾和芝士，咬下去还会爆汁，微辣口很开胃，很多人都说这是必点项。",
+   "place_url": "https://www.amap.com/place/B0HKJSZDQR",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "雨花台区",
+   "position": 3,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320114",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFHZSZW4",
+   "name": "苏之北土菜馆(江宁天景山店)",
+   "score": 4.72,
+   "tags": [
+    "大份地锅鸡",
+    "跳跳蛙下饭",
+    "聚餐首选",
+    "硬菜地道",
+    "人情味服务",
+    "停车便利"
+   ],
+   "recommendation": "地锅鸡分量惊人，鸡肉炖得软烂入味，锅边贴的饼吸饱汤汁，是下饭一绝，一上桌就被抢光。",
+   "place_url": "https://www.amap.com/place/B0FFHZSZW4",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "江宁区",
+   "position": 1,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320115",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFIIK685",
+   "name": "紫腾大院(江宁店)",
+   "score": 4.81,
+   "tags": [
+    "活鱼现炖汤鲜",
+    "梅干菜烧饼必点",
+    "明档可视安心",
+    "家常菜有诚意",
+    "服务细致周到"
+   ],
+   "recommendation": "他们家的鱼头汤是真功夫，选用活鱼现炖，汤色奶白浓郁，喝一口鲜到心里，是很多人专程前来的原因。",
+   "place_url": "https://www.amap.com/place/B0FFIIK685",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "江宁区",
+   "position": 2,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320115",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0FFKQWKYW",
+   "name": "上渔·千岛湖鱼头馆(将军大道店)",
+   "score": 4.73,
+   "tags": [
+    "地道湖鲜味",
+    "金汤浓香",
+    "分量足实",
+    "童趣下饭",
+    "服务周到",
+    "聚餐优选"
+   ],
+   "recommendation": "冲着千岛湖鱼头来的，果然没失望，汤头鲜得直击味蕾，鱼肉嫩滑无腥味，这才是地道的湖鲜风味。",
+   "place_url": "https://www.amap.com/place/B0FFKQWKYW",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "江宁区",
+   "position": 3,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320115",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0H1VMPNDJ",
+   "name": "明丰小渔馆(双龙大道店)",
+   "score": 4.7,
+   "tags": [
+    "鱼头泡饭绝绝",
+    "阿姨服务亲切",
+    "聚餐停车方便",
+    "小脚饼香脆",
+    "乡土味有情怀"
+   ],
+   "recommendation": "鱼头泡饭是这里的灵魂，汤汁浓郁鲜美，鱼肉嫩滑，豆腐吸饱了汤汁，配上现煮米饭，连吃三碗都不腻。",
+   "place_url": "https://www.amap.com/place/B0H1VMPNDJ",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "江宁区",
+   "position": 4,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320115",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  },
+  {
+   "amap_poi_id": "B0IU77OFNZ",
+   "name": "明丰渔歌·渔宴",
+   "score": 4.73,
+   "tags": [
+    "鱼头泡饭一绝",
+    "明档现做新鲜",
+    "聚餐优选",
+    "用料扎实"
+   ],
+   "recommendation": "他们家的招牌鱼头泡饭真的绝了，鱼头肉质嫩到入口即化，汤底浓郁鲜香，搭配现煮的五常米饭，每一口都让人停不下来，两个人点一份都够吃。",
+   "place_url": "https://www.amap.com/place/B0IU77OFNZ",
+   "list_kind": "food",
+   "list_name": "必吃美食(高德状元榜)",
+   "scope": "江宁区",
+   "position": 5,
+   "source_url": "https://www.amap.com/ranking/nanjing/food/320115",
+   "fetched_at": "2026-12-01",
+   "year_in_title": "2025"
+  }
+ ]
+}

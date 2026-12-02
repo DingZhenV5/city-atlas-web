@@ -1,0 +1,267 @@
+{{Distinguish|南京市博物馆}}
+{{Infobox museum
+| name = 南京博物院
+| native_name = Nanjing Museum
+| native_name_lang = en
+| logo = Nanjing Museum logo.png
+| logo_size = 
+| image = {{multiple images|width=280|direction=vertical|border=infobox|image1= Banner of Nanjing Museum, 2015-06-20.jpg|image2= Nanjing_Museum_-_main_building.jpg|caption1=由[[沙孟海]]題寫的南京博物院館名匾額|caption2=南京博物院历史馆|caption_align=center}}
+| map_type = 
+| map_caption = 
+| coordinates = {{coord|32|02|33.52|N|118|49|12.62|E|type:landmark|display=title,inline}}
+| former_name = [[国立中央博物院筹备处]]
+| latitude = 
+| longitude = 
+| established = {{start date and age|1950|03|09}}
+| dissolved = 
+| country = 中华人民共和国
+| location = [[江苏省]][[南京市]][[玄武区]][[梅园新村街道]][[中山东路 (南京)|中山东路]]321号
+| type = 历史博物馆
+| visitors = 
+| director = 
+| curator = 
+| publictransit = 
+| website = {{URL|http://www.njmuseum.com}}
+| mapframe-zoom = 13
+| leader = 江苏省文化和旅游厅（江苏省文物局）
+| owner = [[江苏省人民政府]]
+| 开放时间= 每周二至周日9：00-17：00<br>（16：00停止入场），<br>周一闭馆（法定节假日除外），<br>除夕、大年初一闭馆<br>特殊情况另行公告
+<br>参观需通过微信小程序预约，预约成功后凭预约证件原件入馆
+}}
+'''南京博物院'''（{{langx|en|Nanjing Museum}}），简称'''南博'''，是一座位於[[中華人民共和國]][[南京市]]的历史艺术博物馆。南京博物院為中國[[国家一级博物馆]]，與[[北京]][[故宮博物院]]及[[臺北]][[國立故宮博物院]]齊名。<ref>{{cite web| title=江苏免费开放重大文化设施|url = http://www.ncha.gov.cn/tabid/156/InfoID/7123/Default.aspx| publisher=中华人民国家文物局| date=2008-02-01| accessdate=}}{{dead link|date=2017年11月 |bot=InternetArchiveBot |fix-attempted=yes }}</ref><ref>{{cite web| title=发挥骨干作用，提高服务能力，保障文化权益| url=http://www.jscnt.gov.cn/gzcy/zxft/ftwz/201111/t20111107_10329.html| publisher=江苏省文化厅| date=2011-11-07| accessdate=}}{{dead link|date=2017年11月 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>行政上，为隶属于[[江苏省人民政府|江苏省]][[江苏省文化和旅游厅|文化和旅游厅]]的副厅级公益性文化[[事业单位]]<ref name="a1"/>。
+
+南京博物院位于[[江苏省]][[南京市]][[紫金山]]南麓、[[中山门 (南京)|中山门]]內[[半山园]]，占地7万多平方米，馆藏文物43万余件（套）。1933年，[[南京国民政府]][[中華民國教育部|教育部]]为筹备'''国立中央博物院'''，设立[[国立中央博物院筹备处|筹备处]]，1949年[[中華民國政府遷台|迁台]]。其筹备的国立中央博物院是中国第一所由政府兴建的现代综合性大型博物馆。南京博物院历史馆所在的[[原国立中央博物院旧址]]列为第四批[[江苏省文物保护单位]]<ref name="a1"/>。
+
+==历史==
+
+=== 前身 ===
+
+1927年，[[國民政府]]在[[南京市 (中華民國)|南京市]]成立，以南京市为[[中華民國首都]]。[[蔣中正]]领导的国民政府主张[[北京故宮]]為基礎的[[國立北平故宮博物院|国立北平故宫博物院]]文物南迁。引起[[陈寅恪]]等各界人士反对。1933年起，因[[华北]]局势日趋不安，国民政府开始进行[[故宫文物南迁]]。为收纳这些文物，[[中華民國教育部|教育部]]委託[[中央研究院歷史語言研究所]]筹组'''國立中央博物院'''。[[蔡元培]]、[[傅斯年]]、[[李濟]]等人设计了国立中央博物院的组织机构、运作模式和未来发展蓝图<ref name="a2"/>。
+
+1934年4月，正式成立'''[[国立中央博物院筹备处|國立中央博物院籌備處]]'''，简称为'''中博院筹备处'''<ref name="a2"/>。办公地点在鸡鸣寺路1号（今[[北京东路 (南京)|北京东路]]39号的[[国立中央研究院旧址]]），[[傅斯年]]担任筹备处主任。6月，拟定《国立中央博物院计划书草案》<ref>{{Cite web|url=https://www.njmuseum.com/zh/articleDetails?id=36926|title=1933年4月，“国立中央博物院筹备处”在南京成立|accessdate=2026-01-03|author=|editor=|date=2019-09-25|work=|publisher=南京博物院网站|quote=|language=Zh-hans|archive-date=2026-01-04|archive-url=https://web.archive.org/web/20260104191921/https://www.njmuseum.com/zh/articleDetails?id=36926|url-status=live}}</ref>，明确建院宗旨：宗旨“提倡科学研究，辅助公众教育，以适当合适之展览，图智识之增进”。此时，筹备处的主要工作为筹建馆舍、搜集文物<ref name="a2">{{Cite web|url=https://www.cqkaogu.cn/web/article/web/content_1453795566119636992.html|title=“鼎革”：中央博物院与故宫博物院的命运交错（1933—1949）|accessdate=2025-12-26|author=文稿：卢烈炎、马乐|editor=|date=2025-12-25|work=|publisher=重庆考古，重庆市文物考古研究院（重庆文化遗产保护中心）网站|quote=|language=Zh-hans|archive-date=2026-02-18|archive-url=https://web.archive.org/web/20260218055333/https://www.cqkaogu.cn/web/article/web/content_1453795566119636992.html|url-status=live}}</ref>。
+
+国立中央博物院筹备处最初成立时，擬建国立中央博物院第一期工程，建设人文、工藝、自然三大館，[[徐敬直]]和[[李惠伯]]设计的人文馆于1936年动工兴建。1937年1月，国立北平故宫博物院南京分院在[[南京朝天宫]]的[[江宁府学旧址]]成立。8月，[[淞沪会战]]开始后，[[國立北平故宮博物院|国立北平故宫博物院]]和国立中央博物院筹备处渐次南迁<ref name="a2"/>。12月，[[南京保卫战|日军占领南京]]时，国立中央博物院第一期工程——人文馆仅完成大半。
+
+1939年至1941年期间，国立中央博物院筹备处将文物分运[[四川省 (中華民國)|四川]][[乐山]]、[[雲南省 (中華民國)|云南]][[昆明]]，机构先后迁徙昆明、[[宜宾]]。内迁后，应[[國民政府]]开掘边疆文明、加强民族融合等诉求，主任[[李濟]]招徕[[吴金鼎]]等人，开展大后方考古、科研工作。组织出版《云南苍洱境考古报告》、《么些象形文字字典》、《博物馆》等著作。其中，李濟和[[曾昭燏]]合撰的《博物馆》被认为是中国[[博物馆学]]的理论奠基之作<ref name="a2"/>。
+
+1945年8月，[[日本投降]]。1946年，国民政府还都南京。国立中央博物院文物亦在同年东归南京<ref name="a2"/>。12月，国立中央博物院人文馆工程继建。1948年，人文館竣工开放，今称[[原国立中央博物院旧址]]。规划中的另外两馆，因时局原因（1946年[[第二次国共内战]]全面爆發）未能实现。
+
+1948年，國民政府將國立北平故宮博物院、南京[[國家圖書館 (中華民國)|國立中央圖書館]]、[[中央研究院歷史語言研究所]]、[[国立中央博物院筹备处]]以及[[中華民國外交部|外交部]]的文物精品運至[[臺灣]]；1948年，由於中央研究院史語所脫離負責籌運的「聯合辦事處」，其餘四個機關合組「中央文物聯合保管處」；1949年10月，迁到台湾的改為「[[國立中央博物圖書院館聯合管理處]]」，下設故博組、'''中博組'''、中圖組、電教組和總務組。历经变革，[[國立故宮博物院]]於1965年在台北恢復建制後，国立中央博物院筹备处至始便無形中消失。
+
+=== 1949年之后 ===
+[[File:19500309 in Nanjing.jpg|thumb|1950年3月9月，举行国立南京博物院成立典礼。]]
+1949年4月，[[渡江战役]]开始，[[中国人民解放军第三十五军]]攻占[[南京城]]。新政权成立的[[中国人民解放军南京市军事管制委员会]]随之开始接管南京各项事务。5月7日，国立中央博物院本部、[[國立北平故宮博物院|国立北平故宫博物院]]南京分院和[[朝天宫保存库|仓库]]（在[[南京朝天宫]]）被接管<ref name="a2"/>。10月，中华人民共和国建国。曾一度歸屬於中央博物院建制的北平歷史博物館（今[[中国国家博物馆]]）成為中央博物院北平分院。受中央文化部文物事业管理局领导。
+
+1950年3月，在原国立中央博物院本部，正式成立国立南京博物院，3月9日，举行成立典礼。博物院隶属于[[国家文物局|中华人民共和国文化部文物事业管理局]]，[[华东军政委员会]]文化部部长[[徐平羽]]兼任院长，副院长[[曾昭燏]]主持日常工作<ref>{{Cite web|url=https://www.njmuseum.com/zh/articleDetails?id=36916|title=1950年，中央博物院筹备处正式更名为国立南京博物院|accessdate=2026-01-03|author=|editor=|date=2019-09-25|work=|publisher=南京博物院网站|quote=|language=Zh-hans|archive-date=2026-01-12|archive-url=https://web.archive.org/web/20260112151641/https://www.njmuseum.com/zh/articleDetails?id=36916|url-status=live}}</ref>。后去“国立”二字。1953年1月1日，以[[南京市 (中华人民共和国直辖市)|南京市]]等行政区重设[[江苏省]]，[[华东军政委员会]]改建为[[华东行政委员会]]。南京博物院改属华东行政委员会文化部，亦是华东文物工作队的主要组成。南京博物院先后在[[华东大行政区]]所属的[[江苏省|江苏]]、[[福建省|福建]]、[[浙江省|浙江]]、[[安徽省|安徽]]、[[山东省|山东]]等地主持或参与发掘多处考古遗址。其中，[[曾昭燏]]、[[尹焕章]]、[[赵青芳]]等人主持发掘[[南唐二陵]]、[[青莲岗遗址]]等遗址<ref name="a1"/>。
+
+1954年起，南京博物院改属[[江苏省人民政府]]文化局。此后，南京博物院的考古调查和发掘工作以江苏境内为主<ref name="a1"/>。1958年8月，江苏省文物局决定，将在[[苏州市|苏州]][[太平天国忠王府]]的[[江苏省博物馆]]迁往南京，与南京博物院、[[江苏省文物管理委员会]][[合署办公]]，仍名南京博物院。1959年3月，完成迁馆工作<ref name="bb1" />{{Rp|1034}}。1960年起，南京博物院以“江苏历史陈列”为基本陈列。1989年，更新为“长江下游五千年文明展”，将通史陈列改为专题陈列。1999年，兴建艺术馆，设立珍宝、玉器、青铜、明清瓷器、书画、陶艺、漆艺、织绣等11个专题陈列馆<ref name="a1"/>。
+
+2009年，在[[中国共产党江苏省委员会|中共江苏省委]]、省政府支持下，南京博物院二期改扩建工程启动。2013年，完工。同年，建成江南考古工作站。2018年，[[江苏省人民政府]]下属的文化局和旅游局合并为[[江苏省文化和旅游厅]]，南京博物院为其下属的副厅级[[事业单位]]<ref name="a1">{{Cite web|url=https://www.njmuseum.com/zh/articleDetails?id=9064|title=南京博物院简介|accessdate=2025-12-26|author=|editor=|date=|work=|publisher=南京博物院网站|quote=|language=Zh-hans|archive-date=2025-12-18|archive-url=https://web.archive.org/web/20251218043810/https://www.njmuseum.com/zh/articleDetails?id=9064|url-status=live}}</ref>。
+
+==馆舍==
+
+===历史馆===
+
+[[File:Nanjing Museum big2.jpg|thumb|240px]]
+{{See also|原国立中央博物院旧址}}
+
+南京博物院的正殿又称老大殿，本是原国立中央博物院规划建设的“自然”、“人文”、“艺术”三馆中的人文馆。于1936年6月开工，因抗日战争爆发，直至1948年4月才完成了包括行政楼在内的第一期工程。1952年，此馆作为南京博物院历史陈列馆完工。在二楼设有面积2,390平方米的陈列大厅。1990年代，又按照1930年代的原图纸在底层兴建了连接二楼陈列大厅的陈列厅，共2,400平方米。
+
+此建筑由[[徐敬直]]和[[李惠伯]]设计，[[梁思成]]和[[刘敦桢]]任监管和设计顾问，采用仿辽代建筑风格，包括大殿、露台和配殿三部分，建筑面积23,000平方米。该馆位于博物院内宽大深远的草坪尽头的三层白色石台上，九开间的仿辽庑殿上敷棕色[[琉璃瓦]]，屋面平缓，[[斗栱]]粗壮。从正面远望可以看到作为背景的[[紫金山]]。
+
+历史馆共设有6个展厅，常年举办《江苏古代文明展》。展览分为七部分：
+天地造化·史前神韵，
+方国风云·吴越春秋，
+郡国华章·汉家故里，
+江东风流·六朝迭兴，
+东南都会·隋唐华彩，
+江淮多姿·宋元气象，
+盛世江南·明清辉煌。
+
+===艺术馆===
+[[File:Nanjing_Museum2.jpg|thumb|240px]]
+艺术馆即为原规划中的“艺术馆”，位于大殿前方西侧，沿续了历史馆的仿辽代建筑风格，于1999年9月落成开馆。艺术馆设有珍宝馆、青铜馆、瓷器馆。书画馆、玉器馆、织绣馆、陶艺馆、漆艺馆、民俗馆、现代艺术馆、名人书画馆等11个专题陈列展馆，展厅面积12,600平方米。
+
+===特展馆===
+特展馆拥有8、9、10、12、13、14、15等展厅，其中四个为常设展览：
+走近佛前——南京博物院藏佛像展，特展馆3F10展厅，
+精准与华美——南京博物院藏钟表精品展，特展馆4F13展厅，
+陈设清宫——南京博物院藏清代宫廷文物展，特展馆4F14展厅，
+盛世华彩——康雍乾官窑瓷器展，特展馆4F15展厅。
+
+===民国馆===
+民国馆位于艺术馆东侧地下。
+===数字馆===
+[[File:Nanjing Museum big.jpg|thumb|240px]]
+数字馆位于历史馆与特展馆之间地下。
+===非遗馆===
+设有《江苏非物质文化遗产展》、《大师工坊》、《小剧场》、《老茶馆》。
+
+===库房===
+
+南京博物院原有中山门和[[朝天宫保存库|朝天宫]]两处藏品库房，1992年11月又在历史陈列馆西侧新建一座建筑面积3,456平方米的新库房，可以同时进行文物保管和文物保护。
+
+==藏品==
+[[File:Carved Box with Figure Design.jpg|thumb|250px|雕漆，牛郎织女纹盒，清代文物]]
+[[File:Rose quartz dragon-headed censor.jpg|thumb|250px|芙蓉石螭耳盖壶]]
+[[File:Gold Beast, Nanjing Museum.jpg|thumb|250px|金兽]]
+
+南京博物院目前收藏各类文物43余万件，其中[[国宝级文物]]、[[国家一级文物]]1062件。藏品一部分接收自国立中央博物院筹备处，另一部分来自中华人民共和国建国后的考古发掘、征集、收购、捐赠、接收及交换<ref name="aa1"/>。
+
+国立中央博物院筹备处藏品的获得途径为政府拨付、征集、收购。其中，数十万件明清时期藏品，为[[國民政府]]从[[古物陈列所]]、[[國立北平故宮博物院|国立北平故宫博物院]]划归；新出土文物为[[中央古物保管委员会]]的依法拨付<ref name="a2"/>。南京博物院有数千余箱原属[[北京故宫]]的[[国宝南迁|南迁文物]]。一般认可此批文物为2211箱，总数约十万余件<ref name="a5"/>。除“一套完整的清朝皇帝婚床垫褥、清代历朝皇帝[[牌位]]”外，多为茶碗菜盘一类实用物品的瓷器<ref name="a3"/>，为明清官窑瓷器和宫廷器物。其归属权长期有争议。随故宫文物一同南迁，原属[[古物陈列所]]来自[[沈阳故宫]]和[[承德避暑山庄]]<ref name="a5"/>的5415箱行宫文物，为这两处行宫的起居用品。2004年，时任院长[[徐湖平]]称“当年已划归正在筹建的中央博物院，也就是南博前身”，“南博馆藏40万件，20多万件就是那5415箱的东西<ref name="a3"/>。”1959年3月，[[江苏省博物馆]]并入时，除1.3万件文物留苏州外，共有13万件文物、6万册图书运来南京<ref name="bb1">{{Cite book
+|author=
+|editor=主编：陈晖；副主编：谢效正等；苏州市地方志编纂委员编
+|last=
+|first=
+|date=2014
+|title=《苏州市志》（第三册）
+|url=https://zhfz.js-fz.cn/webaikn/#/detailDfz?themeType=2&groupId=12473&id=39863289&domainId=undefined&type=1
+|chapter=第四十九卷 文物；第七章 文博机构；第二节 博物馆
+|chapter-url=https://zhfz.js-fz.cn/webaikn/#/fullArticleRead?id=&title=%E8%8B%8F%E5%B7%9E%E5%B8%82%E5%BF%97&domainId=2&showType=1&themeType=2&originalKnowledgeId=15487
+|location=北京市
+|publisher=江苏凤凰科学技术出版社
+|page=
+|isbn=9787553738857
+|author-link=
+|quote=
+|language=Zh-hans
+|access-date=2025-12-27
+|archive-date=2026-03-04
+|archive-url=https://web.archive.org/web/20260304115057/https://zhfz.js-fz.cn/webaikn/#/detailDfz?themeType=2&groupId=12473&id=39863289&domainId=undefined&type=1
+|url-status=live
+}}</ref>{{Rp|1034}}。
+
+藏品的年代从旧石器时代直至当代，种类有石器、陶器、玉器、青铜器、瓷器、书画、织绣、竹木牙雕、民俗和当代艺术品等。<ref name="aa1">[https://h.bkzx.cn/search?query=%E5%8D%97%E4%BA%AC%E5%8D%9A%E7%89%A9%E9%99%A2 “南京博物院”] {{Wayback|url=https://h.bkzx.cn/search?query=%E5%8D%97%E4%BA%AC%E5%8D%9A%E7%89%A9%E9%99%A2 |date=20260212100702 }}, [[中国大百科全书]], 第二版.中国大百科全书出版社，2009年</ref>
+
+=== 18件“镇馆之宝” ===
+
+2007年，经过专家甄选和市民投票，共评出18件南京博物院“镇馆之宝”：<ref>[http://www.njmuseum.com/zh/news/content/200711/2007111918621.html 我院“镇院之宝”之谜水落石出　18件精品今日集体亮相] {{Wayback|url=http://www.njmuseum.com/zh/news/content/200711/2007111918621.html |date=20210221015450 }}.</ref>
+* “玉串饰”，新石器时代，新沂花厅新石器时代遗址出土
+* “错金银铜壶”：战国，盱眙[[南窑庄窖藏]]出土
+* “郢爰”：战国，盱眙南窑庄窖藏出土
+* “金兽”：战国至西汉，盱眙县南窑庄窖藏出土
+* “广陵王玺”：东汉，邗江甘泉山东汉墓出土
+* “错银饰青铜牛灯”：东汉，邗江甘泉山东汉墓出土
+* “鎏金镶嵌神兽铜砚盒”：东汉，徐州土山东汉墓出土
+* “青瓷神兽尊”：西晋，宜兴周墓墩M4（[[周魴|周鲂]]墓）出土
+* “[[竹林七贤与荣启期]]”模印砖画：南朝，南京西善桥南朝墓出土
+* “釉里红岁寒三友纹梅瓶”：明代，江宁孙家山明代洪武朝驸马宋琥和安成公主墓出土
+* “金蝉玉叶”（金枝玉叶）：明代，苏州五峰山博士坞明代弘治朝进士张安晚家族墓地14号墓出土
+* “银缕玉衣”：东汉，[[土山汉墓|徐州土山一号汉墓]]出土
+* “透雕人鸟兽玉饰”：新石器时代，昆山市赵陵山遗址77号墓葬出土
+* “人面兽面组合纹玉琮”：新石器时代，武进寺墩遗址4号墓葬出土
+* “金观音菩萨立像”：清代
+* “鎏金喇嘛塔”：明代，南京牛首山弘觉寺塔窖藏出土
+* “《坤舆万国全图》”：明代万历三十六年（1608）宫廷据利玛窦《坤舆万国全图》最早刻印本摹绘
+* “青花寿山福海纹炉”：明代
+* “徐渭《杂花图卷》”：明代
+* “沈寿绣品《耶稣像》”：民国
+
+===书画===
+<gallery>
+File:Giant Bamboos and Stones by Li Kan.jpg|青竹与墨石，[[李衎]] (1245-1320)
+File:Portrait of Jiang Shunfu.jpg|明代[[江舜夫]]像，15世纪
+File:Epang-Palast.jpg|乾隆四十五年[[袁耀 (清朝)|袁耀]]《[[阿房宫图]]》轴
+File:Seven Sages of the Bamboo Grove.jpg|thumb|[[竹林七贤砖印模画]]
+File:《杂花图》在南京博物院展出.jpg|徐渭《杂花图》
+File:Watching the Spring and Listening to the Wind by Tang Yin.jpg
+File:Camellia and a Lonely Bird by Zhou Shuxi.jpg
+File:Fisherman and Fisherwoman by Huang Shen.jpg
+File:Four Beauties by Ni Tian.jpg
+</gallery>
+
+===漆器===
+<gallery>
+File:Western Han rectangular lacquerware box.JPG
+File:Ming Dynasty lacquerware plate.JPG
+File:Ming Dynasty lacquered bowl.JPG
+File:Ming Dynasty mother-of-pearl and lacquer plates.JPG
+File:Lacquered box with character for luck, Qianlong Period.JPG
+File:Lacquered plate, Qianlong Period, Qing Dynasty.JPG
+</gallery>
+
+===陶瓷===
+<gallery>
+File:Western Jin Celadon pot (top) with decorations.JPG
+File:Song Dynasty porcelain box with flower design.JPG
+File:Ming Dynasty porcelain dish, Hongwu Reign Period.JPG|[[国家一级文物]]——明[[洪武]][[釉裡紅]]花卉纹盘，因明初技术原因，釉里红发黑发暗<ref name="a4"/>。所属权有争议的[[国宝南迁|南迁文物]]之一<ref name="a3"/>。
+File:Ming Dynasty porcelain jar, Hongwu Reign Period.JPG|国家一级文物——明洪武白釉荷叶盖罐<ref name="a4"/>。
+File:Ming Dynasty porcelain vase, Yongle Reign Period.JPG|国家一级文物——明[[永乐]]青花花卉纹瓷洗<ref name="a4"/>。
+File:Ming Dynasty porcelain dish, Xuande Reign Period.JPG
+File:Ming Dynasty porcelain ding vessel, Xuande Reign Period.JPG|[[国宝级文物]]——明[[宣德]]青花寿山福海纹炉<ref name="a4"/>。这座“半米高的官窑青花瓷鼎”亦是所属权有争议的[[国宝南迁|南迁文物]]之一<ref name="a3"/>。
+File:Ming Dynasty porcelain jug, Hongzhi Reign Period.JPG|国家一级文物——明[[弘治]]黄釉描金双耳瓷罐<ref name="a4"/>。
+File:Ming Dynasty porcelain vase, Zhengde Reign Period.JPG
+File:Ming Dynasty porcelain dish, Jiajing Reign Period (2).JPG
+File:Ming Dynasty porcelain bowl, Wanli Reign Period.JPG
+File:Ming Dynasty porcelain vase, Wanli Reign Period (2).JPG
+File:Ming Dynasty porcelain box, Wanli Reign Period.JPG
+File:Qing Porcelain (10152623384).jpg|国家一级文物——清[[乾隆]]蓝釉描金粉彩开光转心瓶<ref name="a4"/>。
+
+</gallery>
+
+== 歷任領導 ==
+===国立中央博物院筹备处主任===
+
+#[[傅斯年]]（1933年4月至1934年7月）
+#[[李濟|李　济]]（1934年7月至1947年5月）
+#[[杭立武]]（1947年5月起，1949年4月迁台）
+
+===南京博物院院長===
+
+#[[徐平羽]]（1950年3月至1956年1月）
+#[[曾昭燏]]（1956年1月至1964年12月）
+#[[姚迁|姚　迁]]（1964年12月至1984年11月）
+#[[梁白泉]]（1986年10月至1998年11月）
+#[[徐湖平]]（2001年2月至2005年12月）
+#[[龚良|龚　良]]（2005年12月至2022年6月）
+#[[王奇志]]（2024年12月起）
+
+===南京博物院名譽院長===
+#[[龚良|龚　良]]（2022年6月至今）
+
+==交通==
+*[[南京地铁二号线]][[明故宫站]]1号口下，沿中山东路向东走472米，位于路北。
+
+== 事件 ==
+[[File:Ming Porcelain Dish (10152435066).jpg|thumb|[[国家一级文物]]——明[[釉裡紅]]花卉纹盘，因明初技术原因，釉里红发黑发暗。断代为[[洪武]]年间<ref name="a4"/>。所属权有争议的[[国宝南迁|南迁文物]]之一<ref name="a3"/>。]]
+{{main|国宝南迁|南京博物院盜賣文物案}}
+
+1962年，[[故宫博物院]]撤销南京办事处（原故宫博物院南京分部，设于[[南京朝天宫]]）。包括2211箱、约十万件[[国宝南迁|故宫南迁文物]]在内的朝天宫库房移交给南京博物院。[[故宫博物院]]和江苏省文物局构发文，由南京博物院代管文物一年。此后，因[[三年困难时期]]、[[四清运动]]、[[文化大革命]]等因素，故宫博物院未能按时运回文物。[[改革开放]]后，故宫博物院开始重新交涉文物归还事宜。此后，2211箱文物的归属成为故宫博物院和南京博物馆，以及[[国家文物局]]和江苏省之间的争议<ref name="a5"/>。1986年至1998年担任院长的[[梁白泉]]称“当时的故宫院长[[吴仲超]]亲口表示，一年内故宫不来清点，‘2211箱’就归南博。”<ref name="a3"/>1987年，[[张忠培]]任故宫博物院院长<ref name="a5"/>，提出一年为期的口头协议不算数，2211箱文物应归故宫博物院。梁白泉称，“他还给江苏省长写信说，‘不相信南京博物院的领导竟然愚蠢到想强制霸占这批东西的地步’。嗬呀，当时我一听火冒三丈。”于是，南京博物院将2211箱文物“统统打开过，还从中遴选了最具价值的几件明清瓷器，放在南京博物院瓷器陈列馆里公开展出。当然，没有标注任何出处。”瓷器展览馆展出的第一件器物，即是2211箱文物中的明代釉里红花卉纹盘<ref name="a3"/>，定为[[国家一级文物]]<ref name="a4">{{Cite web|url=http://art.people.com.cn/n1/2018/0123/c226026-29781915.html|title=瓷中繁花——南京博物院藏精品瓷器欣赏(四)|accessdate=2025-12-26|author=|editor=潘佳佳、王鹤瑾|date=2018-01-23|work=|publisher=人民网-书画频道|quote=|language=Zh-hans|archive-date=2026-01-05|archive-url=https://web.archive.org/web/20260105110901/http://art.people.com.cn/n1/2018/0123/c226026-29781915.html|url-status=live}}</ref>。
+
+1990年代，南京博物院始终没有推进原定于1992年9月开始的南迁文物清理工作。1997年4月，[[国家文物局]]副局长[[马自树]]带队赴南京。朝天宫库房部分南迁文物已开箱，并展出。南京博物院一位副院长以无人员拒绝开展清理工作。2000年5月，国家文物局向[[江苏省人民政府]]发函，请其敦促南京博物院支持清理工作。而在2000年之后，南迁文物归属权争议减弱，但中国社会舆论“一直有很多传言，有人说丢了，有人说让日本人拿走了，到现在对公众都没有一个解答<ref name="a5">{{Cite web|url=http://art.people.com.cn/n1/2016/1205/c226026-28925126.html|title=故宫文物被地方“代管”长达55年 为何不能收回？|accessdate=2025-12-26|author=记者：宋春丹|editor=赫英海、鲁婧|date=2016-12-05|work=|publisher=本文首发于总第783期《中国新闻周刊》|quote=|language=Zh-hans|archive-date=2026-01-04|archive-url=https://web.archive.org/web/20260104200054/http://art.people.com.cn/n1/2016/1205/c226026-28925126.html|url-status=live}}</ref>。”2004年，时任院长[[徐湖平]]接受采访，坚称没有打开过2211箱文物，没有陈列展览过。展出的明代釉里红花卉纹盘来自5415箱的行宫文物<ref name="a3">{{Cite web|url=http://learning.sohu.com/2004/02/25/48/article219194865.shtml|title=十万文物盼“户口”：2211箱南迁文物最新报告|accessdate=2025-12-26|author=|editor=|date=2004-02-25|work=|publisher=解放日报|quote=南博打开过那2211箱文物吗？“没有。”2211箱文物曾经陈列展览过吗？“没有。”徐院长面对记者的再三追问，始终斩钉截铁。如果是这样，现在馆里那个明代大瓷盘哪来的？徐院长的说法是，“南博馆藏的南迁国宝，除了故宫文物，还有5415箱沈阳故宫和承德避暑山庄两处行宫的起居用品，当年已划归正在筹建的中央博物院，也就是南博前身。那只‘釉里红’大瓷盘，是行宫文物。南博馆藏40万件，20多万件就是那5415箱的东西。”|language=Zh-hans|accessdate=2019-04-07|archive-url=https://web.archive.org/web/20051223163409/http://learning.sohu.com/2004/02/25/48/article219194865.shtml|archive-date=2005-12-23|dead-url=yes}}</ref>，“5415箱的行宫文物”，当是随故宫文物一同南迁，原属[[古物陈列所]]来源于[[沈阳故宫]]和[[承德避暑山庄]]的文物<ref name="a5"/>。
+
+2023年，南京博物院举办“玉润中华——中国玉器的万年史诗图卷”特展，河南省三门峡市的[[虢國墓地|虢国博物馆]]向南博出借馆藏的19套玉器参展。其中一件玉器“西周玉鹿”在特展期间被发现鹿角出现明显缺失。河南省文物局和虢国博物馆确认该文物在出借过程中损坏，并已将此事上报至[[国家文物局]]。<ref>{{Cite news |url=https://www.bjnews.com.cn/detail/1714368491168700.html |title=河南一西周文物在出借展览中损坏，官方：已上报国家文物局 |author1=熊丽欣 |author2=韩福涛 |work=[[新京报]] |date=2024-04-29 |access-date=2025-12-22 |archive-date=2026-03-07 |archive-url=https://web.archive.org/web/20260307140049/https://www.bjnews.com.cn/detail/1714368491168700.html |url-status=live }}</ref>
+
+2025年12月，原本由收藏家[[龐萊臣]]後人捐贈給南京博物院的明代[[仇英]][[仇英江南春图卷|《江南春》圖卷]]，出現在北京[[佳士得]]拍賣公司的2025年春季藝術品拍賣預展中，估價高達8800萬元。<ref>{{cite web |title=“南京博物院藏仇英名作现身拍卖市场”追踪 |url=https://www.news.cn/local/20251219/d849d81ee2144bbc910b3c6238511066/c.html |website=新华网 |accessdate=2025-12-19 |archiveurl=https://web.archive.org/web/20251223114737/http://www.news.cn/local/20251219/d849d81ee2144bbc910b3c6238511066/c.html |archivedate=2025-12-23}}</ref><ref>{{Cite web |title=受贈明代仇英畫作竟現身拍場？南京博物院：1960年代鑑偽後已「處置」 {{!}} 大陸政經 {{!}} 兩岸 |url=https://money.udn.com/money/story/5603/9210009 |website=經濟日報 |language=zh-Hant-TW |last=經濟日報 |access-date=2025-12-18 |archive-date=2026-01-03 |archive-url=https://web.archive.org/web/20260103114350/https://money.udn.com/money/story/5603/9210009 |url-status=live }}</ref><ref>{{Cite web |title=收藏家後人向南京博物院捐贈仇英名畫 離奇現身拍賣行估價8800萬 |url=https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60304324/%E6%94%B6%E8%97%8F%E5%AE%B6%E5%BE%8C%E4%BA%BA%E5%90%91%E5%8D%97%E4%BA%AC%E5%8D%9A%E7%89%A9%E9%99%A2%E6%8D%90%E8%B4%88%E4%BB%87%E8%8B%B1%E5%90%8D%E7%95%AB-%E9%9B%A2%E5%A5%87%E7%8F%BE%E8%BA%AB%E6%8B%8D%E8%B3%A3%E8%A1%8C%E4%BC%B0%E5%83%B98800%E8%90%AC |website=香港01 |date=2025-12-17 |language=zh-HK |last=許祺安 |access-date=2025-12-18 |archive-date=2025-12-22 |archive-url=https://web.archive.org/web/20251222231626/https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60304324/%E6%94%B6%E8%97%8F%E5%AE%B6%E5%BE%8C%E4%BA%BA%E5%90%91%E5%8D%97%E4%BA%AC%E5%8D%9A%E7%89%A9%E9%99%A2%E6%8D%90%E8%B4%88%E4%BB%87%E8%8B%B1%E5%90%8D%E7%95%AB-%E9%9B%A2%E5%A5%87%E7%8F%BE%E8%BA%AB%E6%8B%8D%E8%B3%A3%E8%A1%8C%E4%BC%B0%E5%83%B98800%E8%90%AC |url-status=live }}</ref>12月23日，[[国家文物局]]、[[中共江苏省委]]、[[江苏省人民政府]]先后表示成立工作组展开调查。<ref>{{cite news |author1=蒋芳 |author2=徐壮 |title=江苏省委省政府成立调查组全面调查南京博物院文物管理问题 |url=http://society.people.com.cn/n1/2025/1223/c1008-40630436.html |accessdate=2025-12-23 |work=新华社 |date=2025-12-23 |archive-date=2025-12-24 |archive-url=https://web.archive.org/web/20251224053633/http://society.people.com.cn/n1/2025/1223/c1008-40630436.html |url-status=live }}</ref><ref>{{cite news |title=中国国家文物局调查南京博物院文物流失风波 |url=https://www.zaobao.com/realtime/china/story20251223-8003608 |accessdate=2025-12-23 |work=联合早报 |date=2025-12-23}}</ref>2026年2月9日，江苏省委省政府调查组公布调查处理情况通报，相关人员除其中5人已去世不再处理外，其余均被处理<ref>{{cite news |title=关于南京博物院《江南春》图卷等相关受赠文物管理问题调查处理情况通报 |url=https://www.news.cn/local/20260209/c438dd6cba55453493674c33a445a0d0/c.html |accessdate=2026-02-09 |work=新华社微博 |date=2026-02-09 |archive-date=2026-02-09 |archive-url=https://web.archive.org/web/20260209142226/https://www.news.cn/local/20260209/c438dd6cba55453493674c33a445a0d0/c.html |url-status=live }}</ref>。
+
+==參考文献==
+{{Reflist|25em}}
+
+==参见==
+{{Commons category|Nanjing Museum|南京博物院}}
+{{Portal|南京|历史}}
+*[[故宫博物院]]
+*[[國立故宮博物院]]
+*[[金陵图书馆]]，原中央博物院建筑群, 南京民国建筑专辑
+
+==外部链接==
+*{{official_website}}
+
+{{南京博物院}}
+{{中国中央地方共建国家级博物馆}}
+{{国家一级博物馆}}
+{{故宫|state=expanded}}
+{{江苏省全国爱国主义教育示范基地}}
+{{南京}}
+{{全国古籍重点保护单位}}
+{{规范控制}}
+[[Category:南京博物院|*]]
+[[Category:江苏省国家一级博物馆]]
+[[Category:副地厅级单位]]
+[[Category:江苏省文化和旅游厅直属事业单位]]
+[[Category:南京市全国爱国主义教育示范基地]]
+[[Category:南京市的博物馆]]
+[[Category:在南京的事业单位]]
+[[Category:1950年南京建立]]
+[[Category:1950年建立的博物馆]]
+[[Category:江苏省国家4A级旅游景区]]

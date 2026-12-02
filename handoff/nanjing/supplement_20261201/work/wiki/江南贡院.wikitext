@@ -1,0 +1,237 @@
+{{文物保护单位
+| 级别 = 省级
+| 省区市 = 江苏省
+| 名称 = 江南贡院
+| 图片 = Jiangnangongyuanpaifang.JPG
+| 说明 =2006年拍摄，明远楼前牌坊上方匾额中的江南贡院四字为[[翁同龢]]所书，2018年，匾额调至牌坊另一面。新匾额为[[言恭达]]所书龙门二字匾额<ref name="a1"/>。
+| 编号 = 
+| 分类 = 古建筑
+| 时代 = [[宋朝|宋]]－[[明]]、[[清]]
+| 所在 = [[南京市]][[秦淮区]]
+| 登录 = 1982年
+| mapframe = yes
+| mapframe-zoom = 14
+|Cat=南京市境内的江苏省文物保护单位
+}}
+'''江南贡院'''或称'''金陵贡院'''<ref name="aa2"/>，位于中华人民共和国[[江苏省]][[南京市]][[秦淮区]]城南[[秦淮河]]边，毗邻[[南京夫子庙|夫子庙]]。初为明朝[[景泰]]年间始建的[[应天府 (明朝)|应天府]][[乡试]]贡院，清代沿用，为[[江南省]]贡院。[[江南分省]]后，为[[江蘇省 (清)|江苏]]、[[安徽省 (清)|安徽]]两省共用乡试贡院。是中国古代建筑面积最大的[[科举]]考场。
+
+民国时期，为[[南京市政府 (中华民国)|南京市政府]]所在。1989年，依托于江南贡院建筑，建成江南贡院历史陈列馆，2017年，改建为[[中国科举博物馆]]。
+
+==建置沿革==
+
+=== 明代始建 ===
+
+南京地区设立贡院，开科取士可追溯至[[宋孝宗]][[乾道 (南宋)|乾道]]四年（1168年），建康知府[[史正志]]所建的[[建康府]]贡院<ref name="a3"/>。当时，南宋政府在南京举办的是建康府的县、府学考试，占地不大，人数较少。人数增多时，曾借用佛寺举办<ref name="a2">{{Cite web |url=http://www.qhzx.gov.cn/site/wszl/428.html |title=江南贡院 |accessdate=2019-09-24 |author=周道祥、史若兰 |date=2015-07-13 |work= |publisher=南京市秦淮区政协网站 |language=Zh-hans |archive-date=2019-09-24 |archive-url=https://web.archive.org/web/20190924081702/http://www.qhzx.gov.cn/site/wszl/428.html |dead-url=no }}</ref>。南宋[[景定]]二年（1261年）成书的南京地方志《[[景定建康志]]》记，建康府贡院共有房屋一百一十间，“面[[秦淮河|秦淮]]，接[[青溪]]”，远挹[[方山 (南京)|方山]]，气象雄秀<ref name="a3">{{Cite web |url=http://js.ifeng.com/humanity/his/detail_2015_01/19/3445610_0.shtml |title=揭秘：三幅老地图记录江南贡院三度扩建（图） |accessdate=2019-09-24 |author= |date=2015-07-13 |work= |publisher=凤凰网 |language=Zh-hans |archive-date=2021-02-22 |archive-url=https://web.archive.org/web/20210222083316/http://js.ifeng.com/humanity/his/detail_2015_01/19/3445610_0.shtml |dead-url=no }}</ref>。建康府贡院现今地址不详。
+
+[[明朝]]初年，[[明朝政府|明政府]]定都南京。[[洪武]]三年（1370年）<ref name="a2"/>，开始举[[乡试]]，后每三年举行一次。乡试、[[会试]]集于南京。[[永乐]]十年（1421年），明政府[[明成祖迁都北京|迁都北京]]以后，南京为[[留都]]，在南京地区仅举办[[南直隶]]乡试。终明一朝，[[应天府 (明朝)|应天府]]贡院始终是南直隶乡试场所。
+
+目前学界，关于今江南贡院建筑时间，有两种说法，一是，晚清文献<ref name="a3"/>所称永乐年间定于今址，即[[明成祖|永乐帝]]没收[[紀綱|纪纲]]、陈通、侯清等人房舍，以及府尹[[黄永元|黄公永元]]祠、[[秦桧]]之子[[秦熺|熺]]祠等建筑，改建为考试场所<ref name="a2"/><ref>{{cite journal en
+|quotes = 
+|last = 
+|first = 
+|author = 
+|coauthors = 
+|date = 2015
+|year = 
+|month = 
+|title = 《江南贡院──中国科举制度的历史见证》
+|journal = 档案与建设
+|volume = 
+|issue = 2015年第5期
+|pages = 62-64
+|publisher = 江苏省档案馆；江苏省档案学会
+|location = 江苏省南京市
+|issn = 1003-7098
+|pmid = 
+|doi = 
+|bibcode = 
+|oclc = 
+|id = 
+|url = http://www.cqvip.com/QK/97989X/201505/665227204.html
+|language = Zh-hans
+|format = 
+|accessdate = 
+|laysummary = 
+|laysource = 
+|laydate = 
+|quote = 
+|archive-date = 2021-02-20
+|archive-url = https://web.archive.org/web/20210220180042/http://www.cqvip.com/QK/97989X/201505/665227204.html
+|dead-url = no
+}}</ref>；二是，明[[南京国子监]][[祭酒]][[吳節 (宣德進士)|吴节]]撰写，立于[[天顺 (明朝)|天顺]]元年（1457年）的《应天府新建贡院记》碑所记，贡院于景泰年间定于今址。其碑记，“南京应天府为天下贡兴首，其制度亦必为四方所取法。然处设科以来，其地凡四易”。洪武初，以北城演武场为地；永乐中，移于郡学之文墀宫；[[正统 (年号)|正统]]年间，再迁于武学之讲堂。景泰初年，应天[[府尹]][[馬諒|马谅]]开始筹建贡院，咨询后得知“秦淮之阳有地廓如，前武臣没入废宅也”。应天府乡试贡院由此建立。建有以至公堂为中心的建筑群，考试号舍三千余间。[[嘉靖]]十三年（1534年），再次整修应天府贡院<ref name="aa1"/>，最高建筑——明远楼即于此时建成<ref name="a3"/>。[[万历]]年间，考试号舍增至八千余间<ref name="aa1"/>。
+
+[[明太祖]]还在秦淮河畔建立官营妓院，称为旧院或富乐院，与贡院隔河相望，原为才子佳人而设。秦淮河畔也因贡院、富乐院、夫子庙的存在而一度繁荣起来<ref>{{cite web |title=揭最早扫黄的皇帝：朱瞻基禁止官员携妓宿娼--读书--人民网 |url=http://book.people.com.cn/n/2013/0227/c69360-20620538.html |website=book.people.com.cn |publisher=羊城晚报 |accessdate=2020-06-19 |date=2013-02-27 |archive-date=2020-09-12 |archive-url=https://web.archive.org/web/20200912134320/http://book.people.com.cn/n/2013/0227/c69360-20620538.html |dead-url=no }}</ref><ref>{{cite book|author=郭保林|title=回味：沉默的风景|url=https://books.google.com/books?id=X5x9DwAAQBAJ&pg=PT179|date=1 November 2015|publisher=东方出版中心|isbn=978-7-5473-0877-6|page=179|access-date=2020-06-19|archive-date=2021-02-22|archive-url=https://web.archive.org/web/20210222083328/https://books.google.com/books?id=X5x9DwAAQBAJ&pg=PT179|dead-url=no}}</ref>。
+
+[[中国科举制度#元、明、清|清朝沿袭明代制度]]，乡试仍为三年一次。[[清代]]初期，南直隶改[[江南省]]，由此得名“江南贡院”<ref name="a3"/>。[[康熙]]年间，考试号舍已增至一万三千余间<ref name="aa1"/>。同时，[[江南分省]]，江南贡院逐成为[[江蘇省 (清)|江苏]]、[[安徽省 (清)|安徽]]两省共用乡试贡院。
+
+[[咸丰]]三年（1853年），[[太平军]]攻领[[南京城]]后，江南乡试停止。[[同治]]二年（1864年），湘军攻下南京城，江南贡院已破败，在[[曾国藩]]主持下，重修江南贡院<ref name="a3"/>。亦有研究者认为，在太平天国时期、湘军攻陷南京之战中，江南贡院未受到大的破坏<ref name="aa1"/>。同治三年（1865年）十月，重修工程竣工。次月，举行乡试<ref name="a3"/>。同治十二年（1873年），考试号舍达20644间。[[光绪]]二十九年（1903年9月28日），江南贡院举办癸卯科江南乡试。光绪三十一年（1905年），清政府下诏停办丙午科乡试、会试，正式[[中国科举制度#廢除|废除科举制度]]。江南贡院由此废置<ref name="a2"/>。
+
+=== 晚清废置至1949年 ===
+[[File:Nanjing government (1927-1949).jpg|thumb|[[南京市政府 (中华民国)|南京市政府]]]]
+与其它单属一省的贡院不同，江南贡院做为江苏、安徽两省共用乡试考场，各项费用由两省共同承担。1905年废置后，江南贡院建筑、[[地皮]]的处置在江苏、安徽两省之间产生一系列矛盾。两省政府，对如何处置、收益分配，“屡议未决”。而在贡院建筑毁坏加剧的背景下，两省终在1917年达成《苏皖两省处分贡院办法十条》，除去留为纪念的明远楼等建筑外，其余地皮及附附物全数变卖，所得分成苏六、皖四<ref name="aa1">{{cite journal en
+|quotes = 
+|last = 
+|first = 
+|author = 刘希伟
+|coauthors = 
+|date = 2014
+|year = 
+|month = 
+|title = 《科举废止后江南贡院处置过程钩沉》
+|journal = 教育与考试
+|volume = 
+|issue = 2014年第6期
+|pages = 50-57
+|publisher = 福建省教育考试院；厦门大学考试研究中心
+|location = 福建省福州市
+|issn = 1673-7865
+|pmid = 
+|doi = 
+|bibcode = 
+|oclc = 
+|id = 
+|url = http://www.cqvip.com/QK/89412X/201406/664658233.html
+|language = Zh-hans
+|format = 
+|accessdate = 
+|laysummary = 
+|laysource = 
+|laydate = 
+|quote = 
+|archive-date = 2021-02-22
+|archive-url = https://web.archive.org/web/20210222084608/http://www.cqvip.com/QK/89412X/201406/664658233.html
+|dead-url = no
+}}</ref>。
+
+1918年，设立江南贡院处分事务所，在江南贡院原址修筑一条大路，原有建筑仅除明远楼、衡鉴堂及部分号舍。其它全部辟为商肆<ref name="a2"/>。其后，安徽对贡院处分仍有异议<ref name="aa1"/>。
+
+1927年，[[南京市政府 (中华民国)|南京市政府]]设于江南贡院内。1940年，[[汪精衛政权]]在南京成立，其[[司法院 (汪精卫政权)|司法部]]、政法院设立于此<ref name="a2"/>。1945年，[[日本投降]]后，[[国民政府]]光复南京，南京市政府迁回贡院办公。
+
+=== 1949年至今 ===
+
+1949年4月下旬，解放军攻占[[南京城]]，[[南京市政府 (中华民国)|南京市政府]]溃散。新政权将新的[[南京市人民政府|南京市政府]]设于原[[国民政府考试院旧址|考试院旧址]]内。江南贡院则归新组建的南京市公安医院使用。1952年，医院改名为南京直属医院，1956年，改名[[南京市中医院]]。贡院门楼——明远楼作为医院大门使用至1980年代<ref name="a4"/>。
+
+1982年，江南贡院碑刻被列入第三批[[江苏省文物保护单位]]。明远楼列为[[南京市文物保护单位]]。1988年，依托江南贡院遗留的部分建筑，筹建南京江南贡院历史陈列馆。1989年建成<ref name="a2"/>。成为中国唯一的以反映中国科举制度为内容的专业性博物馆，坐落于南京夫子庙金陵路1号。南京江南贡院陈列馆也是研究中国科举制度的场所，收藏科举文物史料的机构。原贡院飞虹桥仍保留在南京市中医院范围内，日常可通行<ref name="a4">{{Cite web|url=http://www.njszyy.cn/about/about2.aspx|title=金陵路上的变迁|accessdate=2019-09-25|author=|date=|work=|publisher=南京市中医院网站|language=Zh-hans|archive-date=2021-02-22|archive-url=https://web.archive.org/web/20210222083357/http://www.njszyy.cn/about/about2.aspx|dead-url=no}}</ref>。
+
+2002年，江南贡院古建筑归入“贡院碑刻”，并以“江南贡院”名称，整体成为[[江苏省文物保护单位]]<ref name="a2"/>。2017年1月28日，位于江南贡院遗址的[[中国科举博物馆]]开馆<ref>{{cite web|title=南京：中国科举博物馆大年初一开馆|url=http://news.163.com/17/0128/21/CBT8VR04000187V5.html|publisher=[[新华社]]|date=2017-01-28|accessdate=2017-01-28|archive-date=2021-02-22|archive-url=https://web.archive.org/web/20210222083355/https://news.163.com/17/0128/21/CBT8VR04000187V5.html|dead-url=no}}</ref>。2018年12月29日，南京市中医院整体搬迁新址，旧址大部分归入中国科举博物馆二期。旧址内的飞虹桥取消通道功能，进行原址保护展示<ref>{{Cite web|url=http://js.people.com.cn/n2/2018/1221/c360306-32434763.html|title=南京市中医院29日搬家 旧址变身科举博物馆|accessdate=2019-09-25|author=张明、莫禹凡、刘峻、赵丹丹、余乐|date=2018-12-21|work=责编：萧潇、张鑫|publisher=人民网，来源：现代快报|language=Zh-hans|archive-date=2019-09-25|archive-url=https://web.archive.org/web/20190925053652/http://js.people.com.cn/n2/2018/1221/c360306-32434763.html|dead-url=yes}}</ref>。
+
+== 贡院建筑史 ==
+
+以现代地图测量，江南贡院全盛期占地面积约十二、三万平方米<ref name="a3"/>，东起姚家巷，西至贡院西街，南临秦淮河，北抵建康路，为夫子庙地区主要建筑群之一。
+
+现存在明清建筑仅明远楼，以及[[康熙帝]]御题碑、[[两江总督]][[鐵保|铁保]]碑、重修扩建贡院碑<ref name="a2"/>等二十余块，刻于明清及民国时期的书法碑刻<ref name="aa2"/>。
+
+=== 建筑史及遗迹 ===
+
+清代[[光绪]]年间，江南贡院除两万余间考试号舍外，另有供主考、监临、监试、巡察以及同考、提调执事等官员使用的千余间官房，以及膳食、仓库、杂役、禁卫等用房。此外，贡院还有水池、花园、桥梁、通道、岗楼等用地。占地面积为全国考场之冠。中心建筑为明远楼，此楼为四层小塔楼，亦是最高建筑<ref name="a2"/>。当时，江南贡院四周建有两重围墙，上面布满荆棘，以防夹带作弊，故世人又称贡院为“棘围”。
+
+现只剩一个四合院式结构的楼宇，只作展示当时繁荣景象的博物馆，内有一可感知贡院盛世时宏大的建筑模型图。复建有四十间考试号舍<ref name="a2"/>。
+
+江南贡院曾有三道大门（[[牌坊]]），第一道大门，时称“头门”，第二座大门，时称“仪门”，在现院街中间；第三座大门，时称“龙门”，有清代[[李渔]]所写[[楹联]]——变化鱼龙地、飞翔鸾凤天。2018年前，第三座大门匾额改龙门<ref name="a1">{{Cite web |url=http://news.jstv.com/a/20180911/5b97baabf3ca622123d008d7.shtml |title=南京夫子庙“江南贡院”牌坊换“龙门”原来是恢复原貌 |accessdate=2019-09-24 |author=李琥 |date=2018-09-11 |work=编辑：国正 |publisher=荔枝网 |language=Zh-hans |archive-url=https://web.archive.org/web/20190924080158/http://news.jstv.com/a/20180911/5b97baabf3ca622123d008d7.shtml |archive-date=2019-09-24 |dead-url=yes }}</ref>。
+
+=== 江南贡院碑刻 ===
+
+江南贡院共留存有二十余块，刻于明清及民国时期的书法碑刻。最早为明[[天顺 (明朝)|天顺]]元年（1457年）的《应天府新建贡院记》碑，最晚为民国十二年（1922年）的《金陵贡院遗迹碑记》碑（碑额）<ref name="aa2">{{cite journal en
+|quotes = 
+|last = 
+|first = 
+|author = 
+|coauthors = 
+|date = 2010
+|year = 
+|month = 
+|title = 《江南贡院碑刻揭示的科举文化》
+|journal = 东方收藏
+|volume = 
+|issue = 2010年第7期
+|pages = 11-15
+|publisher = 石狮日报社
+|location = 福建省泉州市石狮市
+|issn = 1674-683X
+|pmid = 
+|doi = 
+|bibcode = 
+|oclc = 
+|id = 
+|url = https://www.ixueshu.com/document/9b7327d7bc0f4ae9318947a18e7f9386.html
+|language = Zh-hans
+|format = 
+|accessdate = 
+|laysummary = 
+|laysource = 
+|laydate = 
+|quote = 
+|archive-date = 2021-02-22
+|archive-url = https://web.archive.org/web/20210222084623/https://www.ixueshu.com/document/9b7327d7bc0f4ae9318947a18e7f9386.html
+|dead-url = no
+}}</ref>
+*应天府新建贡院记碑<ref name="aa2"/>
+**[[南京国子监]][[祭酒]][[吳節 (宣德進士)|吴节]]撰文、南京吏部尚书[[曹義 (永樂進士)|曹义]]篆额、南京大理寺少卿〇敬书丹。应天府府尹[[馬諒|马谅]]、府丞[[陳宜|陈宜]]、治中[[沈兴范]]等立石
+**碑文中所书时间为天顺元年岁次丁丑十月吉旦
+*万寿科题名碑记（碑额）<ref name="aa2"/>
+**[[康熙]]五十二年（1713年），清廷因[[康熙帝]]六十大寿开[[恩科]]。此碑记录考试情况，并将中试的百余人题名碑上。
+**碑文中所书时间为康熙五十二年夏五月
+*[[鐵保|铁保]]手书碑<ref name="aa2"/>
+**碑文中所书时间为[[丁卯]]（[[嘉庆]]十二年）十月十二日
+*筹措朝考盘费碑<ref name="aa2"/>
+**涉及[[江宁府]]下属七县举人赴京参加会试的经费处置问题。
+**立于光绪十二年
+*金陵贡院遗迹碑记（碑额）<ref name="aa2"/>
+**江苏省长[[王瑚]]立、[[陈澹然]]撰文、[[仇繼恆|仇继恒]]书丹、[[邓顾述]]篆额、郭少生刻
+**碑文中所书时间为民国十一年仲夏
+
+== 名士 ==
+
+明清两代名人[[唐伯虎]]、[[郑板桥]]、[[吴敬梓]]、[[施耐庵]]、[[翁同龢]]、[[李鸿章]]，清末状元[[张謇]]等人皆出于此。
+
+在清一代，科考共举行112科；[[江南省]]（今江苏，安徽，上海三地）考生在江南贡院乡试中举后经殿试考中状元者，[[江苏]]籍49名、[[安徽]]籍9名，共计58名，占全国状元总数的51.78%。
+
+== 评价 ==
+
+容纳2万人的考场，上下五千年，无与伦比，代表了前现代社会中国对社会流动性的追求，堪比长城、兵马俑的中国文化代表性。
+
+== 图片集 ==
+
+{{Gallery|width=220|height=200
+|File:PSM V68 D106 The clear far seeing tower in nanjing.png|1900年代拍摄的明远楼，原为江南贡院中心。
+|File:PSM V68 D108 Rows of examination stalls at nanjing.png|号舍全景旧影
+|File:PSM V68 D108 Entrances to the examination stalls at nanjing.png|号舍旧影
+|File:Prüfungszellen-Nanking.jpg|考场内的号舍
+|File:江南贡院.JPG|明远楼
+|File:Nanjing government (1927-1949).jpg|明远楼为[[南京市政府 (中华民国)|南京市政府]]门楼时期
+|File:Jiangnan01.jpg|江南贡院牌坊，背景为明远楼，2006年拍摄
+|File:江南贡院明远楼及部分号舍 2018-3.jpg|明远楼及部分号舍，2018年拍摄
+|File:江南贡院, 2009-01-26 03.jpg|江南贡院至堂，2009年拍摄
+|File:各朝状元.JPG|唐至清各朝状元列表
+|File:清朝状元列表.JPG|清朝状元列表
+|File:难得糊涂.JPG|郑板桥的难得糊涂
+|File:Feihong Bridge in Jiangnan Gongyuan 01 2012-02.JPG|2012年拍摄，尚在[[南京市中医院]]范围内的飞虹桥。
+|File:南京中国科举博物馆.jpg|2017年中国科举博物馆建成时，拍摄的明远楼
+|File:江苏省南京市江南贡院.jpg|江南贡院四字为[[翁同龢]]所书，2018年，匾额调至牌坊另一面<ref name="a1"/>。
+|File:"Longmen" (Dragon Gate) Paifang in front of Jiangnan Examination Hall 3.jpg|龙门二字由[[言恭达]]所书<ref name="a1"/>。
+}}
+
+== 参考文献 ==
+
+{{reflist|25em}}
+
+==外部链接==
+{{cc}}
+*{{Official website|https://www.njiemuseum.com/|南京中国科举博物馆}}
+*{{OSM|n|1608062767}}
+
+{{清朝贡院}}
+{{南京市境内的江苏省文物保护单位}}
+
+{{Coord|32.02399|118.78523|format=dms|display=title}}
+
+[[Category:南京市境内的江苏省文物保护单位]]
+[[Category:南京市的博物馆]]
+[[Category:夫子庙秦淮河风光带]]
+[[Category:明朝鄉試]]
+[[Category:明朝地方政府建筑物]]
+[[Category:清朝鄉試]]
+[[Category:清朝江南省]]
+[[Category:中国贡院]]
+[[Category:15世纪南京建立]]
+[[Category:江苏省国家一级博物馆]]

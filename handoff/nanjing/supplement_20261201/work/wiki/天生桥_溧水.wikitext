@@ -1,0 +1,37 @@
+{{coord|31.645737|118.980487|display=title}}
+{{文物保护单位
+| 级别 = 省级
+| 省区市 = 江苏省
+| 名称 = 胭脂河天生桥
+| 图片 = 
+| 编号 = 
+| 分类 = 古建筑
+| 时代 = [[明朝|明]]
+| 所在 = [[江苏省]][[南京市]][[溧水区]]
+| 登录 = 1995年
+|Cat=南京市境内的江苏省文物保护单位
+}}
+'''天生桥'''位于[[南京市]]东南方48公里处的[[溧水区]][[胭脂河]]上。现被列为[[金陵四十八景|金陵新四十八景]]之一。今设有[[国家4A级旅游景区|国家4A级景区]]——[[溧水天生桥景区]]<ref name="a1"/>。
+
+[[胭脂河]]长7千米，是[[明朝]]初年即1393年-1395年，[[朱元璋]]为了开通南京[[秦淮河]]与[[太湖]]之间的漕运路线，派崇山侯李新组织数万民工开凿而成的一条人工运河，主要穿越了一座长5千米、高15-30米的山岗。开凿时“以巨石面留为桥，中凿石孔十余丈，以通舟楫，桥因势而成”，故名“天生”<ref name="a1">{{Cite web |url=https://paper.people.com.cn/rmrbhwb/html/2020-09/07/content_2007660.htm |title=天生桥靓丽迎客 |accessdate=2025-08-29 |author=文/图：周蔚倩、张玥 |editor= |date=2020-09-07 |work= |publisher=人民网，来源：《人民日报海外版》（2020年09月07日第12版） |quote= |language=Zh-hans |archive-url=https://web.archive.org/web/20250727015315/https://paper.people.com.cn/rmrbhwb/html/2020-09/07/content_2007660.htm |archive-date=2025-07-27 |url-status=live }}</ref>。
+
+天生桥长34米，宽厚8-9米，距水面36米。
+
+== 图片 ==
+<gallery>
+File:Tiansheng bridge Lishui.JPG|天生桥
+File:Tiansheng bridge Lishui2.JPG|胭脂河
+</gallery>
+
+== 注释 ==
+{{Reflist|25em}}
+
+{{南京小作品}}
+{{南京市境内的江苏省文物保护单位}}
+[[Category:南京市境内的江苏省文物保护单位]]
+[[Category:南京市明朝建筑物|T]]
+[[Category:秦淮河桥梁|T]]
+[[Category:溧水區建築物|T]]
+[[Category:江苏省明朝石桥]]
+[[Category:南京市桥梁]]
+[[Category:江苏省国家4A级旅游景区]]

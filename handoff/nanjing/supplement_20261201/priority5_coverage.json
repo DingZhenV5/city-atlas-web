@@ -1,0 +1,204 @@
+{
+ "question": "游玩与餐饮的实际共同采集范围(1 km 网格分析用)",
+ "checked_at": "2026-12-01",
+ "joint_coverage_polygon": null,
+ "joint_coverage_conclusion": "无法交付共同覆盖多边形。三类来源(Overture Places、高德榜单、文旅局名录)均未公开逐店采集边界或采集完整性说明;与杭州交接一致,joint_sampling_boundary 记 null。现有11区WGS84区界只能作底图与区县汇总,不能当作实际采集覆盖。",
+ "sources": {
+  "overture": {
+   "release": "2026-11-18.0",
+   "retrieved_at": "2026-12-01",
+   "download_bbox": "118.32,31.2,119.27,32.66",
+   "collection_date": null,
+   "upstream_update_time_range": {
+    "meta": [
+     "2026-09-14T00:00:00.000Z",
+     "2026-11-02T00:00:00.000Z"
+    ],
+    "Overture": [
+     "2026-11-11T15:48:27Z",
+     "2026-11-11T15:48:27Z"
+    ],
+    "Foursquare": [
+     "2021-02-17T00:00:00.000",
+     "2026-04-13T00:00:00.000"
+    ],
+    "AllThePlaces": [
+     "2026-09-22T21:06:32.000Z",
+     "2026-11-07T09:11:21.000Z"
+    ],
+    "Microsoft": [
+     "2021-06-04T09:15:37.997Z",
+     "2025-10-10T06:10:22.797Z"
+    ]
+   },
+   "coverage_note": "Overture Places 为多上游(Foursquare/Meta等)聚合,官方文档不发布分城市采集覆盖或完整性边界;逐条 update_time 仅反映上游更新,非实地采集日期。11区均有两类记录,但「有记录」不等于「覆盖完整」,零记录区县不存在,全部记「覆盖完整性未知」。",
+   "doc": "https://docs.overturemaps.org/guides/places/"
+  },
+  "amap_rankings": {
+   "fetched_at": "2026-12-01",
+   "coverage_note": "榜单页存在性与门店数见 district_evidence。高淳区两类榜单页均404,六合/溧水无状元榜美食页:只能证明「榜单未覆盖/未设页」,不能证明该区无门店。榜单为评选样本,非采集全量。"
+  },
+  "official_lists": {
+   "snapshot": "截至2026年8月",
+   "scenic_n": 50,
+   "museums_n": 82,
+   "coverage_note": "名录为行政评定清单,非地理采集;景区名录含「江北新区」1条(非11行政区之一),区县汇总时需注意。博物馆名录无地址字段。"
+  }
+ },
+ "district_evidence": [
+  {
+   "district": "玄武区",
+   "overture_play_n": 64,
+   "overture_food_n": 151,
+   "overture_coverage": "有记录,完整性未知",
+   "amap_shop_page": "ok",
+   "amap_shop_n": 10,
+   "amap_food_page": "ok",
+   "amap_food_n": 7,
+   "amap_coverage": "两类榜单有页",
+   "official_scenic_n": 6,
+   "official_museums_n": 16,
+   "joint_status": "两类Overture样本有记录;实际共同采集边界未确认"
+  },
+  {
+   "district": "秦淮区",
+   "overture_play_n": 52,
+   "overture_food_n": 169,
+   "overture_coverage": "有记录,完整性未知",
+   "amap_shop_page": "ok",
+   "amap_shop_n": 10,
+   "amap_food_page": "ok",
+   "amap_food_n": 10,
+   "amap_coverage": "两类榜单有页",
+   "official_scenic_n": 3,
+   "official_museums_n": 12,
+   "joint_status": "两类Overture样本有记录;实际共同采集边界未确认"
+  },
+  {
+   "district": "建邺区",
+   "overture_play_n": 16,
+   "overture_food_n": 94,
+   "overture_coverage": "有记录,完整性未知",
+   "amap_shop_page": "ok",
+   "amap_shop_n": 10,
+   "amap_food_page": "ok",
+   "amap_food_n": 3,
+   "amap_coverage": "两类榜单有页",
+   "official_scenic_n": 3,
+   "official_museums_n": 5,
+   "joint_status": "两类Overture样本有记录;实际共同采集边界未确认"
+  },
+  {
+   "district": "鼓楼区",
+   "overture_play_n": 48,
+   "overture_food_n": 124,
+   "overture_coverage": "有记录,完整性未知",
+   "amap_shop_page": "ok",
+   "amap_shop_n": 10,
+   "amap_food_page": "ok",
+   "amap_food_n": 8,
+   "amap_coverage": "两类榜单有页",
+   "official_scenic_n": 6,
+   "official_museums_n": 12,
+   "joint_status": "两类Overture样本有记录;实际共同采集边界未确认"
+  },
+  {
+   "district": "浦口区",
+   "overture_play_n": 14,
+   "overture_food_n": 55,
+   "overture_coverage": "有记录,完整性未知",
+   "amap_shop_page": "ok",
+   "amap_shop_n": 7,
+   "amap_food_page": "ok",
+   "amap_food_n": 7,
+   "amap_coverage": "两类榜单有页",
+   "official_scenic_n": 6,
+   "official_museums_n": 0,
+   "joint_status": "两类Overture样本有记录;实际共同采集边界未确认"
+  },
+  {
+   "district": "栖霞区",
+   "overture_play_n": 13,
+   "overture_food_n": 55,
+   "overture_coverage": "有记录,完整性未知",
+   "amap_shop_page": "ok",
+   "amap_shop_n": 6,
+   "amap_food_page": "ok",
+   "amap_food_n": 1,
+   "amap_coverage": "两类榜单有页",
+   "official_scenic_n": 3,
+   "official_museums_n": 6,
+   "joint_status": "两类Overture样本有记录;实际共同采集边界未确认"
+  },
+  {
+   "district": "雨花台区",
+   "overture_play_n": 11,
+   "overture_food_n": 49,
+   "overture_coverage": "有记录,完整性未知",
+   "amap_shop_page": "ok",
+   "amap_shop_n": 4,
+   "amap_food_page": "ok",
+   "amap_food_n": 3,
+   "amap_coverage": "两类榜单有页",
+   "official_scenic_n": 3,
+   "official_museums_n": 8,
+   "joint_status": "两类Overture样本有记录;实际共同采集边界未确认"
+  },
+  {
+   "district": "江宁区",
+   "overture_play_n": 20,
+   "overture_food_n": 103,
+   "overture_coverage": "有记录,完整性未知",
+   "amap_shop_page": "ok",
+   "amap_shop_n": 10,
+   "amap_food_page": "ok",
+   "amap_food_n": 5,
+   "amap_coverage": "两类榜单有页",
+   "official_scenic_n": 5,
+   "official_museums_n": 11,
+   "joint_status": "两类Overture样本有记录;实际共同采集边界未确认"
+  },
+  {
+   "district": "六合区",
+   "overture_play_n": 4,
+   "overture_food_n": 16,
+   "overture_coverage": "有记录,完整性未知",
+   "amap_shop_page": "ok",
+   "amap_shop_n": 5,
+   "amap_food_page": "404",
+   "amap_food_n": null,
+   "amap_coverage": "仅烟火小店有页,状元榜404",
+   "official_scenic_n": 5,
+   "official_museums_n": 1,
+   "joint_status": "两类Overture样本有记录;实际共同采集边界未确认"
+  },
+  {
+   "district": "溧水区",
+   "overture_play_n": 3,
+   "overture_food_n": 6,
+   "overture_coverage": "有记录,完整性未知",
+   "amap_shop_page": "ok",
+   "amap_shop_n": 4,
+   "amap_food_page": "404",
+   "amap_food_n": null,
+   "amap_coverage": "仅烟火小店有页,状元榜404",
+   "official_scenic_n": 6,
+   "official_museums_n": 1,
+   "joint_status": "两类Overture样本有记录;实际共同采集边界未确认"
+  },
+  {
+   "district": "高淳区",
+   "overture_play_n": 1,
+   "overture_food_n": 6,
+   "overture_coverage": "有记录,完整性未知",
+   "amap_shop_page": "404",
+   "amap_shop_n": null,
+   "amap_food_page": "404",
+   "amap_food_n": null,
+   "amap_coverage": "两类榜单页均404",
+   "official_scenic_n": 3,
+   "official_museums_n": 4,
+   "joint_status": "两类Overture样本有记录;实际共同采集边界未确认"
+  }
+ ]
+}

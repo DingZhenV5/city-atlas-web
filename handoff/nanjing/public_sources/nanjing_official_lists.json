@@ -1,0 +1,772 @@
+{
+  "snapshot": "截至2026年8月",
+  "publisher": "南京市文化和旅游局",
+  "sources": {
+    "scenic": "https://wlj.nanjing.gov.cn/zwfw/bszlxz/202601/t20260121_5773976.html",
+    "museums": "https://wlj.nanjing.gov.cn/zwfw/bszlxz/202506/t20250619_5589508.html"
+  },
+  "scenic": [
+    {
+      "number": 1,
+      "name": "钟山风景名胜区-中山陵园风景区",
+      "grade": "AAAAA",
+      "address": "中山门外石象路7号",
+      "district": "玄武区"
+    },
+    {
+      "number": 2,
+      "name": "夫子庙—秦淮风光带景区",
+      "grade": "AAAAA",
+      "address": "贡院西街53号",
+      "district": "秦淮区"
+    },
+    {
+      "number": 3,
+      "name": "雨花台风景区",
+      "grade": "AAAA",
+      "address": "雨花路215号",
+      "district": "雨花台区"
+    },
+    {
+      "number": 4,
+      "name": "南京中国近代史遗址博物馆（总统府景区）",
+      "grade": "AAAA",
+      "address": "长江路292号",
+      "district": "玄武区"
+    },
+    {
+      "number": 5,
+      "name": "阅江楼景区",
+      "grade": "AAAA",
+      "address": "建宁路202号",
+      "district": "鼓楼区"
+    },
+    {
+      "number": 6,
+      "name": "玄武湖景区",
+      "grade": "AAAA",
+      "address": "玄武巷1号",
+      "district": "玄武区"
+    },
+    {
+      "number": 7,
+      "name": "南京市博物馆（朝天宫景区）",
+      "grade": "AAAA",
+      "address": "朝天宫4号",
+      "district": "秦淮区"
+    },
+    {
+      "number": 8,
+      "name": "南京市明文化村（阳山碑材）景区",
+      "grade": "AAAA",
+      "address": "汤山街道阳山碑材",
+      "district": "江宁区"
+    },
+    {
+      "number": 9,
+      "name": "梅园新村纪念馆",
+      "grade": "AAAA",
+      "address": "汉府街18-1号",
+      "district": "玄武区"
+    },
+    {
+      "number": 10,
+      "name": "栖霞山风景区",
+      "grade": "AAAA",
+      "address": "栖霞街88号",
+      "district": "栖霞区"
+    },
+    {
+      "number": 11,
+      "name": "侵华日军南京大屠杀遇难同胞纪念馆",
+      "grade": "AAAA",
+      "address": "水西门大街418号",
+      "district": "建邺区"
+    },
+    {
+      "number": 12,
+      "name": "南京科技馆",
+      "grade": "AAAA",
+      "address": "紫荆花路9号",
+      "district": "雨花台区"
+    },
+    {
+      "number": 13,
+      "name": "红山森林动物园",
+      "grade": "AAAA",
+      "address": "和燕路168号",
+      "district": "玄武区"
+    },
+    {
+      "number": 14,
+      "name": "高淳老街历史文化景区",
+      "grade": "AAAA",
+      "address": "淳溪街道中山大街",
+      "district": "高淳区"
+    },
+    {
+      "number": 15,
+      "name": "珍珠泉风景区",
+      "grade": "AAAA",
+      "address": "顶山街道珍珠街178号",
+      "district": "浦口区"
+    },
+    {
+      "number": 16,
+      "name": "南京博物院",
+      "grade": "AAAA",
+      "address": "中山东路321号",
+      "district": "玄武区"
+    },
+    {
+      "number": 17,
+      "name": "高淳国际慢城",
+      "grade": "AAAA",
+      "address": "高淳桠溪街道",
+      "district": "高淳区"
+    },
+    {
+      "number": 18,
+      "name": "游子山休闲旅游区",
+      "grade": "AAAA",
+      "address": "高淳东坝街道",
+      "district": "高淳区"
+    },
+    {
+      "number": 19,
+      "name": "金牛湖景区",
+      "grade": "AAAA",
+      "address": "金牛湖街道金牛湖景区58号",
+      "district": "六合区"
+    },
+    {
+      "number": 20,
+      "name": "汤山紫清湖旅游区",
+      "grade": "AAAA",
+      "address": "汤山街道环镇北路8号",
+      "district": "江宁区"
+    },
+    {
+      "number": 21,
+      "name": "牛首山文化旅游区",
+      "grade": "AAAA",
+      "address": "宁丹大道18号",
+      "district": "江宁区"
+    },
+    {
+      "number": 22,
+      "name": "大报恩寺遗址公园景区",
+      "grade": "AAAA",
+      "address": "雨花路1号",
+      "district": "秦淮区"
+    },
+    {
+      "number": 23,
+      "name": "云幽谷旅游区",
+      "grade": "AAAA",
+      "address": "汤泉街道龙井社区",
+      "district": "浦口区"
+    },
+    {
+      "number": 24,
+      "name": "天生桥景区",
+      "grade": "AAAA",
+      "address": "天生桥大道500号",
+      "district": "溧水区"
+    },
+    {
+      "number": 25,
+      "name": "莫愁湖公园景区",
+      "grade": "AAAA",
+      "address": "水西门大街132号",
+      "district": "建邺区"
+    },
+    {
+      "number": 26,
+      "name": "平山森林公园",
+      "grade": "AAAA",
+      "address": "马鞍街道平山林场大洼工区",
+      "district": "六合区"
+    },
+    {
+      "number": 27,
+      "name": "渡江胜利纪念馆",
+      "grade": "AAAA",
+      "address": "鼓楼区渡江路1号",
+      "district": "鼓楼区"
+    },
+    {
+      "number": 28,
+      "name": "南京欢乐谷景区",
+      "grade": "AAAA",
+      "address": "南京经济技术开发区欢乐谷北路8号",
+      "district": "栖霞区"
+    },
+    {
+      "number": 29,
+      "name": "梅钢工业文化旅游区",
+      "grade": "AAAA",
+      "address": "雨花台区梅山街道梅钢路8号",
+      "district": "雨花台区"
+    },
+    {
+      "number": 30,
+      "name": "金牛湖野生动物王国",
+      "grade": "AAAA",
+      "address": "金牛湖街道野生动物王国",
+      "district": "六合区"
+    },
+    {
+      "number": 31,
+      "name": "南京河西南京眼旅游区",
+      "grade": "AAAA",
+      "address": "河西大街239号南京河西南京眼旅游区",
+      "district": "建邺区"
+    },
+    {
+      "number": 32,
+      "name": "水墨大埝旅游区",
+      "grade": "AAAA",
+      "address": "永宁街道岔琥路29号",
+      "district": "浦口区"
+    },
+    {
+      "number": 33,
+      "name": "溧水白马如意文化艺术中心（周园）",
+      "grade": "AAA",
+      "address": "白马镇白袁路88号",
+      "district": "溧水区"
+    },
+    {
+      "number": 34,
+      "name": "傅家边农业科技观光园",
+      "grade": "AAA",
+      "address": "洪蓝街道傅家边农业科技园",
+      "district": "溧水区"
+    },
+    {
+      "number": 35,
+      "name": "求雨山文化名人纪念馆",
+      "grade": "AAA",
+      "address": "江浦街道雨山路1号",
+      "district": "浦口区"
+    },
+    {
+      "number": 36,
+      "name": "宝船厂遗址景区",
+      "grade": "AAA",
+      "address": "漓江路57号",
+      "district": "鼓楼区"
+    },
+    {
+      "number": 37,
+      "name": "乌龙潭公园",
+      "grade": "AAA",
+      "address": "广州215-1号",
+      "district": "鼓楼区"
+    },
+    {
+      "number": 38,
+      "name": "大金山风景区",
+      "grade": "AAA",
+      "address": "东屏街道金山99号",
+      "district": "溧水区"
+    },
+    {
+      "number": 39,
+      "name": "石头城遗址公园",
+      "grade": "AAA",
+      "address": "石头城路1号",
+      "district": "鼓楼区"
+    },
+    {
+      "number": 40,
+      "name": "幕燕滨江风貌区",
+      "grade": "AAA",
+      "address": "永济大道9号",
+      "district": "栖霞区"
+    },
+    {
+      "number": 41,
+      "name": "方山风景区",
+      "grade": "AAA",
+      "address": "江宁区诚信大道2211号",
+      "district": "江宁区"
+    },
+    {
+      "number": 42,
+      "name": "老山森林公园景区",
+      "grade": "AAA",
+      "address": "浦口区黄山岭路90号",
+      "district": "浦口区"
+    },
+    {
+      "number": 43,
+      "name": "清凉山—国防园景区",
+      "grade": "AAA",
+      "address": "虎踞北路87号",
+      "district": "鼓楼区"
+    },
+    {
+      "number": 44,
+      "name": "大塘金香草谷",
+      "grade": "AAA",
+      "address": "谷里街道正方中路520号",
+      "district": "江宁区"
+    },
+    {
+      "number": 45,
+      "name": "无想山景区",
+      "grade": "AAA",
+      "address": "洪蓝街道无想山景区",
+      "district": "溧水区"
+    },
+    {
+      "number": 46,
+      "name": "草圣书乡旅游区",
+      "grade": "AAA",
+      "address": "浦口区江浦街道天浦路28号",
+      "district": "浦口区"
+    },
+    {
+      "number": 47,
+      "name": "桂子山石柱林景区",
+      "grade": "AAA",
+      "address": "治山街道石柱林社区",
+      "district": "六合区"
+    },
+    {
+      "number": 48,
+      "name": "梦华苑景区",
+      "grade": "AAA",
+      "address": "溧水区和凤镇凤翔路9－6号",
+      "district": "溧水区"
+    },
+    {
+      "number": 49,
+      "name": "南钢文化旅游区",
+      "grade": "AAA",
+      "address": "江北新区幸福路18号",
+      "district": "江北新区"
+    },
+    {
+      "number": 50,
+      "name": "瓜埠山景区",
+      "grade": "AA",
+      "address": "六合区新材料产业园管委会瓜埠山景区",
+      "district": "六合区"
+    }
+  ],
+  "museums": [
+    {
+      "number": 1,
+      "name": "南京博物院",
+      "district": "玄武区"
+    },
+    {
+      "number": 2,
+      "name": "中国共产党代表团梅园新村纪念馆",
+      "district": "玄武区"
+    },
+    {
+      "number": 3,
+      "name": "江宁织造博物馆",
+      "district": "玄武区"
+    },
+    {
+      "number": 4,
+      "name": "六朝博物馆",
+      "district": "玄武区"
+    },
+    {
+      "number": 5,
+      "name": "南京地质博物馆",
+      "district": "玄武区"
+    },
+    {
+      "number": 6,
+      "name": "明孝陵博物馆",
+      "district": "玄武区"
+    },
+    {
+      "number": 7,
+      "name": "孙中山纪念馆",
+      "district": "玄武区"
+    },
+    {
+      "number": 8,
+      "name": "南京抗日航空烈士纪念馆",
+      "district": "玄武区"
+    },
+    {
+      "number": 9,
+      "name": "南京古生物博物馆",
+      "district": "玄武区"
+    },
+    {
+      "number": 10,
+      "name": "南京市紫金山天文台博物馆",
+      "district": "玄武区"
+    },
+    {
+      "number": 11,
+      "name": "南京紫金山昆虫博物馆",
+      "district": "玄武区"
+    },
+    {
+      "number": 12,
+      "name": "南京清城韵翠玉博物馆",
+      "district": "玄武区"
+    },
+    {
+      "number": 13,
+      "name": "南京中国近代史遗址博物馆",
+      "district": "玄武区"
+    },
+    {
+      "number": 14,
+      "name": "南京林业大学博物馆",
+      "district": "玄武区"
+    },
+    {
+      "number": 15,
+      "name": "励志社博物馆",
+      "district": "玄武区"
+    },
+    {
+      "number": 16,
+      "name": "南京德基艺术博物馆",
+      "district": "玄武区"
+    },
+    {
+      "number": 17,
+      "name": "南京市博物馆",
+      "district": "秦淮区"
+    },
+    {
+      "number": 18,
+      "name": "太平天国历史博物馆",
+      "district": "秦淮区"
+    },
+    {
+      "number": 19,
+      "name": "南京市民俗博物馆",
+      "district": "秦淮区"
+    },
+    {
+      "number": 20,
+      "name": "南京城墙博物馆",
+      "district": "秦淮区"
+    },
+    {
+      "number": 21,
+      "name": "南京中国科举博物馆",
+      "district": "秦淮区"
+    },
+    {
+      "number": 22,
+      "name": "南京大报恩寺遗址博物馆",
+      "district": "秦淮区"
+    },
+    {
+      "number": 23,
+      "name": "南京江南丝绸文化博物馆",
+      "district": "秦淮区"
+    },
+    {
+      "number": 24,
+      "name": "南京税收博物馆",
+      "district": "秦淮区"
+    },
+    {
+      "number": 25,
+      "name": "南京市手语博物馆",
+      "district": "秦淮区"
+    },
+    {
+      "number": 26,
+      "name": "南京镜见律师博物馆",
+      "district": "秦淮区"
+    },
+    {
+      "number": 27,
+      "name": "南京钰缘泉博物馆",
+      "district": "秦淮区"
+    },
+    {
+      "number": 28,
+      "name": "南京名城老字号博物馆",
+      "district": "秦淮区"
+    },
+    {
+      "number": 29,
+      "name": "侵华日军南京大屠杀遇难同胞纪念馆",
+      "district": "建邺区"
+    },
+    {
+      "number": 30,
+      "name": "新华日报历史博物馆",
+      "district": "建邺区"
+    },
+    {
+      "number": 31,
+      "name": "南京历代云锦博物馆",
+      "district": "建邺区"
+    },
+    {
+      "number": 32,
+      "name": "南京奥林匹克博物馆",
+      "district": "建邺区"
+    },
+    {
+      "number": 33,
+      "name": "南京市广凌玉石博物馆",
+      "district": "建邺区"
+    },
+    {
+      "number": 34,
+      "name": "渡江胜利纪念馆",
+      "district": "鼓楼区"
+    },
+    {
+      "number": 35,
+      "name": "南京颜真卿纪念馆",
+      "district": "鼓楼区"
+    },
+    {
+      "number": 36,
+      "name": "南京静海寺纪念馆",
+      "district": "鼓楼区"
+    },
+    {
+      "number": 37,
+      "name": "南京大学拉贝与国际安全区纪念馆",
+      "district": "鼓楼区"
+    },
+    {
+      "number": 38,
+      "name": "鼓楼医院历史纪念馆",
+      "district": "鼓楼区"
+    },
+    {
+      "number": 39,
+      "name": "丁山社区红色记忆电影文化陈列馆",
+      "district": "鼓楼区"
+    },
+    {
+      "number": 40,
+      "name": "南京鲁迅纪念馆",
+      "district": "鼓楼区"
+    },
+    {
+      "number": 41,
+      "name": "傅抱石纪念馆",
+      "district": "鼓楼区"
+    },
+    {
+      "number": 42,
+      "name": "南京消防博物馆",
+      "district": "鼓楼区"
+    },
+    {
+      "number": 43,
+      "name": "南京金陵文化博物馆",
+      "district": "鼓楼区"
+    },
+    {
+      "number": 43,
+      "name": "南京麻凡艺术馆",
+      "district": "鼓楼区"
+    },
+    {
+      "number": 44,
+      "name": "南京师范大学博物馆",
+      "district": "鼓楼区"
+    },
+    {
+      "number": 45,
+      "name": "南京师范大学艺术教育博物馆",
+      "district": "栖霞区"
+    },
+    {
+      "number": 46,
+      "name": "南京师范大学珍稀动植物博物馆",
+      "district": "栖霞区"
+    },
+    {
+      "number": 47,
+      "name": "陶行知纪念馆",
+      "district": "栖霞区"
+    },
+    {
+      "number": 48,
+      "name": "江苏省中医药博物馆",
+      "district": "栖霞区"
+    },
+    {
+      "number": 49,
+      "name": "南京金都金箔技艺博物馆",
+      "district": "栖霞区"
+    },
+    {
+      "number": 50,
+      "name": "南京市宝缘斋博物馆",
+      "district": "栖霞区"
+    },
+    {
+      "number": 51,
+      "name": "雨花台烈士纪念馆",
+      "district": "雨花台区"
+    },
+    {
+      "number": 52,
+      "name": "南京雨花石博物馆",
+      "district": "雨花台区"
+    },
+    {
+      "number": 53,
+      "name": "南京民间抗日战争博物馆",
+      "district": "雨花台区"
+    },
+    {
+      "number": 54,
+      "name": "南京市西善桥历史文化博物馆",
+      "district": "雨花台区"
+    },
+    {
+      "number": 55,
+      "name": "梅钢厂史陈列馆",
+      "district": "雨花台区"
+    },
+    {
+      "number": 56,
+      "name": "梅山钢铁博物馆",
+      "district": "雨花台区"
+    },
+    {
+      "number": 57,
+      "name": "钢铁邮票博物馆",
+      "district": "雨花台区"
+    },
+    {
+      "number": 58,
+      "name": "钢铁数字博物馆",
+      "district": "雨花台区"
+    },
+    {
+      "number": 59,
+      "name": "南京市江宁区博物馆",
+      "district": "江宁区"
+    },
+    {
+      "number": 60,
+      "name": "郑和墓史料陈列馆",
+      "district": "江宁区"
+    },
+    {
+      "number": 61,
+      "name": "洪保墓史料陈列馆",
+      "district": "江宁区"
+    },
+    {
+      "number": 62,
+      "name": "南唐二陵史料陈列馆",
+      "district": "江宁区"
+    },
+    {
+      "number": 63,
+      "name": "南京直立人化石遗址博物馆",
+      "district": "江宁区"
+    },
+    {
+      "number": 64,
+      "name": "江苏药学博物馆",
+      "district": "江宁区"
+    },
+    {
+      "number": 65,
+      "name": "南京市江宁区民俗博物馆",
+      "district": "江宁区"
+    },
+    {
+      "number": 66,
+      "name": "南京市江宁区金陵佛教文化博物馆",
+      "district": "江宁区"
+    },
+    {
+      "number": 67,
+      "name": "江苏海事职业技术学院海事教育博物馆",
+      "district": "江宁区"
+    },
+    {
+      "number": 68,
+      "name": "南京百家湖博物馆",
+      "district": "江宁区"
+    },
+    {
+      "number": 69,
+      "name": "南京海龙红木文化博物馆",
+      "district": "江宁区"
+    },
+    {
+      "number": 71,
+      "name": "求雨山文化名人纪念馆",
+      "district": "江北新区"
+    },
+    {
+      "number": 72,
+      "name": "南京钢铁博物馆",
+      "district": "江北新区"
+    },
+    {
+      "number": 73,
+      "name": "南京指纹博物馆",
+      "district": "江北新区"
+    },
+    {
+      "number": 74,
+      "name": "江苏警官学院博物馆",
+      "district": "江北新区"
+    },
+    {
+      "number": 75,
+      "name": "近代警察史博物馆",
+      "district": "江北新区"
+    },
+    {
+      "number": 76,
+      "name": "枪械发展史陈列馆",
+      "district": "江北新区"
+    },
+    {
+      "number": 77,
+      "name": "南京市六合区博物馆",
+      "district": "六合区"
+    },
+    {
+      "number": 78,
+      "name": "南京市溧水区博物馆",
+      "district": "溧水区"
+    },
+    {
+      "number": 79,
+      "name": "南京市高淳区博物馆",
+      "district": "高淳区"
+    },
+    {
+      "number": 80,
+      "name": "南京市现代陶瓷博物馆",
+      "district": "高淳区"
+    },
+    {
+      "number": 81,
+      "name": "南京市高淳区中华绒螯蟹博物馆",
+      "district": "高淳区"
+    },
+    {
+      "number": 82,
+      "name": "西舍红色文化陈列馆",
+      "district": "高淳区"
+    }
+  ]
+}

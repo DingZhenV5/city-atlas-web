@@ -1,0 +1,752 @@
+[
+ {
+  "id": "nj:overture-25e51398-54c8-45e1-ab2c-ee00a833928f",
+  "name": "CHAGEE 霸王茶姬",
+  "district": "玄武区",
+  "original_category": "bubble_tea_shop",
+  "longitude": 118.796101,
+  "latitude": 32.0461,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-981745a9-eb2a-47d8-b93d-eb5ff91e6f8e",
+  "name": "CHAGEE 霸王茶姬",
+  "district": "玄武区",
+  "original_category": "bubble_tea_shop",
+  "longitude": 118.784313,
+  "latitude": 32.050576,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-08d60d16-5ad9-4255-84d1-1620ac7ec1d4",
+  "name": "KFC 肯德基",
+  "district": "玄武区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.82929988901469,
+  "latitude": 32.04240792073558,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-0e6737b3-b328-4da5-ad4d-7aabe89e219b",
+  "name": "KFC 肯德基",
+  "district": "玄武区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.84720057837184,
+  "latitude": 32.057359048064704,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-4f4b3b68-7eb1-4ac9-8fb5-c7c0094bc934",
+  "name": "KFC 肯德基",
+  "district": "玄武区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.77906355560481,
+  "latitude": 32.093677897302086,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-bc767afd-762a-4827-ab69-2ae978d2f346",
+  "name": "KFC 肯德基",
+  "district": "玄武区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.791064,
+  "latitude": 32.070759,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-5f07c726-d8ec-43c6-a8f5-817fa4ea4f2b",
+  "name": "Luckin Coffee 瑞幸咖啡",
+  "district": "玄武区",
+  "original_category": "coffee_shop",
+  "longitude": 118.790342,
+  "latitude": 32.049378,
+  "overture_confidence": 0.9000901746749878,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-cce76b4e-735c-44f0-8ff1-a4d0c80daf49",
+  "name": "Manner Coffee",
+  "district": "玄武区",
+  "original_category": "coffee_shop",
+  "longitude": 118.784403,
+  "latitude": 32.050503,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-7e9bafb4-5eac-4636-a16c-30cdc5a73315",
+  "name": "McDonald’s 麦当劳",
+  "district": "玄武区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.840665,
+  "latitude": 32.038915,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-1d523f5e-a513-4e30-8a1f-c07fee2a7cdd",
+  "name": "Pizza Hut 必胜客",
+  "district": "玄武区",
+  "original_category": "pizza_restaurant",
+  "longitude": 118.78153960666125,
+  "latitude": 32.09240008241267,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-94987c9c-0abc-415c-bf1c-294a2d3f5466",
+  "name": "Pizza Hut 必胜客",
+  "district": "玄武区",
+  "original_category": "pizza_restaurant",
+  "longitude": 118.77946200321165,
+  "latitude": 32.045202575487195,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-7380ed38-559b-412f-8382-81df0df4266e",
+  "name": "SUBWAY 赛百味",
+  "district": "玄武区",
+  "original_category": "sandwich_shop",
+  "longitude": 118.79101085659858,
+  "latitude": 32.05420686694084,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-636804c7-e9b4-436f-afb7-ad1ea8a55701",
+  "name": "星巴克",
+  "district": "玄武区",
+  "original_category": "coffee_shop",
+  "longitude": 118.86145174814637,
+  "latitude": 32.040618808812376,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-66a5a9f3-a1ae-417e-94ec-e41751d59ea8",
+  "name": "HEYTEA 喜茶",
+  "district": "秦淮区",
+  "original_category": "bubble_tea_shop",
+  "longitude": 118.785751,
+  "latitude": 32.02357,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-6050a901-35b9-4f1d-903e-4533a28ae5ab",
+  "name": "Little Sheep Hot Pot 小肥羊",
+  "district": "秦淮区",
+  "original_category": "asian_restaurant",
+  "longitude": 118.78203481223422,
+  "latitude": 32.03870087329447,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-87d31ac3-8834-40ea-969d-4230984909a6",
+  "name": "Luckin Coffee 瑞幸咖啡",
+  "district": "秦淮区",
+  "original_category": "coffee_shop",
+  "longitude": 118.782346,
+  "latitude": 32.039099,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-85f577f6-da3e-4ba2-b817-51929b1dd0bc",
+  "name": "Manner Coffee",
+  "district": "秦淮区",
+  "original_category": "coffee_shop",
+  "longitude": 118.805029,
+  "latitude": 31.980534,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-f063a7ec-213c-4a5d-b1e3-a9a4c4d9b295",
+  "name": "McDonald's (麦当劳)",
+  "district": "秦淮区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.78024751127678,
+  "latitude": 32.026219581075246,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-bb268f8a-c510-4c0c-af16-0833fe8189f3",
+  "name": "McDonald's 麦当劳",
+  "district": "秦淮区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.796689,
+  "latitude": 32.027666,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-da6fd7a0-b488-4b3f-9fe4-d208189b7f52",
+  "name": "Pizza Hut 必胜客",
+  "district": "秦淮区",
+  "original_category": "pizza_restaurant",
+  "longitude": 118.789576545023,
+  "latitude": 32.0418295036644,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-56051480-770d-4ba1-9d94-382d4d6a9d45",
+  "name": "Yonghe King 永和大王",
+  "district": "秦淮区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.77820587158203,
+  "latitude": 32.043365478515625,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-6ca81408-5648-4fcd-88c2-9d96b816120d",
+  "name": "Burger King 汉堡王",
+  "district": "建邺区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.73607,
+  "latitude": 31.990194,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-6f97b325-905f-4f83-9930-c58f9c226e5b",
+  "name": "Burger King 汉堡王",
+  "district": "建邺区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.74614263968802,
+  "latitude": 32.03964782092076,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-00027238-8a00-4b6f-9f2e-1552cee06a4e",
+  "name": "CHAGEE 霸王茶姬",
+  "district": "建邺区",
+  "original_category": "bubble_tea_shop",
+  "longitude": 118.736766,
+  "latitude": 32.032353,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-4e6d26ca-8bbd-4c9c-8775-27c856545726",
+  "name": "CHAGEE 霸王茶姬",
+  "district": "建邺区",
+  "original_category": "bubble_tea_shop",
+  "longitude": 118.740154,
+  "latitude": 32.02354,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-966c19fb-346a-4a9a-b9e8-aac1f2149c9d",
+  "name": "KFC 肯德基",
+  "district": "建邺区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.706242,
+  "latitude": 32.026952,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-ecebcbf9-ff07-4848-b0f1-7df4017a2c44",
+  "name": "KFC 肯德基",
+  "district": "建邺区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.692236,
+  "latitude": 31.976101,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-ef3bde64-86bd-40ce-8e99-f23621e6b44f",
+  "name": "KFC 肯德基",
+  "district": "建邺区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.713745,
+  "latitude": 31.966573,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-f7bad970-13f9-4c18-bf6d-51e9b58efe3e",
+  "name": "KFC 肯德基",
+  "district": "建邺区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.72652234081224,
+  "latitude": 32.008602185464404,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-15704ad1-12ab-4004-ad51-82a2b8597f57",
+  "name": "Manner Coffee",
+  "district": "建邺区",
+  "original_category": "coffee_shop",
+  "longitude": 118.716671,
+  "latitude": 31.995873,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-735a7061-f0ff-4cc4-9242-d334e53249a6",
+  "name": "Manner Coffee",
+  "district": "建邺区",
+  "original_category": "coffee_shop",
+  "longitude": 118.737778,
+  "latitude": 32.029876,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-d33148d4-5f27-4aae-84b5-1d05bb200fc2",
+  "name": "Manner Coffee",
+  "district": "建邺区",
+  "original_category": "coffee_shop",
+  "longitude": 118.74442,
+  "latitude": 32.023256,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-06dfcd4e-9913-42a1-9623-9bbc692bbce2",
+  "name": "McDonald's 麦当劳",
+  "district": "建邺区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.735034,
+  "latitude": 31.985962,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-44b8a4ee-c689-456b-93d2-01002d8a30d6",
+  "name": "McDonald's 麦当劳",
+  "district": "建邺区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.709508,
+  "latitude": 31.980747,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-6262df59-0bdb-4b3a-9f81-7f63bef4a662",
+  "name": "Starbucks Reserve 星巴克臻选",
+  "district": "建邺区",
+  "original_category": "coffee_shop",
+  "longitude": 118.70736090240442,
+  "latitude": 32.00072259798008,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-6d7bfd2f-d581-4201-b68f-da3d2ed0404f",
+  "name": "Starbucks Reserve 星巴克臻选",
+  "district": "建邺区",
+  "original_category": "coffee_shop",
+  "longitude": 118.738127,
+  "latitude": 32.03163,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-b732d047-d5af-4f39-925c-97338c352fcc",
+  "name": "Starbucks Reserve 星巴克臻选",
+  "district": "建邺区",
+  "original_category": "coffee_shop",
+  "longitude": 118.739578,
+  "latitude": 32.022651,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-30148782-f53e-4327-9d4f-fdcb90294766",
+  "name": "星巴克",
+  "district": "建邺区",
+  "original_category": "coffee_shop",
+  "longitude": 118.71954113245009,
+  "latitude": 32.0050122348768,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-507d673c-d6f3-4817-b5a0-4e64c06fc742",
+  "name": "KFC 肯德基",
+  "district": "鼓楼区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.772374,
+  "latitude": 32.092751,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-3f7c03eb-66c7-43e7-a4b0-87c89162b630",
+  "name": "McDonald's (麦当劳)",
+  "district": "鼓楼区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.7778429,
+  "latitude": 32.0742824,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-26acad97-ff59-4155-956c-0a0c1e7a7b92",
+  "name": "星巴克",
+  "district": "鼓楼区",
+  "original_category": "coffee_shop",
+  "longitude": 118.7788074101863,
+  "latitude": 32.048068517612855,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-631caca4-4923-4d5f-ba3f-d3f0672326c2",
+  "name": "Burger King 汉堡王",
+  "district": "浦口区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.7168469,
+  "latitude": 32.2087761,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-d3eb216b-c1f6-4b88-b8be-6c61dc329d89",
+  "name": "Burger King 汉堡王",
+  "district": "浦口区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.640549,
+  "latitude": 32.0746,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-8fb7e533-0887-4b78-8979-bb79ae9b1119",
+  "name": "McDonald's (麦当劳)",
+  "district": "浦口区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.72000827862267,
+  "latitude": 32.14051042648688,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-d542338a-4f1f-415d-a6b2-e364717ecb5e",
+  "name": "McDonald's 麦当劳",
+  "district": "浦口区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.686427,
+  "latitude": 32.113096,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-9290a6cc-8c35-4774-a8ac-986aafa5f170",
+  "name": "McDonald’s 麦当劳",
+  "district": "浦口区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.708151,
+  "latitude": 32.155778,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-0d97bd3c-4523-4d7d-8053-7364a68b47e1",
+  "name": "星巴克",
+  "district": "浦口区",
+  "original_category": "coffee_shop",
+  "longitude": 118.716299,
+  "latitude": 32.1429052,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-33d6f8c1-4692-4bcf-a9e0-fe052d68fc20",
+  "name": "星巴克",
+  "district": "浦口区",
+  "original_category": "coffee_shop",
+  "longitude": 118.715654,
+  "latitude": 32.135906,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-7f296097-43ae-4819-9e12-a0cac9a355e8",
+  "name": "KFC 肯德基",
+  "district": "栖霞区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.852204,
+  "latitude": 32.112744,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-21c31c03-813e-4e32-965c-5b1e0508162f",
+  "name": "McDonald's (麦当劳)",
+  "district": "栖霞区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.8945,
+  "latitude": 32.050848,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-dd5ff735-47a5-4328-9e4f-8aec6b6aa8ce",
+  "name": "Pizza Hut 必胜客",
+  "district": "栖霞区",
+  "original_category": "pizza_restaurant",
+  "longitude": 118.90289245714628,
+  "latitude": 32.099928505731924,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-55dc5f55-a4cc-40b1-b8bf-7938bdea3a5f",
+  "name": "南京中醫藥大學",
+  "district": "栖霞区",
+  "original_category": "chinese_restaurant",
+  "longitude": 118.9387178421,
+  "latitude": 32.103679951159,
+  "overture_confidence": 0.7155544757843018,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-d0be8436-9c79-49e2-82f2-a8ee59c1f793",
+  "name": "南京中醫藥大學",
+  "district": "栖霞区",
+  "original_category": "chinese_restaurant",
+  "longitude": 118.93801259536394,
+  "latitude": 32.09987425909913,
+  "overture_confidence": 0.7499566674232483,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-ebc80b92-2387-4df5-8052-95f28aa5083a",
+  "name": "星巴克",
+  "district": "栖霞区",
+  "original_category": "coffee_shop",
+  "longitude": 118.98166331942939,
+  "latitude": 32.12307271364923,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-a5aa511d-f5d4-4987-ade6-200e058a22e2",
+  "name": "McDonald’s 麦当劳",
+  "district": "雨花台区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.73796,
+  "latitude": 31.981962,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-c11d36c4-bba1-4172-a6ec-ff437938ea4b",
+  "name": "McDonald’s 麦当劳",
+  "district": "雨花台区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.762334,
+  "latitude": 31.971553,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-f4c7228d-0815-4bda-9822-569dd9dd3637",
+  "name": "Burger King 汉堡王",
+  "district": "江宁区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 119.049231,
+  "latitude": 32.031689,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-f923b3f8-e254-48fe-af36-84068ce6f6d1",
+  "name": "Burger King 汉堡王",
+  "district": "江宁区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.806305,
+  "latitude": 31.914417,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-4c996b5c-b52f-4d99-b5e9-700e528e3fd2",
+  "name": "CHAGEE 霸王茶姬",
+  "district": "江宁区",
+  "original_category": "bubble_tea_shop",
+  "longitude": 118.843838,
+  "latitude": 31.9514,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-576a5eae-4ae0-47bf-a290-36e7d967a6fe",
+  "name": "KFC 肯德基",
+  "district": "江宁区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.899851,
+  "latitude": 31.912443,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-6a77dca0-8d06-4541-a597-c144b031c76d",
+  "name": "KFC 肯德基",
+  "district": "江宁区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.875885,
+  "latitude": 31.731318,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-e4e1594e-95e2-4659-b751-563dc1ed0516",
+  "name": "KFC 肯德基",
+  "district": "江宁区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.810719,
+  "latitude": 31.932134,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-5c36f9ff-f893-4326-8a6a-99b670454362",
+  "name": "McDonald's (麦当劳)",
+  "district": "江宁区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.89453709532427,
+  "latitude": 31.91638790205055,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-71d9476b-0c0f-44ab-a48c-fdfa05a1e564",
+  "name": "McDonald's (麦当劳)",
+  "district": "江宁区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.85813003526133,
+  "latitude": 31.939919423763165,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-76a95d5a-c6c3-471f-a21f-1256c26d38bb",
+  "name": "McDonald's (麦当劳)",
+  "district": "江宁区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.84041835719498,
+  "latitude": 31.93395508507279,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-99a4f762-5c4c-4aca-b608-f5323812b454",
+  "name": "McDonald's (麦当劳)",
+  "district": "江宁区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.820685,
+  "latitude": 31.930342,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-5ef99eb4-95bf-412c-97e5-c954eac59e17",
+  "name": "Pizza Hut 必胜客",
+  "district": "江宁区",
+  "original_category": "pizza_restaurant",
+  "longitude": 118.83889345511403,
+  "latitude": 31.941965701008215,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-da8b8946-5680-4af1-8d10-135f48381e0c",
+  "name": "Pizza Hut 必胜客",
+  "district": "江宁区",
+  "original_category": "pizza_restaurant",
+  "longitude": 118.81460683059242,
+  "latitude": 31.954039054941248,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-dd40fe85-5335-47f1-a55e-adec0b1a0aee",
+  "name": "SUBWAY 赛百味",
+  "district": "江宁区",
+  "original_category": "sandwich_shop",
+  "longitude": 118.87219895447674,
+  "latitude": 31.732145995711804,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-a6bd23ed-6b65-4ff8-b636-b60ecf1ad173",
+  "name": "Yonghe King 永和大王",
+  "district": "江宁区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.87042,
+  "latitude": 31.733015,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-cd736b4b-3695-469b-9c0c-958504b45f04",
+  "name": "Yonghe King 永和大王",
+  "district": "江宁区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.7807996414294,
+  "latitude": 31.94511025468429,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-5dff968b-0213-4105-8f44-70ca1b9a2b18",
+  "name": "星巴克",
+  "district": "江宁区",
+  "original_category": "coffee_shop",
+  "longitude": 119.047965,
+  "latitude": 32.030181,
+  "overture_confidence": 0.8934009993076324,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-d97555f6-5a8c-470b-b64b-b80b9bd66195",
+  "name": "星巴克",
+  "district": "江宁区",
+  "original_category": "coffee_shop",
+  "longitude": 118.839514,
+  "latitude": 31.952768,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-9a524790-6e3e-4789-af55-5aaf5ba5e5f9",
+  "name": "KFC 肯德基",
+  "district": "六合区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.837168,
+  "latitude": 32.343666,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ },
+ {
+  "id": "nj:overture-b01a1a7a-35f7-411e-9e41-981250674001",
+  "name": "McDonald's (麦当劳)",
+  "district": "六合区",
+  "original_category": "fast_food_restaurant",
+  "longitude": 118.83670280499132,
+  "latitude": 32.34109112602667,
+  "overture_confidence": 0.77,
+  "branch_review": "同区同名多点，分店或重复待核对"
+ }
+]

@@ -1,0 +1,123 @@
+== absence check across ALL records ==
+大屠杀 -> NONE
+屠殺 -> NONE
+Massacre -> NONE
+浦口 -> NONE
+Pukou -> NONE
+朝天 -> [('朝天宮 Chao Tian Palace', '秦淮区', 'play')]
+阅江楼 -> [('阅江楼', '鼓楼区', 'play')]
+閱江樓 -> NONE
+栖霞山 -> [('栖霞山', '鼓楼区', 'play')]
+汤山 -> [('汤山百联奥特莱斯', '江宁区', 'food'), ('汤山百联奥特莱斯', '江宁区', 'food')]
+湯山 -> NONE
+紫清湖 -> NONE
+猿人 -> NONE
+高淳老街 -> NONE
+慢城 -> NONE
+游子山 -> NONE
+烈士纪念馆 -> NONE
+烈士紀念館 -> NONE
+明孝陵博物 -> [('明孝陵博物舘 Ming Xiaoling Mausoleum Museum', '玄武区', 'play')]
+织造 -> [('江宁织造博物馆', '玄武区', 'play'), ('江宁织造博物馆 Jiangning Imperial Silk Manufacturing Museum', '玄武区', 'play')]
+織造 -> [('江寧織造博物館', '玄武区', 'play')]
+梅园 -> [('梅园新村纪念馆', '玄武区', 'play')]
+梅園 -> NONE
+牛首 -> NONE
+佛顶 -> [('佛顶寺', '江宁区', 'play')]
+佛頂 -> [('佛頂宮', '雨花台区', 'play'), ('佛頂宮', '江宁区', 'play')]
+红山 -> [('美龄宫（小红山官邸舊址）Chiang Kai-shek Villa', '玄武区', 'play')]
+紅山 -> [('紅山動物園', '玄武区', 'play')]
+玄武湖 -> [('Xuanwu Lake Park | 玄武湖公园', '玄武区', 'play'), ('玄武湖公园', '玄武区', 'play'), ('玄武湖公园', '鼓楼区', 'play')]
+中山陵 -> [('南京大排檔 中山陵店', '玄武区', 'food'), ('南京紫金山中山陵', '玄武区', 'play')]
+钟山 -> [('南京绿地洲际酒店六楼钟山宴会厅', '鼓楼区', 'food'), ('钟山风景区   Zhongshan Mountain Scenic Area', '玄武区', 'play'), ('钟山风景名胜区', '玄武区', 'play')]
+鍾山 -> [('鍾山', '栖霞区', 'play')]
+紫金山 -> [('南京紫金山中山陵', '玄武区', 'play')]
+
+== fuzzy/alias official match candidates ==
+(2, 'Hongshan Forest Zoo', '玄武区', [('scenic-alias', '红山森林动物园')])
+(9, 'Nanjing Museum', '玄武区', [('scenic-alias', '南京博物院')])
+(10, 'Presidential Palace', '玄武区', [('scenic-alias', '南京中国近代史遗址博物馆（总统府景区）')])
+(11, 'Xu Garden', '玄武区', [('scenic-alias', '南京中国近代史遗址博物馆（总统府景区）')])
+(12, 'Xuanwu Lake Park | 玄武湖公园', '玄武区', [('scenic-alias', '玄武湖景区')])
+(13, 'Zhongshan Mountain National Park', '玄武区', [('scenic-alias', '钟山风景名胜区-中山陵园风景区')])
+(14, 'Zhongshan Tomb', '玄武区', [('scenic-alias', '钟山风景名胜区-中山陵园风景区')])
+(22, '南京古生物博物館', '玄武区', [('museum', '南京古生物博物馆')])
+(27, '南京紫金山中山陵', '玄武区', [('scenic-alias', '钟山风景名胜区-中山陵园风景区')])
+(38, '文化艺术中心', '玄武区', [('scenic', '溧水白马如意文化艺术中心（周园）')])
+(45, '梅园新村纪念馆', '玄武区', [('museum', '中国共产党代表团梅园新村纪念馆'), ('scenic', '梅园新村纪念馆'), ('scenic-alias', '梅园新村纪念馆')])
+(47, '江宁织造博物馆', '玄武区', [('museum', '江宁织造博物馆')])
+(48, '江宁织造博物馆 Jiangning Imperial Silk Manufacturing Museum', '玄武区', [('museum', '江宁织造博物馆')])
+(49, '江寧織造博物館', '玄武区', [('museum', '江宁织造博物馆')])
+(54, '玄武湖公园', '玄武区', [('scenic-alias', '玄武湖景区')])
+(59, '钟山风景区   Zhongshan Mountain Scenic Area', '玄武区', [('scenic-alias', '钟山风景名胜区-中山陵园风景区')])
+(60, '钟山风景名胜区', '玄武区', [('scenic', '钟山风景名胜区-中山陵园风景区')])
+(64, 'Chaotian Palace', '秦淮区', [('scenic-alias', '南京市博物馆（朝天宫景区）')])
+(66, 'Grand Baoen Pagoda', '秦淮区', [('scenic-alias', '大报恩寺遗址公园景区')])
+(70, 'Menara Porselen Nanjing', '秦淮区', [('scenic-alias', '大报恩寺遗址公园景区')])
+(73, 'Nanjing Fuzimiao', '秦淮区', [('scenic-alias', '夫子庙—秦淮风光带景区')])
+(79, '中國科舉博物館', '秦淮区', [('museum', '南京中国科举博物馆')])
+(80, '中山门  Zhongshan Gate', '秦淮区', [('scenic-alias', '钟山风景名胜区-中山陵园风景区')])
+(81, '六朝博物館', '秦淮区', [('museum', '六朝博物馆')])
+(85, '南京夫子庙', '秦淮区', [('scenic-alias', '夫子庙—秦淮风光带景区')])
+(86, '南京市博物館', '秦淮区', [('museum', '南京市博物馆'), ('scenic', '南京市博物馆（朝天宫景区）'), ('scenic-alias', '南京市博物馆（朝天宫景区）')])
+(87, '南京市民俗博物馆 Nanjing Folklore Museum', '秦淮区', [('museum', '南京市民俗博物馆')])
+(93, '大报恩寺', '秦淮区', [('museum', '南京大报恩寺遗址博物馆'), ('scenic', '大报恩寺遗址公园景区'), ('scenic-alias', '大报恩寺遗址公园景区')])
+(96, '太平天國歷史博物館', '秦淮区', [('museum', '太平天国历史博物馆')])
+(97, '夫子庙', '秦淮区', [('scenic-alias', '夫子庙—秦淮风光带景区')])
+(98, '孔夫子廟', '秦淮区', [('scenic-alias', '夫子庙—秦淮风光带景区')])
+(104, '朝天宮 Chao Tian Palace', '秦淮区', [('scenic-alias', '南京市博物馆（朝天宫景区）')])
+(108, '民俗博物馆', '秦淮区', [('museum', '南京市民俗博物馆'), ('museum', '南京市江宁区民俗博物馆')])
+(139, 'Nanjing Museum', '鼓楼区', [('scenic-alias', '南京博物院')])
+(140, 'Porcelain Tower of Nanjing', '鼓楼区', [('scenic-alias', '大报恩寺遗址公园景区')])
+(141, 'Qingliang Park (Nanjing)', '鼓楼区', [('scenic-alias', '清凉山—国防园景区')])
+(146, '乌龙潭公园 Wulongtan Park', '鼓楼区', [('scenic', '乌龙潭公园'), ('scenic-alias', '乌龙潭公园')])
+(149, '南京博物院', '鼓楼区', [('museum', '南京博物院'), ('scenic', '南京博物院'), ('scenic-alias', '南京博物院')])
+(150, '南京国防园 Military Park', '鼓楼区', [('scenic-alias', '清凉山—国防园景区')])
+(152, '南京石头城遗址公园 Stone City Ruins Park of Nanjing', '鼓楼区', [('scenic', '石头城遗址公园'), ('scenic-alias', '石头城遗址公园')])
+(153, '南京石頭城', '鼓楼区', [('scenic-alias', '石头城遗址公园')])
+(154, '南京靜海寺', '鼓楼区', [('museum', '南京静海寺纪念馆')])
+(162, '寶船遗址公園 Ming Dynasty Shipyard Heritage Park', '鼓楼区', [('scenic-alias', '宝船厂遗址景区')])
+(163, '栖霞山', '鼓楼区', [('scenic-alias', '栖霞山风景区')])
+(167, '清凉山公园', '鼓楼区', [('scenic-alias', '清凉山—国防园景区')])
+(168, '清凉山石头城', '鼓楼区', [('scenic-alias', '清凉山—国防园景区'), ('scenic-alias', '石头城遗址公园')])
+(169, '玄武湖公园', '鼓楼区', [('scenic-alias', '玄武湖景区')])
+(175, '阅江楼', '鼓楼区', [('scenic-alias', '阅江楼景区')])
+(182, 'Nanjing Laoshan National Forest Park', '浦口区', [('scenic-alias', '老山森林公园景区')])
+(190, '求雨山文化名人纪念馆', '浦口区', [('museum', '求雨山文化名人纪念馆'), ('scenic', '求雨山文化名人纪念馆'), ('scenic-alias', '求雨山文化名人纪念馆')])
+(210, '南京雨花台', '雨花台区', [('scenic-alias', '雨花台风景区')])
+(214, '雨花台烈士纪念碑', '雨花台区', [('scenic-alias', '雨花台风景区')])
+(215, '雨花台風景區', '雨花台区', [('scenic', '雨花台风景区'), ('scenic-alias', '雨花台风景区')])
+(216, '雨花台风景区 Rain Flower Terrace Scenic Area', '雨花台区', [('scenic', '雨花台风景区'), ('scenic-alias', '雨花台风景区')])
+(218, 'Fangshan Scenic Area   方山地质公园', '江宁区', [('scenic-alias', '方山风景区')])
+(221, 'Niushou Mountain Park', '江宁区', [('scenic-alias', '牛首山文化旅游区')])
+(223, 'Yangshan Quarry', '江宁区', [('scenic-alias', '南京市明文化村（阳山碑材）景区')])
+(227, '南京市江宁区博物馆', '江宁区', [('museum', '南京市江宁区博物馆')])
+(231, '大塘金香草谷', '江宁区', [('scenic', '大塘金香草谷'), ('scenic-alias', '大塘金香草谷')])
+(241, '金牛湖风景区 Jinniu Lake', '六合区', [('scenic-alias', '金牛湖景区')])
+(243, '天生桥', '溧水区', [('scenic-alias', '天生桥景区')])
+total candidates: 61
+
+== near-name groups (normalized name equal or containment, any district) ==
+EXACT-NORM: johnrabehouse [(4, 'John Rabe House', '玄武区', 0), (137, 'John Rabe House', '鼓楼区', 519)]
+EXACT-NORM: nanjingmuseum [(9, 'Nanjing Museum', '玄武区', 0), (139, 'Nanjing Museum', '鼓楼区', 5162)]
+EXACT-NORM: 江宁织造博物馆 [(47, '江宁织造博物馆', '玄武区', 0), (49, '江寧織造博物館', '玄武区', 465)]
+EXACT-NORM: 玄武湖公园 [(54, '玄武湖公园', '玄武区', 0), (169, '玄武湖公园', '鼓楼区', 2296)]
+EXACT-NORM: jiangnanexaminationhall [(67, 'Jiangnan Examination Hall', '秦淮区', 0), (220, 'Jiangnan Examination Hall', '江宁区', 9140)]
+EXACT-NORM: laomendongnanjingchina [(68, 'Laomendong, Nanjing, China', '秦淮区', 0), (138, 'Laomendong, Nanjing, China', '鼓楼区', 4245)]
+EXACT-NORM: 大報恩寺 [(92, '大報恩寺', '秦淮区', 0), (159, '大報恩寺', '鼓楼区', 8768)]
+EXACT-NORM: 月牙湖公园 [(102, '月牙湖公园', '秦淮区', 0), (103, '月牙湖公園', '秦淮区', 883)]
+EXACT-NORM: 佛顶宫 [(209, '佛頂宮', '雨花台区', 0), (225, '佛頂宮', '江宁区', 148)]
+
+== same-coordinate collisions (<=30m, different normalized names) ==
+29 Presidential Palace | Xu Garden | 玄武区 玄武区
+21 Presidential Palace | 煦園 | 玄武区 玄武区
+22 南京古生物博物館 | 南京古雞鳴寺 | 玄武区 玄武区
+11 江宁织造博物馆 Jiangning Imperial Silk Manufacturing Museum | 江寧織造博物館 | 玄武区 玄武区
+0 Nanjing Fuzimiao | 南京夫子庙 | 秦淮区 秦淮区
+18 六朝博物館 | 月牙湖公園 | 秦淮区 秦淮区
+14 太平天国历史陈列馆 | 瞻園 | 秦淮区 秦淮区
+12 Ink.j Gallery | Laomendong, Nanjing, China | 鼓楼区 鼓楼区
+12 Ink.j Gallery | 南京博物院 | 鼓楼区 鼓楼区
+0 Laomendong, Nanjing, China | 南京博物院 | 鼓楼区 鼓楼区
+0 Porcelain Tower of Nanjing | 大報恩寺 | 鼓楼区 鼓楼区
+0 Fourth Nanjing Yangtze Bridge | 南京长江第五大桥 | 栖霞区 栖霞区

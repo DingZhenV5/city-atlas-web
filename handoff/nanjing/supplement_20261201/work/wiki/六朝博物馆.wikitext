@@ -1,0 +1,45 @@
+{{Infobox Museum
+| name            = 六朝博物馆
+| native_name     = The Oriental Metropolitan Museum
+| native_name_lang = en
+| image           = 南京六朝博物馆.jpg
+| imagesize       = 250px
+| caption         = 博物馆大厅
+| map_type        = 
+| map_caption     = 
+| established     = 2014年8月11日<ref>{{Cite web|url = http://liuchao.njmuseumadmin.com/About/index|title = 六朝概况|author = |date = |publisher = 六朝博物館|language = zh-hans|accessdate = 2021-03-02|quote = 六朝博物馆由世界著名建筑大师贝聿铭之子--贝建中先生领衔的贝氏资深设计团队 担纲设计，体系化地将贝氏建建筑模数、贝氏建筑几何、贝氏建筑光影运用于此，于 2014年8月11日正式对外开放。|archive-date = 2021-01-22|archive-url = https://web.archive.org/web/20210122160958/http://liuchao.njmuseumadmin.com/About/index}}</ref>
+| dissolved       = 
+| location        = 中华人民共和国[[江苏省]][[南京市]]玄武区长江路302号
+| visitors        = 
+| director        = [[胡阿祥]]<ref>{{Cite web|url = https://www.sohu.com/a/329849719_260616|title = 馆长对话｜六朝博物馆：需要记住那个风雅与贵族精神的时代|author = 澎湃新聞|date = 2019-07-28|publisher = 搜狐|language = zh-hans|accessdate = 2021-03-02|quote = 新亚文化制作的《中国通史大师课》落地活动第二站前不久来到南京，六朝博物馆馆长胡阿祥在接受采访前进行了导览。}}</ref>
+| curator         = 
+| publictransit   = 
+| website         = {{url|https://liuchao.njmuseumadmin.com/}}
+| 建築師             = 贝建中
+| type            = 专题断代史博物馆
+}}
+'''六朝博物馆'''是一个专题断代史博物馆，也是组成[[南京市博物总馆]]的9家分支文博馆之一，属于南京市文化广电新闻出版局管理<ref>{{Cite web|url = http://www.jscnt.gov.cn/whzx/jdxw/201701/t20170124_45932.html|title = 南京市博物总馆晋级国家一级馆|author = |date = 2017-01-24|publisher = 江苏省文化厅|language = |accessdate = |quote = }}{{Dead link|date=2019年10月 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>。它位于[[江苏省]][[南京市]]玄武区长江路302号。
+
+六朝博物馆座落在六朝建康城考古遗址一角，负一层展厅“六朝帝都”主要是考古发掘出的一段长25米的建康宫城夯土城墙（2008年发现，原地展示）和大型排水设施遗迹（2007年在邓府巷发现），以及生活实物。地上三个楼层分别设“六朝风采”、“六朝人杰”和“回望六朝”展览，着重以审美的视角来展示南京在公元3-6世纪[[六朝]]时期作为“东方大都会”的璀璨文化。
+
+六朝博物馆于2014年8月11日竣工开放，由美国[[贝氏建筑事务所]]设计，建筑面积2.3万多平方米。展厅的空间设计重视几何形体及光影效果的运用，充分体现贝式建筑的风格<ref>{{cite web|url = http://www.njmuseumadmin.com/Stadium/index/id/6|title = 分支机构|accessdate = 2019-07-12|archive-date = 2020-08-13|archive-url = https://web.archive.org/web/20200813081622/http://www.njmuseumadmin.com/Stadium/index/id/6|dead-url = no}}</ref>。获得年度全国博物馆十大陈列精品称号。
+
+==图片==
+<gallery>
+File:20240604 Site of Jiankang in the Oriental Metropolitan Museum.jpg|thumb|博物館地下層的[[六朝建康都城遗址]]
+File:Collections and visitors in the Oriental Metropolitan Museum, Nanjing.jpg|“六朝建康人的饮食”专题展柜及其附近听取讲解员解说的游客
+</gallery>
+
+==参考==
+{{Reflist|30em}}
+
+[[Category:南京市的博物馆]]
+[[Category:东吴文化]]
+[[Category:东晋文化]]
+[[Category:刘宋文化]]
+[[Category:南齐]]
+[[Category:南梁]]
+[[Category:南陳]]
+[[Category:玄武区建筑物]]
+[[Category:2014年建立的博物馆]]
+[[Category:2014年南京建立]]

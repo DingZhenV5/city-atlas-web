@@ -1,0 +1,36 @@
+{{coord|32|05|46.64|N|118|44|28.17|E|type:landmark|display=title}}
+
+[[File:Nanjing Yuejiang Lou.jpg|thumb|阅江楼]]
+{{maplink|frame=yes|frame-width=220|zoom=15|type=shape|text=地图}}
+'''阅江楼'''位于[[中国]][[江苏]][[南京]]古城西北角的[[獅子山 (南京)|狮子山]]上，临近[[长江]]，因明初文學家宋濂所撰《閱江樓記》而聞名。
+
+[[明朝|明]][[洪武]]七年（1374年）春，明太祖[[朱元璋]]决定在京师（今[[南京]]）西北临江的[[狮子山 (南京)|狮子山]]建一楼阁，主要原因是因为朱元璋在狮子山上指挥数万伏兵，击败了劲敌[[陈友谅]]40万人马的强势进攻，为在其称帝前，建立明朝奠定了基础。朱元璋在南京称帝后，赐改卢龙山名为狮子山，下诏建楼，亲自命名为阅江楼，并以阅江楼为题，命在朝文臣职事各写一篇[[《阅江楼记》]]。[[大学士]][[宋濂]]所写一文最佳，后入选《[[古文观止]]》。建楼所用地基—平砥完工后，因為天象不吉，皇帝突然决定停建，靜待時日，後來因各種因素又拖延工期。自此造成本體均未完成，不過曾在此基礎做了瞭望塔之類的簡單建築，古地圖註記為“望江楼”，紀錄於1514年[[王陽明|王阳明]]的“登”阅江楼中。按歷史地位講，此樓算是頗為資深與重要，但因六百余年均有记无楼，直至2001年才建成的現代建築。少數人將此樓加入江南三大，列為[[江南四大名樓]]之一。<ref>{{Cite web|title=中国史上最长的“烂尾楼”，一烂就是600年|url=https://m.thepaper.cn/baijiahao_5474225|website=m.thepaper.cn|access-date=2024-09-09|archive-date=2024-09-09|archive-url=https://web.archive.org/web/20240909041017/https://m.thepaper.cn/baijiahao_5474225|dead-url=no}}</ref><ref>{{Cite web|title=中国最资深的“烂尾楼”，曾停工600年，完工后成“江南第一楼”_阅江楼|url=https://www.sohu.com/a/455439955_99917329|website=www.sohu.com|access-date=2024-09-09|archive-date=2024-09-09|archive-url=https://web.archive.org/web/20240909041016/https://www.sohu.com/a/455439955_99917329|dead-url=no}}</ref>
+
+==图片==
+<gallery>
+南京挹江门北城墙望阅江楼.jpg|挹江门北侧城墙上看阅江楼
+File:Lanterns inside YueJiang Lou.jpg|灯笼
+File:Yuejianglou01.jpg|阅江楼
+File:Paintings inside YueJiang Lou.jpg|阅江楼内[[郑和下西洋]]主题壁画
+File:Nanjing Yuejianglou Tower.JPG|阅江楼，摄于[[建宁路 (南京)|建宁路]]
+阅江楼江南第一楼牌坊.jpg|江南第一楼牌坊
+阅江楼孙中山阅江处北望.jpg|孙中山阅江处
+阅江楼下的藏兵洞朱元璋大败陈友谅的军事指挥所.jpg|阅江楼下的藏兵洞
+</gallery>
+
+==外部链接==
+*[https://web.archive.org/web/20190904081114/http://www.yuejiangtower.com/ 六百年有记无楼--江南阅江楼]
+*{{Osmway|461035531}}
+
+{{Commonscat|Yuejiang Lou|阅江楼}}
+{{维基文库|阅江楼记}}
+{{Scenery-stub}}
+{{阅江楼风景区}}
+{{十一大历史文化名楼}}
+
+{{DEFAULTSORT:Yue阅}}
+[[Category:鼓樓區建築物 (南京市)]]
+[[Category:中国楼阁]]
+[[Category:江苏省明朝建筑物]]
+[[Category:江苏省国家4A级旅游景区]]
+[[Category:2001年完工建築物]]

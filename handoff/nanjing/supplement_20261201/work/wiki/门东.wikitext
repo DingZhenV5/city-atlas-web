@@ -1,0 +1,29 @@
+'''门东'''是[[中华人民共和国]][[江苏省]][[南京市]][[秦淮区]]历史上的一个区片名，指城内南部，[[中华门 (南京)|中华门]]内东侧的市区；与中华门内西侧的“[[门西]]”地区相对。门东的东、南两面均为[[南京城墙]]，西到[[中华路 (南京)|中华路]]。[[内秦淮河]]蜿蜒贯穿全境。<ref>{{cite web|url=http://k.sina.com.cn/article_2194948720_82d4427002000bfqz.html|title=南京老门东成为江苏省首批老字号集聚街区|publisher=人民网江苏频道|access-date=2019-07-14|archive-date=2019-07-14|archive-url=https://web.archive.org/web/20190714130315/http://k.sina.com.cn/article_2194948720_82d4427002000bfqz.html}}</ref>。民国二十二年（1933年），南京市划分区属行政区域，设立门东区（第三区）。1949年以后与第四区（门西区）合并，1955年成立[[秦淮区]]。
+
+历史上，南京城南的门东与门西两区，是自南唐以来历经千年繁华的繁盛区域。门东地区的北部，是著名的[[夫子庙]]地区。21世纪初，南京市将门东地区的南部，[[马道街]]以南，北到[[剪子巷]]，南到南城墙（新民坊，即旧名贵人坊<ref>高安宁：《金陵老门东》，南京出版社，2018年</ref>），西到[[上江考棚]]，范围包括[[箍桶巷]]、[[三条营]]、[[中营]]、[[边营]]等数条街巷的区域，命名为“老门东[[历史文化街区]]”<ref>{{Cite web |title=老门东的前世今生 - 中国知网 |url=https://kns.cnki.net/kcms2/article/abstract?v=3uoqIhG8C44YLTlOAiTRKibYlV5Vjs7iNJsczffWK8Ot9R_qK5HGp_IdFTlZOpXHUzFTV4imNROsz8JzA8Z9uDJCHgf9jdTb&uniplatform=NZKPT |access-date=2023-03-03 |website=kns.cnki.net |archive-date=2023-03-30 |archive-url=https://web.archive.org/web/20230330112351/https://kns.cnki.net/kcms2/article/abstract?v=3uoqIhG8C44YLTlOAiTRKibYlV5Vjs7iNJsczffWK8Ot9R_qK5HGp_IdFTlZOpXHUzFTV4imNROsz8JzA8Z9uDJCHgf9jdTb&uniplatform=NZKPT |dead-url=no }}</ref>。在此范围内，拥有[[蒋寿山故居]]等传统历史文物建筑。2010年开始，又按传统风格复建了[[芥子园]]等传统民居，并引入艺术工作室、餐饮[[老字号]]、民俗工艺、民居酒店以及[[先锋书店]]等多种业态。2013年9月30日，箍桶巷示范段建成竣工，先行对外开放，包括一座“老门东”石牌坊。此后又陆续完成三条营等地块。2018年，老门东获选为江苏首批老字号集聚街区<ref>{{cite web|url=http://k.sina.com.cn/article_2194948720_82d4427002000bfqz.html|title=南京老门东成为江苏省首批老字号集聚街区|publisher=人民网江苏频道|access-date=2019-07-14|archive-date=2019-07-14|archive-url=https://web.archive.org/web/20190714130315/http://k.sina.com.cn/article_2194948720_82d4427002000bfqz.html}}</ref>。 
+
+==图集==
+<gallery mode="packed-hover" heights="125px">
+南京城墙俯瞰老门东06.jpg
+南京城墙俯瞰老门东10.jpg
+南京城墙俯瞰老门东02.jpg
+南京城墙俯瞰老门东17.jpg
+南京城墙俯瞰老门东07.jpg
+南京城墙俯瞰老门东03.jpg
+南京城墙俯瞰老门东04.jpg
+南京城墙俯瞰老门东12.jpg
+南京城墙俯瞰老门东16.jpg
+</gallery>
+==交通==
+===公共汽车===
+{{南京公交线路简单列表|station=老门东|G3}}
+{{南京公交线路简单列表|station=军师巷|87高峰|211|701|706}}
+{{南京公交线路简单列表|station=箍桶巷|14|46|87高峰|701|706|G2}}
+
+==參考資料==
+{{Reflist}}
+{{江苏省历史文化名城及历史文化街区}}
+
+[[Category:南京地名]]
+[[Category:秦淮区]]
+[[Category:中国历史文化街区]]

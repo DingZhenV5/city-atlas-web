@@ -1,0 +1,2162 @@
+[
+ {
+  "original_id": "nj:overture-af83bf11-4236-4560-8ff2-5b01fda6ce34",
+  "name": "左庭右院鲜牛肉火锅",
+  "branch_name": "德基广场店",
+  "address": "玄武区中山路18号德基广场2期7F",
+  "district": "玄武区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "火锅（鲜牛肉火锅）",
+  "business_status": "营业（2026-12-01核验）",
+  "status": "可纳入",
+  "reason": "大众点评德基广场店在营，地址与主表德基2期7F一致，坐标新街口德基相符。",
+  "evidence_urls": [
+   "https://m.dianping.com/shop/73563878"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "大众点评 左庭右院 德基"
+  ]
+ },
+ {
+  "original_id": "nj:overture-a91400ef-fbc0-4281-9e57-32e6f1194692",
+  "name": "捞王锅物料理 Laowang Hotpot",
+  "branch_name": "艾尚天地店",
+  "address": "玄武区中山路132号艾尚天地B座2楼",
+  "district": "玄武区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "火锅（锅物料理）",
+  "business_status": "营业（工商存续，2026-12-01）",
+  "status": "可纳入",
+  "reason": "主表无地址；坐标118.779,32.050匹配中山路132号艾尚天地，捞王南京艾尚店工商存续。",
+  "evidence_urls": [],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "捞王 南京 艾尚天地 地址",
+   "工商 捞王 南京"
+  ]
+ },
+ {
+  "original_id": "nj:overture-e1683d3e-ef4f-4c04-a10d-d441d5f3be09",
+  "name": "海底捞火锅",
+  "branch_name": "环亚凯瑟琳广场店",
+  "address": "玄武区北京东路1号环亚凯瑟琳广场2楼",
+  "district": "玄武区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "火锅",
+  "business_status": "营业（2026-12-01核验）",
+  "status": "可纳入",
+  "reason": "携程/地图显示凯瑟琳广场2楼海底捞在营，地址与主表一致，坐标北京东路1号相符。",
+  "evidence_urls": [],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "海底捞 南京 凯瑟琳广场 携程",
+   "海底捞 北京东路1号"
+  ]
+ },
+ {
+  "original_id": "nj:overture-1a672850-584f-47e4-9aee-acc03935509c",
+  "name": "金中鸭血粉丝汤",
+  "branch_name": "珠江路店",
+  "address": "玄武区珠江路1号（金鹰天地斜对面，近麦当劳）",
+  "district": "玄武区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "鸭血粉丝汤",
+  "business_status": "营业（携程2025-01-23快照）",
+  "status": "可纳入",
+  "reason": "百度百科词条证实珠江路店真实存在；3条同meta record_id 1346144092193559为同店重复，本条坐标最接近珠江路1号，保留为代表。",
+  "evidence_urls": [
+   "https://baike.baidu.com/item/金中鸭血粉丝汤（珠江路店）/14233717"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "金中鸭血粉丝汤 珠江路1号",
+   "金中鸭血粉丝汤 百度百科"
+  ]
+ },
+ {
+  "original_id": "nj:overture-484fe526-34fe-4332-a410-ffdf69845b49",
+  "name": "金中鸭血粉丝汤",
+  "branch_name": "珠江路店（重复）",
+  "address": "玄武区珠江路1号",
+  "district": "玄武区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "鸭血粉丝汤",
+  "business_status": "营业（同店）",
+  "status": "疑似重复",
+  "reason": "与acc03935509c/325c54a65cf2同meta record_id 1346144092193559，同源POI重复，建议合并保留acc03935509c。",
+  "evidence_urls": [
+   "https://baike.baidu.com/item/金中鸭血粉丝汤（珠江路店）/14233717"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "金中鸭血粉丝汤 珠江路"
+  ]
+ },
+ {
+  "original_id": "nj:overture-ea8fd124-1c8c-4c16-a331-325c54a65cf2",
+  "name": "金中鸭血粉丝汤",
+  "branch_name": "珠江路店（重复）",
+  "address": "玄武区珠江路1号",
+  "district": "玄武区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "鸭血粉丝汤",
+  "business_status": "营业（同店）",
+  "status": "疑似重复",
+  "reason": "同meta record_id 1346144092193559，同源POI重复，建议合并保留acc03935509c。",
+  "evidence_urls": [
+   "https://baike.baidu.com/item/金中鸭血粉丝汤（珠江路店）/14233717"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "金中鸭血粉丝汤 珠江路"
+  ]
+ },
+ {
+  "original_id": "nj:overture-686fd68e-a5fb-45da-8963-4294d05ea01a",
+  "name": "金原鸭血粉丝汤",
+  "branch_name": "南京站店（待证）",
+  "address": "玄武区南京站附近（具体门牌未证实）",
+  "district": "玄武区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "鸭血粉丝汤",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "坐标118.791,32.088在南京站附近合理，但未找到金原南京站店直接证据；已知分店为锁金村总店/科巷39号/红庙9号/羊皮巷24号/洪武路261号/龙西路春江新城。注意南京站候车室二楼为回味鸭血粉丝汤(龙蟠路111号)而非金原。",
+  "evidence_urls": [
+   "https://map.baidu.com/place/7ab578dfc6d411bc882fb5f6"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "金原鸭血粉丝汤 南京站",
+   "金原鸭血粉丝汤 分店 地址"
+  ]
+ },
+ {
+  "original_id": "nj:overture-f19c07c3-66c3-496e-9a96-f5f5129d01fd",
+  "name": "Haidilao Hot Pot",
+  "branch_name": "太平南路新世纪广场店",
+  "address": "秦淮区太平南路1号新世纪广场4楼F4-407",
+  "district": "秦淮区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "火锅",
+  "business_status": "营业（2026-12-01核验）",
+  "status": "可纳入",
+  "reason": "腾讯地图POI证实太平南路1号新世纪广场4楼海底捞，地址与主表一致，坐标大行宫相符。",
+  "evidence_urls": [
+   "https://map.qq.com/m/detail/poi/poid=9675089359631767141"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "海底捞 太平南路1号 新世纪广场",
+   "海底捞 大行宫"
+  ]
+ },
+ {
+  "original_id": "nj:overture-6050a901-35b9-4f1d-903e-4533a28ae5ab",
+  "name": "Little Sheep Hot Pot 小肥羊",
+  "branch_name": "秦淮店（疑歇业）",
+  "address": "秦淮区太平南路535号旧址附近（待证）",
+  "district": "秦淮区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "火锅（asian_restaurant）",
+  "business_status": "疑歇业（2026-12-01）",
+  "status": "待核验",
+  "reason": "2012豆瓣帖列小肥羊太平南路535号店；2026年仅存小肥羊·回转小火锅(荔枝广场店,鼓楼北京东路)。本条Foursquare record_id 4f6b18dde4b026c4ac892417与c1e9ad26不同源，非同店重复；坐标新街口南距太平南路535号约500米，疑歇业。",
+  "evidence_urls": [
+   "https://m.douban.com/group/topic/31582161",
+   "https://m.dianping.com/ugcdetail/301240784"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "小肥羊 南京 太平南路",
+   "小肥羊 南京 2026 门店"
+  ]
+ },
+ {
+  "original_id": "nj:overture-c1e9ad26-d1a9-4001-9002-56caaf5ee105",
+  "name": "Little Sheep Hot Pot 小肥羊",
+  "branch_name": "秦淮店（疑歇业）",
+  "address": "秦淮区（地址仅\"中国\"，待证）",
+  "district": "秦淮区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "火锅",
+  "business_status": "疑歇业（2026-12-01）",
+  "status": "待核验",
+  "reason": "主表地址仅\"中国\"；Foursquare record_id 4bf519ac98ac0f4791ac64a8与4533a28ae5ab不同源；坐标118.788,32.035接近太平南路535号旧址，两条相距约640米非同点，疑歇业。",
+  "evidence_urls": [
+   "https://m.douban.com/group/topic/31582161",
+   "https://www.bilibili.com/video/BV1mHfMBjEgF"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "小肥羊 南京 太平南路535",
+   "小肥羊 南京 歇业"
+  ]
+ },
+ {
+  "original_id": "nj:overture-78e74547-43dc-41d3-9609-73a4d738b067",
+  "name": "回味鸭血粉丝汤",
+  "branch_name": "南京南站店（错位+重复）",
+  "address": "雨花台区玉兰路98号南京南站F3层JC-3-3-2号",
+  "district": "雨花台区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "鸭血粉丝汤",
+  "business_status": "营业（南站店）",
+  "status": "疑似重复",
+  "reason": "真实南站店在雨花台区玉兰路98号南京南站F3；主表坐标118.781,32.041在新街口距南站约7-8公里，严重错位且区县应雨花台非秦淮；与34a46613e350同meta record_id 120047701461490为重复。 地址证据:百度百科词条14336320与360地图(2026-12-01复核)。",
+  "evidence_urls": [
+   "https://baike.baidu.com/item/%E5%9B%9E%E5%91%B3%E9%B8%AD%E8%A1%80%E7%B2%89%E4%B8%9D%E6%B1%A4%EF%BC%88%E5%8D%97%E4%BA%AC%E5%8D%97%E7%AB%99%E5%BA%97%EF%BC%89/14336320",
+   "https://ditu.so.com/?pid=d10fa1f0c4de6ee2&src=seo"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "回味鸭血粉丝汤 南京南站 地址",
+   "回味 南京南站 F3",
+   "玉兰路98号"
+  ]
+ },
+ {
+  "original_id": "nj:overture-c74d0386-8a89-4f3d-8e05-0e984ecced15",
+  "name": "回味鸭血粉丝汤",
+  "branch_name": "金轮大厦店",
+  "address": "鼓楼区汉中路108号金轮大厦1楼",
+  "district": "鼓楼区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "鸭血粉丝汤",
+  "business_status": "营业（大众点评在营）",
+  "status": "可纳入",
+  "reason": "大众点评shop/58257911营业中，地址汉中路108号金轮大厦；主表标秦淮，实际属鼓楼区华侨路街道，坐标大致相符，建议区县改鼓楼。",
+  "evidence_urls": [
+   "https://wap.dianping.com/shop/58257911"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "回味鸭血粉丝汤 金轮大厦 汉中路108"
+  ]
+ },
+ {
+  "original_id": "nj:overture-e0076ab8-0930-4216-8157-6ea53c513a1c",
+  "name": "回味鸭血粉丝汤",
+  "branch_name": "瞻园奥特莱斯店",
+  "address": "秦淮区瞻园路9号瞻园奥特莱斯1层（近西牌坊，旧称东牌楼路4号）",
+  "district": "秦淮区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "鸭血粉丝汤",
+  "business_status": "营业（2026-12-01核验）",
+  "status": "可纳入",
+  "reason": "现址瞻园路9号瞻园奥特莱斯1层，东牌楼路4号为旧称；坐标夫子庙西牌坊相符。",
+  "evidence_urls": [],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "回味鸭血粉丝汤 东牌楼路4号",
+   "回味 瞻园路 瞻园奥特莱斯"
+  ]
+ },
+ {
+  "original_id": "nj:overture-e13e111e-02bf-4374-9e7d-34a46613e350",
+  "name": "回味鸭血粉丝汤",
+  "branch_name": "南京南站店（错位+重复）",
+  "address": "雨花台区玉兰路98号南京南站F3层JC-3-3-2号",
+  "district": "雨花台区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "鸭血粉丝汤",
+  "business_status": "营业（南站店）",
+  "status": "疑似重复",
+  "reason": "同meta record_id 120047701461490与73a4d738b067重复；坐标118.783,32.021在夫子庙距南站约7公里，严重错位，区县应雨花台。建议合并保留一条并修正坐标/区县。 地址证据:百度百科词条14336320与360地图(2026-12-01复核)。",
+  "evidence_urls": [
+   "https://baike.baidu.com/item/%E5%9B%9E%E5%91%B3%E9%B8%AD%E8%A1%80%E7%B2%89%E4%B8%9D%E6%B1%A4%EF%BC%88%E5%8D%97%E4%BA%AC%E5%8D%97%E7%AB%99%E5%BA%97%EF%BC%89/14336320",
+   "https://ditu.so.com/?pid=d10fa1f0c4de6ee2&src=seo"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "回味鸭血粉丝汤 南京南站",
+   "玉兰路98号"
+  ]
+ },
+ {
+  "original_id": "nj:overture-d5693629-33c6-47f0-ad7e-22755d78bc13",
+  "name": "海底捞火锅 Haidilao Hot Pot",
+  "branch_name": "长乐路通服大厦店",
+  "address": "秦淮区长乐路5号通服大厦4层",
+  "district": "秦淮区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "火锅",
+  "business_status": "营业（浦发门店列表\"南京一店\"）",
+  "status": "可纳入",
+  "reason": "浦发银行海底捞门店列表列长乐路通服大厦店；主表\"3 Changle Rd\"应为长乐路5号，坐标长乐路相符。",
+  "evidence_urls": [
+   "https://ccc.spdb.com.cn"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "海底捞 长乐路 通服大厦",
+   "海底捞 南京一店 浦发"
+  ]
+ },
+ {
+  "original_id": "nj:overture-18a79eee-b760-4de9-9741-fa5241cbcf3a",
+  "name": "重庆刘一手火锅（夫子庙店）",
+  "branch_name": "夫子庙店（待证）",
+  "address": "秦淮区夫子庙景区金陵春美食城三层（待证）",
+  "district": "秦淮区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "火锅",
+  "business_status": "疑歇业（2026-12-01）",
+  "status": "待核验",
+  "reason": "未找到刘一手夫子庙分店证据；现存江宁将军大道9号/鑫海洋百货、南湖旗舰店等；金陵春现为\"金陵家宴·金陵春南京菜(夫子庙店)大石坝街79号\"非火锅，疑歇业或品牌混淆。",
+  "evidence_urls": [],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "刘一手火锅 夫子庙 金陵春",
+   "重庆刘一手 南京 分店"
+  ]
+ },
+ {
+  "original_id": "nj:overture-cc1d1f2b-1580-47e6-9331-a6fed6148975",
+  "name": "鸡鸣汤包",
+  "branch_name": "金沙井店",
+  "address": "秦淮区双塘街道金沙井1号",
+  "district": "秦淮区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "汤包",
+  "business_status": "营业（携程快照）",
+  "status": "可纳入",
+  "reason": "携程美食页证实秦淮区金沙井1号鸡鸣汤包；与b195ffcda94e同meta record_id 246479642638339，本条坐标秦淮金沙井相符，保留为代表。",
+  "evidence_urls": [
+   "https://m.ctrip.com/html5/you/foods/9/22622753.html"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "鸡鸣汤包 金沙井1号",
+   "鸡鸣汤包 秦淮"
+  ]
+ },
+ {
+  "original_id": "nj:overture-defe62d7-f48c-4f7c-ae22-36e6c1ad2c28",
+  "name": "京一顺老北京火锅",
+  "branch_name": "金奥国际购物中心店",
+  "address": "建邺区江东中路329号金奥国际购物中心B1",
+  "district": "建邺区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "火锅（老北京火锅）",
+  "business_status": "营业（2025元通指南）",
+  "status": "可纳入",
+  "reason": "2017百家号+2025元通指南证实金奥B1京一顺；另有NOS年轻力中心店江东中路305号（可能迁址）。坐标金奥相符。",
+  "evidence_urls": [],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "京一顺 金奥 江东中路329",
+   "京一顺老北京火锅 南京"
+  ]
+ },
+ {
+  "original_id": "nj:overture-db5f11bd-5f1b-4917-8c6e-b195ffcda94e",
+  "name": "鸡鸣汤包",
+  "branch_name": "金沙井店（建邺错位+重复）",
+  "address": "秦淮区双塘街道金沙井1号（真实地址）",
+  "district": "秦淮区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "汤包",
+  "business_status": "营业（同店）",
+  "status": "疑似重复",
+  "reason": "同meta record_id 246479642638339与a6fed6148975重复；主表标建邺且坐标118.723,31.990在河西，跨区错位（金沙井实属秦淮），建议合并保留秦淮条。",
+  "evidence_urls": [
+   "https://m.ctrip.com/html5/you/foods/9/22622753.html"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "鸡鸣汤包 金沙井 建邺"
+  ]
+ },
+ {
+  "original_id": "nj:overture-f477102e-ce68-490b-a48a-d6fa71742e2f",
+  "name": "一品小火鍋",
+  "branch_name": "草场门大街店",
+  "address": "鼓楼区草场门大街100号-1",
+  "district": "鼓楼区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "火锅（小火锅）",
+  "business_status": "营业（百度地图快照）",
+  "status": "可纳入",
+  "reason": "百度地图place证实草场门大街100号-1一品小火锅，地址与主表一致，坐标龙江相符。",
+  "evidence_urls": [
+   "https://map.baidu.com/place/f9fd606263df75060e0e6b95"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "一品小火锅 草场门大街100"
+  ]
+ },
+ {
+  "original_id": "nj:overture-208766c7-5e7b-452f-a03a-019ff2ee80a2",
+  "name": "海底捞火锅",
+  "branch_name": "龙园西路黄河大厦店",
+  "address": "鼓楼区龙园西路58号黄河大厦2楼C区",
+  "district": "鼓楼区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "火锅",
+  "business_status": "营业（百度百科快照）",
+  "status": "可纳入",
+  "reason": "百度百科词条证实龙园西路58号黄河大厦2楼海底捞，地址与主表一致，坐标龙江相符。",
+  "evidence_urls": [
+   "https://baike.baidu.com/item/海底捞火锅（龙园西路店）/14261853"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "海底捞 龙园西路58号 黄河大厦"
+  ]
+ },
+ {
+  "original_id": "nj:overture-b3745173-0aee-4578-acf1-f73664720f6c",
+  "name": "鸡鸣汤包 Ji Ming Tang Bao",
+  "branch_name": "狮子桥店",
+  "address": "鼓楼区狮子桥7号",
+  "district": "鼓楼区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "汤包",
+  "business_status": "营业（2026-08政府报道）",
+  "status": "可纳入",
+  "reason": "360地图POI狮子桥7号鸡鸣汤包，2026-08政府报道仍营业；坐标狮子桥步行街相符。",
+  "evidence_urls": [
+   "https://ditu.so.com/?pid=5b864dc827c128ad"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "鸡鸣汤包 狮子桥",
+   "鸡鸣汤包 狮子桥7号"
+  ]
+ },
+ {
+  "original_id": "nj:overture-ec88ebf6-88e1-4962-8254-9f4b92c0adfe",
+  "name": "賀記鍋貼店",
+  "branch_name": "迈皋桥店（待证，名差一字）",
+  "address": "栖霞区迈皋桥街道进取村154-42号（贺家锅贴，待证）",
+  "district": "栖霞区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "锅贴",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "未找到\"贺记锅贴\"直接页；发现\"贺家锅贴店(迈皋桥店)进取村154-42号\"（宜春街与迈化路交汇），距主表坐标约200米，名差一字（贺记/贺家），主表地址\"悅客假日酒店对面\"待证。",
+  "evidence_urls": [
+   "https://ditu.so.com/?pid=d89c23c459144328"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "贺记锅贴 南京 迈皋桥",
+   "贺家锅贴 进取村",
+   "賀記鍋貼 悅客假日酒店"
+  ]
+ },
+ {
+  "original_id": "nj:overture-afb0e712-0c78-4d3e-b3bd-fa7f259179fb",
+  "name": "吉祥餛飩",
+  "branch_name": "南京南站店（待证）",
+  "address": "雨花台区南京南站二楼（待证）",
+  "district": "雨花台区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "馄饨",
+  "business_status": "疑歇业/品牌混淆（2026-12-01）",
+  "status": "待核验",
+  "reason": "无吉祥馄饨南京南站店证据（\"南站1店\"实为北京南站）；南京南站二楼为\"如意馄饨\"(不同品牌)；吉祥南京已知店为南大店汉口路38号/长途东站店花园路24号/南农大店童卫路7号/南方花园店双龙大街829号。疑品牌混淆或歇业。",
+  "evidence_urls": [
+   "https://map.360.cn/site/detail/8158e3afb727c465"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "吉祥馄饨 南京南站",
+   "吉祥馄饨 南京 分店",
+   "如意馄饨 南京南站"
+  ]
+ },
+ {
+  "original_id": "nj:overture-42ac24ef-a53d-409f-9072-dae5b5a6bcf5",
+  "name": "大渝火锅",
+  "branch_name": "楚翘城店",
+  "address": "雨花台区安德门大街61号楚翘城2层（主表57号同一商场）",
+  "district": "雨花台区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "火锅",
+  "business_status": "营业（360地图快照）",
+  "status": "可纳入",
+  "reason": "360地图证实安德门大街楚翘城2层大渝火锅，主表57号与61号为同一商场，坐标安德门相符。",
+  "evidence_urls": [],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "大渝火锅 楚翘城 安德门大街"
+  ]
+ },
+ {
+  "original_id": "nj:overture-4a41e6a1-2239-4b2a-a215-354cd06d4c7b",
+  "name": "洞子口重庆火锅",
+  "branch_name": "虹悦后街店",
+  "address": "雨花台区长虹南路415号3楼（近虹悦城）",
+  "district": "雨花台区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "火锅（重庆火锅）",
+  "business_status": "营业（大众点评必吃榜）",
+  "status": "可纳入",
+  "reason": "360百科/大众点评必吃榜证实长虹南路415号洞子口重庆火锅虹悦后街店，地址与主表一致。",
+  "evidence_urls": [],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "洞子口重庆火锅 长虹南路415",
+   "洞子口 虹悦后街"
+  ]
+ },
+ {
+  "original_id": "nj:overture-789c692c-3f42-4101-8883-7ef734b1deda",
+  "name": "尚德佳捞派火锅",
+  "branch_name": "殷巷汇金九龙店",
+  "address": "江宁区殷巷汇金九龙商业街1幢",
+  "district": "江宁区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "火锅",
+  "business_status": "未知（2026-12-01）",
+  "status": "可纳入",
+  "reason": "安居客商业信息证实殷巷汇金九龙商业街1幢尚德佳捞派火锅，地址与主表一致，坐标殷巷相符；营业状态未单独证实。",
+  "evidence_urls": [],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "尚德佳捞派火锅 殷巷 汇金九龙"
+  ]
+ },
+ {
+  "original_id": "nj:overture-25e51398-54c8-45e1-ab2c-ee00a833928f",
+  "name": "CHAGEE 霸王茶姬",
+  "branch_name": "待核验（大行宫/1912一带）",
+  "address": "玄武区大行宫/长江路一带（具体门店未证实）",
+  "district": "玄武区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "bubble_tea_shop",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.801,32.048（大行宫/1912），未找到该点霸王茶姬门店直接证据；已知玄武店为城墙解放门店/玄武门路规划建设展览馆店，均不匹配。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "霸王茶姬 南京 玄武 门店",
+   "CHAGEE 南京 1912"
+  ]
+ },
+ {
+  "original_id": "nj:overture-981745a9-eb2a-47d8-b93d-eb5ff91e6f8e",
+  "name": "CHAGEE 霸王茶姬",
+  "branch_name": "金鹰珠江路店（候选）",
+  "address": "玄武区珠江路1号金鹰珠江路购物中心南馆1F",
+  "district": "玄武区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "bubble_tea_shop",
+  "business_status": "营业（2026-12-01）",
+  "status": "可纳入",
+  "reason": "GCJ估算≈118.789,32.052匹配珠江路1号金鹰珠江路购物中心；喜茶/霸王茶姬金鹰珠江路店在此。注意与Manner a4d0c80daf49坐标几乎同点(~11米)，可能同商场不同品牌或重复，需留意。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "霸王茶姬 金鹰珠江路 珠江路1号"
+  ]
+ },
+ {
+  "original_id": "nj:overture-08d60d16-5ad9-4255-84d1-1620ac7ec1d4",
+  "name": "KFC 肯德基",
+  "branch_name": "孝陵卫/紫金餐厅（候选）",
+  "address": "玄武区孝陵卫铁匠营君临紫金07幢（候选）",
+  "district": "玄武区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.834,32.044（孝陵卫一带），候选KFC紫金餐厅(孝陵卫铁匠营君临紫金)或孝陵卫地铁站餐厅，偏差数百米未精确匹配。",
+  "evidence_urls": [
+   "https://baike.quark.cn/baike?id=5a83d19e1b7f4500a94763b982ecb1f3"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "肯德基 南京 孝陵卫 紫金 门店"
+  ]
+ },
+ {
+  "original_id": "nj:overture-0e6737b3-b328-4da5-ad4d-7aabe89e219b",
+  "name": "KFC 肯德基",
+  "branch_name": "待核验（仙鹤门/徐庄一带）",
+  "address": "玄武区仙鹤门/玄武大道一带（具体门店未证实）",
+  "district": "玄武区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.852,32.059（仙鹤门/徐庄），未找到该点KFC直接证据；附近多为麦当劳仙鹤门地铁站餐厅。",
+  "evidence_urls": [
+   "https://baike.quark.cn/baike?id=5a83d19e1b7f4500a94763b982ecb1f3"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "肯德基 南京 仙鹤门 徐庄"
+  ]
+ },
+ {
+  "original_id": "nj:overture-4f4b3b68-7eb1-4ac9-8fb5-c7c0094bc934",
+  "name": "KFC 肯德基",
+  "branch_name": "待核验（中央门/南京站西）",
+  "address": "玄武区中央门/龙蟠路一带（具体门店未证实）",
+  "district": "玄武区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.784,32.095（中央门），候选KFC南京商厦店(龙蟠路1号)偏差约1公里，未精确匹配。",
+  "evidence_urls": [
+   "https://baike.quark.cn/baike?id=5a83d19e1b7f4500a94763b982ecb1f3"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "肯德基 南京 中央门 南京商厦"
+  ]
+ },
+ {
+  "original_id": "nj:overture-bc767afd-762a-4827-ab69-2ae978d2f346",
+  "name": "KFC 肯德基",
+  "branch_name": "待核验（玄武湖东/锁金村）",
+  "address": "玄武区玄武湖东/锁金村一带（具体门店未证实）",
+  "district": "玄武区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.796,32.072（玄武湖东/锁金村），未找到该点KFC直接证据。",
+  "evidence_urls": [
+   "https://baike.quark.cn/baike?id=5a83d19e1b7f4500a94763b982ecb1f3"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "肯德基 南京 锁金村 玄武湖"
+  ]
+ },
+ {
+  "original_id": "nj:overture-5f07c726-d8ec-43c6-a8f5-817fa4ea4f2b",
+  "name": "Luckin Coffee 瑞幸咖啡",
+  "branch_name": "黄埔大厦店（候选）",
+  "address": "玄武区黄埔路2号黄埔大厦一层大堂（候选）",
+  "district": "玄武区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "coffee_shop",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.795,32.051（珠江路东/浮桥），候选瑞幸黄埔大厦店(黄埔路2号)或新世界中心店(珠江路88号,偏西约600米)，未精确匹配。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "瑞幸 南京 珠江路 黄埔路 门店"
+  ]
+ },
+ {
+  "original_id": "nj:overture-cce76b4e-735c-44f0-8ff1-a4d0c80daf49",
+  "name": "Manner Coffee",
+  "branch_name": "碑亭巷D9街区店（候选）",
+  "address": "玄武区杨将军巷D9街区1号楼（候选）",
+  "district": "玄武区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "coffee_shop",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.789,32.052，与CHAGEE eb5ff91e6f8e几乎同点(~11米)；候选Manner碑亭巷D9街区店，但无该点Manner直接证据，疑同商场不同品牌或重复。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "Manner 南京 碑亭巷 D9街区",
+   "Manner 南京 珠江路"
+  ]
+ },
+ {
+  "original_id": "nj:overture-7e9bafb4-5eac-4636-a16c-30cdc5a73315",
+  "name": "McDonald’s 麦当劳",
+  "branch_name": "孝陵卫龙湖原著店（候选）",
+  "address": "玄武区中山门大街288号龙湖紫金mall（候选）",
+  "district": "玄武区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.846,32.040（孝陵卫），候选麦当劳孝陵卫龙湖原著餐厅(中山门大街288号)偏差约600米，或中山陵餐厅(石象路)约1公里，未精确匹配。",
+  "evidence_urls": [
+   "https://map.baidu.com/place/_2670_10933/1/26",
+   "http://m.iecity.com/nanjing/brand/24.html"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "麦当劳 南京 孝陵卫 中山门大街"
+  ]
+ },
+ {
+  "original_id": "nj:overture-1d523f5e-a513-4e30-8a1f-c07fee2a7cdd",
+  "name": "Pizza Hut 必胜客",
+  "branch_name": "待核验（中央门/建宁路）",
+  "address": "玄武区中央门/建宁路一带（具体门店未证实）",
+  "district": "玄武区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "pizza_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.786,32.094（中央门），候选必胜客大观天地店(建宁路300号,鼓楼)偏差约1公里跨区，未精确匹配。",
+  "evidence_urls": [
+   "https://creditcard.bankcomm.com"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "必胜客 南京 中央门 建宁路"
+  ]
+ },
+ {
+  "original_id": "nj:overture-94987c9c-0abc-415c-bf1c-294a2d3f5466",
+  "name": "Pizza Hut 必胜客",
+  "branch_name": "珠江路新世界店（候选）",
+  "address": "玄武区珠江路88号新世界百货1楼（候选）",
+  "district": "玄武区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "pizza_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.784,32.047（新街口西/汉中路），候选必胜客珠江路餐厅(珠江路88号新世界)偏北约600米或1912餐厅(长江路288号)偏东约800米，未精确匹配。",
+  "evidence_urls": [
+   "https://creditcard.bankcomm.com"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "必胜客 南京 珠江路 新世界 1912"
+  ]
+ },
+ {
+  "original_id": "nj:overture-7380ed38-559b-412f-8382-81df0df4266e",
+  "name": "SUBWAY 赛百味",
+  "branch_name": "待核验（珠江路东/鸡鸣寺）",
+  "address": "玄武区珠江路东/北京东路一带（具体门店未证实）",
+  "district": "玄武区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "sandwich_shop",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.796,32.056（珠江路东/鸡鸣寺），未找到该点赛百味直接证据；已知赛百味新街口华新店(国药大厦,鼓楼)不匹配。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "赛百味 南京 珠江路 鸡鸣寺 门店"
+  ]
+ },
+ {
+  "original_id": "nj:overture-636804c7-e9b4-436f-afb7-ad1ea8a55701",
+  "name": "星巴克",
+  "branch_name": "待核验（孝陵卫东/马群西）",
+  "address": "玄武区孝陵卫东/中山门大街东一带（具体门店未证实）",
+  "district": "玄武区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "coffee_shop",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.866,32.042（孝陵卫东/马群西），候选星巴克中山门店(孝陵卫中山门大街9号)偏差约2公里，未精确匹配。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市",
+   "https://www.starbucks.com.cn/stores"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "星巴克 南京 孝陵卫 中山门 马群"
+  ]
+ },
+ {
+  "original_id": "nj:overture-66a5a9f3-a1ae-417e-94ec-e41751d59ea8",
+  "name": "HEYTEA 喜茶",
+  "branch_name": "水游城店",
+  "address": "秦淮区建康路1号鹏欣水游城B1层T09-T11-1",
+  "district": "秦淮区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "bubble_tea_shop",
+  "business_status": "营业（百度地图快照）",
+  "status": "可纳入",
+  "reason": "GCJ估算≈118.791,32.025精确匹配建康路1号水游城；百度地图证实喜茶南京水游城店在此（附近另有茂业天地GO店建康路2号）。",
+  "evidence_urls": [
+   "https://map.baidu.com/place/5c950938bc7383d26f476048"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "喜茶 南京 水游城 建康路1号"
+  ]
+ },
+ {
+  "original_id": "nj:overture-87d31ac3-8834-40ea-969d-4230984909a6",
+  "name": "Luckin Coffee 瑞幸咖啡",
+  "branch_name": "扬子大厦/通服大厦店（候选）",
+  "address": "秦淮区淮海路50号扬子大厦或中山南路501号通服大厦（候选）",
+  "district": "秦淮区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "coffee_shop",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.787,32.041（新街口南/淮海路），候选瑞幸淮海路扬子大厦店或中山南路501号通服大厦店，偏差数百米未精确匹配。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "瑞幸 南京 淮海路 中山南路 门店"
+  ]
+ },
+ {
+  "original_id": "nj:overture-85f577f6-da3e-4ba2-b817-51929b1dd0bc",
+  "name": "Manner Coffee",
+  "branch_name": "待核验（大明路/红花一带）",
+  "address": "秦淮区大明路/卡子门一带（具体门店未证实）",
+  "district": "秦淮区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "coffee_shop",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.810,31.982（秦淮南部红花/大明路），未找到该点Manner直接证据；已知Manner万象天地店(中山南路414号)偏北约2公里。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "Manner 南京 大明路 卡子门"
+  ]
+ },
+ {
+  "original_id": "nj:overture-f063a7ec-213c-4a5d-b1e3-a9a4c4d9b295",
+  "name": "McDonald's (麦当劳)",
+  "branch_name": "夫子庙/健康路店（候选）",
+  "address": "秦淮区贡院西街12-1号夫子庙或建康路1号健康路（候选）",
+  "district": "秦淮区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.785,32.028（夫子庙西/中华路），候选麦当劳夫子庙餐厅(贡院西街12-1)偏东约500米或健康路餐厅(建康路1号)约600米，未精确匹配。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/麦当劳分布图_南京市",
+   "http://m.iecity.com/nanjing/brand/24.html"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "麦当劳 南京 夫子庙 中华路 健康路"
+  ]
+ },
+ {
+  "original_id": "nj:overture-bb268f8a-c510-4c0c-af16-0833fe8189f3",
+  "name": "McDonald's 麦当劳",
+  "branch_name": "待核验（夫子庙东/白鹭洲）",
+  "address": "秦淮区白鹭洲/龙蟠中路一带（具体门店未证实）",
+  "district": "秦淮区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.802,32.029（夫子庙东/白鹭洲），候选麦当劳武定门地铁站餐厅(长乐路3-5号)偏南约900米，未精确匹配。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/麦当劳分布图_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "麦当劳 南京 白鹭洲 武定门"
+  ]
+ },
+ {
+  "original_id": "nj:overture-da6fd7a0-b488-4b3f-9fe4-d208189b7f52",
+  "name": "Pizza Hut 必胜客",
+  "branch_name": "新世纪餐厅（候选）",
+  "address": "秦淮区太平南路1号新世纪广场（候选）",
+  "district": "秦淮区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "pizza_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.795,32.043（大行宫/太平南路北），候选必胜客新世纪餐厅(太平南路1号)偏西约400米，未精确匹配。",
+  "evidence_urls": [
+   "https://creditcard.bankcomm.com"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "必胜客 南京 太平南路 新世纪 大行宫"
+  ]
+ },
+ {
+  "original_id": "nj:overture-56051480-770d-4ba1-9d94-382d4d6a9d45",
+  "name": "Yonghe King 永和大王",
+  "branch_name": "新街口一店（候选）",
+  "address": "秦淮区中山东路国际金融中心B1（候选）",
+  "district": "秦淮区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.783,32.045（新街口西/汉中路），候选永和大王新街口一店(中山东路国际金融中心B1)偏东约200米或汉中路店(汉中路139-9环亚广场)偏西约400米，未精确匹配。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "永和大王 南京 新街口 汉中路 门店"
+  ]
+ },
+ {
+  "original_id": "nj:overture-6ca81408-5648-4fcd-88c2-9d96b816120d",
+  "name": "Burger King 汉堡王",
+  "branch_name": "泰山路店（候选）",
+  "address": "建邺区河西大街66号河西一号街区（候选）",
+  "district": "建邺区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.741,31.992（河西大街/泰山路），候选汉堡王泰山路店(河西大街66号)接近，偏差约200-300米，待精确证实。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "汉堡王 南京 河西大街 泰山路"
+  ]
+ },
+ {
+  "original_id": "nj:overture-6f97b325-905f-4f83-9930-c58f9c226e5b",
+  "name": "Burger King 汉堡王",
+  "branch_name": "清江苏宁店（候选）",
+  "address": "建邺区江东北路88号清江苏宁（候选，属鼓楼交界）",
+  "district": "建邺区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.751,32.041（江东中路北/清凉门），候选汉堡王清江苏宁店(江东北路88号,鼓楼)偏西约700米跨区交界，未精确匹配。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "汉堡王 南京 江东北路 清凉门"
+  ]
+ },
+ {
+  "original_id": "nj:overture-00027238-8a00-4b6f-9f2e-1552cee06a4e",
+  "name": "CHAGEE 霸王茶姬",
+  "branch_name": "建邺万达店（候选）",
+  "address": "建邺区江东中路98号建邺万达广场1楼（候选）",
+  "district": "建邺区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "bubble_tea_shop",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.742,32.034（华采天地北/集庆门大街），候选霸王茶姬建邺万达店(江东中路98号)偏南约700米，未精确匹配。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "霸王茶姬 南京 建邺万达 江东中路"
+  ]
+ },
+ {
+  "original_id": "nj:overture-4e6d26ca-8bbd-4c9c-8775-27c856545726",
+  "name": "CHAGEE 霸王茶姬",
+  "branch_name": "待核验（乐基广场/所街）",
+  "address": "建邺区云锦路/所街乐基广场一带（具体门店未证实）",
+  "district": "建邺区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "bubble_tea_shop",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.745,32.025（云锦路/所街），未找到该点霸王茶姬直接证据；已知建邺万达店偏西约700米。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "霸王茶姬 南京 乐基广场 所街"
+  ]
+ },
+ {
+  "original_id": "nj:overture-966c19fb-346a-4a9a-b9e8-aac1f2149c9d",
+  "name": "KFC 肯德基",
+  "branch_name": "江岛新天地店（候选）",
+  "address": "建邺区江心洲环岛东路江岛新天地（候选）",
+  "district": "建邺区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.711,32.029（江心洲），候选KFC江岛新天地餐厅(环岛东路)接近，偏差约300-500米，待精确证实。",
+  "evidence_urls": [
+   "https://baike.quark.cn/baike?id=5a83d19e1b7f4500a94763b982ecb1f3"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "肯德基 南京 江心洲 江岛新天地"
+  ]
+ },
+ {
+  "original_id": "nj:overture-ecebcbf9-ff07-4848-b0f1-7df4017a2c44",
+  "name": "KFC 肯德基",
+  "branch_name": "待核验（鱼嘴/双闸）",
+  "address": "建邺区鱼嘴/双闸一带（具体门店未证实）",
+  "district": "建邺区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.697,31.978（鱼嘴/河西最南），候选KFC仁恒餐厅(楠溪江东街78号)偏北约1公里，未精确匹配。",
+  "evidence_urls": [
+   "https://baike.quark.cn/baike?id=5a83d19e1b7f4500a94763b982ecb1f3"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "肯德基 南京 鱼嘴 双闸 仁恒"
+  ]
+ },
+ {
+  "original_id": "nj:overture-ef3bde64-86bd-40ce-8e99-f23621e6b44f",
+  "name": "KFC 肯德基",
+  "branch_name": "待核验（大胜关/板桥北）",
+  "address": "建邺区大胜关/扬子江大道一带（具体门店未证实）",
+  "district": "建邺区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.719,31.968（大胜关/板桥北），未找到该点KFC直接证据。",
+  "evidence_urls": [
+   "https://baike.quark.cn/baike?id=5a83d19e1b7f4500a94763b982ecb1f3"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "肯德基 南京 大胜关 板桥"
+  ]
+ },
+ {
+  "original_id": "nj:overture-f7bad970-13f9-4c18-bf6d-51e9b58efe3e",
+  "name": "KFC 肯德基",
+  "branch_name": "奥体中心店（候选）",
+  "address": "建邺区地铁奥体中心站（候选）",
+  "district": "建邺区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.731,32.010（奥体大街/江东中路），候选KFC奥体中心餐厅(地铁奥体中心站)接近，偏差约200-300米，待精确证实。",
+  "evidence_urls": [
+   "https://baike.quark.cn/baike?id=5a83d19e1b7f4500a94763b982ecb1f3"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "肯德基 南京 奥体中心 地铁站"
+  ]
+ },
+ {
+  "original_id": "nj:overture-15704ad1-12ab-4004-ad51-82a2b8597f57",
+  "name": "Manner Coffee",
+  "branch_name": "金奥店（候选）",
+  "address": "建邺区江东中路329号金奥国际中心（候选）",
+  "district": "建邺区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "coffee_shop",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.722,31.997（金奥/江东中路329），候选Manner金奥一带，但无该点Manner直接证据；已知Manner建邺万达店偏北约3公里。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "Manner 南京 金奥 江东中路329"
+  ]
+ },
+ {
+  "original_id": "nj:overture-735a7061-f0ff-4cc4-9242-d334e53249a6",
+  "name": "Manner Coffee",
+  "branch_name": "华采天地/万达店（候选）",
+  "address": "建邺区江东中路238号华采天地或98号万达（候选）",
+  "district": "建邺区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "coffee_shop",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.743,32.031（华采天地附近），候选Manner建邺万达店(江东中路98号步行街1F-131)偏南约700米，无华采天地Manner直接证据。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "Manner 南京 华采天地 建邺万达"
+  ]
+ },
+ {
+  "original_id": "nj:overture-d33148d4-5f27-4aae-84b5-1d05bb200fc2",
+  "name": "Manner Coffee",
+  "branch_name": "仁恒江湾新天地店（候选）",
+  "address": "建邺区乐山路209号仁恒江湾新天地（候选）",
+  "district": "建邺区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "coffee_shop",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.749,32.025（应天大街/乐山路），候选仁恒江湾新天地(乐山路209号)接近，但无该点Manner直接证据。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "Manner 南京 仁恒江湾新天地 乐山路"
+  ]
+ },
+ {
+  "original_id": "nj:overture-06dfcd4e-9913-42a1-9623-9bbc692bbce2",
+  "name": "McDonald's 麦当劳",
+  "branch_name": "待核验（河西大街/庐山路）",
+  "address": "建邺区河西大街/庐山路一带（具体门店未证实）",
+  "district": "建邺区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.740,31.988（河西大街/奥体南），未找到该点麦当劳直接证据；已知河西万达餐厅(江东路98号)偏北约4公里。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/麦当劳分布图_南京市",
+   "http://m.iecity.com/nanjing/brand/24.html"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "麦当劳 南京 河西大街 庐山路"
+  ]
+ },
+ {
+  "original_id": "nj:overture-44b8a4ee-c689-456b-93d2-01002d8a30d6",
+  "name": "McDonald's 麦当劳",
+  "branch_name": "双闸路店（候选）",
+  "address": "建邺区双闸路101号（候选）",
+  "district": "建邺区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.714,31.982（江心洲南/双闸），候选麦当劳双闸路101号店接近，待精确证实。",
+  "evidence_urls": [
+   "http://m.iecity.com/nanjing/brand/24.html"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "麦当劳 南京 双闸 江心洲"
+  ]
+ },
+ {
+  "original_id": "nj:overture-6262df59-0bdb-4b3a-9f81-7f63bef4a662",
+  "name": "Starbucks Reserve 星巴克臻选",
+  "branch_name": "待核验（江心洲，疑误标臻选）",
+  "address": "建邺区江心洲/生态科技岛一带（具体门店未证实）",
+  "district": "建邺区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "coffee_shop",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.712,32.002（江心洲），建邺仅2家臻选(金鹰世界应天大街888号/华采天地江东中路238号)均不匹配此点，疑普通星巴克误标臻选。",
+  "evidence_urls": [
+   "https://www.starbucks.com.cn/stores",
+   "https://m.map.360.cn/site/k/星巴克_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "星巴克臻选 南京 建邺 江心洲"
+  ]
+ },
+ {
+  "original_id": "nj:overture-6d7bfd2f-d581-4201-b68f-da3d2ed0404f",
+  "name": "Starbucks Reserve 星巴克臻选",
+  "branch_name": "华采天地臻选店（候选）",
+  "address": "建邺区江东中路238号华采天地B1（候选）",
+  "district": "建邺区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "coffee_shop",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.743,32.033，候选星巴克臻选华采天地店(江东中路238号B1)偏西约500米，偏差略大待精确证实。",
+  "evidence_urls": [
+   "https://www.starbucks.com.cn/stores",
+   "https://m.map.360.cn/site/k/星巴克_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "星巴克臻选 华采天地 江东中路238"
+  ]
+ },
+ {
+  "original_id": "nj:overture-b732d047-d5af-4f39-925c-97338c352fcc",
+  "name": "Starbucks Reserve 星巴克臻选",
+  "branch_name": "金鹰世界臻选店（候选）",
+  "address": "建邺区应天大街888号金鹰世界1层F121-1（候选）",
+  "district": "建邺区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "coffee_shop",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.745,32.024，候选星巴克臻选金鹰世界店(应天大街888号1层F121-1)偏西约400米，偏差略大待精确证实。",
+  "evidence_urls": [
+   "https://www.starbucks.com.cn/stores",
+   "https://m.map.360.cn/site/k/星巴克_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "星巴克臻选 金鹰世界 应天大街888"
+  ]
+ },
+ {
+  "original_id": "nj:overture-30148782-f53e-4327-9d4f-fdcb90294766",
+  "name": "星巴克",
+  "branch_name": "奥体中心店（候选）",
+  "address": "建邺区江东中路222号奥体中心北商业区1层（候选）",
+  "district": "建邺区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "coffee_shop",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.724,32.007（奥体/江东中路），候选星巴克奥体中心店(江东中路222号)接近，偏差约200米，待精确证实。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市",
+   "https://www.starbucks.com.cn/stores"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "星巴克 南京 奥体中心 江东中路222"
+  ]
+ },
+ {
+  "original_id": "nj:overture-507d673c-d6f3-4817-b5a0-4e64c06fc742",
+  "name": "KFC 肯德基",
+  "branch_name": "家乐福餐厅（候选）",
+  "address": "鼓楼区大桥南路7号家乐福（候选）",
+  "district": "鼓楼区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.777,32.094（大桥南路/中央门西），候选KFC家乐福餐厅(大桥南路7号)接近，偏差约200米，待精确证实。",
+  "evidence_urls": [
+   "https://baike.quark.cn/baike?id=5a83d19e1b7f4500a94763b982ecb1f3"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "肯德基 南京 大桥南路 家乐福"
+  ]
+ },
+ {
+  "original_id": "nj:overture-3f7c03eb-66c7-43e7-a4b0-87c89162b630",
+  "name": "McDonald's (麦当劳)",
+  "branch_name": "待核验（湖南路/马台街）",
+  "address": "鼓楼区湖南路/马台街一带（具体门店未证实）",
+  "district": "鼓楼区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.783,32.076（湖南路/山西路北），未找到该点麦当劳直接证据。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/麦当劳分布图_南京市",
+   "http://m.iecity.com/nanjing/brand/24.html"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "麦当劳 南京 湖南路 马台街"
+  ]
+ },
+ {
+  "original_id": "nj:overture-26acad97-ff59-4155-956c-0a0c1e7a7b92",
+  "name": "星巴克",
+  "branch_name": "待核验（新街口北/珠江路西）",
+  "address": "鼓楼区珠江路西/中山路一带（具体门店未证实）",
+  "district": "鼓楼区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "coffee_shop",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.784,32.050（新街口北/珠江路西），候选星巴克凤凰书城店(湖南路1号)偏北约2公里、绿地广场店(中山北路6号)偏北，均未精确匹配。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市",
+   "https://www.starbucks.com.cn/stores"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "星巴克 南京 珠江路 中山路 鼓楼"
+  ]
+ },
+ {
+  "original_id": "nj:overture-631caca4-4923-4d5f-ba3f-d3f0672326c2",
+  "name": "Burger King 汉堡王",
+  "branch_name": "待核验（桥林/永宁一带）",
+  "address": "浦口区桥林/永宁一带（具体门店未证实）",
+  "district": "浦口区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.722,32.210（浦口北部桥林/永宁），未找到该点汉堡王直接证据；已知浦口店集中在桥北/江浦，距此较远。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "汉堡王 南京 浦口 桥林 永宁"
+  ]
+ },
+ {
+  "original_id": "nj:overture-d3eb216b-c1f6-4b88-b8be-6c61dc329d89",
+  "name": "Burger King 汉堡王",
+  "branch_name": "慕斯荟店（候选）",
+  "address": "浦口区浦珠南路26号慕斯荟（候选）",
+  "district": "浦口区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.645,32.076（江浦西/老山），候选汉堡王慕斯荟店(浦珠南路26号)偏差约2公里，未精确匹配。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "汉堡王 南京 江浦 慕斯荟 浦珠南路"
+  ]
+ },
+ {
+  "original_id": "nj:overture-8fb7e533-0887-4b78-8979-bb79ae9b1119",
+  "name": "McDonald's (麦当劳)",
+  "branch_name": "弘阳广场餐厅",
+  "address": "浦口区大桥北路48号弘阳广场B1幢1028/2043-1",
+  "district": "浦口区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "营业（麦当劳官网/地图）",
+  "status": "可纳入",
+  "reason": "GCJ估算≈118.725,32.142匹配大桥北路48号弘阳广场；麦当劳弘阳广场餐厅在此（星巴克弘阳购物中心店同址）。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/麦当劳分布图_南京市",
+   "https://www.mcdonalds.com.cn/page/Mchappyrun-2020-restaurant-list&"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "麦当劳 南京 弘阳广场 大桥北路48"
+  ]
+ },
+ {
+  "original_id": "nj:overture-d542338a-4f1f-415d-a6b2-e364717ecb5e",
+  "name": "McDonald's 麦当劳",
+  "branch_name": "龙华路地铁站店（候选）",
+  "address": "浦口区龙华路地铁站（候选）",
+  "district": "浦口区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.691,32.115（江浦/龙华路），候选麦当劳龙华路地铁站餐厅偏差约800米，未精确匹配。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/麦当劳分布图_南京市",
+   "http://m.iecity.com/nanjing/brand/24.html"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "麦当劳 南京 龙华路 江浦"
+  ]
+ },
+ {
+  "original_id": "nj:overture-9290a6cc-8c35-4774-a8ac-986aafa5f170",
+  "name": "McDonald’s 麦当劳",
+  "branch_name": "柳洲东路地铁站餐厅（候选）",
+  "address": "浦口区柳洲东路地铁站2号出口（候选）",
+  "district": "浦口区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.713,32.157（柳洲东路/桥北北），候选麦当劳柳洲东路地铁站餐厅(2号出口)接近，偏差约200-300米，待精确证实。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/麦当劳分布图_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "麦当劳 南京 柳洲东路 地铁站"
+  ]
+ },
+ {
+  "original_id": "nj:overture-0d97bd3c-4523-4d7d-8053-7364a68b47e1",
+  "name": "星巴克",
+  "branch_name": "弘阳购物中心店",
+  "address": "浦口区大桥北路48号弘阳广场第一层B1-F1-02-B单元",
+  "district": "浦口区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "coffee_shop",
+  "business_status": "营业（360地图/本地宝）",
+  "status": "可纳入",
+  "reason": "GCJ估算≈118.721,32.144匹配大桥北路48号弘阳广场；360地图/本地宝证实星巴克弘阳购物中心店在此。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市",
+   "https://m.nj.bendibao.com/news/70366_6.shtm"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "星巴克 南京 弘阳购物中心 大桥北路48"
+  ]
+ },
+ {
+  "original_id": "nj:overture-33d6f8c1-4692-4bcf-a9e0-fe052d68fc20",
+  "name": "星巴克",
+  "branch_name": "新一城店",
+  "address": "浦口区泰山街道大桥北路58号新一城",
+  "district": "浦口区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "coffee_shop",
+  "business_status": "营业（360地图/本地宝）",
+  "status": "可纳入",
+  "reason": "GCJ估算≈118.721,32.137匹配大桥北路58号新一城；360地图/本地宝证实星巴克新一城店在此。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市",
+   "https://m.nj.bendibao.com/news/70366_6.shtm"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "星巴克 南京 新一城 大桥北路58"
+  ]
+ },
+ {
+  "original_id": "nj:overture-7f296097-43ae-4819-9e12-a0cac9a355e8",
+  "name": "KFC 肯德基",
+  "branch_name": "金源百货餐厅（候选）",
+  "address": "栖霞区迈尧路379号金源百货F1（候选）",
+  "district": "栖霞区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.857,32.114（尧化门/仙林西），候选KFC金源百货餐厅(迈尧路379号)偏差约600米，未精确匹配。",
+  "evidence_urls": [
+   "https://baike.quark.cn/baike?id=5a83d19e1b7f4500a94763b982ecb1f3"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "肯德基 南京 尧化门 迈尧路 金源百货"
+  ]
+ },
+ {
+  "original_id": "nj:overture-21c31c03-813e-4e32-965c-5b1e0508162f",
+  "name": "McDonald's (麦当劳)",
+  "branch_name": "招商花园城餐厅",
+  "address": "栖霞区马群街道中山门大街699号花园城F1（裙楼1层117-119/320商铺）",
+  "district": "栖霞区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "营业（百度地图/360地图）",
+  "status": "可纳入",
+  "reason": "GCJ估算≈118.899,32.052精确匹配中山门大街699号马群花园城；百度地图/360地图证实麦当劳招商花园城餐厅在此。",
+  "evidence_urls": [
+   "https://map.baidu.com/place/_2670_10933/1/26",
+   "https://m.map.360.cn/site/k/麦当劳分布图_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "麦当劳 南京 马群 花园城 中山门大街699"
+  ]
+ },
+ {
+  "original_id": "nj:overture-dd5ff735-47a5-4328-9e4f-8aec6b6aa8ce",
+  "name": "Pizza Hut 必胜客",
+  "branch_name": "万达茂餐厅",
+  "address": "栖霞区仙林大道181号南京万达茂F1",
+  "district": "栖霞区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "pizza_restaurant",
+  "business_status": "营业（交行门店列表）",
+  "status": "可纳入",
+  "reason": "GCJ估算≈118.908,32.101匹配仙林大道181号万达茂；必胜客万达茂餐厅在此（仙林金鹰学海路1号 nearby）。",
+  "evidence_urls": [
+   "https://creditcard.bankcomm.com"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "必胜客 南京 万达茂 仙林大道181"
+  ]
+ },
+ {
+  "original_id": "nj:overture-55dc5f55-a4cc-40b1-b8bf-7938bdea3a5f",
+  "name": "南京中醫藥大學",
+  "branch_name": "（大学，非餐厅）",
+  "address": "栖霞区仙林大道138号南京中医药大学仙林校区",
+  "district": "栖霞区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "chinese_restaurant",
+  "business_status": "不适用（大学）",
+  "status": "排除",
+  "reason": "官网njucm.edu.cn证实仙林校区栖霞区仙林大道138号为大学而非餐厅；坐标118.939,32.104在大学城，original_category=chinese_restaurant系类别错误，应排除。",
+  "evidence_urls": [
+   "https://www.njucm.edu.cn/6778/list.htm"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "南京中医药大学 仙林校区 地址"
+  ]
+ },
+ {
+  "original_id": "nj:overture-d0be8436-9c79-49e2-82f2-a8ee59c1f793",
+  "name": "南京中醫藥大學",
+  "branch_name": "（大学，非餐厅）",
+  "address": "栖霞区仙林大道138号南京中医药大学仙林校区",
+  "district": "栖霞区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "chinese_restaurant",
+  "business_status": "不适用（大学）",
+  "status": "排除",
+  "reason": "同7938bdea3a5f，南京中医药大学仙林校区为大学非餐厅，坐标118.938,32.100在大学城，类别错误应排除。",
+  "evidence_urls": [
+   "https://www.njucm.edu.cn/6778/list.htm"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "南京中医药大学 仙林校区"
+  ]
+ },
+ {
+  "original_id": "nj:overture-ebc80b92-2387-4df5-8052-95f28aa5083a",
+  "name": "星巴克",
+  "branch_name": "待核验（栖霞山/红枫街）",
+  "address": "栖霞区栖霞街道栖霞山一带（具体门店未证实）",
+  "district": "栖霞区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "coffee_shop",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.987,32.125（栖霞山/红枫街），未找到该点星巴克直接证据；已知栖霞店为花园城/仙林金鹰/万达茂/万谷慧，均偏西较远。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市",
+   "https://www.starbucks.com.cn/stores"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "星巴克 南京 栖霞山 红枫街"
+  ]
+ },
+ {
+  "original_id": "nj:overture-a5aa511d-f5d4-4987-ade6-200e058a22e2",
+  "name": "McDonald’s 麦当劳",
+  "branch_name": "待核验（安德门/雨花南路）",
+  "address": "雨花台区安德门/雨花南路一带（具体门店未证实）",
+  "district": "雨花台区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.743,31.984（安德门/雨花南路），候选麦当劳虹悦城餐厅(应天大街619号)偏东约1.6公里，未精确匹配。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/麦当劳分布图_南京市",
+   "http://m.iecity.com/nanjing/brand/24.html"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "麦当劳 南京 安德门 雨花南路"
+  ]
+ },
+ {
+  "original_id": "nj:overture-c11d36c4-bba1-4172-a6ec-ff437938ea4b",
+  "name": "McDonald’s 麦当劳",
+  "branch_name": "西善桥陇淮路餐厅（候选）",
+  "address": "雨花台区西善桥街道龙淮路善水湾东南角（候选）",
+  "district": "雨花台区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.767,31.973（西善桥/龙淮路），候选麦当劳西善桥陇淮路餐厅(龙淮路善水湾)接近，待精确证实。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/麦当劳分布图_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "麦当劳 南京 西善桥 陇淮路 善水湾"
+  ]
+ },
+ {
+  "original_id": "nj:overture-f4c7228d-0815-4bda-9822-569dd9dd3637",
+  "name": "Burger King 汉堡王",
+  "branch_name": "汤山百联店",
+  "address": "江宁区圣汤大道99号百联奥特莱斯广场A3-107",
+  "district": "江宁区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "营业（品牌门店列表）",
+  "status": "可纳入",
+  "reason": "GCJ估算≈119.054,32.033匹配汤山圣汤大道99号百联奥特莱斯；汉堡王汤山百联店在此（星巴克百联奥特莱斯店同址）。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "汉堡王 南京 汤山 百联奥特莱斯 圣汤大道"
+  ]
+ },
+ {
+  "original_id": "nj:overture-f923b3f8-e254-48fe-af36-84068ce6f6d1",
+  "name": "Burger King 汉堡王",
+  "branch_name": "待核验（百家湖/天元路）",
+  "address": "江宁区百家湖/天元路一带（具体门店未证实）",
+  "district": "江宁区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.811,31.916（百家湖/双龙大道南），候选汉堡王21世纪太阳城店(双龙大道1539号)偏东约1.8公里、景枫大厦店(天元东路288号)约1.6公里，均未精确匹配。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "汉堡王 南京 百家湖 天元路 21世纪太阳城"
+  ]
+ },
+ {
+  "original_id": "nj:overture-4c996b5c-b52f-4d99-b5e9-700e528e3fd2",
+  "name": "CHAGEE 霸王茶姬",
+  "branch_name": "待核验（东山/金箔路）",
+  "address": "江宁区东山/金箔路一带（具体门店未证实）",
+  "district": "江宁区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "bubble_tea_shop",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.849,31.953（东山/文靖路），未找到该点霸王茶姬直接证据；已知江宁店为金鹰江宁店(双龙大道1688号)/绿地花茂广场店(滨江)，均不匹配。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "霸王茶姬 南京 江宁 东山 金箔路"
+  ]
+ },
+ {
+  "original_id": "nj:overture-576a5eae-4ae0-47bf-a290-36e7d967a6fe",
+  "name": "KFC 肯德基",
+  "branch_name": "待核验（淳化/青龙山）",
+  "address": "江宁区淳化/青龙山一带（具体门店未证实）",
+  "district": "江宁区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.905,31.914（江宁东部淳化/青龙山），未找到该点KFC直接证据。",
+  "evidence_urls": [
+   "https://baike.quark.cn/baike?id=5a83d19e1b7f4500a94763b982ecb1f3"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "肯德基 南京 淳化 青龙山 江宁"
+  ]
+ },
+ {
+  "original_id": "nj:overture-6a77dca0-8d06-4541-a597-c144b031c76d",
+  "name": "KFC 肯德基",
+  "branch_name": "禄口机场餐厅",
+  "address": "江宁区禄口国际机场空港南路候机楼111号标段（T1/T2）",
+  "district": "江宁区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "营业（工商存续/百科）",
+  "status": "可纳入",
+  "reason": "GCJ估算≈118.881,31.733匹配禄口机场；夸克百科/360地图/工商名录证实KFC禄口机场餐厅(候机楼111号标段,06:00-23:00)及禄口机场新站楼餐厅(T2国内出发,存续)。与赛百味/永和大王禄口T2店同机场簇。",
+  "evidence_urls": [
+   "https://baike.quark.cn/baike?id=5a83d19e1b7f4500a94763b982ecb1f3",
+   "https://ditu.so.com/?pid=935ab8e51233e4e3",
+   "https://m.gongshang.mingluji.com/jiangsu/name/南京肯德基有限公司禄口机场新站楼餐厅"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "肯德基 南京 禄口机场 T2 候机楼"
+  ]
+ },
+ {
+  "original_id": "nj:overture-e4e1594e-95e2-4659-b751-563dc1ed0516",
+  "name": "KFC 肯德基",
+  "branch_name": "同曦万尚餐厅（候选）",
+  "address": "江宁区双龙大道1351号同曦万尚城B1（候选）",
+  "district": "江宁区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.816,31.934（百家湖/双龙大道），候选KFC同曦万尚餐厅(双龙大道1351号)偏东约400米或21世纪餐厅(双龙大道1539号)约1.2公里，未精确匹配。",
+  "evidence_urls": [
+   "https://baike.quark.cn/baike?id=5a83d19e1b7f4500a94763b982ecb1f3"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "肯德基 南京 同曦万尚 双龙大道1351"
+  ]
+ },
+ {
+  "original_id": "nj:overture-5c36f9ff-f893-4326-8a6a-99b670454362",
+  "name": "McDonald's (麦当劳)",
+  "branch_name": "待核验（淳化/青龙山）",
+  "address": "江宁区淳化/青龙山一带（具体门店未证实）",
+  "district": "江宁区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.899,31.918（江宁东部淳化），未找到该点麦当劳直接证据。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/麦当劳分布图_南京市",
+   "http://m.iecity.com/nanjing/brand/24.html"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "麦当劳 南京 淳化 江宁 青龙山"
+  ]
+ },
+ {
+  "original_id": "nj:overture-71d9476b-0c0f-44ab-a48c-fdfa05a1e564",
+  "name": "McDonald's (麦当劳)",
+  "branch_name": "大市口餐厅（候选）",
+  "address": "江宁区东山街道土山路1号大市口（候选）",
+  "district": "江宁区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.863,31.941（东山/竹山路东），候选麦当劳大市口餐厅(土山路1号)偏西约1公里，未精确匹配。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/麦当劳分布图_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "麦当劳 南京 东山 大市口 土山路"
+  ]
+ },
+ {
+  "original_id": "nj:overture-76a95d5a-c6c3-471f-a21f-1256c26d38bb",
+  "name": "McDonald's (麦当劳)",
+  "branch_name": "江宁万达餐厅",
+  "address": "江宁区东山街道竹山路68号江宁万达广场",
+  "district": "江宁区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "营业（360地图）",
+  "status": "可纳入",
+  "reason": "GCJ估算≈118.845,31.936匹配竹山路68号江宁万达；360地图证实麦当劳江宁万达餐厅在此（星巴克江宁万达店同址）。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/麦当劳分布图_南京市",
+   "https://m.map.360.cn/site/k/星巴克_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "麦当劳 南京 江宁万达 竹山路68"
+  ]
+ },
+ {
+  "original_id": "nj:overture-99a4f762-5c4c-4aca-b608-f5323812b454",
+  "name": "McDonald's (麦当劳)",
+  "branch_name": "21世纪太阳城/景枫店（候选）",
+  "address": "江宁区双龙大道1539号21世纪太阳城或1698号景枫（候选）",
+  "district": "江宁区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.826,31.932（百家湖/双龙大道），候选麦当劳21世纪太阳城/景枫一带偏差约500米，未精确匹配具体门店。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/麦当劳分布图_南京市",
+   "http://m.iecity.com/nanjing/brand/24.html"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "麦当劳 南京 21世纪太阳城 景枫 双龙大道"
+  ]
+ },
+ {
+  "original_id": "nj:overture-5ef99eb4-95bf-412c-97e5-c954eac59e17",
+  "name": "Pizza Hut 必胜客",
+  "branch_name": "城市之光/欧尚店（候选）",
+  "address": "江宁区天元东路388号城市之光或秦淮路11号欧尚（候选）",
+  "district": "江宁区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "pizza_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.844,31.944（东山/上元大街），候选必胜客城市之光店(天元东路388号)偏南约400米或欧尚店(秦淮路11号)约600米，未精确匹配。",
+  "evidence_urls": [
+   "https://creditcard.bankcomm.com"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "必胜客 南京 江宁 天元东路 欧尚 城市之光"
+  ]
+ },
+ {
+  "original_id": "nj:overture-da8b8946-5680-4af1-8d10-135f48381e0c",
+  "name": "Pizza Hut 必胜客",
+  "branch_name": "待核验（百家湖/天元路北）",
+  "address": "江宁区百家湖/双龙大道北一带（具体门店未证实）",
+  "district": "江宁区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "pizza_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.820,31.956（百家湖/天元路北），候选必胜客景枫中心店(双龙大道1698号F4)偏南约3公里，未精确匹配。",
+  "evidence_urls": [
+   "https://creditcard.bankcomm.com"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "必胜客 南京 百家湖 天元路 景枫"
+  ]
+ },
+ {
+  "original_id": "nj:overture-dd40fe85-5335-47f1-a55e-adec0b1a0aee",
+  "name": "SUBWAY 赛百味",
+  "branch_name": "禄口机场T2航站楼店",
+  "address": "江宁区经四路禄口国际机场T2航站楼禁区内国内出发3层",
+  "district": "江宁区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "sandwich_shop",
+  "business_status": "营业（机场商户列表）",
+  "status": "可纳入",
+  "reason": "GCJ估算≈118.877,31.734匹配禄口机场T2；赛百味禄口机场T2航站楼店(经四路T2禁区内国内出发3层)在此，与KFC/永和大王禄口店同机场簇。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/detail/00f7fa5c782784cc",
+   "https://ditu.so.com/?pid=7329f98f17a47a5d",
+   "https://www.spdbccc.com.cn/miniSite/2284/40f49af/nanjing.shtml"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "赛百味 南京 禄口机场 T2"
+  ]
+ },
+ {
+  "original_id": "nj:overture-a6bd23ed-6b65-4ff8-b636-b60ecf1ad173",
+  "name": "Yonghe King 永和大王",
+  "branch_name": "禄口机场店",
+  "address": "江宁区禄口街道机场T2航站楼到达层",
+  "district": "江宁区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "营业（360地图）",
+  "status": "可纳入",
+  "reason": "GCJ估算≈118.875,31.735匹配禄口机场T2到达层；360地图/360百科证实永和大王禄口机场店(T2到达层)在此。",
+  "evidence_urls": [
+   "https://ditu.so.com/?pid=7329f98f17a47a5d",
+   "https://m.map.360.cn/site/detail/00f7fa5c782784cc"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "永和大王 南京 禄口机场 T2 到达层"
+  ]
+ },
+ {
+  "original_id": "nj:overture-cd736b4b-3695-469b-9c0c-958504b45f04",
+  "name": "Yonghe King 永和大王",
+  "branch_name": "将军大道店（候选）",
+  "address": "江宁区将军大道9号南航北门对面（候选）",
+  "district": "江宁区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.786,31.947（江宁西/谷里/将军大道），候选永和大王将军大道店(将军大道9号)偏差约1公里，未精确匹配。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "永和大王 南京 将军大道 谷里"
+  ]
+ },
+ {
+  "original_id": "nj:overture-5dff968b-0213-4105-8f44-70ca1b9a2b18",
+  "name": "星巴克",
+  "branch_name": "百联奥特莱斯店",
+  "address": "江宁区圣汤大道99号百联奥特莱斯广场（汤山）",
+  "district": "江宁区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "coffee_shop",
+  "business_status": "营业（360地图）",
+  "status": "可纳入",
+  "reason": "GCJ估算≈119.053,32.032匹配汤山圣汤大道99号百联奥特莱斯；360地图证实星巴克百联奥特莱斯店在此（汉堡王汤山百联店同址）。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市",
+   "https://map.360.cn/site/k/南京星巴克_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "星巴克 南京 汤山 百联奥特莱斯"
+  ]
+ },
+ {
+  "original_id": "nj:overture-d97555f6-5a8c-470b-b64b-b80b9bd66195",
+  "name": "星巴克",
+  "branch_name": "江宁欧尚店（候选）",
+  "address": "江宁区秣陵街道秦淮路11号欧尚1楼（候选）",
+  "district": "江宁区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "coffee_shop",
+  "business_status": "未知（2026-12-01）",
+  "status": "待核验",
+  "reason": "GCJ估算≈118.844,31.954（东山/上元大街），候选星巴克江宁欧尚店(秦淮路11号)偏南约800米，未精确匹配。",
+  "evidence_urls": [
+   "https://m.map.360.cn/site/k/星巴克_南京市",
+   "https://www.starbucks.com.cn/stores"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "星巴克 南京 江宁 欧尚 秦淮路"
+  ]
+ },
+ {
+  "original_id": "nj:overture-9a524790-6e3e-4789-af55-5aaf5ba5e5f9",
+  "name": "KFC 肯德基",
+  "branch_name": "六合紫晶餐厅",
+  "address": "六合区龙津路10-8号紫晶广场一区1层",
+  "district": "六合区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "营业（百度百科）",
+  "status": "可纳入",
+  "reason": "GCJ估算≈118.842,32.345匹配六合龙津路紫晶广场；百度百科证实KFC六合紫晶餐厅(龙津路10-8号紫晶广场一区1层,24h)在此（附近欢乐港店龙津路52号）。",
+  "evidence_urls": [
+   "https://baike.baidu.com/item/肯德基（六合紫晶餐厅）/14260531"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "肯德基 南京 六合 紫晶广场 龙津路"
+  ]
+ },
+ {
+  "original_id": "nj:overture-b01a1a7a-35f7-411e-9e41-981250674001",
+  "name": "McDonald's (麦当劳)",
+  "branch_name": "龙津路餐厅",
+  "address": "六合区雄州街道专诸巷28号",
+  "district": "六合区",
+  "longitude": null,
+  "latitude": null,
+  "coordinate_system": null,
+  "category_evidence": "fast_food_restaurant",
+  "business_status": "营业（麦当劳官网/360地图）",
+  "status": "可纳入",
+  "reason": "GCJ估算≈118.842,32.343精确匹配六合专诸巷28号；麦当劳官网2020名单/360地图证实麦当劳龙津路餐厅(专诸巷28号)在此。",
+  "evidence_urls": [
+   "https://www.mcdonalds.com.cn/page/Mchappyrun-2020-restaurant-list&",
+   "https://m.map.360.cn/site/k/麦当劳分布图_南京市"
+  ],
+  "checked_at": "2026-12-01",
+  "searched_sources": [
+   "麦当劳 南京 六合 龙津路 专诸巷28"
+  ]
+ }
+]

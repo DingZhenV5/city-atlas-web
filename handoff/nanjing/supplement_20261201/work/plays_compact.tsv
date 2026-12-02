@@ -1,0 +1,247 @@
+idx	id	name	district	category	conf	lon	lat	address	official_match?
+0	nj:overture-8708e4fa-6c46-4673-a038-0490a47368c7	Deji Art Museum	玄武区	art_museum	0.938	118.779631	32.046424	8F, Phase II, Deji Plaza, No.18 Zhongshan Road	Overture Maps Foundation · Places 2026-11-18.0
+1	nj:overture-590526dd-25a4-4927-8dc0-a05644955a04	Former President's Hall of ROC	玄武区	park	0.533	118.797612	32.042677		Overture Maps Foundation · Places 2026-11-18.0
+2	nj:overture-be452082-ebc0-480c-b3bc-292c87956e40	Hongshan Forest Zoo	玄武区	zoo	0.954	118.798263	32.094102	168 Heyan Rd   和燕路168号	Overture Maps Foundation · Places 2026-11-18.0
+3	nj:overture-0816f837-fb44-4e52-b691-6d49d394022e	Jiming Temple	玄武区	buddhist_place_of_worship	0.905	118.790000	32.063056	1 Jimingsi Rd   鸡鸣寺路1号	Overture Maps Foundation · Places 2026-11-18.0
+4	nj:overture-a84f5d9f-556a-4200-ac98-135f515e998a	John Rabe House	玄武区	historic_site	0.792	118.783257	32.050498		Overture Maps Foundation · Places 2026-11-18.0
+5	nj:overture-9cb3bc04-0ce7-4627-b4b9-a4563f226eee	Linggu Temple	玄武区	buddhist_place_of_worship	0.794	118.862075	32.060525	Linggusi Rd	Overture Maps Foundation · Places 2026-11-18.0
+6	nj:overture-9f370aef-0de7-4eb5-9f17-681268c070ce	Ming Xiaoling Mausoleum	玄武区	monument	0.799	118.834686	32.056424		Overture Maps Foundation · Places 2026-11-18.0
+7	nj:overture-46e8905c-58b5-4344-9d87-807b53bd8ffc	Mundo submarino de Nankín	玄武区	zoo	0.781	118.839446	32.055290		Overture Maps Foundation · Places 2026-11-18.0
+8	nj:overture-7a4ea5a2-9f6c-44d9-bcda-72f6289fe927	Nanjing Botanical Garden, Memorial Sun Yat-Sen	玄武区	botanical_garden	0.816	118.830833	32.057222		Overture Maps Foundation · Places 2026-11-18.0
+9	nj:overture-c40b23a8-d44c-4112-bbbf-438e456abb49	Nanjing Museum	玄武区	museum	0.84	118.820010	32.042602		Overture Maps Foundation · Places 2026-11-18.0
+10	nj:overture-169b8197-2f34-4753-82bb-a756e63a56c9	Presidential Palace	玄武区	history_museum	0.838	118.792222	32.045278		Overture Maps Foundation · Places 2026-11-18.0
+11	nj:overture-2e470f26-e786-45d3-9bf9-e9c99dc5bfcb	Xu Garden	玄武区	park	0.795	118.792000	32.045100		Overture Maps Foundation · Places 2026-11-18.0
+12	nj:overture-5f04c2ce-50e3-48d4-89e6-0f77347e6528	Xuanwu Lake Park | 玄武湖公园	玄武区	park	0.77	118.788181	32.070739	1 Xuanwu Alley | 玄武巷1号	Overture Maps Foundation · Places 2026-11-18.0
+13	nj:overture-21915fe6-4afb-4549-b018-dbfbf5fbf7c7	Zhongshan Mountain National Park	玄武区	national_park	0.92	118.848896	32.062658		Overture Maps Foundation · Places 2026-11-18.0
+14	nj:overture-3406f0b4-a91a-4cb5-a15f-70e49322a10c	Zhongshan Tomb	玄武区	historic_site	0.707	118.848269	32.064417		Overture Maps Foundation · Places 2026-11-18.0
+15	nj:overture-3fedf6e2-f0f6-4ef7-ae4b-ec203cfbb894	下马坊遗址公园 Xia Mafang Yizhi Park	玄武区	park	0.6	118.842040	32.041277	Zhongshanmen Ave	Overture Maps Foundation · Places 2026-11-18.0
+16	nj:overture-12724a19-93af-44b9-937f-569d29c7607f	中山植物园桥世界	玄武区	botanical_garden	0.587	118.828967	32.057172		Overture Maps Foundation · Places 2026-11-18.0
+17	nj:overture-2d1733c9-c8f2-4f3c-aa00-0385847792e4	九華山玄奘寺	玄武区	park	0.81	118.801567	32.063161		Overture Maps Foundation · Places 2026-11-18.0
+18	nj:overture-217c9ada-3020-46fd-98d3-45823a12339d	南京 神策门	玄武区	park	0.702	118.782658	32.092100		Overture Maps Foundation · Places 2026-11-18.0
+19	nj:overture-2d06a4f9-c7bf-41fa-a32d-61f95e32b31b	南京人民大会堂	玄武区	theatre_venue	0.736	118.787730	32.045913	CHANGJIANG RD	Overture Maps Foundation · Places 2026-11-18.0
+20	nj:overture-edd72aef-9c8c-44e7-9da3-69e4da64eee4	南京十朝历史文化园	玄武区	park	0.784	118.838433	32.042410	钟山风景区四方城1号	Overture Maps Foundation · Places 2026-11-18.0
+21	nj:overture-ada2d28d-9203-425f-85da-fa71de80633c	南京古林公园， Gulin Park Nanjing	玄武区	park	0.715	118.836488	32.039131	21 North Huju Rd	Overture Maps Foundation · Places 2026-11-18.0
+22	nj:overture-54939081-989c-46f7-a6da-75d04baff09b	南京古生物博物館	玄武区	museum	0.885	118.790541	32.062066	玄武区北京东路39号	Overture Maps Foundation · Places 2026-11-18.0
+23	nj:overture-e4a5226b-4d09-483d-bdc3-a079c398680b	南京古雞鳴寺	玄武区	buddhist_place_of_worship	0.923	118.790514	32.062263		Overture Maps Foundation · Places 2026-11-18.0
+24	nj:overture-ea9ea023-550b-40cc-bb6f-9cd5aa1fb337	南京市白馬公園	玄武区	park	0.735	118.811499	32.063076		Overture Maps Foundation · Places 2026-11-18.0
+25	nj:overture-c4b91cea-7099-4d93-a2b3-9f5346f2f29d	南京毗盧禪寺	玄武区	historic_site	0.707	118.797816	32.044222		Overture Maps Foundation · Places 2026-11-18.0
+26	nj:overture-ac11a7a8-7f83-4053-82c3-b851cf5ab38c	南京海底世界	玄武区	aquarium	0.873	118.840142	32.055015	玄武區四方城8號	Overture Maps Foundation · Places 2026-11-18.0
+27	nj:overture-3064dfcf-4336-4141-85f8-ac9169d228c0	南京紫金山中山陵	玄武区	monument	0.766	118.860784	32.059882		Overture Maps Foundation · Places 2026-11-18.0
+28	nj:overture-ba592ff2-64c1-4566-a669-a7caafeb5b6e	台城（明城垣史博物馆）	玄武区	history_museum	0.575	118.791728	32.064104	环湖路解放门8号	Overture Maps Foundation · Places 2026-11-18.0
+29	nj:overture-63aebc27-1e65-4128-ba77-b76084e75e81	和平公园	玄武区	park	0.845	118.792525	32.059189	北京东路	Overture Maps Foundation · Places 2026-11-18.0
+30	nj:overture-2796f977-b55f-45fc-ad21-31bf6073df79	四牌楼	玄武区	park	0.73	118.794369	32.053632	江苏省南京市玄武区太平北路114号	Overture Maps Foundation · Places 2026-11-18.0
+31	nj:overture-26d37a01-389d-4b43-80fd-9521a1ae6061	国民革命军阵亡将士公墓	玄武区	historic_site	0.803	118.861111	32.050556		Overture Maps Foundation · Places 2026-11-18.0
+32	nj:overture-522f8b5c-90e2-4407-bc63-22e132dc727f	國民政府國防部舊址	玄武区	historic_site	0.566	118.811238	32.045860	玄武区黄浦路北端	Overture Maps Foundation · Places 2026-11-18.0
+33	nj:overture-cb401a62-38f5-4b05-894a-74f666c99e4f	太平门	玄武区	history_museum	0.667	118.807288	32.059700		Overture Maps Foundation · Places 2026-11-18.0
+34	nj:overture-1616e718-5843-42e7-bce2-bddd84dfe7ec	头陀岭景区	玄武区	amusement_park	0.856	118.838466	32.072562	23号 Jiangwangmiao St	Overture Maps Foundation · Places 2026-11-18.0
+35	nj:overture-7f10541b-7ad9-4e8f-860f-91d75c32f3be	宋美龄别墅 Song Meiling Villa	玄武区	park	0.74	118.840444	32.048692	9 Lingyuan Rd.	Overture Maps Foundation · Places 2026-11-18.0
+36	nj:overture-5bbfb409-65cf-4996-8456-b8c7e2bb499f	德基美术馆	玄武区	art_museum	0.614	118.784552	32.044527		Overture Maps Foundation · Places 2026-11-18.0
+37	nj:overture-064df446-4dba-4ae4-a0ce-362c2bf4284c	情侣园	玄武区	park	0.684	118.810293	32.072889	龙蟠路100号	Overture Maps Foundation · Places 2026-11-18.0
+38	nj:overture-f734a88b-a7bc-4d90-9410-1413832d2016	文化艺术中心	玄武区	theatre_venue	0.89	118.782906	32.046397	长江路101号	Overture Maps Foundation · Places 2026-11-18.0
+39	nj:overture-f5f25d5c-0b94-475d-bf26-11669365d92a	新街口 Deji Plaza	玄武区	movie_theater	0.948	118.779492	32.045091	18 Zhongshan Rd	Overture Maps Foundation · Places 2026-11-18.0
+40	nj:overture-0b712641-a508-4af0-ad84-8cad475287a1	明南京古城牆	玄武区	historic_site	0.714	118.791438	32.064356		Overture Maps Foundation · Places 2026-11-18.0
+41	nj:overture-c2dacb8e-9f22-4846-9b1f-8d060d247413	明孝陵	玄武区	historic_site	0.648	118.834653	32.058494	玄武区瓮仲路	Overture Maps Foundation · Places 2026-11-18.0
+42	nj:overture-724bb909-c1ec-4e47-8a62-e7b684853314	明孝陵博物舘 Ming Xiaoling Mausoleum Museum	玄武区	history_museum	0.758	118.837852	32.046627	四方城1號	Overture Maps Foundation · Places 2026-11-18.0
+43	nj:overture-5958dca2-5aaf-4de4-b3be-03ab66650267	明故宮遺址公園 Relics of Ming Dynasty Palace	玄武区	historic_site	0.85	118.813440	32.041532	311 Zhongshan E Rd   中山东路311号	Overture Maps Foundation · Places 2026-11-18.0
+44	nj:overture-e23a54bf-01c5-4bce-ad70-0ac81a03411d	東吳大帝孫權紀念館	玄武区	historic_site	0.851	118.834621	32.051962		Overture Maps Foundation · Places 2026-11-18.0
+45	nj:overture-c7ded025-5f07-4d18-9e2e-aa66e72a0a4b	梅园新村纪念馆	玄武区	history_museum	0.919	118.796785	32.044771	梅园新村30、35、17号	Overture Maps Foundation · Places 2026-11-18.0 | 南京市文旅局·国家等级旅游景区名录
+46	nj:overture-f022a9e8-5d7f-423e-bfb6-3a871d1f8c67	毗盧寺	玄武区	buddhist_place_of_worship	0.867	118.798204	32.045033		Overture Maps Foundation · Places 2026-11-18.0
+47	nj:overture-5142049e-7e06-4d9b-9863-127097460b61	江宁织造博物馆	玄武区	museum	0.917	118.794018	32.044495	长江路123号	Overture Maps Foundation · Places 2026-11-18.0 | 南京市文旅局·博物馆名录
+48	nj:overture-2aa866fd-5642-4576-aa74-e4745c6b4c7a	江宁织造博物馆 Jiangning Imperial Silk Manufacturing Museum	玄武区	museum	0.727	118.789215	32.044440	123 Changjiang Rd.	Overture Maps Foundation · Places 2026-11-18.0
+49	nj:overture-48132652-75c4-4ad1-924a-c07f9912804c	江寧織造博物館	玄武区	history_museum	0.904	118.789097	32.044447		Overture Maps Foundation · Places 2026-11-18.0
+50	nj:overture-e444ec72-aafa-48a3-930b-fa0d612e2392	江苏省美术馆 Jiangsu Art Museum	玄武区	art_museum	0.974	118.793896	32.044084	长江路333号	Overture Maps Foundation · Places 2026-11-18.0
+51	nj:overture-d23e7350-5edf-46ca-b74a-63295331bb8c	江蘇省美術館	玄武区	art_museum	0.815	118.788311	32.046097		Overture Maps Foundation · Places 2026-11-18.0
+52	nj:overture-1e560a5a-d272-4f49-82f6-156785d91217	法國駐華使館舊址 Ruins of  French Embassy	玄武区	historic_site	0.57	118.782356	32.067920	高云岭56-1号	Overture Maps Foundation · Places 2026-11-18.0
+53	nj:overture-6b642f85-bd15-4bf8-9265-f935f8ce95a4	煦園	玄武区	historic_site	0.724	118.792347	32.045126		Overture Maps Foundation · Places 2026-11-18.0
+54	nj:overture-b17e3794-4bbe-40fa-970b-1d2181d7b034	玄武湖公园	玄武区	park	0.818	118.779110	32.072809		Overture Maps Foundation · Places 2026-11-18.0
+55	nj:overture-e503fc80-3287-4407-a614-1558be9a82c4	玄武門	玄武区	historic_site	0.883	118.782507	32.072687	玄武区	Overture Maps Foundation · Places 2026-11-18.0
+56	nj:overture-c170cfc7-d9c1-4983-b822-34081fb3ec93	石象路神道	玄武区	historic_site	0.738	118.834319	32.053134	Zhiwuyuan Rd	Overture Maps Foundation · Places 2026-11-18.0
+57	nj:overture-22261bd5-614d-4ca6-b261-419bee362263	紅山動物園	玄武区	zoo	0.704	118.796394	32.094645		Overture Maps Foundation · Places 2026-11-18.0
+58	nj:overture-0da6e918-106f-4983-8868-df77a61beb8a	美龄宫（小红山官邸舊址）Chiang Kai-shek Villa	玄武区	historic_site	0.783	118.841534	32.047601	玄武区陵园路9号	Overture Maps Foundation · Places 2026-11-18.0
+59	nj:overture-794f93d0-fdbe-44fe-9ca1-84ed823fc3cf	钟山风景区   Zhongshan Mountain Scenic Area	玄武区	park	0.623	118.848942	32.058015		Overture Maps Foundation · Places 2026-11-18.0
+60	nj:overture-6ea36f1a-ef48-47a5-b926-5441e9a07f42	钟山风景名胜区	玄武区	historic_site	0.79	118.845731	32.050352		Overture Maps Foundation · Places 2026-11-18.0
+61	nj:overture-b992428a-d66f-4973-9476-9bdc0b921796	靈谷寺	玄武区	buddhist_place_of_worship	0.979	118.862812	32.057077		Overture Maps Foundation · Places 2026-11-18.0
+62	nj:overture-b0d346ab-7bf7-457b-992a-ab1e8e8214a9	鸡鸣寺	玄武区	buddhist_place_of_worship	0.754	118.791096	32.063443		Overture Maps Foundation · Places 2026-11-18.0
+63	nj:overture-104a5316-8a68-4091-8aa4-e3769be62237	鼓楼广场 Gulou Plaza	玄武区	public_plaza	0.671	118.781691	32.060555	Beijing E Rd   北京东路	Overture Maps Foundation · Places 2026-11-18.0
+64	nj:overture-c0ecc67d-922d-418d-a15a-7c09d51d2f67	Chaotian Palace	秦淮区	historic_site	0.804	118.775000	32.035000		Overture Maps Foundation · Places 2026-11-18.0
+65	nj:overture-f75d8de9-a278-4964-9329-8f55064fdc55	China Gate Castle Park	秦淮区	historic_site	0.788	118.776486	32.014686	Zhonghua Rd   中华路	Overture Maps Foundation · Places 2026-11-18.0
+66	nj:overture-5813fdfe-05a0-41f7-bcab-3bcbdf80f139	Grand Baoen Pagoda	秦淮区	historic_site	0.921	118.776549	32.011485		Overture Maps Foundation · Places 2026-11-18.0
+67	nj:overture-4a0340b3-b0ad-41f6-9cb2-c9ec6342b07f	Jiangnan Examination Hall	秦淮区	history_museum	0.798	118.790381	32.021897		Overture Maps Foundation · Places 2026-11-18.0
+68	nj:overture-a17b32bb-1ab5-4734-aec2-901eac116faf	Laomendong, Nanjing, China	秦淮区	historic_site	0.76	118.782313	32.013895		Overture Maps Foundation · Places 2026-11-18.0
+69	nj:overture-a7504583-2865-417c-869d-4aad82ec81b2	Lumière Pavilions 卢米埃南京金鹰新街口影城	秦淮区	movie_theater	0.748	118.774015	32.044021	101 Hanzhong Rd	Overture Maps Foundation · Places 2026-11-18.0
+70	nj:overture-b52bf0e3-9e7f-4814-82c5-f4c33e00e0f7	Menara Porselen Nanjing	秦淮区	buddhist_place_of_worship	0.709	118.777778	32.011111		Overture Maps Foundation · Places 2026-11-18.0
+71	nj:overture-d1f19473-ec1e-430f-9695-a132093e6a8e	Ming Palace	秦淮区	palace	0.819	118.817500	32.038056		Overture Maps Foundation · Places 2026-11-18.0
+72	nj:overture-af24bb27-2bee-48df-b9ef-0d0d19df5985	Nanjing Ancient City Wall	秦淮区	historic_site	0.626	118.786987	32.027202		Overture Maps Foundation · Places 2026-11-18.0
+73	nj:overture-43001ecc-b4e5-4f96-bb87-29e22497c6b5	Nanjing Fuzimiao	秦淮区	historic_site	0.815	118.789000	32.020500		Overture Maps Foundation · Places 2026-11-18.0
+74	nj:overture-d016c1f0-5495-4819-a151-b5bee2db1d81	New Century Plaza (Nanjing)	秦淮区	historic_site	0.808	118.790083	32.042472		Overture Maps Foundation · Places 2026-11-18.0
+75	nj:overture-d8c0e9de-7c3c-44c9-9ab8-bc076b9cc85d	Taiping Heavenly Kingdom History Museum	秦淮区	history_museum	0.778	118.766842	32.021225		Overture Maps Foundation · Places 2026-11-18.0
+76	nj:overture-8d7be8cf-a88a-43af-a34a-8481fdc373f8	Zhan Garden	秦淮区	botanical_garden	0.717	118.780096	32.022212	Zhanyuan Rd   瞻园路	Overture Maps Foundation · Places 2026-11-18.0
+77	nj:overture-781e88e6-0d80-4bc3-9f4f-dc73c90a33b9	nanjing art museum	秦淮区	art_museum	0.549	118.789973	32.013098	zhongshan lu	Overture Maps Foundation · Places 2026-11-18.0
+78	nj:overture-1b9ecce9-c991-47bc-bfa0-497d8570e3dc	七桥瓮生态湿地公园 Qiqiaoweng Wetland Park	秦淮区	park	0.601	118.826612	32.009293	秦淮区友谊河路	Overture Maps Foundation · Places 2026-11-18.0
+79	nj:overture-5435eb75-61f7-4b0e-8d2f-a164e13ece59	中國科舉博物館	秦淮区	history_museum	0.9	118.785476	32.022907		Overture Maps Foundation · Places 2026-11-18.0
+80	nj:overture-0ba1d8a2-f4bf-4e21-b72c-cfd8a3d7df1c	中山门  Zhongshan Gate	秦淮区	historic_site	0.762	118.822074	32.040640	Zhongshan E Rd   中山东路	Overture Maps Foundation · Places 2026-11-18.0
+81	nj:overture-e419d1b4-a5a1-4e21-a229-46a162c3688e	六朝博物館	秦淮区	history_museum	0.727	118.814381	32.025384		Overture Maps Foundation · Places 2026-11-18.0
+82	nj:overture-fd6f95c2-900e-4225-8032-33ec47d93108	利濟巷“慰安所”（ いあんじょ）舊址 Ruins of  the Comfort Women Centers	秦淮区	historic_site	0.568	118.792345	32.041221	白下区利济巷2号	Overture Maps Foundation · Places 2026-11-18.0
+83	nj:overture-9c15fb22-9878-45d1-bbcc-7291957eb7e2	南京中華門	秦淮区	historic_site	0.92	118.776339	32.013767		Overture Maps Foundation · Places 2026-11-18.0
+84	nj:overture-201b379d-680f-45e6-b647-fc227a1372d6	南京古城墙 Ancient Nankin City Wall	秦淮区	historic_site	0.596	118.820372	32.040792		Overture Maps Foundation · Places 2026-11-18.0
+85	nj:overture-2db5fb7c-0d77-4cef-8383-2b459aa1b378	南京夫子庙	秦淮区	historic_site	0.829	118.789000	32.020500		Overture Maps Foundation · Places 2026-11-18.0
+86	nj:overture-cfed345c-e77b-431e-bc19-f87661a9950f	南京市博物館	秦淮区	history_museum	0.968	118.770579	32.037194	朝天宫4号	Overture Maps Foundation · Places 2026-11-18.0
+87	nj:overture-ad279978-f6c3-467e-bf2b-81eeb34c84c6	南京市民俗博物馆 Nanjing Folklore Museum	秦淮区	history_museum	0.869	118.776498	32.027634	白下区中山南路南捕厅15-19号	Overture Maps Foundation · Places 2026-11-18.0
+88	nj:overture-5c9011e7-e77d-44bd-a4b8-fd0955086d79	南京美术馆 Nanjing Art Gallery	秦淮区	art_gallery	0.534	118.793278	32.036529	12 Sitiao Alley	Overture Maps Foundation · Places 2026-11-18.0
+89	nj:overture-faa51c9b-c880-4fe8-94cf-f9f2bfcc14ca	南京达摩古洞	秦淮区	historic_site	0.778	118.783870	32.025555	栖霞区佛灵门路长江观音景区	Overture Maps Foundation · Places 2026-11-18.0
+90	nj:overture-f3d49e91-32fb-494a-b2eb-7a0563fcfed1	國民黨中央監察委員會舊址	秦淮区	history_museum	0.614	118.813763	32.041385	中山东路313号	Overture Maps Foundation · Places 2026-11-18.0
+91	nj:overture-b6bc5aa2-6ac9-4306-a0b2-8709ce1a5362	大华大戏院	秦淮区	movie_theater	0.797	118.779416	32.040604	67 Zhongshan S Rd   中山南路67号	Overture Maps Foundation · Places 2026-11-18.0
+92	nj:overture-bd51b515-0db1-4701-8ade-03f9927a1ee8	大報恩寺	秦淮区	buddhist_place_of_worship	0.934	118.775912	32.011290		Overture Maps Foundation · Places 2026-11-18.0
+93	nj:overture-3c42c6df-f09f-46c3-9272-29ad010b7522	大报恩寺	秦淮区	park	0.76	118.779043	32.011194		Overture Maps Foundation · Places 2026-11-18.0
+94	nj:overture-d9797738-377a-44f8-bec8-155c02f6b77e	大華戲院	秦淮区	theatre_venue	0.714	118.778741	32.040896		Overture Maps Foundation · Places 2026-11-18.0
+95	nj:overture-21391e93-347a-4a73-9e64-9d7ea29bed6e	太平天国历史陈列馆	秦淮区	history_museum	0.803	118.779816	32.022915		Overture Maps Foundation · Places 2026-11-18.0
+96	nj:overture-6e370476-81f9-482f-8a7f-cc69daa9afe2	太平天國歷史博物館	秦淮区	history_museum	0.853	118.779850	32.022557		Overture Maps Foundation · Places 2026-11-18.0
+97	nj:overture-ac903273-c54a-4f09-a661-4d80d6f7f42b	夫子庙	秦淮区	historic_site	0.627	118.783869	32.022431	1 Qinhong Rd	Overture Maps Foundation · Places 2026-11-18.0
+98	nj:overture-9f940afb-751c-4e73-ac7a-ee0fb625a514	孔夫子廟	秦淮区	public_plaza	0.864	118.783923	32.021781		Overture Maps Foundation · Places 2026-11-18.0
+99	nj:overture-c81d93d9-7bf4-4175-8f10-ffc29057187e	寶華山隆昌寺	秦淮区	buddhist_place_of_worship	0.72	118.777872	32.043574		Overture Maps Foundation · Places 2026-11-18.0
+100	nj:overture-654e350c-cba5-4d78-88f6-97b7afed6320	建初寺	秦淮区	buddhist_place_of_worship	0.798	118.777628	32.008469		Overture Maps Foundation · Places 2026-11-18.0
+101	nj:overture-8d1498ab-c4ce-414c-ad17-e853a5c5d0aa	愚园	秦淮区	park	0.885	118.768430	32.018483	鸣羊街	Overture Maps Foundation · Places 2026-11-18.0
+102	nj:overture-a86c870a-7993-444e-9f16-194dfd01632f	月牙湖公园	秦淮区	park	0.72	118.821713	32.030086	白下区后标营51号	Overture Maps Foundation · Places 2026-11-18.0
+103	nj:overture-78b757ca-618a-47b9-8ca2-252dbe4fda71	月牙湖公園	秦淮区	park	0.91	118.814239	32.025277		Overture Maps Foundation · Places 2026-11-18.0
+104	nj:overture-22836921-f6c2-4c6c-b41c-396d3201e34d	朝天宮 Chao Tian Palace	秦淮区	historic_site	0.903	118.769745	32.035425	莫愁路188号	Overture Maps Foundation · Places 2026-11-18.0
+105	nj:overture-e732de78-1ab9-454f-9aae-70f4a41317ab	東水關	秦淮区	historic_site	0.728	118.794214	32.024713		Overture Maps Foundation · Places 2026-11-18.0
+106	nj:overture-d0741892-1144-4610-87c1-f97b445bf309	桃叶渡文化艺术馆	秦淮区	art_gallery	0.544	118.784226	32.026350	秦淮区贡院街19号	Overture Maps Foundation · Places 2026-11-18.0
+107	nj:overture-f39fdb56-decf-4645-8854-5e17aeee865c	横店国际影城 Hengdian Int'l Cinema	秦淮区	movie_theater	0.524	118.780650	32.025553	1 Jiankang Rd.	Overture Maps Foundation · Places 2026-11-18.0
+108	nj:overture-dca77fa4-e079-4333-98eb-f081a1bf097c	民俗博物馆	秦淮区	museum	0.61	118.781776	32.026352	中山南路南捕厅15-19号	Overture Maps Foundation · Places 2026-11-18.0
+109	nj:overture-7a964b17-47f8-4fb0-bf6b-2e63256adac9	汉中门	秦淮区	historic_site	0.98	118.762067	32.044677	汉中门大街	Overture Maps Foundation · Places 2026-11-18.0
+110	nj:overture-f587c704-c220-40d8-9478-203d599cfaad	江南貢院	秦淮区	museum	0.798	118.785333	32.023862		Overture Maps Foundation · Places 2026-11-18.0
+111	nj:overture-f285cc8a-2e43-4412-a375-a8b1539846ed	甘熙故居	秦淮区	history_museum	0.842	118.777162	32.027637	南捕厅历史街区19号	Overture Maps Foundation · Places 2026-11-18.0
+112	nj:overture-8d823891-e0d1-4351-bfbf-9f6baa749cbc	白鹭洲公园	秦淮区	park	0.857	118.791933	32.021386	秦淮区长白街1号	Overture Maps Foundation · Places 2026-11-18.0
+113	nj:overture-ccf7c08c-9842-43f7-bff2-c11a8bd2ca04	瞻園	秦淮区	history_museum	0.845	118.779951	32.022969	瞻園路	Overture Maps Foundation · Places 2026-11-18.0
+114	nj:overture-4e8319fe-ecdd-46d4-a0f6-16b1b796c750	郑和公园	秦淮区	park	0.643	118.789279	32.033541	太平巷	Overture Maps Foundation · Places 2026-11-18.0
+115	nj:overture-9857d1c6-09a0-43e0-8dcf-32c7e81e17f9	鹫峰禅寺	秦淮区	buddhist_place_of_worship	0.734	118.791006	32.021933		Overture Maps Foundation · Places 2026-11-18.0
+116	nj:overture-c097f8af-a306-475e-9d5a-8f654c771315	Binjiang Park 滨江公园	建邺区	park	0.604	118.707053	32.020067	122 Yangzijiang Blvd   扬子江大道122号	Overture Maps Foundation · Places 2026-11-18.0
+117	nj:overture-f1c17081-0bce-4960-826c-189cd97086b8	Jiangsu Centre for the Performing Arts	建邺区	theatre_venue	0.714	118.708639	32.013254		Overture Maps Foundation · Places 2026-11-18.0
+118	nj:overture-37b5930b-9f44-406d-ac73-65a7a01d9eb8	Nanjing International Youth Cultural Centre	建邺区	historic_site	0.711	118.709000	31.991400		Overture Maps Foundation · Places 2026-11-18.0
+119	nj:overture-c9c9b4e9-cdb4-48da-8869-b44b2b865874	Nanjing Poly Grand Theatre	建邺区	theatre_venue	0.783	118.702814	31.994301	No.6 Yecheng road	Overture Maps Foundation · Places 2026-11-18.0
+120	nj:overture-3e8bd1fe-1f9b-4d21-a3d9-f4f80ff56af4	Wang Hanzhou residence	建邺区	historic_site	0.729	118.722000	32.026400		Overture Maps Foundation · Places 2026-11-18.0
+121	nj:overture-ca4f59e4-d6a1-461d-8b6b-b5415a5d646f	万景园	建邺区	park	0.564	118.729745	32.035136	扬子江大道228号	Overture Maps Foundation · Places 2026-11-18.0
+122	nj:overture-e421c2af-b071-4db7-b1ee-37612cd25a91	万达金街	建邺区	public_plaza	0.521	118.745664	32.034562		Overture Maps Foundation · Places 2026-11-18.0
+123	nj:overture-3e16d1b3-eb67-4050-8c43-c2f7a8b0914f	中影 国际影城	建邺区	movie_theater	0.582	118.720116	31.998033		Overture Maps Foundation · Places 2026-11-18.0
+124	nj:overture-efb4b7b4-74e9-4e91-9628-c4988d858337	南京河西河濱公園	建邺区	park	0.709	118.692509	31.970586		Overture Maps Foundation · Places 2026-11-18.0
+125	nj:overture-d2b07c9f-6ff2-429a-93d8-e87eb160656e	南京河西生態公園	建邺区	park	0.819	118.692452	31.970973		Overture Maps Foundation · Places 2026-11-18.0
+126	nj:overture-0c96cec4-d25b-4c9f-a1a5-c1c80b920ad0	南京滨江公园	建邺区	park	0.801	118.721243	31.987976		Overture Maps Foundation · Places 2026-11-18.0
+127	nj:overture-3594d57a-8a78-4941-b078-0f8f72729e3b	南京雲錦博物館	建邺区	art_museum	0.876	118.739519	32.038396	Chating East Street	Overture Maps Foundation · Places 2026-11-18.0
+128	nj:overture-0c038ad6-c6df-4cd4-9554-82fd9f7e2c1b	南湖公园 Nanhu Park	建邺区	park	0.702	118.757079	32.028853	Wenti Rd.	Overture Maps Foundation · Places 2026-11-18.0
+129	nj:overture-0f3a8da0-51b6-4f94-b098-5ff056a547c6	江蘇大劇院	建邺区	theatre_venue	0.783	118.730330	32.011519	梦都大街181	Overture Maps Foundation · Places 2026-11-18.0
+130	nj:overture-e6f5eed2-2fff-4ac4-a3c7-c6243987d45d	河西中央公园	建邺区	park	0.696	118.727842	31.996048	江东中路河西大街339号	Overture Maps Foundation · Places 2026-11-18.0
+131	nj:overture-4ca99d96-c291-4984-b8e9-bdf1d1ce3cf7	盧米埃南京金鷹河西影城	建邺区	movie_theater	0.824	118.734817	32.025195	应天大街888号	Overture Maps Foundation · Places 2026-11-18.0
+132	nj:overture-4f251208-1cb7-4763-beb2-9c2be8759832	Grabstätte der Familie Wang am Xiangshan-Berg	鼓楼区	historic_site	0.717	118.758400	32.103300		Overture Maps Foundation · Places 2026-11-18.0
+133	nj:overture-547dc372-765f-40ac-94cc-3bff624bcb23	Gulin Park	鼓楼区	historic_site	0.823	118.748100	32.068147		Overture Maps Foundation · Places 2026-11-18.0
+134	nj:overture-c6e8959b-054e-48f1-a136-816c18689037	Ink.j Gallery	鼓楼区	art_gallery	0.527	118.767129	32.049982	302, zhongyang RD	Overture Maps Foundation · Places 2026-11-18.0
+135	nj:overture-75c585c1-c486-442e-a57f-2bfec28b3ad7	Jiangsu Nanjing TV Tower	鼓楼区	historic_site	0.708	118.745111	32.067733	Shitoucheng Road	Overture Maps Foundation · Places 2026-11-18.0
+136	nj:overture-93c7bc49-3d35-457f-b4f3-33f9614796a4	Jinghai Temple	鼓楼区	buddhist_place_of_worship	0.813	118.741111	32.094167		Overture Maps Foundation · Places 2026-11-18.0
+137	nj:overture-d6e28c5a-265e-492d-8b0a-e74bda86e610	John Rabe House	鼓楼区	historic_site	0.792	118.778267	32.052461		Overture Maps Foundation · Places 2026-11-18.0
+138	nj:overture-0f6094ba-32e9-4248-b707-fe1f7ef0f707	Laomendong, Nanjing, China	鼓楼区	historic_site	0.769	118.767000	32.050000		Overture Maps Foundation · Places 2026-11-18.0
+139	nj:overture-dd3b6315-17c2-4017-92fc-cc98f3e80256	Nanjing Museum	鼓楼区	museum	0.473	118.765980	32.049780	No. 321, Zhongshan Donglu	Overture Maps Foundation · Places 2026-11-18.0
+140	nj:overture-29d0b921-2505-4371-b2f3-68b8a7a882a3	Porcelain Tower of Nanjing	鼓楼区	monument	0.823	118.730217	32.080350		Overture Maps Foundation · Places 2026-11-18.0
+141	nj:overture-dbe588be-6a4b-404c-a658-e83b47ad3cfa	Qingliang Park (Nanjing)	鼓楼区	park	0.829	118.756667	32.051944		Overture Maps Foundation · Places 2026-11-18.0
+142	nj:overture-7105d413-25e3-46fc-ac1f-0b010d2ca593	Xiuqiu Park 绣球公园	鼓楼区	park	0.672	118.747292	32.087857	下关区中山北路406号	Overture Maps Foundation · Places 2026-11-18.0
+143	nj:overture-03368f8f-fe62-42b9-acc2-8d18a29e6a13	Zifeng Tower	鼓楼区	historic_site	0.838	118.778056	32.062472		Overture Maps Foundation · Places 2026-11-18.0
+144	nj:overture-e2744a4b-6e6e-447d-8b3c-ad039c00bbc5	上影国际影城 SFG Int'l Cinema City	鼓楼区	movie_theater	0.567	118.735664	32.059902	99 Caochangmen Ave.	Overture Maps Foundation · Places 2026-11-18.0
+145	nj:overture-fc6e7aa7-56ef-4d5d-89b9-61a18137c520	下關長江港口客運站舊址	鼓楼区	historic_site	0.774	118.737166	32.095028	下关区江边路21号	Overture Maps Foundation · Places 2026-11-18.0
+146	nj:overture-141e29c4-6cb9-4c7a-93fa-924012fee5e1	乌龙潭公园 Wulongtan Park	鼓楼区	park	0.595	118.759954	32.047061	217 Guangzhou Rd	Overture Maps Foundation · Places 2026-11-18.0
+147	nj:overture-7d802f76-b752-49b6-8568-e80e36040172	侵華日軍憲兵司令部舊址	鼓楼区	historic_site	0.585	118.763878	32.067333	江蘇路39號	Overture Maps Foundation · Places 2026-11-18.0
+148	nj:overture-5eed5412-fb15-489a-b9ac-7d18866458ff	南京UME国际影城	鼓楼区	movie_theater	0.716	118.778186	32.075038	201 Zhongyang Rd   中央路201号	Overture Maps Foundation · Places 2026-11-18.0
+149	nj:overture-e1936e2f-5fa6-4ba8-9c40-3bcc4aadb0f2	南京博物院	鼓楼区	art_museum	0.912	118.767000	32.050000	南京市玄武區中山東路321號	Overture Maps Foundation · Places 2026-11-18.0
+150	nj:overture-f9df3a33-575a-4692-ae10-4403a2918ad6	南京国防园 Military Park	鼓楼区	amusement_park	0.77	118.749314	32.057614	87 Huju Rd	Overture Maps Foundation · Places 2026-11-18.0
+151	nj:overture-f3e2d3eb-3d79-42f4-b067-caa3f009644e	南京大学校史博物馆	鼓楼区	museum	0.542	118.776127	32.056715	南京大学鼓楼校区北园	Overture Maps Foundation · Places 2026-11-18.0
+152	nj:overture-3e69fa63-8923-4eaa-a080-b4e8681ec849	南京石头城遗址公园 Stone City Ruins Park of Nanjing	鼓楼区	park	0.622	118.747358	32.052899	Huju Rd.	Overture Maps Foundation · Places 2026-11-18.0
+153	nj:overture-2e673eb9-4ace-4223-9a79-11a2f1c103f6	南京石頭城	鼓楼区	historic_site	0.821	118.746797	32.054558		Overture Maps Foundation · Places 2026-11-18.0
+154	nj:overture-ec3ff79b-806e-42b1-8c66-98f1a126a5b4	南京靜海寺	鼓楼区	buddhist_place_of_worship	0.759	118.749625	32.095033		Overture Maps Foundation · Places 2026-11-18.0
+155	nj:overture-4fa4f6dd-283b-45c8-8de1-910c3bbb064c	古林公园 Gulin Park	鼓楼区	park	0.77	118.747380	32.069065	21 North Huju Rd	Overture Maps Foundation · Places 2026-11-18.0
+156	nj:overture-f5e205d6-1c00-4e53-be62-aea1d5132393	国民政府最高法院旧址	鼓楼区	monument	0.543	118.773623	32.067338	中山北路101号	Overture Maps Foundation · Places 2026-11-18.0
+157	nj:overture-3e1883c4-c2ed-4868-bb1b-93b841d9fd23	國民政府外交部舊址	鼓楼区	historic_site	0.473	118.778536	32.064301	中山北路32號	Overture Maps Foundation · Places 2026-11-18.0
+158	nj:overture-52912f05-41ee-4a80-84a5-c948876a366b	國民政府行政院舊址	鼓楼区	historic_site	0.58	118.758559	32.081902	中山北路252、254号	Overture Maps Foundation · Places 2026-11-18.0
+159	nj:overture-5deae8c1-cd2b-44e9-926a-16d97827574e	大報恩寺	鼓楼区	buddhist_place_of_worship	0.885	118.730217	32.080350		Overture Maps Foundation · Places 2026-11-18.0
+160	nj:overture-eca2b55f-2f39-4d59-840e-0cdebecc4188	大桥公园	鼓楼区	park	0.585	118.747623	32.112575	宝塔桥东街7号	Overture Maps Foundation · Places 2026-11-18.0
+161	nj:overture-074a6947-5958-4d18-b60c-e4b558e32ba2	大钟亭	鼓楼区	historic_site	0.719	118.776800	32.060700		Overture Maps Foundation · Places 2026-11-18.0
+162	nj:overture-f45831b7-cd0b-4881-836d-a66a3706d327	寶船遗址公園 Ming Dynasty Shipyard Heritage Park	鼓楼区	history_museum	0.729	118.729205	32.063628	No.51 Lijiang Rd.	Overture Maps Foundation · Places 2026-11-18.0
+163	nj:overture-ab9db1c1-b6d1-4f5a-ad5d-ffa4d5d3789c	栖霞山	鼓楼区	park	0.859	118.778650	32.075016		Overture Maps Foundation · Places 2026-11-18.0
+164	nj:overture-7929501a-e2fd-4078-aa19-70688916164b	江南水师学堂遗址	鼓楼区	historic_site	0.554	118.746277	32.088455	346 Zhongshan N Rd   中山北路346号	Overture Maps Foundation · Places 2026-11-18.0
+165	nj:overture-5ee17154-a398-4414-8e52-2aac7f324c08	江苏南京广播电视塔	鼓楼区	historic_site	0.81	118.746725	32.071509	Shitoucheng Road	Overture Maps Foundation · Places 2026-11-18.0
+166	nj:overture-3b051f36-bd34-4fad-9c3d-ac4d10925898	汪精衛 Wang Ching-wei 公館舊址	鼓楼区	historic_site	0.53	118.764718	32.061973	颐和路38号	Overture Maps Foundation · Places 2026-11-18.0
+167	nj:overture-054399fe-0821-4e3b-8099-5c5ae8ea3153	清凉山公园	鼓楼区	park	0.77	118.756328	32.050770	83 Qingliangshan Rd	Overture Maps Foundation · Places 2026-11-18.0
+168	nj:overture-2f391c65-1549-478d-b34e-f564193717d1	清凉山石头城	鼓楼区	historic_site	0.699	118.755000	32.051944	清凉山东岗	Overture Maps Foundation · Places 2026-11-18.0
+169	nj:overture-04c88a7e-21fa-4e2b-b8ea-1434f6cfe9f6	玄武湖公园	鼓楼区	park	0.792	118.763916	32.056585		Overture Maps Foundation · Places 2026-11-18.0
+170	nj:overture-661608b0-7a33-49e7-a01a-a0c6ac6803e5	秣陵	鼓楼区	historic_site	0.808	118.778615	32.043944		Overture Maps Foundation · Places 2026-11-18.0
+171	nj:overture-c209b06a-a96b-4fee-b22a-bbe212311ca4	荷蘭駐華使館舊址 Ruins of Dutch Embassy	鼓楼区	historic_site	0.609	118.759418	32.069847	鼓楼区老菜市8号	Overture Maps Foundation · Places 2026-11-18.0
+172	nj:overture-d76f7ed8-cf51-4503-b41d-4148c5359734	辰龙广场 ChenLong Plaza	鼓楼区	public_plaza	0.544	118.732974	32.048308	江东北路121号	Overture Maps Foundation · Places 2026-11-18.0
+173	nj:overture-fe6a0fcb-808e-4cc8-b108-ffa628d2fbe0	达美影城	鼓楼区	movie_theater	0.553	118.777641	32.051852	新世界百货5F	Overture Maps Foundation · Places 2026-11-18.0
+174	nj:overture-adaf2a74-2926-4a3b-915f-36f23d40c2fd	金陵女子神學院舊址 Bible Teachers' Training School for Women	鼓楼区	historic_site	0.667	118.778048	32.043981	鼓楼区大锏银巷17号	Overture Maps Foundation · Places 2026-11-18.0
+175	nj:overture-d3d70fff-f6ff-439c-be04-a358c69547d2	阅江楼	鼓楼区	historic_site	0.806	118.741000	32.096300		Overture Maps Foundation · Places 2026-11-18.0
+176	nj:overture-bb34e578-57a5-4f18-8ae7-c08725ffab98	陶谷公園toku PARK	鼓楼区	park	0.774	118.770828	32.056331	陶谷新村6號101	Overture Maps Foundation · Places 2026-11-18.0
+177	nj:overture-cadcf890-fd5d-4b62-8bd1-7769a33f56bc	颐和路公馆	鼓楼区	historic_site	0.617	118.764047	32.065351	颐和路	Overture Maps Foundation · Places 2026-11-18.0
+178	nj:overture-d16cbf8e-8ef3-4210-a4f9-1064a06f1a37	首都電廠下關發電所舊址	鼓楼区	historic_site	0.582	118.737831	32.089319	中山北路576号	Overture Maps Foundation · Places 2026-11-18.0
+179	nj:overture-e15613f7-4593-430c-ac24-61470a7131aa	鼓楼公园 Drum Tower Park	鼓楼区	historic_site	0.906	118.776806	32.061529	1 Gulou St.	Overture Maps Foundation · Places 2026-11-18.0
+180	nj:overture-2cedd16c-ec16-4ef1-8d7c-cf2a223ff286	Linshan, Wuxi, Jiangsu, China	浦口区	buddhist_place_of_worship	0.721	118.488000	31.887500		Overture Maps Foundation · Places 2026-11-18.0
+181	nj:overture-6419c299-342f-4046-bcd5-43370357fdf2	Lumiere Pavilions	浦口区	movie_theater	0.692	118.718750	32.140585	48 N Daqiao Rd	Overture Maps Foundation · Places 2026-11-18.0
+182	nj:overture-9b3e1848-2334-41b5-b8ce-daeff73a5968	Nanjing Laoshan National Forest Park	浦口区	park	0.904	118.640867	32.082147	Pukou	Overture Maps Foundation · Places 2026-11-18.0
+183	nj:overture-f68a67dc-9ad8-4278-aa01-7763b2cff0e2	Sifang Art Museum	浦口区	art_museum	0.976	118.639900	32.115677		Overture Maps Foundation · Places 2026-11-18.0
+184	nj:overture-bb4133e4-4e57-4b84-830b-aef1d209ed7c	南京定山寺	浦口区	buddhist_place_of_worship	0.792	118.625354	32.036134		Overture Maps Foundation · Places 2026-11-18.0
+185	nj:overture-6e31b371-28d5-42f5-adcd-2b4f23d3d090	南京老山不老村	浦口区	historic_site	0.789	118.605376	32.094813		Overture Maps Foundation · Places 2026-11-18.0
+186	nj:overture-870c6597-05d3-4dcf-9a8e-e2d47fa34b46	南京老山森林遊樂區	浦口区	historic_site	0.723	118.597687	32.103660		Overture Maps Foundation · Places 2026-11-18.0
+187	nj:overture-63b1fe2a-d758-4077-b399-684e78f62ab1	南京青奧體育公園體育館	浦口区	park	0.776	118.659255	32.051031		Overture Maps Foundation · Places 2026-11-18.0
+188	nj:overture-b68d6560-b12a-4ae8-abf1-7d46d6c0f4d3	古惠濟寺	浦口区	historic_site	0.731	118.502480	32.090104		Overture Maps Foundation · Places 2026-11-18.0
+189	nj:overture-0a59a61f-0349-4929-ae5d-bd286235720e	弘陽廣場	浦口区	park	0.861	118.720107	32.140463		Overture Maps Foundation · Places 2026-11-18.0
+190	nj:overture-e92efc55-3d52-43f4-8e05-6dd5bb33f707	求雨山文化名人纪念馆	浦口区	art_gallery	0.919	118.614085	32.058318	南京市浦口区雨山路	Overture Maps Foundation · Places 2026-11-18.0 | 南京市文旅局·国家等级旅游景区名录
+191	nj:overture-6b198ff7-d8f8-4b04-9ebc-bd630c4114a1	繡球公園	浦口区	park	0.798	118.640572	32.037821	鼓樓區中山北路406號	Overture Maps Foundation · Places 2026-11-18.0
+192	nj:overture-51e55950-b70c-4dc2-b6ad-0025bece5f69	老山国家森林公园	浦口区	national_park	0.592	118.589546	32.100628		Overture Maps Foundation · Places 2026-11-18.0
+193	nj:overture-22385b3b-a2ab-43e2-9f09-a13488a7a470	青奥体育公园   YOG Sports Park	浦口区	park	0.654	118.659883	32.050873		Overture Maps Foundation · Places 2026-11-18.0
+194	nj:overture-80fb361b-6bce-4ef5-b6eb-b92141f405f8	Fourth Nanjing Yangtze Bridge	栖霞区	historic_site	0.823	118.939834	32.175268		Overture Maps Foundation · Places 2026-11-18.0
+195	nj:overture-2af862e6-b8e1-40ab-a5c5-2b2f15c86ccd	Golden Eagle, Nanjing, China	栖霞区	historic_site	0.703	118.924310	32.127282		Overture Maps Foundation · Places 2026-11-18.0
+196	nj:overture-8f316734-8fd1-4bf2-a9b0-b8280b00be53	Qixia Temple	栖霞区	buddhist_place_of_worship	0.825	118.954167	32.154167		Overture Maps Foundation · Places 2026-11-18.0
+197	nj:overture-1dbe8189-8c97-4ebf-a495-e204148645d5	Wanda Theme Park 万达乐园	栖霞区	amusement_park	0.728	118.985725	32.123190		Overture Maps Foundation · Places 2026-11-18.0
+198	nj:overture-a0d3e32b-b550-425c-bfbf-9fc15195dfda	南京蕭宏石刻公園	栖霞区	park	0.81	118.908701	32.086764	學則路	Overture Maps Foundation · Places 2026-11-18.0
+199	nj:overture-89520c7a-bd35-4edd-916e-eeb58aa46723	南京長江二橋	栖霞区	historic_site	0.818	118.836065	32.162960		Overture Maps Foundation · Places 2026-11-18.0
+200	nj:overture-8d71057c-20ad-443b-ae4b-d825301a8b0e	南京长江第五大桥	栖霞区	historic_site	0.815	118.939834	32.175268		Overture Maps Foundation · Places 2026-11-18.0
+201	nj:overture-744caf0a-d0da-49c8-bad6-56dd545fa24d	幸福蓝海国际影城	栖霞区	movie_theater	0.55	118.890129	32.052884		Overture Maps Foundation · Places 2026-11-18.0
+202	nj:overture-a932f274-b86b-46f1-a5bf-964f8258c63f	栖霞寺 Qixia Naos	栖霞区	historic_site	0.839	118.953754	32.153888	84 Qixia St	Overture Maps Foundation · Places 2026-11-18.0
+203	nj:overture-c5ec0e41-4ca2-43cd-8e67-067bf72bf681	燕子矶公园 Swallow Rock Park	栖霞区	park	0.662	118.812300	32.148674	和燕路	Overture Maps Foundation · Places 2026-11-18.0
+204	nj:overture-d9bed0c2-beac-44ff-9ad6-9ffef7c8ed63	红叶谷	栖霞区	historic_site	0.659	118.963923	32.161447	栖霞山风景区	Overture Maps Foundation · Places 2026-11-18.0
+205	nj:overture-94fcbe06-1cad-4929-9549-ec15a0aab2ef	羊山公园 Yangshan Park	栖霞区	park	0.773	118.938030	32.107418	环园路	Overture Maps Foundation · Places 2026-11-18.0
+206	nj:overture-cfe01841-d892-4a32-b9a5-34917336fe2f	鍾山	栖霞区	monument	0.805	118.892670	32.068752		Overture Maps Foundation · Places 2026-11-18.0
+207	nj:overture-3d2e3607-fd78-48d4-ace4-21480343120e	Dashengguan Yangtze River Bridge	雨花台区	historic_site	0.827	118.631000	31.959700		Overture Maps Foundation · Places 2026-11-18.0
+208	nj:overture-daa86eaa-e1f5-4e8a-995a-9e5ac4c6e24b	Tomb of the King of Boni	雨花台区	historic_site	0.813	118.760000	31.981700	No.9, Weijiu Road of Huacun, southern foot of Mountain Tortoise	Overture Maps Foundation · Places 2026-11-18.0
+209	nj:overture-e3aba78f-8ba8-43b9-bc32-2c8af81b146c	佛頂宮	雨花台区	buddhist_place_of_worship	0.878	118.737254	31.915481		Overture Maps Foundation · Places 2026-11-18.0
+210	nj:overture-b681fda7-afe4-4500-8871-aa3e7e1092df	南京雨花台	雨花台区	park	0.901	118.775296	31.999050		Overture Maps Foundation · Places 2026-11-18.0
+211	nj:overture-b25c429e-d3c5-45d9-a5a5-3a35b08cdcb2	天隆寺	雨花台区	buddhist_place_of_worship	0.831	118.754167	31.979997	雨花台区	Overture Maps Foundation · Places 2026-11-18.0
+212	nj:overture-8b350415-abb2-4f0c-a434-39eba68e1da0	海上国际影城 Premiere International Cinema	雨花台区	movie_theater	0.557	118.760062	32.011725	虹悦城4层	Overture Maps Foundation · Places 2026-11-18.0
+213	nj:overture-7f51003a-5dfd-41ef-9dbe-770665f31d00	菊花台公园	雨花台区	park	0.464	118.760606	31.989697	宁丹路27号	Overture Maps Foundation · Places 2026-11-18.0
+214	nj:overture-e2c542e5-0acb-40c2-a718-e3069ba9cbb3	雨花台烈士纪念碑	雨花台区	monument	0.586	118.779500	32.001120	雨花台区	Overture Maps Foundation · Places 2026-11-18.0
+215	nj:overture-4d4dbbbf-a84d-441d-b5e4-2a4d0ef613c2	雨花台風景區	雨花台区	monument	0.796	118.775204	31.999631		Overture Maps Foundation · Places 2026-11-18.0
+216	nj:overture-fc77c28d-95ee-4d0b-a0d0-7d3fde7c691b	雨花台风景区 Rain Flower Terrace Scenic Area	雨花台区	national_park	0.718	118.774931	32.004131	215 Yuhua Rd	Overture Maps Foundation · Places 2026-11-18.0
+217	nj:overture-115c2919-762f-4628-89c5-e6079ae76dfa	雨花西善橋舊集市	雨花台区	historic_site	0.792	118.725558	31.974348	江蘇省南京市雨花臺區西善橋街道舊市場	Overture Maps Foundation · Places 2026-11-18.0
+218	nj:overture-bc54cc30-9136-4f56-aeda-831dd87a60f0	Fangshan Scenic Area   方山地质公园	江宁区	park	0.931	118.871984	31.903173	Tianmo Line	Overture Maps Foundation · Places 2026-11-18.0
+219	nj:overture-02be4b3b-3b64-48ae-a592-4c6cffb8f842	Hajji Mahmud Shams	江宁区	historic_site	0.776	118.728611	31.910278		Overture Maps Foundation · Places 2026-11-18.0
+220	nj:overture-987f17dc-4628-4079-a986-b028061daacc	Jiangnan Examination Hall	江宁区	history_museum	0.798	118.812584	31.941419		Overture Maps Foundation · Places 2026-11-18.0
+221	nj:overture-2bd2f5a2-5f98-4a65-89d1-47c01132e6cd	Niushou Mountain Park	江宁区	park	0.915	118.754198	31.910114		Overture Maps Foundation · Places 2026-11-18.0
+222	nj:overture-187c7810-9819-4221-af98-26a8fdedc0b0	Sun Plaza Wanda Cinema	江宁区	movie_theater	0.77	118.817908	31.929330		Overture Maps Foundation · Places 2026-11-18.0
+223	nj:overture-1d3494ab-27f0-49e9-b429-ef387193fd0a	Yangshan Quarry	江宁区	historic_site	0.811	119.000000	32.067500		Overture Maps Foundation · Places 2026-11-18.0
+224	nj:overture-de138080-3ad7-4a78-af18-6d6ad67685d8	万达影城（太阳城店）	江宁区	movie_theater	0.591	118.822117	31.926527	双龙大道1539号太阳城广场五楼万达影城	Overture Maps Foundation · Places 2026-11-18.0
+225	nj:overture-745419bd-a6ec-483d-ac15-58789c53ef66	佛頂宮	江宁区	buddhist_place_of_worship	0.816	118.736094	31.914584		Overture Maps Foundation · Places 2026-11-18.0
+226	nj:overture-8d22859f-7c6f-4e62-a7c8-9436355b3a43	佛顶寺	江宁区	buddhist_place_of_worship	0.681	118.745995	31.911866		Overture Maps Foundation · Places 2026-11-18.0
+227	nj:overture-218fc135-afd1-42ec-9b32-70b310069146	南京市江宁区博物馆	江宁区	historic_site	0.805	118.839370	31.950617		Overture Maps Foundation · Places 2026-11-18.0 | 南京市文旅局·博物馆名录
+228	nj:overture-149c1140-00f9-49b3-9dbf-8685ca000251	南京市雞鳴寺	江宁区	buddhist_place_of_worship	0.724	118.906622	32.026259	南京市	Overture Maps Foundation · Places 2026-11-18.0
+229	nj:overture-33d83944-1f14-4515-a8c2-2dcc855903ca	南京江寧區楊柳村	江宁区	historic_site	0.745	118.923042	31.859116		Overture Maps Foundation · Places 2026-11-18.0
+230	nj:overture-f9dcc340-3d40-4597-ad17-8bff84249f62	南京银杏湖乐园	江宁区	park	0.954	118.694566	31.806241	谷里街道银杏湖大道520号	Overture Maps Foundation · Places 2026-11-18.0
+231	nj:overture-38ed521a-fa58-41bd-86c2-0c9dd48725ed	大塘金香草谷	江宁区	park	0.722	118.725259	31.851986	江宁区谷里街道正方大道	Overture Maps Foundation · Places 2026-11-18.0 | 南京市文旅局·国家等级旅游景区名录
+232	nj:overture-04a2afac-243f-4a53-863b-2bfa06ad1061	方山定林寺	江宁区	buddhist_place_of_worship	0.77	118.867239	31.904956		Overture Maps Foundation · Places 2026-11-18.0
+233	nj:overture-fe6a7f10-a8da-4e93-aae9-006d69a7dd4b	江宁大学城商贸中心星河国际影城	江宁区	movie_theater	0.765	118.890783	31.918506	Lize Rd	Overture Maps Foundation · Places 2026-11-18.0
+234	nj:overture-66551d60-1b97-4483-b6ec-46dd18db4f77	秣陵杏花村	江宁区	park	0.556	118.820566	31.882403		Overture Maps Foundation · Places 2026-11-18.0
+235	nj:overture-3e23b6be-dee6-45ae-9722-2d1a073cdf9e	翠屏山	江宁区	park	0.688	118.772665	31.948312		Overture Maps Foundation · Places 2026-11-18.0
+236	nj:overture-64eb20c6-2b94-45cd-8129-e13a9b7f37d8	銀杏湖高爾夫球場	江宁区	amusement_park	0.899	118.701962	31.809527		Overture Maps Foundation · Places 2026-11-18.0
+237	nj:overture-8540a29c-972e-424b-9551-ecba0906121d	银杏湖休闲度假景区	江宁区	amusement_park	0.799	118.709533	31.807340		Overture Maps Foundation · Places 2026-11-18.0
+238	nj:overture-56df5e83-93bb-4719-8af8-9ecb16cc30a2	Chu He (vattendrag i Kina, Jiangsu)	六合区	historic_site	0.773	119.051360	32.243960		Overture Maps Foundation · Places 2026-11-18.0
+239	nj:overture-94f7d8b2-915b-453c-82ef-51ff6bf2b718	太子山公园 Taizishan Park	六合区	park	0.645	118.747536	32.224293	大厂	Overture Maps Foundation · Places 2026-11-18.0
+240	nj:overture-3d279ca9-d98f-404e-a050-dc79d0717c40	幸福蓝海国际影城 Omnijoi International Cinema	六合区	movie_theater	0.553	118.759288	32.233608	大厂长冲步行街88号	Overture Maps Foundation · Places 2026-11-18.0
+241	nj:overture-f5280ba5-73dd-4eeb-ba77-6e34b24ea6a5	金牛湖风景区 Jinniu Lake	六合区	park	0.766	118.966780	32.472139		Overture Maps Foundation · Places 2026-11-18.0
+242	nj:overture-e99e754f-1edd-460c-a527-b4946d127fb1	南京周園	溧水区	historic_site	0.733	119.185432	31.628617		Overture Maps Foundation · Places 2026-11-18.0
+243	nj:overture-fff6e69e-4c99-4d79-875f-6b44af63971f	天生桥	溧水区	national_park	0.794	118.998088	31.642571		Overture Maps Foundation · Places 2026-11-18.0
+244	nj:overture-456d542a-2042-45cb-820c-dffe9e9c2d2e	遇园	溧水区	historic_site	0.702	119.028656	31.568142		Overture Maps Foundation · Places 2026-11-18.0
+245	nj:overture-9edef633-a464-4b9c-adb9-125c8b38d9d9	南京高淳固城湖	高淳区	park	0.725	118.867000	31.316700	湖濱大道	Overture Maps Foundation · Places 2026-11-18.0

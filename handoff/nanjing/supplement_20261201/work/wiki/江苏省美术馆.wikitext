@@ -1,0 +1,53 @@
+{{Refimprove|time=2020-10-26T09:07:38+00:00}}
+[[File:南京市江苏省美术馆 - panoramio (1).jpg|thumb|新馆舍]]
+'''江苏省美术馆'''是位于[[江苏省]][[南京市]][[玄武区]][[长江路 (南京)|长江路]]的一座美术馆。
+
+隶属于[[江苏省人民政府]][[江苏省文化和旅游厅|文化和旅游厅]]<ref name="a1"/>。
+
+==历史==
+1936年8月竣工的'''国立美术陈列馆'''，是中国近现代第一座国家级[[美术馆]]<ref name="a1"/>。1937年4月，举办“[[中華民國教育部]]第二次全国美术展览”，并正式追称1929年在上海谱育堂举办的美展为第一次第二次全国美术展览。同年12月，[[南京保卫战|南京沦陷]]，一切美术活动停止。至1949年政权更迭，“中華民國教育部第二次全国美术展览”是国立美术陈列馆唯一举办的美术展览<ref name="a2"/>。
+
+1954年，[[江苏省文物局]]收回做为图书馆书库的[[国立美术陈列馆旧址]]，筹备江苏省民间工艺美术陈列室<ref>{{Cite web |url=https://ijs.ifeng.com/5345806/news.shtml|title=江苏文化日历 %7c 美术馆里57公斤国宝珍品长啥样？|accessdate=2025-09-06 |author= |editor=|date=2017-01-22 |work= |publisher=凤凰网|quote=|language=Zh-hans }}</ref>。10月1日，对外开放。1956年6月，[[江苏省人民政府]]成立江苏省美术陈列馆筹备处。1960年9月，江苏省美术陈列馆正式更名为江苏省美术馆<ref name="a2">{{Cite web |url=https://collection.sina.com.cn/jczs/20140224/1522144003.shtml|title=民国国立美术陈列馆10年只办过一次美展|accessdate=2025-09-06 |author=蔡震 |editor=|date=2014-02-24 |work= |publisher=新浪网，来源：扬子晚报|quote=|language=Zh-hans }}</ref>，成为中华人民共和国第一个省级美术馆<ref>{{Cite web |url=http://art.people.com.cn/n1/2019/1010/c41426-31391135.html|title=大众美育的殿堂 文化创造的场域——新中国美术馆事业70年回眸|accessdate=2025-09-06 |author=张子康 |editor=鲁婧、赫英海|date=2019-10-01 |work= |publisher=人民网，来源：中国文化报|quote=|language=Zh-hans }}</ref>。国立美术陈列馆旧址位于[[长江路 (南京)|长江路]]266号。建筑面积7000平方米，展厅面积2400平方米。有三个面积为550平方米的大展厅，展线160米。有四个170平方米的小展厅，展线35米。展线高度均为3.3米<ref name="a1"/>。
+
+2008年投资近4亿元，开工建设位于[[长江路 (南京)|长江路]]333号的新馆。德国{{link-de|KSP设计事务所|KSP Jürgen Engel Architekten|KSP设计事务所}}设计的新馆为地下二层、地上四层的楼房。占地面积1.06万平方米，建筑面积近3万平方米。共设有七个大中小展厅<ref name="a1">{{Cite web |url=https://wlt.jiangsu.gov.cn/col/col52196/index.html?number=|title=直属单位|accessdate=2025-09-07 |author= |editor=|date=2025-03-22 |work= |publisher=江苏省人民政府网站|quote=|language=Zh-hans }}</ref>。
+
+2019年10月16日，[[中华人民共和国国务院|中国国务院]]将'''[[国立美术陈列馆旧址]]'''列入[[第八批全国重点文物保护单位]]。<ref>{{cite web | title=国务院关于核定并公布第八批全国重点文物保护单位的通知 | website=[[中华人民共和国中央人民政府]] | date=2019-10-16 | url=http://www.gov.cn/zhengce/content/2019-10/16/content_5440577.htm | access-date=2019-10-16 | archive-date=2019-10-16 | archive-url=https://web.archive.org/web/20191016134146/http://www.gov.cn/zhengce/content/2019-10/16/content_5440577.htm | dead-url=no }}</ref>
+
+==藏品类别==
+
+*近万件的藏品以近现代美术作品为主，兼及古今中外<ref name="a1"/>。包括[[顏文梁]]、[[徐悲鴻]]、[[朱士傑]]等名家的作品。
+*中国画藏品，最为丰富<ref name="a1"/>。
+*油画
+*版画水彩画
+*书法
+*民间艺术
+
+==机构设置==
+*馆长办公室
+*行政科
+*业务科
+*学术部
+*典藏部
+*展览部
+*江苏版画院
+*江苏油画雕塑院
+*财务科
+*保卫科
+*艺术服务部
+
+==参考==
+{{Reflist|25em}}
+
+==外部链接==
+{{Commons category |Jiangsu Provincial Art Museum}}
+*[https://www.jsmsg.com/ 江苏省美术馆] {{Wayback|url=http://www.jsmsg.com/ |date=20210410032642 }}
+
+{{coord|32|02|45.41|N|118|47|18.14|E|display=title}}
+{{中国国家重点美术馆}}
+{{南京}}
+[[Category:南京市的美术馆]]
+[[Category:中国当代艺术馆]]
+[[Category:江苏省文化和旅游厅直属事业单位]]
+[[Category:玄武区建筑物]]
+[[Category:1936年建立的博物馆]]
+[[Category:1936年南京建立]]

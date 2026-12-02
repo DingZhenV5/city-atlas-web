@@ -1,0 +1,123 @@
+[
+ {
+  "district": "玄武区",
+  "overture_play": 64,
+  "overture_food": 151,
+  "amap_shop_n": 10,
+  "amap_shop_page": "ok",
+  "amap_food_n": 7,
+  "amap_food_page": "ok",
+  "official_scenic": 6,
+  "official_museums": 16
+ },
+ {
+  "district": "秦淮区",
+  "overture_play": 52,
+  "overture_food": 169,
+  "amap_shop_n": 10,
+  "amap_shop_page": "ok",
+  "amap_food_n": 10,
+  "amap_food_page": "ok",
+  "official_scenic": 3,
+  "official_museums": 12
+ },
+ {
+  "district": "建邺区",
+  "overture_play": 16,
+  "overture_food": 94,
+  "amap_shop_n": 10,
+  "amap_shop_page": "ok",
+  "amap_food_n": 3,
+  "amap_food_page": "ok",
+  "official_scenic": 3,
+  "official_museums": 5
+ },
+ {
+  "district": "鼓楼区",
+  "overture_play": 48,
+  "overture_food": 124,
+  "amap_shop_n": 10,
+  "amap_shop_page": "ok",
+  "amap_food_n": 8,
+  "amap_food_page": "ok",
+  "official_scenic": 6,
+  "official_museums": 12
+ },
+ {
+  "district": "浦口区",
+  "overture_play": 14,
+  "overture_food": 55,
+  "amap_shop_n": 7,
+  "amap_shop_page": "ok",
+  "amap_food_n": 7,
+  "amap_food_page": "ok",
+  "official_scenic": 6,
+  "official_museums": 0
+ },
+ {
+  "district": "栖霞区",
+  "overture_play": 13,
+  "overture_food": 55,
+  "amap_shop_n": 6,
+  "amap_shop_page": "ok",
+  "amap_food_n": 1,
+  "amap_food_page": "ok",
+  "official_scenic": 3,
+  "official_museums": 6
+ },
+ {
+  "district": "雨花台区",
+  "overture_play": 11,
+  "overture_food": 49,
+  "amap_shop_n": 4,
+  "amap_shop_page": "ok",
+  "amap_food_n": 3,
+  "amap_food_page": "ok",
+  "official_scenic": 3,
+  "official_museums": 8
+ },
+ {
+  "district": "江宁区",
+  "overture_play": 20,
+  "overture_food": 103,
+  "amap_shop_n": 10,
+  "amap_shop_page": "ok",
+  "amap_food_n": 5,
+  "amap_food_page": "ok",
+  "official_scenic": 5,
+  "official_museums": 11
+ },
+ {
+  "district": "六合区",
+  "overture_play": 4,
+  "overture_food": 16,
+  "amap_shop_n": 5,
+  "amap_shop_page": "ok",
+  "amap_food_n": null,
+  "amap_food_page": "missing",
+  "official_scenic": 5,
+  "official_museums": 1
+ },
+ {
+  "district": "溧水区",
+  "overture_play": 3,
+  "overture_food": 6,
+  "amap_shop_n": 4,
+  "amap_shop_page": "ok",
+  "amap_food_n": null,
+  "amap_food_page": "missing",
+  "official_scenic": 6,
+  "official_museums": 1
+ },
+ {
+  "district": "高淳区",
+  "overture_play": 1,
+  "overture_food": 6,
+  "amap_shop_n": null,
+  "amap_shop_page": "missing",
+  "amap_food_n": null,
+  "amap_food_page": "missing",
+  "official_scenic": 3,
+  "official_museums": 4
+ }
+]
