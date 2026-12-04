@@ -150,7 +150,6 @@ function heatmapPanels(el, W, o) {
         .attr('fill', r.muted ? C.sub : C.ink).text(r.label);
       p.cols.forEach((c, j) => {
         const v = p.value(r, c), x = labelW + j * cellW;
-        if (v.na || v.n === 0) return;
         const cell = g.append('g').style('cursor', o.onClick ? 'pointer' : 'default');
         cell.append('rect').attr('x', x + 1).attr('y', y + 1).attr('width', cellW - 2).attr('height', cellH - 2).attr('rx', 2)
           .attr('fill', v.na ? svg.hatch : color(v.v || 0));
@@ -178,9 +177,10 @@ function heatmapPanels(el, W, o) {
     .attr('font-size', 9.5).attr('fill', C.sub).text(pct(o.max * t, 0)));
   const hasWeak = o.panels.some(p => p.rows.some(r =>
     p.cols.some(c => { const value = p.value(r, c); return value.weak && !value.na && value.n !== 0; })));
-  if (hasWeak) {
+  const hasMissing = o.panels.some(p => p.rows.some(r => p.cols.some(c => p.value(r, c).na)));
+  if (hasWeak || hasMissing) {
     lg.append('rect').attr('x', lx + 172).attr('y', 0).attr('width', 16).attr('height', 10).attr('fill', svg.hatch);
-    lg.append('text').attr('x', lx + 194).attr('y', 9).attr('font-size', 10).attr('fill', C.sub).text(o.naLegend || '样本不足');
+    lg.append('text').attr('x', lx + 194).attr('y', 9).attr('font-size', 10).attr('fill', C.sub).text(o.naLegend || (hasMissing ? '未采样 / 缺测' : '样本不足'));
   }
 }
 
@@ -201,7 +201,7 @@ function triMaps(el, W, o) {
     const g = svg.append('g').attr('transform', `translate(${i * (pw + gap)},0)`);
     const pts = { play: c.byType.play.filter(hasXY), food: c.byType.food.filter(hasXY) };
     const miss = c.records.length - pts.play.length - pts.food.length;
-    g.append('text').attr('y', 15).attr('font-size', 14).attr('font-weight', 700).text(c.city);
+    g.append('text').attr('y', 15).attr('font-size', 14).attr('font-weight', 700).text(c.label);
     const st = g.append('text').attr('y', 32).attr('font-size', 10.5).attr('fill', C.sub);
     st.append('tspan').attr('fill', C.play).text(`● 游玩 ${pts.play.length}`);
     st.append('tspan').attr('dx', 8).attr('fill', C.food).text(`◆ 美食 ${pts.food.length}`);

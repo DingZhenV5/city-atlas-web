@@ -23,7 +23,7 @@ A.cities.forEach(c => {
     food: c.records.filter(r => r.resource_type === 'food'),
   };
   c.districtNames = c.geo.features.map(f => f.properties.name);
-  c.label = c.placeholder ? `${c.city}（占位）` : c.city;
+  c.label = c.placeholder ? `${c.city}（占位）` : c.review_status === 'pending' ? `${c.city}（待确认）` : c.city;
   c.extras = c.extras || {};
 });
 const catsOf = t => (t === 'play' ? A.play_cats : A.food_cats);
