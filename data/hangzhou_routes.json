@@ -7604,13 +7604,13 @@
   ],
   "nodes": [
     {
-      "id": "hz:jiuxi-yanshu",
-      "name": "九溪烟树",
+      "id": "hz:hefang",
+      "name": "河坊街",
       "routes": 3,
-      "lng": 120.11335,
-      "lat": 30.202395,
-      "district": "西湖区",
-      "category": "溪谷"
+      "lng": 120.16863,
+      "lat": 30.2401,
+      "district": "上城区",
+      "category": "历史街区"
     },
     {
       "id": "hz:huqing",
@@ -7622,13 +7622,49 @@
       "category": "人文"
     },
     {
-      "id": "hz:hefang",
-      "name": "河坊街",
+      "id": "hz:jiuxi-yanshu",
+      "name": "九溪烟树",
       "routes": 3,
-      "lng": 120.16863,
-      "lat": 30.2401,
+      "lng": 120.11335,
+      "lat": 30.202395,
+      "district": "西湖区",
+      "category": "溪谷"
+    },
+    {
+      "id": "hz:chenghuangge",
+      "name": "城隍阁",
+      "routes": 2,
+      "lng": 120.164726,
+      "lat": 30.236413,
       "district": "上城区",
-      "category": "历史街区"
+      "category": "古迹"
+    },
+    {
+      "id": "hz:geling",
+      "name": "葛岭",
+      "routes": 2,
+      "lng": 120.145248,
+      "lat": 30.257668,
+      "district": "西湖区",
+      "category": "山坡"
+    },
+    {
+      "id": "hz:gongchen",
+      "name": "拱宸桥",
+      "routes": 2,
+      "lng": 120.139844,
+      "lat": 30.318101,
+      "district": "拱墅区",
+      "category": "古桥"
+    },
+    {
+      "id": "hz:lian-temple",
+      "name": "理安寺",
+      "routes": 2,
+      "lng": 120.112958,
+      "lat": 30.207319,
+      "district": "西湖区",
+      "category": "古迹"
     },
     {
       "id": "hz:longjing-village",
@@ -7638,6 +7674,33 @@
       "lat": 30.219939,
       "district": "西湖区",
       "category": "茶山"
+    },
+    {
+      "id": "hz:nansong",
+      "name": "南宋御街",
+      "routes": 2,
+      "lng": 120.170779,
+      "lat": 30.242479,
+      "district": "上城区",
+      "category": "历史街区"
+    },
+    {
+      "id": "hz:qiaoxi",
+      "name": "桥西历史文化街区",
+      "routes": 2,
+      "lng": 120.137752,
+      "lat": 30.316781,
+      "district": "拱墅区",
+      "category": "历史街区"
+    },
+    {
+      "id": "hz:shaoniangong",
+      "name": "少年宫广场",
+      "routes": 2,
+      "lng": 120.155558,
+      "lat": 30.260903,
+      "district": "西湖区",
+      "category": "城市"
     },
     {
       "id": "hz:shili",
@@ -7658,51 +7721,6 @@
       "category": "茶山"
     },
     {
-      "id": "hz:geling",
-      "name": "葛岭",
-      "routes": 2,
-      "lng": 120.145248,
-      "lat": 30.257668,
-      "district": "西湖区",
-      "category": "山坡"
-    },
-    {
-      "id": "hz:shaoniangong",
-      "name": "少年宫广场",
-      "routes": 2,
-      "lng": 120.155558,
-      "lat": 30.260903,
-      "district": "西湖区",
-      "category": "城市"
-    },
-    {
-      "id": "hz:qiaoxi",
-      "name": "桥西历史文化街区",
-      "routes": 2,
-      "lng": 120.137752,
-      "lat": 30.316781,
-      "district": "拱墅区",
-      "category": "历史街区"
-    },
-    {
-      "id": "hz:gongchen",
-      "name": "拱宸桥",
-      "routes": 2,
-      "lng": 120.139844,
-      "lat": 30.318101,
-      "district": "拱墅区",
-      "category": "古桥"
-    },
-    {
-      "id": "hz:nansong",
-      "name": "南宋御街",
-      "routes": 2,
-      "lng": 120.170779,
-      "lat": 30.242479,
-      "district": "上城区",
-      "category": "历史街区"
-    },
-    {
       "id": "hz:zhongshan",
       "name": "中山公园（孤山）",
       "routes": 2,
@@ -7712,184 +7730,13 @@
       "category": "园林"
     },
     {
-      "id": "hz:chenghuangge",
-      "name": "城隍阁",
-      "routes": 2,
-      "lng": 120.164726,
-      "lat": 30.236413,
-      "district": "上城区",
-      "category": "古迹"
-    },
-    {
-      "id": "hz:lian-temple",
-      "name": "理安寺",
-      "routes": 2,
-      "lng": 120.112958,
-      "lat": 30.207319,
-      "district": "西湖区",
-      "category": "古迹"
-    },
-    {
-      "id": "hz:jiuxi-18",
-      "name": "九溪十八涧",
+      "id": "hz:animation-museum",
+      "name": "中国动漫博物馆",
       "routes": 1,
-      "lng": 120.1121,
-      "lat": 30.211,
-      "district": "西湖区",
-      "category": "溪谷"
-    },
-    {
-      "id": "hz:longjing-bajing",
-      "name": "龙井八景",
-      "routes": 1,
-      "lng": 120.114284,
-      "lat": 30.223854,
-      "district": "西湖区",
-      "category": "人文"
-    },
-    {
-      "id": "hz:zhenji",
-      "name": "真际院",
-      "routes": 1,
-      "lng": 120.100099,
-      "lat": 30.195736,
-      "district": "西湖区",
-      "category": "人文"
-    },
-    {
-      "id": "hz:liaowang",
-      "name": "瞭望亭",
-      "routes": 1,
-      "lng": 120.098943,
-      "lat": 30.208842,
-      "district": "西湖区",
-      "category": "观景"
-    },
-    {
-      "id": "hz:yunqi",
-      "name": "云栖竹径",
-      "routes": 1,
-      "lng": 120.087147,
-      "lat": 30.189233,
-      "district": "西湖区",
-      "category": "竹林"
-    },
-    {
-      "id": "hz:faxi",
-      "name": "法喜寺",
-      "routes": 1,
-      "lng": 120.095362,
-      "lat": 30.227208,
-      "district": "西湖区",
-      "category": "寺庙"
-    },
-    {
-      "id": "hz:meijiawu",
-      "name": "梅家坞",
-      "routes": 1,
-      "lng": 120.087925,
-      "lat": 30.203525,
-      "district": "西湖区",
-      "category": "茶山"
-    },
-    {
-      "id": "hz:beigaofeng",
-      "name": "北高峰",
-      "routes": 1,
-      "lng": 120.097914,
-      "lat": 30.245493,
-      "district": "西湖区",
-      "category": "山峰"
-    },
-    {
-      "id": "hz:meirenfeng",
-      "name": "美人峰",
-      "routes": 1,
-      "lng": 120.092477,
-      "lat": 30.242055,
-      "district": "西湖区",
-      "category": "山峰"
-    },
-    {
-      "id": "hz:fahua",
-      "name": "法华寺",
-      "routes": 1,
-      "lng": 120.093959,
-      "lat": 30.248278,
-      "district": "西湖区",
-      "category": "寺庙"
-    },
-    {
-      "id": "hz:mituosi",
-      "name": "弥陀寺公园",
-      "routes": 1,
-      "lng": 120.150049,
-      "lat": 30.267009,
-      "district": "西湖区",
-      "category": "园林"
-    },
-    {
-      "id": "hz:shihanlu",
-      "name": "石函路",
-      "routes": 1,
-      "lng": 120.153111,
-      "lat": 30.259816,
-      "district": "西湖区",
-      "category": "历史街巷"
-    },
-    {
-      "id": "hz:hamafeng",
-      "name": "蛤蟆峰",
-      "routes": 1,
-      "lng": 120.145916,
-      "lat": 30.259943,
-      "district": "西湖区",
-      "category": "观景"
-    },
-    {
-      "id": "hz:baopu",
-      "name": "抱朴道院",
-      "routes": 1,
-      "lng": 120.142999,
-      "lat": 30.259974,
-      "district": "西湖区",
-      "category": "古迹"
-    },
-    {
-      "id": "hz:baochuta",
-      "name": "保俶塔",
-      "routes": 1,
-      "lng": 120.148084,
-      "lat": 30.260999,
-      "district": "西湖区",
-      "category": "古迹"
-    },
-    {
-      "id": "hz:xiaohe-street",
-      "name": "小河直街",
-      "routes": 1,
-      "lng": 120.135337,
-      "lat": 30.308302,
-      "district": "拱墅区",
-      "category": "历史街区"
-    },
-    {
-      "id": "hz:xiaohe-park",
-      "name": "小河公园",
-      "routes": 1,
-      "lng": 120.136978,
-      "lat": 30.309091,
-      "district": "拱墅区",
-      "category": "公园"
-    },
-    {
-      "id": "hz:gulou",
-      "name": "鼓楼",
-      "routes": 1,
-      "lng": 120.171386,
-      "lat": 30.237994,
-      "district": "上城区",
-      "category": "古迹"
+      "lng": 120.205558,
+      "lat": 30.16208,
+      "district": "滨江区",
+      "category": "博物馆"
     },
     {
       "id": "hz:baidi",
@@ -7901,6 +7748,78 @@
       "category": "湖景"
     },
     {
+      "id": "hz:baima-park",
+      "name": "白马湖公园",
+      "routes": 1,
+      "lng": 120.209234,
+      "lat": 30.160328,
+      "district": "滨江区",
+      "category": "公园"
+    },
+    {
+      "id": "hz:baita-park",
+      "name": "杭州白塔公园",
+      "routes": 1,
+      "lng": 120.141759,
+      "lat": 30.199481,
+      "district": "上城区",
+      "category": "公园"
+    },
+    {
+      "id": "hz:baochuta",
+      "name": "保俶塔",
+      "routes": 1,
+      "lng": 120.148084,
+      "lat": 30.260999,
+      "district": "西湖区",
+      "category": "古迹"
+    },
+    {
+      "id": "hz:baopu",
+      "name": "抱朴道院",
+      "routes": 1,
+      "lng": 120.142999,
+      "lat": 30.259974,
+      "district": "西湖区",
+      "category": "古迹"
+    },
+    {
+      "id": "hz:baoshi-lane-exit",
+      "name": "宝石山下一弄出口",
+      "routes": 1,
+      "lng": 120.15356,
+      "lat": 30.260695,
+      "district": "西湖区",
+      "category": "登山出入口"
+    },
+    {
+      "id": "hz:beigaofeng",
+      "name": "北高峰",
+      "routes": 1,
+      "lng": 120.097914,
+      "lat": 30.245493,
+      "district": "西湖区",
+      "category": "山峰"
+    },
+    {
+      "id": "hz:beigaofeng-loop-entrance",
+      "name": "灵隐侧登山入口",
+      "routes": 1,
+      "lng": 120.103508,
+      "lat": 30.240998,
+      "district": "西湖区",
+      "category": "登山出入口"
+    },
+    {
+      "id": "hz:beigaofeng-loop-exit",
+      "name": "法云弄侧下山口",
+      "routes": 1,
+      "lng": 120.098176,
+      "lat": 30.237403,
+      "district": "西湖区",
+      "category": "登山出入口"
+    },
+    {
       "id": "hz:beishan",
       "name": "北山街",
       "routes": 1,
@@ -7908,6 +7827,78 @@
       "lat": 30.26001,
       "district": "西湖区",
       "category": "历史街区"
+    },
+    {
+      "id": "hz:blade-museum",
+      "name": "中国刀剪剑博物馆",
+      "routes": 1,
+      "lng": 120.137682,
+      "lat": 30.316137,
+      "district": "拱墅区",
+      "category": "博物馆"
+    },
+    {
+      "id": "hz:canal-museum",
+      "name": "中国京杭大运河博物馆",
+      "routes": 1,
+      "lng": 120.14133,
+      "lat": 30.317404,
+      "district": "拱墅区",
+      "category": "博物馆"
+    },
+    {
+      "id": "hz:chaoshan",
+      "name": "超山风景名胜区",
+      "routes": 1,
+      "lng": 120.212949,
+      "lat": 30.437376,
+      "district": "临平区",
+      "category": "景区"
+    },
+    {
+      "id": "hz:children-liuhe-entrance",
+      "name": "儿童公园侧登山口",
+      "routes": 1,
+      "lng": 120.135049,
+      "lat": 30.216079,
+      "district": "西湖区",
+      "category": "登山出入口"
+    },
+    {
+      "id": "hz:children-liuhe-exit",
+      "name": "六和塔侧下山口",
+      "routes": 1,
+      "lng": 120.132381,
+      "lat": 30.196331,
+      "district": "西湖区",
+      "category": "登山出入口"
+    },
+    {
+      "id": "hz:craft-museum",
+      "name": "杭州工艺美术博物馆",
+      "routes": 1,
+      "lng": 120.13693,
+      "lat": 30.315645,
+      "district": "拱墅区",
+      "category": "博物馆"
+    },
+    {
+      "id": "hz:deshou-museum",
+      "name": "南宋德寿宫遗址博物馆",
+      "routes": 1,
+      "lng": 120.173273,
+      "lat": 30.238678,
+      "district": "上城区",
+      "category": "博物馆"
+    },
+    {
+      "id": "hz:dongziguan",
+      "name": "东梓关村",
+      "routes": 1,
+      "lng": 119.822374,
+      "lat": 29.886231,
+      "district": "富阳区",
+      "category": "村落"
     },
     {
       "id": "hz:duanqiao",
@@ -7919,103 +7910,31 @@
       "category": "湖景"
     },
     {
-      "id": "hz:xiling",
-      "name": "西泠桥",
+      "id": "hz:fahua",
+      "name": "法华寺",
       "routes": 1,
-      "lng": 120.138493,
-      "lat": 30.251888,
+      "lng": 120.093959,
+      "lat": 30.248278,
       "district": "西湖区",
-      "category": "古桥"
+      "category": "寺庙"
     },
     {
-      "id": "hz:sudi",
-      "name": "苏堤",
+      "id": "hz:fan-museum",
+      "name": "中国扇博物馆",
       "routes": 1,
-      "lng": 120.139291,
-      "lat": 30.240338,
-      "district": "西湖区",
-      "category": "湖景"
-    },
-    {
-      "id": "hz:wanghulou",
-      "name": "望湖楼",
-      "routes": 1,
-      "lng": 120.153702,
-      "lat": 30.259989,
-      "district": "西湖区",
-      "category": "古迹"
-    },
-    {
-      "id": "hz:liuyiquan",
-      "name": "六一泉",
-      "routes": 1,
-      "lng": 120.139607,
-      "lat": 30.250676,
-      "district": "西湖区",
-      "category": "人文"
-    },
-    {
-      "id": "hz:sudongpo",
-      "name": "苏东坡纪念馆",
-      "routes": 1,
-      "lng": 120.144024,
-      "lat": 30.228939,
-      "district": "西湖区",
+      "lng": 120.138026,
+      "lat": 30.318968,
+      "district": "拱墅区",
       "category": "博物馆"
     },
     {
-      "id": "hz:shiwukui",
-      "name": "十五奎巷",
+      "id": "hz:faxi",
+      "name": "法喜寺",
       "routes": 1,
-      "lng": 120.171421,
-      "lat": 30.23765,
-      "district": "上城区",
-      "category": "历史街巷"
-    },
-    {
-      "id": "hz:wugongmiao",
-      "name": "伍公庙",
-      "routes": 1,
-      "lng": 120.170471,
-      "lat": 30.238329,
-      "district": "上城区",
-      "category": "古迹"
-    },
-    {
-      "id": "hz:wushandguan",
-      "name": "吴山大观",
-      "routes": 1,
-      "lng": 120.165499,
-      "lat": 30.236853,
-      "district": "上城区",
-      "category": "观景"
-    },
-    {
-      "id": "hz:xiaoxianong",
-      "name": "晓霞弄",
-      "routes": 1,
-      "lng": 120.169858,
-      "lat": 30.237603,
-      "district": "上城区",
-      "category": "历史街巷"
-    },
-    {
-      "id": "hz:fengshan",
-      "name": "凤山·拾遗创意园",
-      "routes": 1,
-      "lng": 120.168992,
-      "lat": 30.217818,
-      "district": "上城区",
-      "category": "文创"
-    },
-    {
-      "id": "hz:mantou",
-      "name": "馒头山社区",
-      "routes": 1,
-      "lng": 120.168072,
-      "lat": 30.218267,
-      "district": "上城区",
-      "category": "街区"
+      "lng": 120.095362,
+      "lat": 30.227208,
+      "district": "西湖区",
+      "category": "寺庙"
     },
     {
       "id": "hz:fenghuang-road",
@@ -8036,58 +7955,58 @@
       "category": "文创"
     },
     {
-      "id": "hz:umbrella-museum",
-      "name": "中国伞博物馆",
+      "id": "hz:fengshan",
+      "name": "凤山·拾遗创意园",
       "routes": 1,
-      "lng": 120.137712,
-      "lat": 30.315991,
-      "district": "拱墅区",
-      "category": "博物馆"
-    },
-    {
-      "id": "hz:fan-museum",
-      "name": "中国扇博物馆",
-      "routes": 1,
-      "lng": 120.138026,
-      "lat": 30.318968,
-      "district": "拱墅区",
-      "category": "博物馆"
-    },
-    {
-      "id": "hz:canal-museum",
-      "name": "中国京杭大运河博物馆",
-      "routes": 1,
-      "lng": 120.14133,
-      "lat": 30.317404,
-      "district": "拱墅区",
-      "category": "博物馆"
-    },
-    {
-      "id": "hz:craft-museum",
-      "name": "杭州工艺美术博物馆",
-      "routes": 1,
-      "lng": 120.13693,
-      "lat": 30.315645,
-      "district": "拱墅区",
-      "category": "博物馆"
-    },
-    {
-      "id": "hz:blade-museum",
-      "name": "中国刀剪剑博物馆",
-      "routes": 1,
-      "lng": 120.137682,
-      "lat": 30.316137,
-      "district": "拱墅区",
-      "category": "博物馆"
-    },
-    {
-      "id": "hz:deshou-museum",
-      "name": "南宋德寿宫遗址博物馆",
-      "routes": 1,
-      "lng": 120.173273,
-      "lat": 30.238678,
+      "lng": 120.168992,
+      "lat": 30.217818,
       "district": "上城区",
+      "category": "文创"
+    },
+    {
+      "id": "hz:fuchun-hall",
+      "name": "富阳博物馆(富春山馆)",
+      "routes": 1,
+      "lng": 119.93799,
+      "lat": 30.021281,
+      "district": "富阳区",
       "category": "博物馆"
+    },
+    {
+      "id": "hz:gonglian-cc",
+      "name": "工联CC",
+      "routes": 1,
+      "lng": 120.164607,
+      "lat": 30.254675,
+      "district": "上城区",
+      "category": "商场"
+    },
+    {
+      "id": "hz:guiren-pavilion",
+      "name": "贵人阁",
+      "routes": 1,
+      "lng": 120.125755,
+      "lat": 30.211098,
+      "district": "西湖区",
+      "category": "山顶观景"
+    },
+    {
+      "id": "hz:gulou",
+      "name": "鼓楼",
+      "routes": 1,
+      "lng": 120.171386,
+      "lat": 30.237994,
+      "district": "上城区",
+      "category": "古迹"
+    },
+    {
+      "id": "hz:hamafeng",
+      "name": "蛤蟆峰",
+      "routes": 1,
+      "lng": 120.145916,
+      "lat": 30.259943,
+      "district": "西湖区",
+      "category": "观景"
     },
     {
       "id": "hz:hangzhou-museum",
@@ -8099,11 +8018,38 @@
       "category": "博物馆"
     },
     {
-      "id": "hz:gonglian-cc",
-      "name": "工联CC",
+      "id": "hz:hengdu-village-anchor",
+      "name": "横渡村徒步起点（横渡桥附近）",
       "routes": 1,
-      "lng": 120.164607,
-      "lat": 30.254675,
+      "lng": 119.570955,
+      "lat": 30.363837,
+      "district": "临安区",
+      "category": "古村"
+    },
+    {
+      "id": "hz:huang-gongwang",
+      "name": "黄公望隐居地",
+      "routes": 1,
+      "lng": 120.011553,
+      "lat": 30.087764,
+      "district": "富阳区",
+      "category": "景区"
+    },
+    {
+      "id": "hz:huanglong-cave",
+      "name": "黄龙洞",
+      "routes": 1,
+      "lng": 120.138594,
+      "lat": 30.264511,
+      "district": "西湖区",
+      "category": "山景"
+    },
+    {
+      "id": "hz:hubin-in77",
+      "name": "湖滨银泰in77",
+      "routes": 1,
+      "lng": 120.163749,
+      "lat": 30.25283,
       "district": "上城区",
       "category": "商场"
     },
@@ -8117,13 +8063,49 @@
       "category": "商业街"
     },
     {
-      "id": "hz:hubin-in77",
-      "name": "湖滨银泰in77",
+      "id": "hz:jingshan-academy",
+      "name": "径山书院",
       "routes": 1,
-      "lng": 120.163749,
-      "lat": 30.25283,
-      "district": "上城区",
-      "category": "商场"
+      "lng": 119.812859,
+      "lat": 30.345197,
+      "district": "余杭区",
+      "category": "书院"
+    },
+    {
+      "id": "hz:jingshan-temple",
+      "name": "径山寺",
+      "routes": 1,
+      "lng": 119.764982,
+      "lat": 30.379809,
+      "district": "余杭区",
+      "category": "寺庙"
+    },
+    {
+      "id": "hz:jingshan-trail",
+      "name": "径山古道",
+      "routes": 1,
+      "lng": 119.780266,
+      "lat": 30.38162,
+      "district": "余杭区",
+      "category": "古道"
+    },
+    {
+      "id": "hz:jiuxi-18",
+      "name": "九溪十八涧",
+      "routes": 1,
+      "lng": 120.1121,
+      "lat": 30.211,
+      "district": "西湖区",
+      "category": "溪谷"
+    },
+    {
+      "id": "hz:kuahuqiao-museum",
+      "name": "跨湖桥遗址博物馆",
+      "routes": 1,
+      "lng": 120.222341,
+      "lat": 30.14159,
+      "district": "萧山区",
+      "category": "博物馆"
     },
     {
       "id": "hz:laohuling",
@@ -8153,22 +8135,463 @@
       "category": "遗址公园"
     },
     {
-      "id": "hz:animation-museum",
-      "name": "中国动漫博物馆",
+      "id": "hz:liaowang",
+      "name": "瞭望亭",
       "routes": 1,
-      "lng": 120.205558,
-      "lat": 30.16208,
-      "district": "滨江区",
+      "lng": 120.098943,
+      "lat": 30.208842,
+      "district": "西湖区",
+      "category": "观景"
+    },
+    {
+      "id": "hz:linan-museum",
+      "name": "临安博物馆",
+      "routes": 1,
+      "lng": 119.730415,
+      "lat": 30.22562,
+      "district": "临安区",
       "category": "博物馆"
     },
     {
-      "id": "hz:baima-park",
-      "name": "白马湖公园",
+      "id": "hz:linchuan-trail-guide",
+      "name": "临川古道·指南村段",
       "routes": 1,
-      "lng": 120.209234,
-      "lat": 30.160328,
-      "district": "滨江区",
+      "lng": 119.579281,
+      "lat": 30.375968,
+      "district": "临安区",
+      "category": "古道"
+    },
+    {
+      "id": "hz:liuhe-pagoda",
+      "name": "六和塔文化公园",
+      "routes": 1,
+      "lng": 120.131487,
+      "lat": 30.196338,
+      "district": "西湖区",
+      "category": "古迹"
+    },
+    {
+      "id": "hz:liuyiquan",
+      "name": "六一泉",
+      "routes": 1,
+      "lng": 120.139607,
+      "lat": 30.250676,
+      "district": "西湖区",
+      "category": "人文"
+    },
+    {
+      "id": "hz:longchuan-bay",
+      "name": "千岛湖龙川湾",
+      "routes": 1,
+      "lng": 118.678365,
+      "lat": 29.460643,
+      "district": "淳安县",
+      "category": "景区"
+    },
+    {
+      "id": "hz:longjing-bajing",
+      "name": "龙井八景",
+      "routes": 1,
+      "lng": 120.114284,
+      "lat": 30.223854,
+      "district": "西湖区",
+      "category": "人文"
+    },
+    {
+      "id": "hz:longjing-tea-museum-entrance",
+      "name": "龙井寺侧入口",
+      "routes": 1,
+      "lng": 120.110002,
+      "lat": 30.219984,
+      "district": "西湖区",
+      "category": "登山出入口"
+    },
+    {
+      "id": "hz:longjing-tea-museum-exit",
+      "name": "茶叶博物馆侧出口",
+      "routes": 1,
+      "lng": 120.12116,
+      "lat": 30.232811,
+      "district": "西湖区",
+      "category": "登山出入口"
+    },
+    {
+      "id": "hz:longmen-town",
+      "name": "龙门古镇",
+      "routes": 1,
+      "lng": 119.950754,
+      "lat": 29.900962,
+      "district": "富阳区",
+      "category": "古镇"
+    },
+    {
+      "id": "hz:luyu-spring",
+      "name": "陆羽泉",
+      "routes": 1,
+      "lng": 119.8341,
+      "lat": 30.400125,
+      "district": "余杭区",
+      "category": "古迹"
+    },
+    {
+      "id": "hz:manjuelong-santaishan-entrance",
+      "name": "上满觉陇侧入口",
+      "routes": 1,
+      "lng": 120.122375,
+      "lat": 30.217875,
+      "district": "西湖区",
+      "category": "登山出入口"
+    },
+    {
+      "id": "hz:manjuelong-santaishan-exit",
+      "name": "三台山侧出口",
+      "routes": 1,
+      "lng": 120.131387,
+      "lat": 30.228877,
+      "district": "西湖区",
+      "category": "登山出入口"
+    },
+    {
+      "id": "hz:mantou",
+      "name": "馒头山社区",
+      "routes": 1,
+      "lng": 120.168072,
+      "lat": 30.218267,
+      "district": "上城区",
+      "category": "街区"
+    },
+    {
+      "id": "hz:meijiawu",
+      "name": "梅家坞",
+      "routes": 1,
+      "lng": 120.087925,
+      "lat": 30.203525,
+      "district": "西湖区",
+      "category": "茶山"
+    },
+    {
+      "id": "hz:meirenfeng",
+      "name": "美人峰",
+      "routes": 1,
+      "lng": 120.092477,
+      "lat": 30.242055,
+      "district": "西湖区",
+      "category": "山峰"
+    },
+    {
+      "id": "hz:mini-shili-entrance",
+      "name": "龙井村牌坊侧入口",
+      "routes": 1,
+      "lng": 120.106681,
+      "lat": 30.218131,
+      "district": "西湖区",
+      "category": "登山出入口"
+    },
+    {
+      "id": "hz:mini-shili-exit",
+      "name": "梅家坞牌坊侧出口",
+      "routes": 1,
+      "lng": 120.088556,
+      "lat": 30.205549,
+      "district": "西湖区",
+      "category": "登山出入口"
+    },
+    {
+      "id": "hz:mituosi",
+      "name": "弥陀寺公园",
+      "routes": 1,
+      "lng": 120.150049,
+      "lat": 30.267009,
+      "district": "西湖区",
+      "category": "园林"
+    },
+    {
+      "id": "hz:qiandao-center",
+      "name": "千岛湖风景区中心湖区",
+      "routes": 1,
+      "lng": 119.005926,
+      "lat": 29.596547,
+      "district": "淳安县",
+      "category": "景区"
+    },
+    {
+      "id": "hz:qiandao-tianyu",
+      "name": "千岛湖天屿景区",
+      "routes": 1,
+      "lng": 119.046159,
+      "lat": 29.630697,
+      "district": "淳安县",
+      "category": "观景"
+    },
+    {
+      "id": "hz:qianwang-mausoleum",
+      "name": "钱王陵公园",
+      "routes": 1,
+      "lng": 119.725328,
+      "lat": 30.236765,
+      "district": "临安区",
+      "category": "古迹"
+    },
+    {
+      "id": "hz:qingshan-forest",
+      "name": "青山湖水上森林",
+      "routes": 1,
+      "lng": 119.764545,
+      "lat": 30.254528,
+      "district": "临安区",
+      "category": "湿地"
+    },
+    {
+      "id": "hz:qingshan-lake",
+      "name": "青山湖景区",
+      "routes": 1,
+      "lng": 119.775061,
+      "lat": 30.235356,
+      "district": "临安区",
+      "category": "景区"
+    },
+    {
+      "id": "hz:shenao-village",
+      "name": "深澳古村景区",
+      "routes": 1,
+      "lng": 119.839215,
+      "lat": 29.851168,
+      "district": "桐庐县",
+      "category": "古村"
+    },
+    {
+      "id": "hz:shihanlu",
+      "name": "石函路",
+      "routes": 1,
+      "lng": 120.153111,
+      "lat": 30.259816,
+      "district": "西湖区",
+      "category": "历史街巷"
+    },
+    {
+      "id": "hz:shili-langdang-track-entrance",
+      "name": "上天竺侧入口",
+      "routes": 1,
+      "lng": 120.095983,
+      "lat": 30.225041,
+      "district": "西湖区",
+      "category": "登山出入口"
+    },
+    {
+      "id": "hz:shili-langdang-track-exit",
+      "name": "九溪口侧出口",
+      "routes": 1,
+      "lng": 120.11748,
+      "lat": 30.187899,
+      "district": "西湖区",
+      "category": "登山出入口"
+    },
+    {
+      "id": "hz:shiwukui",
+      "name": "十五奎巷",
+      "routes": 1,
+      "lng": 120.171421,
+      "lat": 30.23765,
+      "district": "上城区",
+      "category": "历史街巷"
+    },
+    {
+      "id": "hz:siyanjing-nanping-entrance",
+      "name": "四眼井侧登山口",
+      "routes": 1,
+      "lng": 120.135826,
+      "lat": 30.216151,
+      "district": "西湖区",
+      "category": "登山出入口"
+    },
+    {
+      "id": "hz:siyanjing-nanping-exit",
+      "name": "南屏山侧下山口",
+      "routes": 1,
+      "lng": 120.151793,
+      "lat": 30.229309,
+      "district": "西湖区",
+      "category": "登山出入口"
+    },
+    {
+      "id": "hz:sudi",
+      "name": "苏堤",
+      "routes": 1,
+      "lng": 120.139291,
+      "lat": 30.240338,
+      "district": "西湖区",
+      "category": "湖景"
+    },
+    {
+      "id": "hz:sudongpo",
+      "name": "苏东坡纪念馆",
+      "routes": 1,
+      "lng": 120.144024,
+      "lat": 30.228939,
+      "district": "西湖区",
+      "category": "博物馆"
+    },
+    {
+      "id": "hz:sunquan-home",
+      "name": "龙门古镇-孙权故里",
+      "routes": 1,
+      "lng": 119.950171,
+      "lat": 29.901917,
+      "district": "富阳区",
+      "category": "古迹"
+    },
+    {
+      "id": "hz:tangqi-town",
+      "name": "运河·塘栖古镇",
+      "routes": 1,
+      "lng": 120.183536,
+      "lat": 30.477368,
+      "district": "临平区",
+      "category": "古镇"
+    },
+    {
+      "id": "hz:tonglu-museum",
+      "name": "桐庐博物馆",
+      "routes": 1,
+      "lng": 119.699605,
+      "lat": 29.795813,
+      "district": "桐庐县",
+      "category": "博物馆"
+    },
+    {
+      "id": "hz:umbrella-museum",
+      "name": "中国伞博物馆",
+      "routes": 1,
+      "lng": 120.137712,
+      "lat": 30.315991,
+      "district": "拱墅区",
+      "category": "博物馆"
+    },
+    {
+      "id": "hz:wanghulou",
+      "name": "望湖楼",
+      "routes": 1,
+      "lng": 120.153702,
+      "lat": 30.259989,
+      "district": "西湖区",
+      "category": "古迹"
+    },
+    {
+      "id": "hz:wansong-fantian-entrance",
+      "name": "万松书院侧登山口",
+      "routes": 1,
+      "lng": 120.159714,
+      "lat": 30.229069,
+      "district": "西湖区",
+      "category": "登山出入口"
+    },
+    {
+      "id": "hz:wansong-fantian-exit",
+      "name": "梵天寺侧下山口",
+      "routes": 1,
+      "lng": 120.166984,
+      "lat": 30.21758,
+      "district": "西湖区",
+      "category": "登山出入口"
+    },
+    {
+      "id": "hz:wenyuan-lion",
+      "name": "文渊狮城旅游度假区",
+      "routes": 1,
+      "lng": 118.668976,
+      "lat": 29.47141,
+      "district": "淳安县",
+      "category": "古镇"
+    },
+    {
+      "id": "hz:wugongmiao",
+      "name": "伍公庙",
+      "routes": 1,
+      "lng": 120.170471,
+      "lat": 30.238329,
+      "district": "上城区",
+      "category": "古迹"
+    },
+    {
+      "id": "hz:wushandguan",
+      "name": "吴山大观",
+      "routes": 1,
+      "lng": 120.165499,
+      "lat": 30.236853,
+      "district": "上城区",
+      "category": "观景"
+    },
+    {
+      "id": "hz:xianghu",
+      "name": "湘湖国家旅游度假区",
+      "routes": 1,
+      "lng": 120.217125,
+      "lat": 30.13226,
+      "district": "萧山区",
+      "category": "景区"
+    },
+    {
+      "id": "hz:xiaohe-park",
+      "name": "小河公园",
+      "routes": 1,
+      "lng": 120.136978,
+      "lat": 30.309091,
+      "district": "拱墅区",
       "category": "公园"
+    },
+    {
+      "id": "hz:xiaohe-street",
+      "name": "小河直街",
+      "routes": 1,
+      "lng": 120.135337,
+      "lat": 30.308302,
+      "district": "拱墅区",
+      "category": "历史街区"
+    },
+    {
+      "id": "hz:xiaoxianong",
+      "name": "晓霞弄",
+      "routes": 1,
+      "lng": 120.169858,
+      "lat": 30.237603,
+      "district": "上城区",
+      "category": "历史街巷"
+    },
+    {
+      "id": "hz:xiasun-village",
+      "name": "湘湖国家旅游度假区-下孙文化村",
+      "routes": 1,
+      "lng": 120.234033,
+      "lat": 30.156619,
+      "district": "萧山区",
+      "category": "村落"
+    },
+    {
+      "id": "hz:xiling",
+      "name": "西泠桥",
+      "routes": 1,
+      "lng": 120.138493,
+      "lat": 30.251888,
+      "district": "西湖区",
+      "category": "古桥"
+    },
+    {
+      "id": "hz:xixigu-walk-entrance",
+      "name": "古荡双口井侧起点",
+      "routes": 1,
+      "lng": 120.117015,
+      "lat": 30.271247,
+      "district": "西湖区",
+      "category": "登山出入口"
+    },
+    {
+      "id": "hz:xixigu-walk-exit",
+      "name": "留下西穆坞侧终点",
+      "routes": 1,
+      "lng": 120.065482,
+      "lat": 30.236315,
+      "district": "西湖区",
+      "category": "登山出入口"
     },
     {
       "id": "hz:xixing-street",
@@ -8189,76 +8612,13 @@
       "category": "古迹"
     },
     {
-      "id": "hz:dongziguan",
-      "name": "东梓关村",
+      "id": "hz:yan-ziling",
+      "name": "严子陵钓台",
       "routes": 1,
-      "lng": 119.822374,
-      "lat": 29.886231,
-      "district": "富阳区",
-      "category": "村落"
-    },
-    {
-      "id": "hz:huang-gongwang",
-      "name": "黄公望隐居地",
-      "routes": 1,
-      "lng": 120.011553,
-      "lat": 30.087764,
-      "district": "富阳区",
-      "category": "景区"
-    },
-    {
-      "id": "hz:fuchun-hall",
-      "name": "富阳博物馆(富春山馆)",
-      "routes": 1,
-      "lng": 119.93799,
-      "lat": 30.021281,
-      "district": "富阳区",
-      "category": "博物馆"
-    },
-    {
-      "id": "hz:sunquan-home",
-      "name": "龙门古镇-孙权故里",
-      "routes": 1,
-      "lng": 119.950171,
-      "lat": 29.901917,
-      "district": "富阳区",
+      "lng": 119.648389,
+      "lat": 29.696498,
+      "district": "桐庐县",
       "category": "古迹"
-    },
-    {
-      "id": "hz:longmen-town",
-      "name": "龙门古镇",
-      "routes": 1,
-      "lng": 119.950754,
-      "lat": 29.900962,
-      "district": "富阳区",
-      "category": "古镇"
-    },
-    {
-      "id": "hz:kuahuqiao-museum",
-      "name": "跨湖桥遗址博物馆",
-      "routes": 1,
-      "lng": 120.222341,
-      "lat": 30.14159,
-      "district": "萧山区",
-      "category": "博物馆"
-    },
-    {
-      "id": "hz:xianghu",
-      "name": "湘湖国家旅游度假区",
-      "routes": 1,
-      "lng": 120.217125,
-      "lat": 30.13226,
-      "district": "萧山区",
-      "category": "景区"
-    },
-    {
-      "id": "hz:xiasun-village",
-      "name": "湘湖国家旅游度假区-下孙文化村",
-      "routes": 1,
-      "lng": 120.234033,
-      "lat": 30.156619,
-      "district": "萧山区",
-      "category": "村落"
     },
     {
       "id": "hz:yuewang-hill",
@@ -8270,310 +8630,13 @@
       "category": "古迹"
     },
     {
-      "id": "hz:jingshan-academy",
-      "name": "径山书院",
+      "id": "hz:yunqi",
+      "name": "云栖竹径",
       "routes": 1,
-      "lng": 119.812859,
-      "lat": 30.345197,
-      "district": "余杭区",
-      "category": "书院"
-    },
-    {
-      "id": "hz:luyu-spring",
-      "name": "陆羽泉",
-      "routes": 1,
-      "lng": 119.8341,
-      "lat": 30.400125,
-      "district": "余杭区",
-      "category": "古迹"
-    },
-    {
-      "id": "hz:jingshan-temple",
-      "name": "径山寺",
-      "routes": 1,
-      "lng": 119.764982,
-      "lat": 30.379809,
-      "district": "余杭区",
-      "category": "寺庙"
-    },
-    {
-      "id": "hz:jingshan-trail",
-      "name": "径山古道",
-      "routes": 1,
-      "lng": 119.780266,
-      "lat": 30.38162,
-      "district": "余杭区",
-      "category": "古道"
-    },
-    {
-      "id": "hz:qingshan-lake",
-      "name": "青山湖景区",
-      "routes": 1,
-      "lng": 119.775061,
-      "lat": 30.235356,
-      "district": "临安区",
-      "category": "景区"
-    },
-    {
-      "id": "hz:qingshan-forest",
-      "name": "青山湖水上森林",
-      "routes": 1,
-      "lng": 119.764545,
-      "lat": 30.254528,
-      "district": "临安区",
-      "category": "湿地"
-    },
-    {
-      "id": "hz:qianwang-mausoleum",
-      "name": "钱王陵公园",
-      "routes": 1,
-      "lng": 119.725328,
-      "lat": 30.236765,
-      "district": "临安区",
-      "category": "古迹"
-    },
-    {
-      "id": "hz:linan-museum",
-      "name": "临安博物馆",
-      "routes": 1,
-      "lng": 119.730415,
-      "lat": 30.22562,
-      "district": "临安区",
-      "category": "博物馆"
-    },
-    {
-      "id": "hz:shenao-village",
-      "name": "深澳古村景区",
-      "routes": 1,
-      "lng": 119.839215,
-      "lat": 29.851168,
-      "district": "桐庐县",
-      "category": "古村"
-    },
-    {
-      "id": "hz:yan-ziling",
-      "name": "严子陵钓台",
-      "routes": 1,
-      "lng": 119.648389,
-      "lat": 29.696498,
-      "district": "桐庐县",
-      "category": "古迹"
-    },
-    {
-      "id": "hz:tonglu-museum",
-      "name": "桐庐博物馆",
-      "routes": 1,
-      "lng": 119.699605,
-      "lat": 29.795813,
-      "district": "桐庐县",
-      "category": "博物馆"
-    },
-    {
-      "id": "hz:qiandao-tianyu",
-      "name": "千岛湖天屿景区",
-      "routes": 1,
-      "lng": 119.046159,
-      "lat": 29.630697,
-      "district": "淳安县",
-      "category": "观景"
-    },
-    {
-      "id": "hz:qiandao-center",
-      "name": "千岛湖风景区中心湖区",
-      "routes": 1,
-      "lng": 119.005926,
-      "lat": 29.596547,
-      "district": "淳安县",
-      "category": "景区"
-    },
-    {
-      "id": "hz:wenyuan-lion",
-      "name": "文渊狮城旅游度假区",
-      "routes": 1,
-      "lng": 118.668976,
-      "lat": 29.47141,
-      "district": "淳安县",
-      "category": "古镇"
-    },
-    {
-      "id": "hz:longchuan-bay",
-      "name": "千岛湖龙川湾",
-      "routes": 1,
-      "lng": 118.678365,
-      "lat": 29.460643,
-      "district": "淳安县",
-      "category": "景区"
-    },
-    {
-      "id": "hz:zhejiang-science",
-      "name": "浙江省科技馆",
-      "routes": 1,
-      "lng": 120.164936,
-      "lat": 30.276404,
-      "district": "拱墅区",
-      "category": "科技馆"
-    },
-    {
-      "id": "hz:zhejiang-nature",
-      "name": "浙江自然博物院",
-      "routes": 1,
-      "lng": 120.164581,
-      "lat": 30.276814,
-      "district": "拱墅区",
-      "category": "博物馆"
-    },
-    {
-      "id": "hz:tangqi-town",
-      "name": "运河·塘栖古镇",
-      "routes": 1,
-      "lng": 120.183536,
-      "lat": 30.477368,
-      "district": "临平区",
-      "category": "古镇"
-    },
-    {
-      "id": "hz:chaoshan",
-      "name": "超山风景名胜区",
-      "routes": 1,
-      "lng": 120.212949,
-      "lat": 30.437376,
-      "district": "临平区",
-      "category": "景区"
-    },
-    {
-      "id": "hz:huanglong-cave",
-      "name": "黄龙洞",
-      "routes": 1,
-      "lng": 120.138594,
-      "lat": 30.264511,
+      "lng": 120.087147,
+      "lat": 30.189233,
       "district": "西湖区",
-      "category": "山景"
-    },
-    {
-      "id": "hz:baoshi-lane-exit",
-      "name": "宝石山下一弄出口",
-      "routes": 1,
-      "lng": 120.15356,
-      "lat": 30.260695,
-      "district": "西湖区",
-      "category": "登山出入口"
-    },
-    {
-      "id": "hz:children-liuhe-entrance",
-      "name": "儿童公园侧登山口",
-      "routes": 1,
-      "lng": 120.135049,
-      "lat": 30.216079,
-      "district": "西湖区",
-      "category": "登山出入口"
-    },
-    {
-      "id": "hz:children-liuhe-exit",
-      "name": "六和塔侧下山口",
-      "routes": 1,
-      "lng": 120.132381,
-      "lat": 30.196331,
-      "district": "西湖区",
-      "category": "登山出入口"
-    },
-    {
-      "id": "hz:wansong-fantian-exit",
-      "name": "梵天寺侧下山口",
-      "routes": 1,
-      "lng": 120.166984,
-      "lat": 30.21758,
-      "district": "西湖区",
-      "category": "登山出入口"
-    },
-    {
-      "id": "hz:wansong-fantian-entrance",
-      "name": "万松书院侧登山口",
-      "routes": 1,
-      "lng": 120.159714,
-      "lat": 30.229069,
-      "district": "西湖区",
-      "category": "登山出入口"
-    },
-    {
-      "id": "hz:liuhe-pagoda",
-      "name": "六和塔文化公园",
-      "routes": 1,
-      "lng": 120.131487,
-      "lat": 30.196338,
-      "district": "西湖区",
-      "category": "古迹"
-    },
-    {
-      "id": "hz:baita-park",
-      "name": "杭州白塔公园",
-      "routes": 1,
-      "lng": 120.141759,
-      "lat": 30.199481,
-      "district": "上城区",
-      "category": "公园"
-    },
-    {
-      "id": "hz:guiren-pavilion",
-      "name": "贵人阁",
-      "routes": 1,
-      "lng": 120.125755,
-      "lat": 30.211098,
-      "district": "西湖区",
-      "category": "山顶观景"
-    },
-    {
-      "id": "hz:mini-shili-exit",
-      "name": "梅家坞牌坊侧出口",
-      "routes": 1,
-      "lng": 120.088556,
-      "lat": 30.205549,
-      "district": "西湖区",
-      "category": "登山出入口"
-    },
-    {
-      "id": "hz:mini-shili-entrance",
-      "name": "龙井村牌坊侧入口",
-      "routes": 1,
-      "lng": 120.106681,
-      "lat": 30.218131,
-      "district": "西湖区",
-      "category": "登山出入口"
-    },
-    {
-      "id": "hz:beigaofeng-loop-entrance",
-      "name": "灵隐侧登山入口",
-      "routes": 1,
-      "lng": 120.103508,
-      "lat": 30.240998,
-      "district": "西湖区",
-      "category": "登山出入口"
-    },
-    {
-      "id": "hz:beigaofeng-loop-exit",
-      "name": "法云弄侧下山口",
-      "routes": 1,
-      "lng": 120.098176,
-      "lat": 30.237403,
-      "district": "西湖区",
-      "category": "登山出入口"
-    },
-    {
-      "id": "hz:siyanjing-nanping-exit",
-      "name": "南屏山侧下山口",
-      "routes": 1,
-      "lng": 120.151793,
-      "lat": 30.229309,
-      "district": "西湖区",
-      "category": "登山出入口"
-    },
-    {
-      "id": "hz:siyanjing-nanping-entrance",
-      "name": "四眼井侧登山口",
-      "routes": 1,
-      "lng": 120.135826,
-      "lat": 30.216151,
-      "district": "西湖区",
-      "category": "登山出入口"
+      "category": "竹林"
     },
     {
       "id": "hz:yuquan-laoheshan-entrance",
@@ -8594,76 +8657,31 @@
       "category": "登山出入口"
     },
     {
-      "id": "hz:longjing-tea-museum-exit",
-      "name": "茶叶博物馆侧出口",
+      "id": "hz:zhejiang-nature",
+      "name": "浙江自然博物院",
       "routes": 1,
-      "lng": 120.12116,
-      "lat": 30.232811,
-      "district": "西湖区",
-      "category": "登山出入口"
+      "lng": 120.164581,
+      "lat": 30.276814,
+      "district": "拱墅区",
+      "category": "博物馆"
     },
     {
-      "id": "hz:longjing-tea-museum-entrance",
-      "name": "龙井寺侧入口",
+      "id": "hz:zhejiang-science",
+      "name": "浙江省科技馆",
       "routes": 1,
-      "lng": 120.110002,
-      "lat": 30.219984,
-      "district": "西湖区",
-      "category": "登山出入口"
+      "lng": 120.164936,
+      "lat": 30.276404,
+      "district": "拱墅区",
+      "category": "科技馆"
     },
     {
-      "id": "hz:manjuelong-santaishan-exit",
-      "name": "三台山侧出口",
+      "id": "hz:zhenji",
+      "name": "真际院",
       "routes": 1,
-      "lng": 120.131387,
-      "lat": 30.228877,
+      "lng": 120.100099,
+      "lat": 30.195736,
       "district": "西湖区",
-      "category": "登山出入口"
-    },
-    {
-      "id": "hz:manjuelong-santaishan-entrance",
-      "name": "上满觉陇侧入口",
-      "routes": 1,
-      "lng": 120.122375,
-      "lat": 30.217875,
-      "district": "西湖区",
-      "category": "登山出入口"
-    },
-    {
-      "id": "hz:shili-langdang-track-exit",
-      "name": "九溪口侧出口",
-      "routes": 1,
-      "lng": 120.11748,
-      "lat": 30.187899,
-      "district": "西湖区",
-      "category": "登山出入口"
-    },
-    {
-      "id": "hz:shili-langdang-track-entrance",
-      "name": "上天竺侧入口",
-      "routes": 1,
-      "lng": 120.095983,
-      "lat": 30.225041,
-      "district": "西湖区",
-      "category": "登山出入口"
-    },
-    {
-      "id": "hz:xixigu-walk-exit",
-      "name": "留下西穆坞侧终点",
-      "routes": 1,
-      "lng": 120.065482,
-      "lat": 30.236315,
-      "district": "西湖区",
-      "category": "登山出入口"
-    },
-    {
-      "id": "hz:xixigu-walk-entrance",
-      "name": "古荡双口井侧起点",
-      "routes": 1,
-      "lng": 120.117015,
-      "lat": 30.271247,
-      "district": "西湖区",
-      "category": "登山出入口"
+      "category": "人文"
     },
     {
       "id": "hz:zhinan-tangding-anchor",
@@ -8675,15 +8693,6 @@
       "category": "村落"
     },
     {
-      "id": "hz:hengdu-village-anchor",
-      "name": "横渡村徒步起点（横渡桥附近）",
-      "routes": 1,
-      "lng": 119.570955,
-      "lat": 30.363837,
-      "district": "临安区",
-      "category": "古村"
-    },
-    {
       "id": "hz:zhinan-tianchi",
       "name": "指南村天池",
       "routes": 1,
@@ -8691,15 +8700,6 @@
       "lat": 30.361372,
       "district": "临安区",
       "category": "自然风景"
-    },
-    {
-      "id": "hz:linchuan-trail-guide",
-      "name": "临川古道·指南村段",
-      "routes": 1,
-      "lng": 119.579281,
-      "lat": 30.375968,
-      "district": "临安区",
-      "category": "古道"
     }
   ],
   "edges": [
