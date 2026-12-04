@@ -1,0 +1,5 @@
+﻿city,role,path,sha256,coordinate_system,review_status
+杭州,data,handoff/hangzhou/hangzhou_poi.json,8fbfd7b64a783a3472d3b0149856270873e58cad2f83396a8c32141110d77791,GCJ-02,杭州交接数据
+杭州,boundary,geo/330100.json,1bfa48db925fb3e91450e860331151e85b49e3113822b5cabc60a799bb04c903,GCJ-02,杭州交接数据
+徐州,data,handoff/xuzhou/xuzhou_poi.json,90cf9236d1d8309a311d449d28a1b79ecba7bca51593abec129f68060526a357,GCJ-02,用户提供的徐州交接数据
+徐州,boundary,geo/320300.json,f1c696a1fed93c883a31dc60c6c608ffad6f6c99d1def14667983e8c47356f05,GCJ-02,用户提供的徐州交接数据
