@@ -1,0 +1,4 @@
+﻿id,name,resource_type,original_category,district,longitude_wgs84,latitude_wgs84,evidence,suggestion,source_1,source_2
+nj:overture-55dc5f55-a4cc-40b1-b8bf-7938bdea3a5f,南京中醫藥大學,food,chinese_restaurant,栖霞区,118.9387178421,32.103679951159,学校官方招生章程列明仙林校区为大学校区；两条记录的名称与上游 meta ID 相同。,建议从餐饮分析中排除，保留原始记录与排除日志,https://zs.njucm.edu.cn/2024/0527/c4168a127672/page.htm,
+nj:overture-d0be8436-9c79-49e2-82f2-a8ee59c1f793,南京中醫藥大學,food,chinese_restaurant,栖霞区,118.93801259536394,32.09987425909913,学校官方招生章程列明仙林校区为大学校区；两条记录的名称与上游 meta ID 相同。,建议从餐饮分析中排除，保留原始记录与排除日志,https://zs.njucm.edu.cn/2024/0527/c4168a127672/page.htm,
+nj:overture-a84f5d9f-556a-4200-ac98-135f515e998a,John Rabe House,play,historic_site,玄武区,118.783257,32.050498,两条 John Rabe House 记录共享同一上游 meta ID；市文旅局名录将南京大学拉贝与国际安全区纪念馆列为鼓楼区，馆方列出小粉桥1号。,建议复核并合并同源重复；暂不自行修改坐标,https://wlj.nanjing.gov.cn/zwfw/bszlxz/202506/t20250619_5589508.html,https://rabe.nju.edu.cn/
