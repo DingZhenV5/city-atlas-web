@@ -89,7 +89,9 @@ def validate_file(path: Path) -> int:
     no_xy = sum(1 for r in recs if r.get("longitude") is None)
 
     status = "PASS" if not errors else f"FAIL ({len(errors)} 错误)"
-    sample_tag = " [占位/样例 is_sample=True]" if doc.get("is_sample") else " [正式交付 is_sample=False]"
+    sample_tag = (" [占位/样例 is_sample=True]" if doc.get("is_sample") else
+                  " [非样例；待负责人确认]" if doc.get("review_status") == "pending" else
+                  " [非样例；是否验收请核对交接说明]")
     print(f"=== {path.name} ({city}){sample_tag} -> {status} ===")
     print(f"  总记录: {len(recs)} (play={by_type['play']}, food={by_type['food']}, 无坐标={no_xy}, 区县数={len(by_dist)})")
     print(f"  统一大类: " + ", ".join(f"{t}:{c or 'null'}={n}" for (t, c), n in sorted(by_std.items(), key=lambda x: (x[0][0], str(x[0][1])))))

@@ -611,6 +611,21 @@ def plot_compare(cities, geos):
 
 
 def main():
+    # 旧实现下方写死了占位样例的数值，保留作历史参考但不得调用。
+    # 统一入口改为从交接主表重建三城与南京专题图，再同步常用报告图路径。
+    import runpy
+    import shutil
+    runpy.run_path(str(ROOT / 'scripts' / 'three_city_analysis.py'), run_name='__main__')
+    runpy.run_path(str(ROOT / 'scripts' / 'nanjing_figures.py'), run_name='__main__')
+    names = {
+        '图6-1_三城样本构成': 'fig_6_1_tri_composition',
+        '图6-2_三城类别结构': 'fig_6_2_category_heatmap_matrix',
+        '图6-3_三城样本分布': 'fig_6_3_tri_distribution_maps',
+    }
+    for source, target in names.items():
+        for ext in ('png', 'svg'):
+            shutil.copyfile(ROOT / 'three_city_results' / f'{source}.{ext}', CMP_OUT / f'{target}.{ext}')
+    return
     setup_style()
     hz = json.load(open(DATA / "hangzhou_poi.json", encoding="utf-8"))
     nj = json.load(open(DATA / "nanjing_poi.json", encoding="utf-8"))

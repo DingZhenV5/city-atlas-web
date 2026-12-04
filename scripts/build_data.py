@@ -9,11 +9,12 @@
 输出
   data/hangzhou_poi.json        杭州完整交接文件（122 游玩 + 135 美食，含 food_subcategory）
   data/hangzhou_routes.json     路线站点网络（杭州特色题：42 路线、122 站点、92 边、14 共享站点）
-  data/nanjing_poi.json         占位数据（is_sample=true，待 B 替换）
-  data/xuzhou_poi.json          占位数据（is_sample=true，待 C 替换）
+  data/nanjing_poi.json         南京输入数据（只读，不会重新生成或覆盖）
+  data/xuzhou_poi.json          徐州输入数据（只读，不会重新生成或覆盖）
   data/atlas.js                 网页使用的打包文件（window.ATLAS），file:// 直接打开无需服务器
 """
 import csv
+import argparse
 import json
 import random
 import shutil
@@ -24,7 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 RAW, GEO, HANDOFF, OUT = ROOT / "raw", ROOT / "geo", ROOT / "handoff" / "hangzhou", ROOT / "data"
 OUT.mkdir(exist_ok=True)
 
-DATA_VERSION = "hangzhou-atlas@0ca6df2 · 美食细类复核 2026-11-29"
+DATA_VERSION = "组内审阅版 · 杭州 0ca6df2 · 其余城市数据状态见说明"
 
 PLAY_CATS = ["自然景观", "历史文化", "博物馆与展览", "公园与休闲", "商业与娱乐", "其他"]
 FOOD_CATS = ["正餐门店", "小吃门店", "饮品甜品门店", "其他餐饮门店"]
@@ -161,7 +162,7 @@ def build_routes(places):
     edges = set()
     for rt in routes:
         st = rt["stops"]
-        for s in set(st):
+        for s in sorted(set(st)):
             use[s] += 1
         for a, b in zip(st, st[1:]):
             if a != b:
@@ -191,7 +192,7 @@ def build_routes(places):
             }
             for rt in routes
         ],
-        "nodes": sorted(nodes, key=lambda n: -n["routes"]),
+        "nodes": sorted(nodes, key=lambda n: (-n["routes"], n["id"])),
         "edges": [["hz:" + a, "hz:" + b] for a, b in sorted(edges)],
         "stats": {
             "routes": len(routes),
@@ -394,25 +395,39 @@ XZ_CFG = {
 }
 
 
+def read_city_input(name, expected_city, require_confirmed):
+    path = OUT / f"{name}_poi.json"
+    with path.open(encoding="utf-8") as fp:
+        doc = json.load(fp)
+    if doc.get("city") != expected_city or not isinstance(doc.get("records"), list):
+        raise ValueError(f"{path}: 城市或 records 格式不正确")
+    if doc.get("coordinate_system") != "GCJ-02":
+        raise ValueError(f"{path}: 地图需要 GCJ-02 坐标；请先进行有记录的转换")
+    if require_confirmed and (doc.get("is_sample") or doc.get("review_status") != "confirmed"):
+        raise ValueError(f"{path}: 正式构建要求非样例且 review_status=confirmed")
+    return doc
+
+
 def main():
+    parser = argparse.ArgumentParser(description="从已准备好的城市主表构建离线图册；不会覆盖南京或徐州数据")
+    parser.add_argument("--require-confirmed", action="store_true", help="拒绝样例和尚未确认的数据")
+    parser.add_argument("--include-nanjing", action="store_true", help="兼容参数：默认已包含南京")
+    parser.add_argument("--two-cities", action="store_true", help="只构建杭州和徐州")
+    args = parser.parse_args()
+    # 在产生任何输出前读取与检查输入，避免失败时留下半更新文件。
+    nj = read_city_input("nanjing", "南京", args.require_confirmed) if not args.two_cities else {"city": "南京", "is_sample": True, "records": []}
+    xz = read_city_input("xuzhou", "徐州", args.require_confirmed)
     hz, hz_extra, hz_excl, hz_rec, hz_cmap, hz_frev, hz_prov, hz_readme, hz_files, places = build_hangzhou()
     routes = build_routes(places)
     geo = {"hangzhou": load_geo(330100), "nanjing": load_geo(320100), "xuzhou": load_geo(320300)}
-    nj = placeholder_city(NJ_CFG, geo["nanjing"], 7)
-    xz = placeholder_city(XZ_CFG, geo["xuzhou"], 11)
-    for name, doc in (("nanjing", nj), ("xuzhou", xz)):
-        json.dump(doc, open(OUT / f"{name}_poi.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 
     xz_extra = {}
-    feat = [
-        r
-        for r in xz["records"]
-        if r["resource_type"] == "play"
-        and r["original_category"] in ("汉墓", "汉文化景区", "汉画像石")
-        and r["longitude"]
-    ]
-    for r in feat[:14]:
-        xz_extra[r["id"]] = {"tags": ["两汉文化"], "featured": True}
+    feature_csv = ROOT / 'handoff' / 'xuzhou' / 'xuzhou_figures' / 'xuzhou_1km_nearby_food.csv'
+    if feature_csv.exists():
+        available = {r['id'] for r in xz['records'] if r.get('resource_type') == 'play'}
+        for row in read_csv(feature_csv):
+            if row['id'] in available:
+                xz_extra[row['id']] = {"tags": ["徐州专题地点"], "featured": True}
 
     bundle = {
         "version": DATA_VERSION,
@@ -441,27 +456,29 @@ def main():
             {
                 "key": "nanjing",
                 "owner": "B",
-                "placeholder": True,
+                "placeholder": bool(nj.get("is_sample")),
                 **nj,
                 "extras": {},
                 "geo": geo["nanjing"],
                 "center": [118.79, 32.05],
                 "core_bounds": [[31.93, 118.66], [32.16, 118.92]],
-                "source_note": "占位：待 B 交付并说明选点来源",
+                "source_note": nj.get("source_note", "占位：待 B 交付并说明选点来源" if nj.get("is_sample") else nj.get("study_scope", "来源待核")),
             },
             {
                 "key": "xuzhou",
                 "owner": "C",
-                "placeholder": True,
+                "placeholder": bool(xz.get("is_sample")),
                 **xz,
                 "extras": xz_extra,
                 "geo": geo["xuzhou"],
                 "center": [117.19, 34.26],
                 "core_bounds": [[34.15, 117.05], [34.35, 117.35]],
-                "source_note": "占位：待 C 交付并说明选点来源",
+                "source_note": xz.get("source_note", "占位：待 C 交付并说明选点来源" if xz.get("is_sample") else xz.get("study_scope", "来源待核")),
             },
         ],
     }
+    if args.two_cities:
+        bundle['cities'] = [city for city in bundle['cities'] if city['key'] != 'nanjing']
     js = "/* 由 scripts/build_data.py 生成，请勿手改 */\nwindow.ATLAS = " + json.dumps(bundle, ensure_ascii=False, separators=(",", ":")) + ";\n"
     (OUT / "atlas.js").write_text(js, encoding="utf-8")
     print(
