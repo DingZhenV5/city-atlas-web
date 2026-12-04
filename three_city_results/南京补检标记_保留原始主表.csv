@@ -1,0 +1,1075 @@
+﻿id,name,resource_type,district,status,reason,duplicate_keep_id,reviewed_at
+nj:overture-6ea265b4-8f86-47c3-927b-1c76602dc9ca,404,food,玄武区,未覆盖,,,
+nj:overture-d9b4d918-8775-4fba-ab03-2b697d38654e,Ajisen Ramen 味千拉麵,food,玄武区,未覆盖,,,
+nj:overture-d573497a-3047-4343-96db-85129fb93080,Burger King 汉堡王,food,玄武区,未覆盖,,,
+nj:overture-25e51398-54c8-45e1-ab2c-ee00a833928f,CHAGEE 霸王茶姬,food,玄武区,待核验,"GCJ估算≈118.801,32.048（大行宫/1912），未找到该点霸王茶姬门店直接证据；已知玄武店为城墙解放门店/玄武门路规划建设展览馆店，均不匹配。",,2026-12-01
+nj:overture-981745a9-eb2a-47d8-b93d-eb5ff91e6f8e,CHAGEE 霸王茶姬,food,玄武区,可纳入,"GCJ估算≈118.789,32.052匹配珠江路1号金鹰珠江路购物中心；喜茶/霸王茶姬金鹰珠江路店在此。注意与Manner a4d0c80daf49坐标几乎同点(~11米)，可能同商场不同品牌或重复，需留意。",,2026-12-01
+nj:overture-cb1768e0-a529-4e75-b2a2-11a96dd19619,Costa Coffee,food,玄武区,未覆盖,,,
+nj:overture-4b61aabf-d32d-49ae-8e60-b0032ca4ec4a,Costa Coffee 咖世家,food,玄武区,未覆盖,,,
+nj:overture-73c583a5-d52b-4fe2-a7a1-b059b1ddd29b,Costa Coffee 咖世家,food,玄武区,未覆盖,,,
+nj:overture-c9191313-089e-41cb-9554-6dfffb975696,Dai Yuet Heen,food,玄武区,未覆盖,,,
+nj:overture-b466fe95-c976-4c2c-b674-7ef87f068265,Dairy Queen,food,玄武区,未覆盖,,,
+nj:overture-d26c8e17-0918-42dd-9674-73acdcd45b49,HEYTEA 喜茶,food,玄武区,未覆盖,,,
+nj:overture-5a905cc4-452e-426f-a3c2-ae042045740d,Heytea Pink,food,玄武区,未覆盖,,,
+nj:overture-0d0782b6-aadc-4b54-b352-df3525207378,Honeymoon Dessert (满记甜品),food,玄武区,未覆盖,,,
+nj:overture-a105008b-c92a-485b-8df8-e1722e75b816,James Cafe & Bar,food,玄武区,未覆盖,,,
+nj:overture-11f23a2c-51b8-49be-b57a-700e00368770,KFC 肯徳基,food,玄武区,未覆盖,,,
+nj:overture-c86bf5a1-ec0f-4150-a963-80607f1b41a3,KFC 肯徳基,food,玄武区,未覆盖,,,
+nj:overture-084ce97a-7b3d-4e63-a296-7594ae2497bc,KFC 肯德基,food,玄武区,未覆盖,,,
+nj:overture-08d60d16-5ad9-4255-84d1-1620ac7ec1d4,KFC 肯德基,food,玄武区,待核验,"GCJ估算≈118.834,32.044（孝陵卫一带），候选KFC紫金餐厅(孝陵卫铁匠营君临紫金)或孝陵卫地铁站餐厅，偏差数百米未精确匹配。",,2026-12-01
+nj:overture-0e6737b3-b328-4da5-ad4d-7aabe89e219b,KFC 肯德基,food,玄武区,待核验,"GCJ估算≈118.852,32.059（仙鹤门/徐庄），未找到该点KFC直接证据；附近多为麦当劳仙鹤门地铁站餐厅。",,2026-12-01
+nj:overture-161017bf-08e4-4825-b024-e58eb7f4ba6c,KFC 肯德基,food,玄武区,未覆盖,,,
+nj:overture-17ce4515-49ff-48af-a62b-79a97d6d5889,KFC 肯德基,food,玄武区,未覆盖,,,
+nj:overture-18843f6e-874c-4b22-8bdc-1b68afcf3f42,KFC 肯德基,food,玄武区,未覆盖,,,
+nj:overture-1ca0435d-1d6e-49e8-b574-59aac0450375,KFC 肯德基,food,玄武区,未覆盖,,,
+nj:overture-46277809-e2e7-4a3d-acf2-187652d89e44,KFC 肯德基,food,玄武区,未覆盖,,,
+nj:overture-4f4b3b68-7eb1-4ac9-8fb5-c7c0094bc934,KFC 肯德基,food,玄武区,待核验,"GCJ估算≈118.784,32.095（中央门），候选KFC南京商厦店(龙蟠路1号)偏差约1公里，未精确匹配。",,2026-12-01
+nj:overture-54706dd2-9e77-4e5d-901d-a3f6c3b75e46,KFC 肯德基,food,玄武区,未覆盖,,,
+nj:overture-7a82a171-8da5-418e-a4c2-2a4857761a58,KFC 肯德基,food,玄武区,未覆盖,,,
+nj:overture-bc767afd-762a-4827-ab69-2ae978d2f346,KFC 肯德基,food,玄武区,待核验,"GCJ估算≈118.796,32.072（玄武湖东/锁金村），未找到该点KFC直接证据。",,2026-12-01
+nj:overture-c2926d2c-734d-4484-afbb-74616b16f4bc,KFC 肯德基,food,玄武区,未覆盖,,,
+nj:overture-d01dfe04-3286-4c12-a94b-44065f03adff,KFC 肯德基,food,玄武区,未覆盖,,,
+nj:overture-f72972e5-2b7f-437b-927f-3c3d2576ee46,KFC 肯德基,food,玄武区,未覆盖,,,
+nj:overture-2de23bfc-650a-4671-b1f4-a055aa3c0a5e,KUMA Cafe& Store,food,玄武区,未覆盖,,,
+nj:overture-0996b7f9-9a36-4568-bd74-42d8a07b8fb7,Luckin Coffee 瑞幸咖啡,food,玄武区,未覆盖,,,
+nj:overture-5110bca9-368f-4ca4-97ed-0376be7e5d89,Luckin Coffee 瑞幸咖啡,food,玄武区,未覆盖,,,
+nj:overture-5f07c726-d8ec-43c6-a8f5-817fa4ea4f2b,Luckin Coffee 瑞幸咖啡,food,玄武区,待核验,"GCJ估算≈118.795,32.051（珠江路东/浮桥），候选瑞幸黄埔大厦店(黄埔路2号)或新世界中心店(珠江路88号,偏西约600米)，未精确匹配。",,2026-12-01
+nj:overture-35cdbe19-02aa-49f3-a4a7-dcfeb43322b0,Manner Coffee,food,玄武区,未覆盖,,,
+nj:overture-448fb655-15ce-4fde-b772-3db62c335349,Manner Coffee,food,玄武区,未覆盖,,,
+nj:overture-cce76b4e-735c-44f0-8ff1-a4d0c80daf49,Manner Coffee,food,玄武区,待核验,"GCJ估算≈118.789,32.052，与CHAGEE eb5ff91e6f8e几乎同点(~11米)；候选Manner碑亭巷D9街区店，但无该点Manner直接证据，疑同商场不同品牌或重复。",,2026-12-01
+nj:overture-2ac72422-366a-4b08-adba-322173f29a04,McDonald's (麦当劳),food,玄武区,未覆盖,,,
+nj:overture-9f5db360-6b7a-4a2b-86cb-8d7049edeacd,McDonald's (麦当劳),food,玄武区,未覆盖,,,
+nj:overture-b42e0cae-7d65-490f-a5d1-87ccb4f849b2,McDonald's (麦当劳),food,玄武区,未覆盖,,,
+nj:overture-c2c23276-fd38-4c5e-951f-69aaadea80d8,McDonald's (麦当劳),food,玄武区,未覆盖,,,
+nj:overture-d0551768-38ea-4464-8cb7-ef7f8edfcae6,McDonald's (麦当劳),food,玄武区,未覆盖,,,
+nj:overture-e1271028-733e-4eb1-8a2c-f2a53ec2efa6,McDonald's (麦当劳),food,玄武区,未覆盖,,,
+nj:overture-fc29d3b3-1f3f-40af-a41a-411a43f01703,McDonald's (麦当劳),food,玄武区,未覆盖,,,
+nj:overture-7e9bafb4-5eac-4636-a16c-30cdc5a73315,McDonald’s 麦当劳,food,玄武区,待核验,"GCJ估算≈118.846,32.040（孝陵卫），候选麦当劳孝陵卫龙湖原著餐厅(中山门大街288号)偏差约600米，或中山陵餐厅(石象路)约1公里，未精确匹配。",,2026-12-01
+nj:overture-ff1f1e70-cf8c-445c-9e84-dedcd1db0ebc,McDonald’s 麦当劳,food,玄武区,未覆盖,,,
+nj:overture-ee9eff02-2016-4bba-936f-30d6424d08af,Mr. Potato,food,玄武区,未覆盖,,,
+nj:overture-ecb4a065-0d4e-4fc0-9103-56016fd517c5,"Nanjing, Deiji Plaza",food,玄武区,未覆盖,,,
+nj:overture-1b5e53ec-4c94-4cec-91f0-392d830ba15c,Oasis 绿洲西餐吧,food,玄武区,未覆盖,,,
+nj:overture-08118178-f8c5-4f32-8445-01700d1ebc08,"Pisa Pizza, Nanjing, China",food,玄武区,未覆盖,,,
+nj:overture-1d523f5e-a513-4e30-8a1f-c07fee2a7cdd,Pizza Hut 必胜客,food,玄武区,待核验,"GCJ估算≈118.786,32.094（中央门），候选必胜客大观天地店(建宁路300号,鼓楼)偏差约1公里跨区，未精确匹配。",,2026-12-01
+nj:overture-94987c9c-0abc-415c-bf1c-294a2d3f5466,Pizza Hut 必胜客,food,玄武区,待核验,"GCJ估算≈118.784,32.047（新街口西/汉中路），候选必胜客珠江路餐厅(珠江路88号新世界)偏北约600米或1912餐厅(长江路288号)偏东约800米，未精确匹配。",,2026-12-01
+nj:overture-c3c0000a-04b3-4bb6-9ec4-14a83bdf6bdc,Pizza Hut 必胜客,food,玄武区,未覆盖,,,
+nj:overture-0137af55-5d6c-4635-bc28-33ad5d0f4ce0,Pizza Marzano 比萨玛尚诺,food,玄武区,未覆盖,,,
+nj:overture-15337a08-fc5f-4913-919e-7e63c7d3187f,Pizza Marzano 比萨玛尚诺,food,玄武区,未覆盖,,,
+nj:overture-32fbde3e-1e69-4339-b7e6-7ca74e5611db,SUBWAY 赛百味,food,玄武区,未覆盖,,,
+nj:overture-7380ed38-559b-412f-8382-81df0df4266e,SUBWAY 赛百味,food,玄武区,待核验,"GCJ估算≈118.796,32.056（珠江路东/鸡鸣寺），未找到该点赛百味直接证据；已知赛百味新街口华新店(国药大厦,鼓楼)不匹配。",,2026-12-01
+nj:overture-1fb9bad6-27f8-4dfd-bec8-b309458e7bd3,Starbucks,food,玄武区,未覆盖,,,
+nj:overture-e5f2adce-1bb0-4a67-a334-38f96acf98fb,Starbucks,food,玄武区,未覆盖,,,
+nj:overture-81c71371-0e1a-4a08-9849-454ddffba7fc,Starbucks Reserve 星巴克甄选,food,玄武区,未覆盖,,,
+nj:overture-9f881e40-bcee-4ff5-8ba4-bb71676b7a92,Subway,food,玄武区,未覆盖,,,
+nj:overture-332d8040-a7bb-4c54-9638-acb957c04245,Uniuni,food,玄武区,未覆盖,,,
+nj:overture-8adce750-23de-4e68-af53-3c58bf08b9bc,Yonghe King 永和大王,food,玄武区,未覆盖,,,
+nj:overture-1e80d17d-4d12-4881-9a89-6f32fced8234,一風堂,food,玄武区,未覆盖,,,
+nj:overture-488beb8e-f86e-46c7-ade4-06ab5ff7e8e1,一鸣真鲜奶吧,food,玄武区,未覆盖,,,
+nj:overture-3e392efe-7ebc-45d2-b435-7871d62e3d28,云海肴 - Yunnan Cuisine,food,玄武区,未覆盖,,,
+nj:overture-d08893a9-1fa0-4117-a48f-5a274e010607,代官山 DainTi hill,food,玄武区,未覆盖,,,
+nj:overture-151d4cd8-773c-43e1-b186-27020eaa5162,创作 Kitchen& Bar,food,玄武区,未覆盖,,,
+nj:overture-6433b8c2-6142-4425-8002-1d4126b82dfe,南京大排檔 中山陵店,food,玄武区,未覆盖,,,
+nj:overture-ed6d680b-cac7-4ad5-9606-b42f276cdcb3,南京大牌档 Nanjing Impressions,food,玄武区,未覆盖,,,
+nj:overture-a18d59f4-2be6-4b47-8b6c-122904e54fd9,南京市翠華餐廳,food,玄武区,未覆盖,,,
+nj:overture-ed936154-df8e-4bb3-9f77-01dbca0130d6,南京食朝汇,food,玄武区,未覆盖,,,
+nj:overture-7a2287b5-d319-413d-a21c-3f68b751841e,原田新料理,food,玄武区,未覆盖,,,
+nj:overture-b1d5be4a-fca4-46e9-9d45-47f708b4eec2,台北古今,food,玄武区,未覆盖,,,
+nj:overture-a2a34ae4-7332-4507-8064-6a3b0e8e9fb5,宝鸡张记凉皮,food,玄武区,未覆盖,,,
+nj:overture-a7d31d41-ccdc-4bd8-9fcd-0e0370442ac2,小南国(水游城店),food,玄武区,未覆盖,,,
+nj:overture-6722cb82-5142-473e-b4e5-d2b915d139f7,小龙坎,food,玄武区,未覆盖,,,
+nj:overture-7c3e8b1e-6ed8-4a17-a4bb-441bb8bfa721,山西人家,food,玄武区,未覆盖,,,
+nj:overture-9469b947-2ff6-4d5b-8a9c-3b3c9a9a7592,川味酒家,food,玄武区,未覆盖,,,
+nj:overture-af83bf11-4236-4560-8ff2-5b01fda6ce34,左庭右院鲜牛肉火锅,food,玄武区,可纳入,大众点评德基广场店在营，地址与主表德基2期7F一致，坐标新街口德基相符。,,2026-12-01
+nj:overture-1a3f7864-182c-4a3b-ba1d-81b55008ba27,庆善园韩国料理 Qing Shan Yuan,food,玄武区,未覆盖,,,
+nj:overture-4e91cb41-a0eb-4671-9d43-ad03a3e45139,悦达咖世家CostaCoffee金鹰天地店,food,玄武区,未覆盖,,,
+nj:overture-a91400ef-fbc0-4281-9e57-32e6f1194692,捞王锅物料理 Laowang Hotpot,food,玄武区,可纳入,"主表无地址；坐标118.779,32.050匹配中山路132号艾尚天地，捞王南京艾尚店工商存续。",,2026-12-01
+nj:overture-63a017f0-6c74-4ae4-810f-1c402181ccac,斑鲤和食,food,玄武区,未覆盖,,,
+nj:overture-03dd243d-0a54-4533-8243-76e2e814631a,星巴克,food,玄武区,未覆盖,,,
+nj:overture-0e9c41e8-d3fa-43ec-b54d-378e928aea34,星巴克,food,玄武区,未覆盖,,,
+nj:overture-2fa2fda0-fbdd-4d00-86ad-40f0a16e9d31,星巴克,food,玄武区,未覆盖,,,
+nj:overture-4279cb5b-c69e-4cab-a8b2-e844bbb9f607,星巴克,food,玄武区,未覆盖,,,
+nj:overture-5c40e2cd-65e7-4077-b1e8-b37b5fc4a5d2,星巴克,food,玄武区,未覆盖,,,
+nj:overture-636804c7-e9b4-436f-afb7-ad1ea8a55701,星巴克,food,玄武区,待核验,"GCJ估算≈118.866,32.042（孝陵卫东/马群西），候选星巴克中山门店(孝陵卫中山门大街9号)偏差约2公里，未精确匹配。",,2026-12-01
+nj:overture-735b0d95-4cfd-47a9-82b6-7f65cbaf949c,星巴克,food,玄武区,未覆盖,,,
+nj:overture-78a596c4-7ca1-4f21-9e26-b45581de9c21,星巴克,food,玄武区,未覆盖,,,
+nj:overture-97510d8e-2168-4e62-890c-5562a94c00bf,星巴克,food,玄武区,未覆盖,,,
+nj:overture-9f21ed9e-b248-43f5-b26f-04404b844f95,星巴克,food,玄武区,未覆盖,,,
+nj:overture-a1268553-b49d-4f0e-983d-418c6ec92d18,星巴克,food,玄武区,未覆盖,,,
+nj:overture-a4d735e4-ccba-4ede-bda6-a31571abacba,星巴克,food,玄武区,未覆盖,,,
+nj:overture-a8aa7d94-aad8-405a-833d-702e9c21455f,星巴克,food,玄武区,未覆盖,,,
+nj:overture-aef1f65d-d9f8-42f8-ac0e-0dd8cce8d11b,星巴克,food,玄武区,未覆盖,,,
+nj:overture-b05685e4-5bc4-4d3b-b5ab-1bf62a96b764,星巴克,food,玄武区,未覆盖,,,
+nj:overture-b55bef9a-8925-4fed-9e79-c9cb9e34d57c,星巴克,food,玄武区,未覆盖,,,
+nj:overture-bd248a68-cdf1-40d7-9641-b475481365d4,星巴克,food,玄武区,未覆盖,,,
+nj:overture-c1da18d6-6c1b-49e3-bff2-b3e5a426fbc1,星巴克,food,玄武区,未覆盖,,,
+nj:overture-cbe16ec9-0b3d-43f5-9504-e11b7a8bcd47,星巴克,food,玄武区,未覆盖,,,
+nj:overture-cdfbe83c-6e37-4a37-98b4-483a774cdc56,星巴克,food,玄武区,未覆盖,,,
+nj:overture-cf3bb218-0c8d-4e2d-b4de-4181aa258eca,星巴克,food,玄武区,未覆盖,,,
+nj:overture-df335ae1-3db5-4f4d-83cf-12c75f62411c,星巴克,food,玄武区,未覆盖,,,
+nj:overture-df4fe0b6-3624-4222-b2a5-0821e33a3e0c,星巴克,food,玄武区,未覆盖,,,
+nj:overture-ff2ad45b-6c0b-4473-ba88-fd0567cbcdef,星巴克,food,玄武区,未覆盖,,,
+nj:overture-bae8c68f-24ad-465d-bdfd-baa97e6072c1,星巴克(Solo1913店),food,玄武区,未覆盖,,,
+nj:overture-f8d9162d-2027-4894-959b-77c5ad428ffd,星怡会,food,玄武区,未覆盖,,,
+nj:overture-6161c7a2-9163-4596-9638-067751e6d66a,永和大王,food,玄武区,未覆盖,,,
+nj:overture-1f4abd66-c100-4ee9-80a7-10113ab506ca,永和豆浆,food,玄武区,未覆盖,,,
+nj:overture-7f1626a8-ac2e-4cf4-b291-6ca0776469fa,汉堡王,food,玄武区,未覆盖,,,
+nj:overture-b080f189-0ad3-404e-89cb-165a1b88f313,汉堡王,food,玄武区,未覆盖,,,
+nj:overture-c6113978-4bda-4225-8e70-ba508c35f46d,汉堡王,food,玄武区,未覆盖,,,
+nj:overture-ed2832c4-60e9-4ee4-b425-014783de867f,汉堡王,food,玄武区,未覆盖,,,
+nj:overture-0d52f5bc-57dc-44fd-91e9-d0f5bd70dec0,江边城外烤全鱼,food,玄武区,未覆盖,,,
+nj:overture-272290da-f191-456e-8340-18cbd1e7b8ea,泰合玺,food,玄武区,未覆盖,,,
+nj:overture-e1683d3e-ef4f-4c04-a10d-d441d5f3be09,海底捞火锅,food,玄武区,可纳入,携程/地图显示凯瑟琳广场2楼海底捞在营，地址与主表一致，坐标北京东路1号相符。,,2026-12-01
+nj:overture-62519c6e-a10e-40f9-b7b2-81a90f9a3dee,漫咖啡 Maan Coffee,food,玄武区,未覆盖,,,
+nj:overture-05c21b04-7e6e-406e-a1a4-7ca5a57f3146,牛太郎自助烧烤城,food,玄武区,未覆盖,,,
+nj:overture-da4aed5b-39bf-41bb-b962-369b655fd7e6,王品台塑牛排,food,玄武区,未覆盖,,,
+nj:overture-0bbd7a87-0210-4caf-88e0-78959d7f20e4,石打食,food,玄武区,未覆盖,,,
+nj:overture-18a6d219-f51c-4ad7-86a6-29caae767717,福昌饭店迎春园,food,玄武区,未覆盖,,,
+nj:overture-977f7b48-b2ef-4244-aa54-6b1a650a2c51,笠越南米粉,food,玄武区,未覆盖,,,
+nj:overture-da117f23-827a-4f3f-a8a8-58b9fc5f7d46,紫滇源云南生态菜,food,玄武区,未覆盖,,,
+nj:overture-e391b50a-c8d2-4b3c-b99e-86e242834220,红公馆 Hong Gong Guan,food,玄武区,未覆盖,,,
+nj:overture-a5720b59-9594-428c-bf66-a0a3b93e066d,老玉米烧烤,food,玄武区,未覆盖,,,
+nj:overture-77b14563-d18e-4426-a552-120827b8e669,芋满堂,food,玄武区,未覆盖,,,
+nj:overture-1f86149a-7555-424c-9576-8062bbe5d587,芳滿庭上海菜1912店,food,玄武区,未覆盖,,,
+nj:overture-49110397-f8fe-49a1-8fcc-5b0e90285ae8,苏宁易购总部,food,玄武区,未覆盖,,,
+nj:overture-9cbab95e-4f4e-4d88-936f-7defbaa26525,茶客老站,food,玄武区,未覆盖,,,
+nj:overture-73bdd3ce-c8ef-4df7-a572-94c8183fd119,萨莉亚,food,玄武区,未覆盖,,,
+nj:overture-740ffdb4-939f-482b-bd8a-cfba2f4a1eaf,萨莉亚,food,玄武区,未覆盖,,,
+nj:overture-acf1f163-c842-4e04-a102-44dbbd0c3a8e,萨莉亚,food,玄武区,未覆盖,,,
+nj:overture-eb69ad19-0d62-463d-95d1-ad971f0bec60,蒙自源米线,food,玄武区,未覆盖,,,
+nj:overture-e1dc7dcd-93ec-443a-87f7-dcef3c9dcfad,褚记北京烤鸭店,food,玄武区,未覆盖,,,
+nj:overture-272ca392-738e-40c8-9702-16624f81d28e,西来顺拉面食府,food,玄武区,未覆盖,,,
+nj:overture-ad1dd36f-6227-4f19-a2ce-6aeff4015759,避风港茶楼,food,玄武区,未覆盖,,,
+nj:overture-1a672850-584f-47e4-9aee-acc03935509c,金中鸭血粉丝汤,food,玄武区,可纳入,百度百科词条证实珠江路店真实存在；3条同meta record_id 1346144092193559为同店重复，本条坐标最接近珠江路1号，保留为代表。,,2026-12-01
+nj:overture-484fe526-34fe-4332-a410-ffdf69845b49,金中鸭血粉丝汤,food,玄武区,疑似重复,与acc03935509c/325c54a65cf2同meta record_id 1346144092193559，同源POI重复，建议合并保留acc03935509c。,,2026-12-01
+nj:overture-ea8fd124-1c8c-4c16-a331-325c54a65cf2,金中鸭血粉丝汤,food,玄武区,疑似重复,同meta record_id 1346144092193559，同源POI重复，建议合并保留acc03935509c。,,2026-12-01
+nj:overture-686fd68e-a5fb-45da-8963-4294d05ea01a,金原鸭血粉丝汤,food,玄武区,待核验,"坐标118.791,32.088在南京站附近合理，但未找到金原南京站店直接证据；已知分店为锁金村总店/科巷39号/红庙9号/羊皮巷24号/洪武路261号/龙西路春江新城。注意南京站候车室二楼为回味鸭血粉丝汤(龙蟠路111号)而非金原。",,2026-12-01
+nj:overture-93e2be62-c597-45a3-b737-57cd7201ac1c,锅比盆大,food,玄武区,未覆盖,,,
+nj:overture-3551eaec-8a0c-4c9f-9e3a-6da566c87b1f,"雨花台 Yuhuatai, Nanjing",food,玄武区,未覆盖,,,
+nj:overture-f7358cf1-3bc4-4603-b556-82321d0e969d,香港仔茶餐厅,food,玄武区,未覆盖,,,
+nj:overture-b7e41472-0ecb-4e38-bdb3-751f0521115c,鸽味轩,food,玄武区,未覆盖,,,
+nj:overture-dc77064c-72af-4f7f-8d81-ed46db8193f4,鹿港小镇 Lugang Xiaozhen,food,玄武区,未覆盖,,,
+nj:overture-d610e3e6-698e-4c50-9096-3d96e4a59e23,麦当劳,food,玄武区,未覆盖,,,
+nj:overture-9d433643-2faa-410a-a109-2b0553cc06cb,鼎泰丰,food,玄武区,未覆盖,,,
+nj:overture-d47261ca-7eef-41ca-a995-884ceada437a,85度c（中山东路店）,food,秦淮区,未覆盖,,,
+nj:overture-defc860a-2e80-4fbf-99a7-f677f1320b22,Ajisen Ramen 味千拉麵,food,秦淮区,未覆盖,,,
+nj:overture-86a32fb9-08b6-42a6-a852-ad5682fe0545,Aladdin Xinjiang Cuisine 阿拉丁新疆风味餐厅,food,秦淮区,未覆盖,,,
+nj:overture-7f719034-24b4-4d0d-8f44-561ea7ee8e39,Anleyuan Restaurant,food,秦淮区,未覆盖,,,
+nj:overture-87ac25a9-0d3c-4f72-9b06-180db70eabaf,Aroma’s Western Restaurant,food,秦淮区,未覆盖,,,
+nj:overture-aa6c5fdb-b199-4a14-af6c-9a85c60533b5,Bi Feng Tang 避风塘,food,秦淮区,未覆盖,,,
+nj:overture-33d9cf42-1e06-46ec-9b21-d599cefe31b5,Blue Frog 蓝蛙,food,秦淮区,未覆盖,,,
+nj:overture-626a33b0-5d4c-4be7-b622-142cb9ee3dca,Burger King 汉堡王,food,秦淮区,未覆盖,,,
+nj:overture-086a6d88-8b76-4882-afd2-01394255ff79,CHAGEE 霸王茶姬,food,秦淮区,未覆盖,,,
+nj:overture-fd13ff73-df24-4784-83f6-5e67566d6e08,CUPPIEME,food,秦淮区,未覆盖,,,
+nj:overture-051aafcf-2b03-4f47-918f-66cfba72921a,Coco 都可茶饮,food,秦淮区,未覆盖,,,
+nj:overture-987c5cb7-6ba1-4dcc-8b8c-acfe47421ee4,Costa Coffee,food,秦淮区,未覆盖,,,
+nj:overture-d7fc1aa3-9e70-4fb6-ada0-3bc3c7e613c8,Dairy Queen,food,秦淮区,未覆盖,,,
+nj:overture-91a08a53-d86f-4227-af35-ec2dacacbb0d,Geisha cafe,food,秦淮区,未覆盖,,,
+nj:overture-5d449597-7b7d-4775-942f-3758410eeadf,HEYTEA 喜茶,food,秦淮区,未覆盖,,,
+nj:overture-66a5a9f3-a1ae-417e-94ec-e41751d59ea8,HEYTEA 喜茶,food,秦淮区,可纳入,"GCJ估算≈118.791,32.025精确匹配建康路1号水游城；百度地图证实喜茶南京水游城店在此（附近另有茂业天地GO店建康路2号）。",,2026-12-01
+nj:overture-f19c07c3-66c3-496e-9a96-f5f5129d01fd,Haidilao Hot Pot,food,秦淮区,可纳入,腾讯地图POI证实太平南路1号新世纪广场4楼海底捞，地址与主表一致，坐标大行宫相符。,,2026-12-01
+nj:overture-1107ee8d-b764-433a-bba9-22b9be3f26e3,Häagen-Dazs 哈根达斯,food,秦淮区,未覆盖,,,
+nj:overture-cdca6981-ba56-4a90-b626-e31a8d50afe1,Häagen-Dazs 哈根达斯,food,秦淮区,未覆盖,,,
+nj:overture-935fd7e7-49c8-4f2d-b585-3c269e4c4a74,IKEA Rest. 宜家餐厅,food,秦淮区,未覆盖,,,
+nj:overture-1180f14d-c6a0-42e6-8e7e-b6f8b12319ee,Ippudo 一風堂,food,秦淮区,未覆盖,,,
+nj:overture-93ced8a4-4a9f-4f53-9a4d-99de51d64a71,Italia,food,秦淮区,未覆盖,,,
+nj:overture-bba0890a-e41e-4b35-98bd-15c0259f5f79,Jinling Pacific Bar & Grill,food,秦淮区,未覆盖,,,
+nj:overture-0f81c5da-8cfa-4eda-a484-d4d0fef07015,KFC 肯德基,food,秦淮区,未覆盖,,,
+nj:overture-2a95e0ed-255f-40c2-9925-97319d2870d7,KFC 肯德基,food,秦淮区,未覆盖,,,
+nj:overture-36191422-529c-4e63-8424-ca0bd257ddce,KFC 肯德基,food,秦淮区,未覆盖,,,
+nj:overture-3b77d138-1f6e-4da1-ba9c-538687b77aa4,KFC 肯德基,food,秦淮区,未覆盖,,,
+nj:overture-4772b37e-02f0-4821-a1bf-de82159985ba,KFC 肯德基,food,秦淮区,未覆盖,,,
+nj:overture-4b6d41fd-a6ff-47d2-9070-0fb8fb553ab0,KFC 肯德基,food,秦淮区,未覆盖,,,
+nj:overture-c890a5c4-a3e7-4628-af0f-d2a48dfbeea0,KFC 肯德基,food,秦淮区,未覆盖,,,
+nj:overture-c96e557e-a1a4-4423-ac23-70e6d5561d01,KFC 肯德基,food,秦淮区,未覆盖,,,
+nj:overture-e0432d53-7959-4e21-82aa-937fb06c1ea0,KFC 肯德基,food,秦淮区,未覆盖,,,
+nj:overture-f3972afa-065c-4336-af3a-2a75437d5ab7,KFC 肯德基,food,秦淮区,未覆盖,,,
+nj:overture-8f89b99b-c524-4ec2-90ed-0a90917fd4d9,LeLeCha 乐乐茶,food,秦淮区,未覆盖,,,
+nj:overture-6050a901-35b9-4f1d-903e-4533a28ae5ab,Little Sheep Hot Pot 小肥羊,food,秦淮区,待核验,"2012豆瓣帖列小肥羊太平南路535号店；2026年仅存小肥羊·回转小火锅(荔枝广场店,鼓楼北京东路)。本条Foursquare record_id 4f6b18dde4b026c4ac892417与c1e9ad26不同源，非同店重复；坐标新街口南距太平南路535号约500米，疑歇业。",,2026-12-01
+nj:overture-c1e9ad26-d1a9-4001-9002-56caaf5ee105,Little Sheep Hot Pot 小肥羊,food,秦淮区,待核验,"主表地址仅""中国""；Foursquare record_id 4bf519ac98ac0f4791ac64a8与4533a28ae5ab不同源；坐标118.788,32.035接近太平南路535号旧址，两条相距约640米非同点，疑歇业。",,2026-12-01
+nj:overture-87d31ac3-8834-40ea-969d-4230984909a6,Luckin Coffee 瑞幸咖啡,food,秦淮区,待核验,"GCJ估算≈118.787,32.041（新街口南/淮海路），候选瑞幸淮海路扬子大厦店或中山南路501号通服大厦店，偏差数百米未精确匹配。",,2026-12-01
+nj:overture-d17c9412-35e2-4cd4-8a92-c313667392b9,Luckin Coffee 瑞幸咖啡,food,秦淮区,未覆盖,,,
+nj:overture-85f577f6-da3e-4ba2-b817-51929b1dd0bc,Manner Coffee,food,秦淮区,待核验,"GCJ估算≈118.810,31.982（秦淮南部红花/大明路），未找到该点Manner直接证据；已知Manner万象天地店(中山南路414号)偏北约2公里。",,2026-12-01
+nj:overture-8f0cc85e-dc05-4a0a-9459-c13157b95c3a,Manner Coffee,food,秦淮区,未覆盖,,,
+nj:overture-157b5c1a-6350-42de-87ae-08596cb167bf,McDonald's (麦当劳),food,秦淮区,未覆盖,,,
+nj:overture-209ba4dc-736c-401c-8a44-96262a585fb8,McDonald's (麦当劳),food,秦淮区,未覆盖,,,
+nj:overture-2c505d07-3625-4afa-8e57-67acc2d8661d,McDonald's (麦当劳),food,秦淮区,未覆盖,,,
+nj:overture-83bb9e8a-e205-4c24-8752-25e084fa39b8,McDonald's (麦当劳),food,秦淮区,未覆盖,,,
+nj:overture-8a3777dd-ed66-4c8d-bb79-47d3e020c704,McDonald's (麦当劳),food,秦淮区,未覆盖,,,
+nj:overture-ab45b63b-f8b0-4f47-b68a-6c15bda34c02,McDonald's (麦当劳),food,秦淮区,未覆盖,,,
+nj:overture-c4a8e530-3e83-4fce-b613-8d54f35b4859,McDonald's (麦当劳),food,秦淮区,未覆盖,,,
+nj:overture-c6c8d9f3-1492-41d3-8be7-04b492abb8bd,McDonald's (麦当劳),food,秦淮区,未覆盖,,,
+nj:overture-d47dcfaa-a4ea-490f-921d-b033ddba27bf,McDonald's (麦当劳),food,秦淮区,未覆盖,,,
+nj:overture-dc1df8d7-bb76-422f-8ea6-daf93440c278,McDonald's (麦当劳),food,秦淮区,未覆盖,,,
+nj:overture-f063a7ec-213c-4a5d-b1e3-a9a4c4d9b295,McDonald's (麦当劳),food,秦淮区,待核验,"GCJ估算≈118.785,32.028（夫子庙西/中华路），候选麦当劳夫子庙餐厅(贡院西街12-1)偏东约500米或健康路餐厅(建康路1号)约600米，未精确匹配。",,2026-12-01
+nj:overture-f213da56-a348-4dc5-b88f-9e4d324c3b51,McDonald's (麦当劳),food,秦淮区,未覆盖,,,
+nj:overture-fc3e1bde-69c0-4008-9fa5-5bcc0f4609e7,McDonald's (麦当劳),food,秦淮区,未覆盖,,,
+nj:overture-6cfb256a-8eb1-41dd-8b91-93e07f6d3b4e,McDonald's 麦当劳,food,秦淮区,未覆盖,,,
+nj:overture-bb268f8a-c510-4c0c-af16-0833fe8189f3,McDonald's 麦当劳,food,秦淮区,待核验,"GCJ估算≈118.802,32.029（夫子庙东/白鹭洲），候选麦当劳武定门地铁站餐厅(长乐路3-5号)偏南约900米，未精确匹配。",,2026-12-01
+nj:overture-c652e0f5-4a76-4664-9a8f-d010ba72a166,McDonald’s 麦当劳,food,秦淮区,未覆盖,,,
+nj:overture-4ad8f5be-41ef-4da8-a840-42b6bb850a82,Muji 无印良品 咖啡餐厅,food,秦淮区,未覆盖,,,
+nj:overture-e6233263-e07b-4a2e-a9bd-2211ae55f968,"Nanjing, MixC",food,秦淮区,未覆盖,,,
+nj:overture-ea8860ca-f302-4c1b-9f6c-0ad6fa60a2fe,Oasis 绿洲西餐吧,food,秦淮区,未覆盖,,,
+nj:overture-6dacfa80-5fb4-4d67-949c-e5b3f139bf8f,Pizza Hut 必胜客,food,秦淮区,未覆盖,,,
+nj:overture-922c3a3e-7a7f-4676-ab0d-192d0f5b422f,Pizza Hut 必胜客,food,秦淮区,未覆盖,,,
+nj:overture-c69e403b-9c79-4057-9db5-9da4a9efeef9,Pizza Hut 必胜客,food,秦淮区,未覆盖,,,
+nj:overture-da6fd7a0-b488-4b3f-9fe4-d208189b7f52,Pizza Hut 必胜客,food,秦淮区,待核验,"GCJ估算≈118.795,32.043（大行宫/太平南路北），候选必胜客新世纪餐厅(太平南路1号)偏西约400米，未精确匹配。",,2026-12-01
+nj:overture-efd85423-4e6d-4d20-96aa-b14177da2099,Pizza Hut 必胜客,food,秦淮区,未覆盖,,,
+nj:overture-3e9a9f40-d546-4e2f-b00c-6725f966c685,SUBWAY 赛百味,food,秦淮区,未覆盖,,,
+nj:overture-81f1a182-9076-45b9-aa07-33b763fcb9cf,Saizeriya 萨莉亚,food,秦淮区,未覆盖,,,
+nj:overture-276323d5-f158-4ee0-ab42-311e6cbcb2a9,Starbucks,food,秦淮区,未覆盖,,,
+nj:overture-6fb32172-fd0b-4db6-9981-eed10fa8a8c5,Starbucks,food,秦淮区,未覆盖,,,
+nj:overture-869e50e9-4f41-408d-ab65-4fb874aae55f,Starbucks,food,秦淮区,未覆盖,,,
+nj:overture-9e0b671d-8afb-4154-ac19-abdfacd19cfa,Starbucks,food,秦淮区,未覆盖,,,
+nj:overture-f5ce91c6-4012-43b0-b0a2-69681449593e,Starbucks,food,秦淮区,未覆盖,,,
+nj:overture-0333e187-f2b0-4b09-bbe6-cad17ab28762,Starbucks 星巴克,food,秦淮区,未覆盖,,,
+nj:overture-b349f74a-faf5-4615-9d0f-3ba3bdc02dec,Yang's Dumpling 小杨生煎,food,秦淮区,未覆盖,,,
+nj:overture-56051480-770d-4ba1-9d94-382d4d6a9d45,Yonghe King 永和大王,food,秦淮区,待核验,"GCJ估算≈118.783,32.045（新街口西/汉中路），候选永和大王新街口一店(中山东路国际金融中心B1)偏东约200米或汉中路店(汉中路139-9环亚广场)偏西约400米，未精确匹配。",,2026-12-01
+nj:overture-7ac7d479-7032-4104-bd28-e66dd1af1928,Yonghe King 永和大王,food,秦淮区,未覆盖,,,
+nj:overture-eff62abc-d7b1-46c3-9c9f-bf54b010e0b6,Yonghe King 永和大王,food,秦淮区,未覆盖,,,
+nj:overture-8b06fa50-a5ef-4331-827b-9e643d945cba,happy lemon,food,秦淮区,未覆盖,,,
+nj:overture-c4ec7fea-7db3-4401-baf2-8eab067080e6,らーめん 黒龍,food,秦淮区,未覆盖,,,
+nj:overture-ef877c26-2d82-489c-90b2-edf24b2228ec,一風堂南京德基广场分店,food,秦淮区,未覆盖,,,
+nj:overture-881aa71d-90f2-4de2-b79b-e7eea7878ab9,丁香御品大酒店 (The Lilac Royal Restaurant),food,秦淮区,未覆盖,,,
+nj:overture-d2370de0-3ce7-4e8d-811b-4dc7a4c36fd4,万福日式烤肉,food,秦淮区,未覆盖,,,
+nj:overture-07ee187c-bab9-41aa-913e-18126637fac0,六子四川小馆,food,秦淮区,未覆盖,,,
+nj:overture-00cceedd-c377-4334-bf2d-2a7e16c7b866,刘长兴 Liu Chang Xing,food,秦淮区,未覆盖,,,
+nj:overture-d49ee071-0f60-498a-8357-eb38258e9c2f,南京全聚德,food,秦淮区,未覆盖,,,
+nj:overture-575371a3-1856-482f-bed1-23361adc8a3d,南京大排檔 夫子廟店,food,秦淮区,未覆盖,,,
+nj:overture-27183204-ac4e-41ee-ae8e-da8515488ca8,南京老門東老街,food,秦淮区,未覆盖,,,
+nj:overture-6ea39a62-7f85-4962-9095-25a9f5994db4,南京食朝汇,food,秦淮区,未覆盖,,,
+nj:overture-f73069af-83c2-4a4e-afab-ec1e90d66fc1,和风食堂(羊皮巷店),food,秦淮区,未覆盖,,,
+nj:overture-9b2c7597-2d2c-475f-ba16-53d4044dc349,品大三,food,秦淮区,未覆盖,,,
+nj:overture-479bd100-780b-4e05-b5da-fe3f3c344d8d,喜茶•HEYTEA,food,秦淮区,未覆盖,,,
+nj:overture-78e74547-43dc-41d3-9609-73a4d738b067,回味鸭血粉丝汤,food,秦淮区,疑似重复,"真实南站店在雨花台区玉兰路98号南京南站F3；主表坐标118.781,32.041在新街口距南站约7-8公里，严重错位且区县应雨花台非秦淮；与34a46613e350同meta record_id 120047701461490为重复。 地址证据:百度百科词条14336320与360地图(2026-12-01复核)。",,2026-12-01
+nj:overture-c74d0386-8a89-4f3d-8e05-0e984ecced15,回味鸭血粉丝汤,food,秦淮区,可纳入,大众点评shop/58257911营业中，地址汉中路108号金轮大厦；主表标秦淮，实际属鼓楼区华侨路街道，坐标大致相符，建议区县改鼓楼。,,2026-12-01
+nj:overture-e0076ab8-0930-4216-8157-6ea53c513a1c,回味鸭血粉丝汤,food,秦淮区,可纳入,现址瞻园路9号瞻园奥特莱斯1层，东牌楼路4号为旧称；坐标夫子庙西牌坊相符。,,2026-12-01
+nj:overture-e13e111e-02bf-4374-9e7d-34a46613e350,回味鸭血粉丝汤,food,秦淮区,疑似重复,"同meta record_id 120047701461490与73a4d738b067重复；坐标118.783,32.021在夫子庙距南站约7公里，严重错位，区县应雨花台。建议合并保留一条并修正坐标/区县。 地址证据:百度百科词条14336320与360地图(2026-12-01复核)。",,2026-12-01
+nj:overture-ddff5151-e743-4ead-afe5-ccaa66b44dd9,外婆家 The Grandma's Kitchen,food,秦淮区,未覆盖,,,
+nj:overture-dae21fa3-0df3-49d4-8f8e-23da1535f437,多佐和风精致料理,food,秦淮区,未覆盖,,,
+nj:overture-3e678699-927e-42e8-873a-a68088419cdb,大川川菜馆,food,秦淮区,未覆盖,,,
+nj:overture-92c6b118-813f-48db-872e-b3371c0743e6,奇芳阁,food,秦淮区,未覆盖,,,
+nj:overture-e98cf00e-e1dd-4625-b2e1-4ab6f9665fd1,奇芳阁,food,秦淮区,未覆盖,,,
+nj:overture-eb561610-54ff-4d14-9973-04b9d0b3f7fd,寻魏•金陵十二菜老门东店,food,秦淮区,未覆盖,,,
+nj:overture-2d381c6d-9626-4e22-b873-99fd2eaee62b,小马牛肉面,food,秦淮区,未覆盖,,,
+nj:overture-b7b50224-7b55-4277-8bc2-c8ddacec0186,常熟炒浇面馆,food,秦淮区,未覆盖,,,
+nj:overture-ff2bb91d-2fd4-4904-8a62-a3fe0cee3435,快乐柠檬（国际贸易中心店）,food,秦淮区,未覆盖,,,
+nj:overture-d8d37369-7f1a-4ea5-99ab-95242c828226,总参北京涮羊肉,food,秦淮区,未覆盖,,,
+nj:overture-6b5c73d0-7a13-40e2-9d2e-8660060fa061,新疆大胡子,food,秦淮区,未覆盖,,,
+nj:overture-2d38eae0-710c-4e18-8409-4947dfadaf74,星巴克,food,秦淮区,未覆盖,,,
+nj:overture-2edef3c3-43df-4106-92ca-5f4dbbbbc42b,星巴克,food,秦淮区,未覆盖,,,
+nj:overture-3f9904ab-a148-46d5-8b78-31f6efae5304,星巴克,food,秦淮区,未覆盖,,,
+nj:overture-4338554c-7af8-4409-82a4-a9ea68a34f9c,星巴克,food,秦淮区,未覆盖,,,
+nj:overture-4dbdf996-d405-4536-8d35-34e45c3e3e46,星巴克,food,秦淮区,未覆盖,,,
+nj:overture-6456efdb-19fc-488b-9ddd-569ade6e0872,星巴克,food,秦淮区,未覆盖,,,
+nj:overture-7709f30f-ecb2-4a88-80e1-5168a4ad1bca,星巴克,food,秦淮区,未覆盖,,,
+nj:overture-7a2998bb-65c6-4eab-965b-b1ff61e1fefa,星巴克,food,秦淮区,未覆盖,,,
+nj:overture-7dd96d73-faa9-413b-8db0-e7e0e6af4078,星巴克,food,秦淮区,未覆盖,,,
+nj:overture-82f631b8-b939-4042-a77f-0507b1c75450,星巴克,food,秦淮区,未覆盖,,,
+nj:overture-8df6e1ca-aef1-465a-977a-0704beb68725,星巴克,food,秦淮区,未覆盖,,,
+nj:overture-a92a1efd-615e-41b3-87bf-15d16d1731ba,星巴克,food,秦淮区,未覆盖,,,
+nj:overture-bb61db04-7c02-4d74-bc17-d5c4f45e43fc,星巴克,food,秦淮区,未覆盖,,,
+nj:overture-c52a5cb7-53ee-4eba-bc34-3a1bf0aea523,星巴克,food,秦淮区,未覆盖,,,
+nj:overture-cb1bda94-35ad-4c40-854f-49fdf7444886,星巴克,food,秦淮区,未覆盖,,,
+nj:overture-e1be5600-fdef-4ada-8675-75ee51d763ac,星巴克,food,秦淮区,未覆盖,,,
+nj:overture-ec788003-218a-46a8-9ed8-f17290b74d12,星巴克,food,秦淮区,未覆盖,,,
+nj:overture-f36f858e-6d99-4575-893e-883ef0afa489,星巴克,food,秦淮区,未覆盖,,,
+nj:overture-f73a1ebe-e6e7-4ca6-b696-91449b112052,星巴克,food,秦淮区,未覆盖,,,
+nj:overture-f930fb4d-8dcb-4f27-944f-7058820149b6,星巴克(中央商场店),food,秦淮区,未覆盖,,,
+nj:overture-c2eb46d7-53a3-4531-b79c-e1a6007fb7a5,星巴克(大洋店),food,秦淮区,未覆盖,,,
+nj:overture-3192be30-3659-46ed-94e6-70b6e4d5077a,星巴克(水平方店),food,秦淮区,未覆盖,,,
+nj:overture-dc4826fe-14b7-4b33-a1f7-cce2f6d708a6,本家韩国料理,food,秦淮区,未覆盖,,,
+nj:overture-b82baa06-abe2-45d0-94f0-c848e2077531,李記清真館,food,秦淮区,未覆盖,,,
+nj:overture-8fa93919-96f0-4b95-8db4-b2885d3f52d6,杨四龙虾,food,秦淮区,未覆盖,,,
+nj:overture-94f3fc61-9406-41e5-8dd4-cee2944d2ca7,棒约翰比萨,food,秦淮区,未覆盖,,,
+nj:overture-b700103b-065e-4ef4-8a19-6e0ace12a5e3,水之惠日本料理,food,秦淮区,未覆盖,,,
+nj:overture-0c3b890d-7cdb-4241-a9e4-4b189f28252a,永和园酒楼,food,秦淮区,未覆盖,,,
+nj:overture-d5f069f2-d104-4d11-a559-a4b4a5678a49,永和园酒楼,food,秦淮区,未覆盖,,,
+nj:overture-054d4f17-9a65-4559-b609-d7e1dba5e34e,汉堡王,food,秦淮区,未覆盖,,,
+nj:overture-14f924a6-295b-4819-a83b-0a3c79295a1e,汉堡王,food,秦淮区,未覆盖,,,
+nj:overture-4e74f96e-683d-4748-95e3-3dff0e5d364f,汉堡王,food,秦淮区,未覆盖,,,
+nj:overture-5fe2f0f5-c975-4822-b0a4-7180ceccbca9,汉堡王,food,秦淮区,未覆盖,,,
+nj:overture-8a9f1c5a-13b4-4ee6-b5a3-738044ab634e,汉堡王,food,秦淮区,未覆盖,,,
+nj:overture-f0d185c7-bb98-4974-8075-2bfeecf3bbcf,汉堡王,food,秦淮区,未覆盖,,,
+nj:overture-5feaab95-453f-4417-af37-6b570a830f9c,江南里,food,秦淮区,未覆盖,,,
+nj:overture-d5693629-33c6-47f0-ad7e-22755d78bc13,海底捞火锅 Haidilao Hot Pot,food,秦淮区,可纳入,"浦发银行海底捞门店列表列长乐路通服大厦店；主表""3 Changle Rd""应为长乐路5号，坐标长乐路相符。",,2026-12-01
+nj:overture-53c6097c-7c0d-4756-81bf-c60ad574d7eb,清潭洞烤肉,food,秦淮区,未覆盖,,,
+nj:overture-5fb7a0f1-a3f5-4d91-be50-760ad1642577,港盈轩,food,秦淮区,未覆盖,,,
+nj:overture-20b01ba7-1387-4729-b326-e541d8998ebf,猫抓烤肉,food,秦淮区,未覆盖,,,
+nj:overture-770f59c3-1c8c-4564-abb5-73e610bd49bc,王品台塑牛排 Wangpin Steak,food,秦淮区,未覆盖,,,
+nj:overture-7814f969-4e5a-4319-97f8-1ffe37e9da5c,王子牛蛙,food,秦淮区,未覆盖,,,
+nj:overture-bc2be50c-baff-435b-8d20-7de711790384,瓦库,food,秦淮区,未覆盖,,,
+nj:overture-3ce129bc-4eb9-48db-b80b-655965abab2d,福亿祥,food,秦淮区,未覆盖,,,
+nj:overture-dcde7f38-20e8-426e-b322-e2e76c389c08,秦淮小吃城,food,秦淮区,未覆盖,,,
+nj:overture-20e902b4-fd2a-4b83-87e4-e5ba4d761b50,筷子兄弟,food,秦淮区,未覆盖,,,
+nj:overture-27b8eec8-b535-4505-bfd3-10b9ce4034b5,绿色吴家粥铺,food,秦淮区,未覆盖,,,
+nj:overture-8c73e936-bc5f-4e31-99fe-78408486c336,肯德基,food,秦淮区,未覆盖,,,
+nj:overture-40851e3d-3c54-4b31-82e8-cda451350c75,萨莉亚,food,秦淮区,未覆盖,,,
+nj:overture-fef449d4-9e1c-4ea7-a44a-eb6319043680,萨莉亚,food,秦淮区,未覆盖,,,
+nj:overture-8b911192-34de-40ff-8329-0a7382f7d820,蓝老大糖粥藕店,food,秦淮区,未覆盖,,,
+nj:overture-94e253be-38c2-41ac-96b6-5ae7a66e8805,豆花庄,food,秦淮区,未覆盖,,,
+nj:overture-a819a7f1-ceba-4474-8f29-0ef619934256,辣府(新街口店),food,秦淮区,未覆盖,,,
+nj:overture-18a79eee-b760-4de9-9741-fa5241cbcf3a,重庆刘一手火锅（夫子庙店）,food,秦淮区,待核验,"未找到刘一手夫子庙分店证据；现存江宁将军大道9号/鑫海洋百货、南湖旗舰店等；金陵春现为""金陵家宴·金陵春南京菜(夫子庙店)大石坝街79号""非火锅，疑歇业或品牌混淆。",,2026-12-01
+nj:overture-963c1658-e05c-4d9b-be9b-696d822887e5,金同记,food,秦淮区,未覆盖,,,
+nj:overture-2096d157-4040-4d6c-a14f-a426dfa5a04d,金哥私家菜馆,food,秦淮区,未覆盖,,,
+nj:overture-fa3f3b99-3b33-4878-a1dd-acd7566b7928,金宏兴鸭子店,food,秦淮区,未覆盖,,,
+nj:overture-b1da75b3-464b-4c09-bc10-488caab61004,金陵戏坊,food,秦淮区,未覆盖,,,
+nj:overture-69110c26-f86e-40da-a86c-e7d2d32e48a1,雅漾(商茂广场店),food,秦淮区,未覆盖,,,
+nj:overture-2962ee12-e498-4183-9b36-d2189277eaf2,雕刻时光咖啡馆 S.I.T. Café,food,秦淮区,未覆盖,,,
+nj:overture-7055a7fc-1212-45e5-b76b-385ae58a5fcb,风云再起,food,秦淮区,未覆盖,,,
+nj:overture-cc1d1f2b-1580-47e6-9331-a6fed6148975,鸡鸣汤包,food,秦淮区,可纳入,携程美食页证实秦淮区金沙井1号鸡鸣汤包；与b195ffcda94e同meta record_id 246479642638339，本条坐标秦淮金沙井相符，保留为代表。,,2026-12-01
+nj:overture-5d88a489-abc9-4624-8974-92c566cd4cb5,鸭德煲 Ya De Bao,food,秦淮区,未覆盖,,,
+nj:overture-d9a52969-fd3b-436a-8e02-5703612f2746,鸿霖多国料理,food,秦淮区,未覆盖,,,
+nj:overture-21a15ab5-e296-427a-ae73-ac38b35bc676,1919传统德式啤酒餐饮,food,建邺区,未覆盖,,,
+nj:overture-039fc337-363d-40a0-9810-306693e78809,Ajisen Ramen 味千拉麵,food,建邺区,未覆盖,,,
+nj:overture-b51915d5-d4c7-4a79-978a-0a2e61b71c88,Altitude,food,建邺区,未覆盖,,,
+nj:overture-6ca81408-5648-4fcd-88c2-9d96b816120d,Burger King 汉堡王,food,建邺区,待核验,"GCJ估算≈118.741,31.992（河西大街/泰山路），候选汉堡王泰山路店(河西大街66号)接近，偏差约200-300米，待精确证实。",,2026-12-01
+nj:overture-6f97b325-905f-4f83-9930-c58f9c226e5b,Burger King 汉堡王,food,建邺区,待核验,"GCJ估算≈118.751,32.041（江东中路北/清凉门），候选汉堡王清江苏宁店(江东北路88号,鼓楼)偏西约700米跨区交界，未精确匹配。",,2026-12-01
+nj:overture-00027238-8a00-4b6f-9f2e-1552cee06a4e,CHAGEE 霸王茶姬,food,建邺区,待核验,"GCJ估算≈118.742,32.034（华采天地北/集庆门大街），候选霸王茶姬建邺万达店(江东中路98号)偏南约700米，未精确匹配。",,2026-12-01
+nj:overture-4e6d26ca-8bbd-4c9c-8775-27c856545726,CHAGEE 霸王茶姬,food,建邺区,待核验,"GCJ估算≈118.745,32.025（云锦路/所街），未找到该点霸王茶姬直接证据；已知建邺万达店偏西约700米。",,2026-12-01
+nj:overture-2fc34729-b116-46d1-b5af-9b90c03228aa,DA Steakhouse,food,建邺区,未覆盖,,,
+nj:overture-04648661-c67d-4449-a97e-1ced39df728b,Fishtank 华采店,food,建邺区,未覆盖,,,
+nj:overture-035d5c86-ff28-46ea-bc14-efc25913e006,Haidilao,food,建邺区,未覆盖,,,
+nj:overture-6f18bbde-cd18-4ebf-83b6-099d9b9ef1b6,Honeymoon Dessert (满记甜品),food,建邺区,未覆盖,,,
+nj:overture-d0e451ce-9074-4726-867e-1bcc7656d85b,Häagen-Dazs 哈根达斯,food,建邺区,未覆盖,,,
+nj:overture-8485f93c-9694-4341-8ffa-2ec666cad968,"IFC, Nanjing",food,建邺区,未覆盖,,,
+nj:overture-40ac2975-e536-4b01-aa78-cf1fe1bd9b22,KFC 肯徳基,food,建邺区,未覆盖,,,
+nj:overture-255b969f-c526-489b-b434-933e315c6571,KFC 肯德基,food,建邺区,未覆盖,,,
+nj:overture-3f8c93e8-3699-4ac7-a49e-079c9dc71a95,KFC 肯德基,food,建邺区,未覆盖,,,
+nj:overture-966c19fb-346a-4a9a-b9e8-aac1f2149c9d,KFC 肯德基,food,建邺区,待核验,"GCJ估算≈118.711,32.029（江心洲），候选KFC江岛新天地餐厅(环岛东路)接近，偏差约300-500米，待精确证实。",,2026-12-01
+nj:overture-ab39b617-6262-49de-84bf-cae135353914,KFC 肯德基,food,建邺区,未覆盖,,,
+nj:overture-ecebcbf9-ff07-4848-b0f1-7df4017a2c44,KFC 肯德基,food,建邺区,待核验,"GCJ估算≈118.697,31.978（鱼嘴/河西最南），候选KFC仁恒餐厅(楠溪江东街78号)偏北约1公里，未精确匹配。",,2026-12-01
+nj:overture-ef3bde64-86bd-40ce-8e99-f23621e6b44f,KFC 肯德基,food,建邺区,待核验,"GCJ估算≈118.719,31.968（大胜关/板桥北），未找到该点KFC直接证据。",,2026-12-01
+nj:overture-f7bad970-13f9-4c18-bf6d-51e9b58efe3e,KFC 肯德基,food,建邺区,待核验,"GCJ估算≈118.731,32.010（奥体大街/江东中路），候选KFC奥体中心餐厅(地铁奥体中心站)接近，偏差约200-300米，待精确证实。",,2026-12-01
+nj:overture-9abe5df3-5b24-43d1-a78d-6ab328e42861,La Mona,food,建邺区,未覆盖,,,
+nj:overture-739fbebf-7baa-4a66-80f4-5fbbe68b1587,Luckin Coffee 瑞幸咖啡,food,建邺区,未覆盖,,,
+nj:overture-15704ad1-12ab-4004-ad51-82a2b8597f57,Manner Coffee,food,建邺区,待核验,"GCJ估算≈118.722,31.997（金奥/江东中路329），候选Manner金奥一带，但无该点Manner直接证据；已知Manner建邺万达店偏北约3公里。",,2026-12-01
+nj:overture-735a7061-f0ff-4cc4-9242-d334e53249a6,Manner Coffee,food,建邺区,待核验,"GCJ估算≈118.743,32.031（华采天地附近），候选Manner建邺万达店(江东中路98号步行街1F-131)偏南约700米，无华采天地Manner直接证据。",,2026-12-01
+nj:overture-d33148d4-5f27-4aae-84b5-1d05bb200fc2,Manner Coffee,food,建邺区,待核验,"GCJ估算≈118.749,32.025（应天大街/乐山路），候选仁恒江湾新天地(乐山路209号)接近，但无该点Manner直接证据。",,2026-12-01
+nj:overture-30d98ea2-788c-4a3a-994b-d237bcd215cb,McDonald's (麦当劳),food,建邺区,未覆盖,,,
+nj:overture-6a33eaa4-3d7b-4d55-99c8-0a2993ea5b20,McDonald's (麦当劳),food,建邺区,未覆盖,,,
+nj:overture-6ddc3fcc-cafa-4679-b677-5ef64ea1c774,McDonald's (麦当劳),food,建邺区,未覆盖,,,
+nj:overture-b805eff3-726e-455d-a2ba-43f01654f7f2,McDonald's (麦当劳),food,建邺区,未覆盖,,,
+nj:overture-cde20cb3-85a9-447e-abd7-3ab6ac40695f,McDonald's (麦当劳),food,建邺区,未覆盖,,,
+nj:overture-e10796cf-802d-4a4c-ba2a-e648bbad62d3,McDonald's (麦当劳),food,建邺区,未覆盖,,,
+nj:overture-06dfcd4e-9913-42a1-9623-9bbc692bbce2,McDonald's 麦当劳,food,建邺区,待核验,"GCJ估算≈118.740,31.988（河西大街/奥体南），未找到该点麦当劳直接证据；已知河西万达餐厅(江东路98号)偏北约4公里。",,2026-12-01
+nj:overture-44b8a4ee-c689-456b-93d2-01002d8a30d6,McDonald's 麦当劳,food,建邺区,待核验,"GCJ估算≈118.714,31.982（江心洲南/双闸），候选麦当劳双闸路101号店接近，待精确证实。",,2026-12-01
+nj:overture-1fdf524d-02a5-4142-b13d-e6b896dcd4fe,Pizza Hut 必胜客,food,建邺区,未覆盖,,,
+nj:overture-7ea79750-44f7-4b6e-8103-fdc36a30e15b,Pluto,food,建邺区,未覆盖,,,
+nj:overture-debc6ff2-71f9-4a34-b3b8-d6d7be703fc6,Starbucks - 南京华灯坊店,food,建邺区,未覆盖,,,
+nj:overture-d2d756cf-616b-4b65-96c5-6b87e9aaa95b,Starbucks - 南京金奥国际中心店,food,建邺区,未覆盖,,,
+nj:overture-6262df59-0bdb-4b3a-9f81-7f63bef4a662,Starbucks Reserve 星巴克臻选,food,建邺区,待核验,"GCJ估算≈118.712,32.002（江心洲），建邺仅2家臻选(金鹰世界应天大街888号/华采天地江东中路238号)均不匹配此点，疑普通星巴克误标臻选。",,2026-12-01
+nj:overture-6a70bd24-a109-491e-b916-9d11ae3dfb4e,Starbucks Reserve 星巴克臻选,food,建邺区,未覆盖,,,
+nj:overture-6d7bfd2f-d581-4201-b68f-da3d2ed0404f,Starbucks Reserve 星巴克臻选,food,建邺区,待核验,"GCJ估算≈118.743,32.033，候选星巴克臻选华采天地店(江东中路238号B1)偏西约500米，偏差略大待精确证实。",,2026-12-01
+nj:overture-b732d047-d5af-4f39-925c-97338c352fcc,Starbucks Reserve 星巴克臻选,food,建邺区,待核验,"GCJ估算≈118.745,32.024，候选星巴克臻选金鹰世界店(应天大街888号1层F121-1)偏西约400米，偏差略大待精确证实。",,2026-12-01
+nj:overture-5f9fe3ea-dac1-43f7-a928-e297734da9cd,Yonghe King 永和大王,food,建邺区,未覆盖,,,
+nj:overture-9a58a147-211e-412d-bc1b-bf68292d025a,Yonghe King 永和大王,food,建邺区,未覆盖,,,
+nj:overture-defe62d7-f48c-4f7c-ae22-36e6c1ad2c28,京一顺老北京火锅,food,建邺区,可纳入,2017百家号+2025元通指南证实金奥B1京一顺；另有NOS年轻力中心店江东中路305号（可能迁址）。坐标金奥相符。,,2026-12-01
+nj:overture-83df9f39-4f34-4be0-afd4-8a6b03803e7d,厚園,food,建邺区,未覆盖,,,
+nj:overture-e960ce32-3cf3-47d9-9c6f-2adc5272f030,同庆楼,food,建邺区,未覆盖,,,
+nj:overture-d4f79168-5751-4059-afe2-83bbf3c0ed48,小胖子功夫龙虾,food,建邺区,未覆盖,,,
+nj:overture-0a888f84-a3c3-43b1-972a-dd3e14fa204e,張亮麻辣燙,food,建邺区,未覆盖,,,
+nj:overture-98fba07e-ef37-4dbd-ba94-e4faeb492ed0,怒烤烤串,food,建邺区,未覆盖,,,
+nj:overture-0015a101-afe2-4391-9848-0b5ffffab165,星巴克,food,建邺区,未覆盖,,,
+nj:overture-0402cd4b-d543-4e7b-b429-3690749fa83b,星巴克,food,建邺区,未覆盖,,,
+nj:overture-05e13793-b3c3-4244-9b25-1763c6df758f,星巴克,food,建邺区,未覆盖,,,
+nj:overture-0ae41c74-c8ee-4f0e-99d3-c75b8568f1a4,星巴克,food,建邺区,未覆盖,,,
+nj:overture-16205215-6ee7-4bf2-a5ad-203bec1306e5,星巴克,food,建邺区,未覆盖,,,
+nj:overture-1e177f80-bda8-4fe0-b6da-e982aa164d51,星巴克,food,建邺区,未覆盖,,,
+nj:overture-30148782-f53e-4327-9d4f-fdcb90294766,星巴克,food,建邺区,待核验,"GCJ估算≈118.724,32.007（奥体/江东中路），候选星巴克奥体中心店(江东中路222号)接近，偏差约200米，待精确证实。",,2026-12-01
+nj:overture-347573a9-c5f8-4a87-a26f-825f6aa75977,星巴克,food,建邺区,未覆盖,,,
+nj:overture-3eaf7bd1-4c47-42ef-94dc-fad7d6a6f10a,星巴克,food,建邺区,未覆盖,,,
+nj:overture-4013217b-45fe-4327-9330-43682670f12c,星巴克,food,建邺区,未覆盖,,,
+nj:overture-47e1dafc-1d57-4ef5-97b9-a5cf038f209b,星巴克,food,建邺区,未覆盖,,,
+nj:overture-55b8086d-1ed5-438c-bbfd-bbb1124ab60a,星巴克,food,建邺区,未覆盖,,,
+nj:overture-59a97a9f-05ca-4a59-a227-1d2fa0f9501c,星巴克,food,建邺区,未覆盖,,,
+nj:overture-5ebf1e5c-7107-470c-b608-324ce97424f8,星巴克,food,建邺区,未覆盖,,,
+nj:overture-63e221c0-b0b9-4226-9cbd-0ee1dcbb13d6,星巴克,food,建邺区,未覆盖,,,
+nj:overture-74e152af-4810-4eaa-8380-c60e0325637d,星巴克,food,建邺区,未覆盖,,,
+nj:overture-86be9940-6c47-4344-aea9-29abb49c69fd,星巴克,food,建邺区,未覆盖,,,
+nj:overture-a73ce675-ac49-4174-bbbc-9547fbd2ae46,星巴克,food,建邺区,未覆盖,,,
+nj:overture-b6d9ad0d-c96b-4cd7-bc26-5582d701e908,星巴克,food,建邺区,未覆盖,,,
+nj:overture-bcecce56-558b-46d2-8209-2368d670084d,星巴克,food,建邺区,未覆盖,,,
+nj:overture-be9bc666-e18c-4f67-a161-2a94d2b6a11d,星巴克,food,建邺区,未覆盖,,,
+nj:overture-d3b06e63-a390-4ced-8b5b-d260a7419b3f,星巴克,food,建邺区,未覆盖,,,
+nj:overture-d803a887-be78-4495-8e2b-43eb30cd09c0,星巴克,food,建邺区,未覆盖,,,
+nj:overture-dd657e09-b4cc-441c-becc-fd57a28d67cb,星巴克,food,建邺区,未覆盖,,,
+nj:overture-e32bd35f-4ebb-40aa-a606-99eee3d1d225,星巴克,food,建邺区,未覆盖,,,
+nj:overture-f4c102a4-dbc8-41b4-92de-347078947fc9,星巴克,food,建邺区,未覆盖,,,
+nj:overture-f9cb50fa-37ad-4b62-913c-f295f91511f4,星巴克,food,建邺区,未覆盖,,,
+nj:overture-bb66a371-9df7-4306-825b-d16360ce5e5b,星巴克(金鹰世界书店店),food,建邺区,未覆盖,,,
+nj:overture-7fa8d233-10ba-48ed-a511-33a45ad540ce,杨国福麻辣烫,food,建邺区,未覆盖,,,
+nj:overture-6485a87f-9938-4329-849a-752c864dc1b2,汉堡王,food,建邺区,未覆盖,,,
+nj:overture-685361bc-e61d-464e-b6b0-8bcd25690c1b,汉堡王,food,建邺区,未覆盖,,,
+nj:overture-89b72fc2-bdaf-437e-8a4d-f06dba7f581a,汉堡王,food,建邺区,未覆盖,,,
+nj:overture-ba6ba9e5-0739-4083-887b-4f4defea459d,汉堡王,food,建邺区,未覆盖,,,
+nj:overture-e02c64f6-91a2-4184-9e26-7434adaf2aec,汉堡王,food,建邺区,未覆盖,,,
+nj:overture-fe428901-6306-4165-8fb0-4dd9ff398716,汉堡王,food,建邺区,未覆盖,,,
+nj:overture-a1db5603-73b1-4c04-ae54-1af3358fda46,沪茗轩,food,建邺区,未覆盖,,,
+nj:overture-5e6286da-3aa0-4e38-9703-191ab9270f03,港丽餐厅(金鹰世界店),food,建邺区,未覆盖,,,
+nj:overture-564dd441-0302-47d1-af17-ea9b2a32fd11,潮汕砂锅粥,food,建邺区,未覆盖,,,
+nj:overture-ed29611f-b3a5-4417-9b66-660f998d7013,绿杨春生态酒店,food,建邺区,未覆盖,,,
+nj:overture-15c9ec63-ede2-443a-9750-6b859d249c1a,萨莉亚,food,建邺区,未覆盖,,,
+nj:overture-fe72a061-c049-4f5e-8dd3-b4adb5e44b2f,萨莉亚,food,建邺区,未覆盖,,,
+nj:overture-0da1844d-de86-4b47-962c-e16e323db933,陳華勇麻辣鍋,food,建邺区,未覆盖,,,
+nj:overture-e835a38c-15a2-4ee0-b9f6-38f0b34f8b5d,陳華勇麻辣鍋,food,建邺区,未覆盖,,,
+nj:overture-db5f11bd-5f1b-4917-8c6e-b195ffcda94e,鸡鸣汤包,food,建邺区,疑似重复,"同meta record_id 246479642638339与a6fed6148975重复；主表标建邺且坐标118.723,31.990在河西，跨区错位（金沙井实属秦淮），建议合并保留秦淮条。",,2026-12-01
+nj:overture-968610d2-958d-4f41-8234-baf0af698c9a,3coffee,food,鼓楼区,未覆盖,,,
+nj:overture-931de94d-a9a1-414e-b9a5-8194eaee0659,AL-JANNAT Indian Restaurant,food,鼓楼区,未覆盖,,,
+nj:overture-cbce0c67-f2a1-4458-a0fc-cdfe21b75851,Bellini Italian Bar Restaurant,food,鼓楼区,未覆盖,,,
+nj:overture-e8e073ed-688a-4428-aed9-ee122e110ce0,Blue Frog蓝蛙,food,鼓楼区,未覆盖,,,
+nj:overture-05fb055e-5d6b-4737-a29b-34fdb127f105,Bravo,food,鼓楼区,未覆盖,,,
+nj:overture-8109cae1-25ae-47e1-927e-aaa55a76990e,Brownstone Tapas& Lounge,food,鼓楼区,未覆盖,,,
+nj:overture-75f912a1-6c07-4a97-a28e-39c8a9980a31,Burger King 汉堡王,food,鼓楼区,未覆盖,,,
+nj:overture-1d2df4f9-a1da-42b4-a7b8-2692736df9b6,CHAGEE 霸王茶姬,food,鼓楼区,未覆盖,,,
+nj:overture-2bd11fc5-4617-4b96-bb9c-99db9e396115,Coco 都可茶饮,food,鼓楼区,未覆盖,,,
+nj:overture-ba6a503a-e58b-40ca-ba06-aa2542bf80c1,EAT 食社,food,鼓楼区,未覆盖,,,
+nj:overture-12b47b40-e334-458a-a99d-b5793b9cf4d1,HEYTEA 喜茶,food,鼓楼区,未覆盖,,,
+nj:overture-e6f60753-86cc-46b0-bdd1-322d57360bcb,HEYTEA 喜茶,food,鼓楼区,未覆盖,,,
+nj:overture-61fda6f3-371c-4114-a1d4-0a8637df67ce,Honeymoon Dessert (满记甜品),food,鼓楼区,未覆盖,,,
+nj:overture-d93ceff4-bca0-4d49-9fbb-fe0fde9ccb65,Honeymoon Dessert (满记甜品),food,鼓楼区,未覆盖,,,
+nj:overture-5e0077fd-8d96-434a-90a1-5bbff7be82ad,Human Coffee,food,鼓楼区,未覆盖,,,
+nj:overture-28b4a1ca-6441-45d0-ab99-ea2ca93424a3,Ink Coffee 墨客咖啡,food,鼓楼区,未覆盖,,,
+nj:overture-85e55c0b-0488-4ca2-b9af-e99fb8011504,KFC 肯徳基,food,鼓楼区,未覆盖,,,
+nj:overture-392e09ac-bc12-46a9-90f3-7a66c525453f,KFC 肯德基,food,鼓楼区,未覆盖,,,
+nj:overture-507d673c-d6f3-4817-b5a0-4e64c06fc742,KFC 肯德基,food,鼓楼区,待核验,"GCJ估算≈118.777,32.094（大桥南路/中央门西），候选KFC家乐福餐厅(大桥南路7号)接近，偏差约200米，待精确证实。",,2026-12-01
+nj:overture-612b4549-938e-4d08-bc68-dd853edc45c2,KFC 肯德基,food,鼓楼区,未覆盖,,,
+nj:overture-9eefda80-5878-4464-b2d1-9229f703219d,KFC 肯德基,food,鼓楼区,未覆盖,,,
+nj:overture-d617721d-edb4-4d25-8403-1d2b2bfe7913,KFC 肯德基,food,鼓楼区,未覆盖,,,
+nj:overture-dfa4f716-b146-4673-9a14-7b8de50095e6,L-arôme芳芳法餐厅,food,鼓楼区,未覆盖,,,
+nj:overture-9b81c7e4-8507-445e-8ef1-2b6b1eb7f29d,Lake-View Xuanwu Restaurant,food,鼓楼区,未覆盖,,,
+nj:overture-eac01f40-97e1-44e6-95ac-264e0e420fc2,Luckin Coffee 瑞幸咖啡,food,鼓楼区,未覆盖,,,
+nj:overture-65b31f6f-7d4b-43e9-b17d-3330617cbf73,Manner Coffee,food,鼓楼区,未覆盖,,,
+nj:overture-c9d63974-2770-473b-9409-eee9b9626e40,McDonald's,food,鼓楼区,未覆盖,,,
+nj:overture-2799244d-faf1-4a0f-a28c-c68b8b5ab6bc,McDonald's (麦当劳),food,鼓楼区,未覆盖,,,
+nj:overture-2f5a2e1a-498c-48b2-9e2d-09bca1111ac9,McDonald's (麦当劳),food,鼓楼区,未覆盖,,,
+nj:overture-3f7c03eb-66c7-43e7-a4b0-87c89162b630,McDonald's (麦当劳),food,鼓楼区,待核验,"GCJ估算≈118.783,32.076（湖南路/山西路北），未找到该点麦当劳直接证据。",,2026-12-01
+nj:overture-447dcfc7-e052-4512-be58-2c05b5a8ab40,McDonald's (麦当劳),food,鼓楼区,未覆盖,,,
+nj:overture-56979962-a8d0-4cb1-8dea-200ec95d81a4,McDonald's (麦当劳),food,鼓楼区,未覆盖,,,
+nj:overture-5cb5036b-93e2-4ff7-b325-4be178fae1d3,McDonald's (麦当劳),food,鼓楼区,未覆盖,,,
+nj:overture-6a6e591a-c3a2-402a-a112-e045d694c308,McDonald's (麦当劳),food,鼓楼区,未覆盖,,,
+nj:overture-8d1d01b5-d5dc-4761-87c6-8f8f72a37573,McDonald's (麦当劳),food,鼓楼区,未覆盖,,,
+nj:overture-c7405028-43f8-4e43-994f-43392e3b69cc,McDonald's (麦当劳),food,鼓楼区,未覆盖,,,
+nj:overture-d25d9c68-9417-4ce0-93cf-a17a5ce6d04b,McDonald's (麦当劳),food,鼓楼区,未覆盖,,,
+nj:overture-dc9a6027-e9dc-4c8e-9fa9-0bd22a498044,McDonald's (麦当劳),food,鼓楼区,未覆盖,,,
+nj:overture-dfdef02c-400c-4077-9d87-4e5e665701ac,McDonald's (麦当劳),food,鼓楼区,未覆盖,,,
+nj:overture-f567a03d-9224-4047-9b70-8039f4fab38f,McDonald's (麦当劳),food,鼓楼区,未覆盖,,,
+nj:overture-e439e6ad-b79e-410e-b81f-061c7136bd43,"Paulaner Brauhaus, Nanjing China",food,鼓楼区,未覆盖,,,
+nj:overture-0588f137-bb02-4365-aaec-f5b074a985e0,"Pisa Pizza, Nanjing, China",food,鼓楼区,未覆盖,,,
+nj:overture-bb5c62bc-8586-4b35-9b35-d666e159c5ca,Pizza Hut 必胜客,food,鼓楼区,未覆盖,,,
+nj:overture-d9c48631-b92d-4000-a597-46ac54a87542,Pizza Hut 必胜客,food,鼓楼区,未覆盖,,,
+nj:overture-df58acc7-db86-47e5-a7fc-979c759e6e0a,Real Bread Cafe Nanjing,food,鼓楼区,未覆盖,,,
+nj:overture-9e9b1a08-36e5-4aaf-8e67-ceb1bf79aebe,Seasonal Tastes,food,鼓楼区,未覆盖,,,
+nj:overture-71befa45-b827-43dc-9d5a-a09233d74f20,"Skyways, Nanjing",food,鼓楼区,未覆盖,,,
+nj:overture-19b5cce8-2719-4f8c-a21d-3b67c61ea6c1,Starbucks,food,鼓楼区,未覆盖,,,
+nj:overture-c8e25de1-ec56-40e6-9f5e-56637e583895,Starbucks,food,鼓楼区,未覆盖,,,
+nj:overture-df5907b7-3061-43da-bb08-17f2d7335fbe,Tsui Wah Restaurant,food,鼓楼区,未覆盖,,,
+nj:overture-1022028c-8782-4865-95a1-b87d5432347a,Xianheng 咸亨洒店,food,鼓楼区,未覆盖,,,
+nj:overture-ca5aaa51-d358-4215-9d2e-46162e140503,Yonghe King 永和大王,food,鼓楼区,未覆盖,,,
+nj:overture-f477102e-ce68-490b-a48a-d6fa71742e2f,一品小火鍋,food,鼓楼区,可纳入,百度地图place证实草场门大街100号-1一品小火锅，地址与主表一致，坐标龙江相符。,,2026-12-01
+nj:overture-921f6de4-4529-438f-bd3c-49252e768060,七欣天品蟹轩,food,鼓楼区,未覆盖,,,
+nj:overture-bb14458f-1e60-4c17-9a6b-4894c1de0fdb,三牌樓燒烤一條街,food,鼓楼区,未覆盖,,,
+nj:overture-4275b514-248a-4120-ad8a-cab7ed2f4207,丸亀製麺 Marugame Seimen,food,鼓楼区,未覆盖,,,
+nj:overture-d40be3a7-8b99-4e76-bc97-ddc2596e6f90,亨利之家,food,鼓楼区,未覆盖,,,
+nj:overture-fda210b6-cca1-40e4-a275-af2fdb671033,人全到小馆,food,鼓楼区,未覆盖,,,
+nj:overture-7119413e-b80e-4c41-9bd6-539c15b9af7c,人全到饭馆 南秀村店,food,鼓楼区,未覆盖,,,
+nj:overture-abd6b8f8-9e7a-4e8a-91cc-bcab111e3c19,何记酿皮店,food,鼓楼区,未覆盖,,,
+nj:overture-7fb86735-10be-4659-9b4e-1fd5aeb8625c,南京大牌档 Nanjing Impressions,food,鼓楼区,未覆盖,,,
+nj:overture-f74a78eb-713f-4bda-816c-108eb6c97414,南京大牌档 Nanjing Impressions,food,鼓楼区,未覆盖,,,
+nj:overture-30d9330f-cbcb-4933-b8fe-f7d94ccefb17,南京大牌檔,food,鼓楼区,未覆盖,,,
+nj:overture-1bffa9db-e64f-4744-a761-ca09b7b950c7,南京民间老鸡汤面馆,food,鼓楼区,未覆盖,,,
+nj:overture-9b44e334-3122-490b-bbf1-7dea46738a17,南京绿地洲际酒店六楼钟山宴会厅,food,鼓楼区,未覆盖,,,
+nj:overture-f28139d6-8792-4413-b8db-af1467ada43d,南京鼓樓區-獅子橋,food,鼓楼区,未覆盖,,,
+nj:overture-9f827018-7108-4321-b3d8-1f642e022a68,南湖中华面馆,food,鼓楼区,未覆盖,,,
+nj:overture-2d2c8b58-eb98-4cc6-a4b8-eff001ce453f,和府捞面,food,鼓楼区,未覆盖,,,
+nj:overture-4093bc13-8735-41a3-8f30-38ea3d68a8df,喜茶(南京金茂汇茶空间店),food,鼓楼区,未覆盖,,,
+nj:overture-c645b581-b682-4d5b-b27b-1ab35c26adc2,四川人家,food,鼓楼区,未覆盖,,,
+nj:overture-26365e99-6996-41c5-949a-48b247e7f4f0,大蔬无界,food,鼓楼区,未覆盖,,,
+nj:overture-f244ff59-c42a-4e35-b090-04dde2c98f8a,如皋驻南京办事处,food,鼓楼区,未覆盖,,,
+nj:overture-dba668dc-f961-49f7-8934-ce88a4bdc21c,小菜园新徽菜餐厅,food,鼓楼区,未覆盖,,,
+nj:overture-a551a344-8dcd-47c3-afc9-c532776f3a18,彩蝶軒,food,鼓楼区,未覆盖,,,
+nj:overture-9d93848d-eb4a-44e6-a093-db5f503d3d87,徐州羊肉汤龙江店,food,鼓楼区,未覆盖,,,
+nj:overture-6572759e-f58d-4e7e-8441-74d4456a25c3,必胜客,food,鼓楼区,未覆盖,,,
+nj:overture-03725e4f-5c4b-48e0-a44f-29037a203649,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-0627a26c-0f42-469d-a682-1dfb6a996538,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-081ca755-24aa-482e-8e0b-445e5ed63f2d,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-089a4898-4885-493b-bc95-aa42b58669c6,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-096b3765-193b-4dae-91ca-c7255f58625e,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-0bc315e7-c6c3-46d2-96af-58c0b4a64196,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-0ca62d38-aaa9-470b-a11f-ea78775d9518,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-0d5b189a-ba46-40af-b59c-f2719ad22232,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-1ec2e6dd-c4d2-4d41-80e2-2ff583ff049e,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-26acad97-ff59-4155-956c-0a0c1e7a7b92,星巴克,food,鼓楼区,待核验,"GCJ估算≈118.784,32.050（新街口北/珠江路西），候选星巴克凤凰书城店(湖南路1号)偏北约2公里、绿地广场店(中山北路6号)偏北，均未精确匹配。",,2026-12-01
+nj:overture-27f3e676-1cf3-4750-9fa5-1f8ee9db0c30,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-2bd2e9ce-19ff-4353-b7b0-c2ac692bf83f,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-362792e0-8f1b-453c-b59b-e3d507e10a1a,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-3f7fc281-157b-4f52-a0b4-a6115e97c0b1,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-4840e206-34e0-4eed-b8c1-d59d3616441c,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-4a7af9fc-cd7c-456f-9791-c28071fc5af7,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-50ca1349-edac-4d9f-9994-d1de3a0876f7,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-7a54de09-884c-41a1-b125-eeb67da8c473,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-8bed59e9-e3e5-470b-8711-944bad03ea7f,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-91ba5f30-f91f-4eb5-bcb8-4d00075ac044,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-9f21d709-4b9b-447a-a7a0-48a75fce27e2,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-a82d1eb5-fcde-4f90-9c38-29bdb3e18edc,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-b22ff7f2-9f2b-4516-8839-77dc872f3e44,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-b37de7d3-4d7a-4437-9b66-842216552fb3,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-ba155370-e147-4706-ad36-aa213c31768d,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-cce832b6-5076-42d7-a657-7af0588394d9,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-ddf5a55c-938a-46ec-b1a0-7e16940c86a5,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-e3d1a23a-9eb1-4c8e-9b12-66169725379a,星巴克,food,鼓楼区,未覆盖,,,
+nj:overture-ab37b2d8-7073-45c2-8ee6-0b82df11c956,梅苑 Plum Garden,food,鼓楼区,未覆盖,,,
+nj:overture-436628f4-d379-4dfc-bbce-02e4faa9b1e1,比萨时光,food,鼓楼区,未覆盖,,,
+nj:overture-471f53f9-b86f-472d-a35f-0d95c7484597,水西门姜记烤鸭,food,鼓楼区,未覆盖,,,
+nj:overture-03e7c8f9-76f0-41c2-83b3-1bcfd43ac7ee,汉堡王,food,鼓楼区,未覆盖,,,
+nj:overture-0a407d3c-e9e0-4ccb-881e-53d449f525ad,汉堡王,food,鼓楼区,未覆盖,,,
+nj:overture-3935cf41-5b24-4db8-92a9-a02afd851250,汉堡王,food,鼓楼区,未覆盖,,,
+nj:overture-b6e5453b-3d64-409e-a646-856da5fdd9a1,汉堡王,food,鼓楼区,未覆盖,,,
+nj:overture-fc525944-9735-47e8-806d-1c9352f679ef,汉堡王,food,鼓楼区,未覆盖,,,
+nj:overture-0ffa7197-19a0-4080-b1e4-b7a38c7daf38,江南灶,food,鼓楼区,未覆盖,,,
+nj:overture-65c8e539-2126-44a1-9174-578f6361728b,泸溪河桃酥,food,鼓楼区,未覆盖,,,
+nj:overture-208766c7-5e7b-452f-a03a-019ff2ee80a2,海底捞火锅,food,鼓楼区,可纳入,百度百科词条证实龙园西路58号黄河大厦2楼海底捞，地址与主表一致，坐标龙江相符。,,2026-12-01
+nj:overture-390e00b1-c5a4-46be-99c7-2a9ab8af3c02,海弘昌创意海鲜,food,鼓楼区,未覆盖,,,
+nj:overture-baaf943c-c95d-4476-a652-531e8edb2ca0,清真韩復兴,food,鼓楼区,未覆盖,,,
+nj:overture-8f4c8fc3-64cf-4eb9-b1a3-f3fcc46ebb03,粗茶淡饭,food,鼓楼区,未覆盖,,,
+nj:overture-2be70f59-fb20-452d-8742-ae79c94b0154,蒙赫亚碳烤羊腿,food,鼓楼区,未覆盖,,,
+nj:overture-419e6ee1-2fe4-4b59-bfed-45ae3c36a452,蒙赫亚碳烤羊腿,food,鼓楼区,未覆盖,,,
+nj:overture-f20f7f20-4e28-4b9a-8d1a-3ddc691c460f,赤坂亭 - Akasakatei,food,鼓楼区,未覆盖,,,
+nj:overture-a63058f0-a190-47db-b29c-f633b517cf71,金良酸菜鱼,food,鼓楼区,未覆盖,,,
+nj:overture-9eca87b9-3206-4cbf-8939-35bbf3731627,首尔家,food,鼓楼区,未覆盖,,,
+nj:overture-b3745173-0aee-4578-acf1-f73664720f6c,鸡鸣汤包 Ji Ming Tang Bao,food,鼓楼区,可纳入,360地图POI狮子桥7号鸡鸣汤包，2026-08政府报道仍营业；坐标狮子桥步行街相符。,,2026-12-01
+nj:overture-36425b83-6f68-4e24-911b-ec40a8816674,Burger King 汉堡王,food,浦口区,未覆盖,,,
+nj:overture-631caca4-4923-4d5f-ba3f-d3f0672326c2,Burger King 汉堡王,food,浦口区,待核验,"GCJ估算≈118.722,32.210（浦口北部桥林/永宁），未找到该点汉堡王直接证据；已知浦口店集中在桥北/江浦，距此较远。",,2026-12-01
+nj:overture-b9b4d67d-5e82-4529-9d22-fb4a8bfc5de0,Burger King 汉堡王,food,浦口区,未覆盖,,,
+nj:overture-d3eb216b-c1f6-4b88-b8be-6c61dc329d89,Burger King 汉堡王,food,浦口区,待核验,"GCJ估算≈118.645,32.076（江浦西/老山），候选汉堡王慕斯荟店(浦珠南路26号)偏差约2公里，未精确匹配。",,2026-12-01
+nj:overture-366dfe1f-657e-4178-b57e-f6f89f7b7e20,Dairy Queen,food,浦口区,未覆盖,,,
+nj:overture-20a79cc0-9912-4350-8f88-99f8e1f1d9f8,KFC (肯德基),food,浦口区,未覆盖,,,
+nj:overture-0634eced-15eb-405a-b3cc-fe24b18193ac,KFC 肯徳基,food,浦口区,未覆盖,,,
+nj:overture-acfb05bd-0df4-4c20-b283-f03037c3ae7f,KFC 肯德基,food,浦口区,未覆盖,,,
+nj:overture-4ebbb400-fd57-4053-a329-a508a9c0ec8f,McDonald's (麦当劳),food,浦口区,未覆盖,,,
+nj:overture-8fb7e533-0887-4b78-8979-bb79ae9b1119,McDonald's (麦当劳),food,浦口区,可纳入,"GCJ估算≈118.725,32.142匹配大桥北路48号弘阳广场；麦当劳弘阳广场餐厅在此（星巴克弘阳购物中心店同址）。",,2026-12-01
+nj:overture-a9f12b63-f1b7-4d71-a8e9-b50a0b2e6456,McDonald's (麦当劳),food,浦口区,未覆盖,,,
+nj:overture-d542338a-4f1f-415d-a6b2-e364717ecb5e,McDonald's 麦当劳,food,浦口区,待核验,"GCJ估算≈118.691,32.115（江浦/龙华路），候选麦当劳龙华路地铁站餐厅偏差约800米，未精确匹配。",,2026-12-01
+nj:overture-86563ab6-1720-4e29-8ac8-f5b953b30598,McDonald’s 麦当劳,food,浦口区,未覆盖,,,
+nj:overture-9290a6cc-8c35-4774-a8ac-986aafa5f170,McDonald’s 麦当劳,food,浦口区,待核验,"GCJ估算≈118.713,32.157（柳洲东路/桥北北），候选麦当劳柳洲东路地铁站餐厅(2号出口)接近，偏差约200-300米，待精确证实。",,2026-12-01
+nj:overture-a0d68962-c4d9-42f0-b0a7-ceeaa4ca3a92,Pizza Hut 必胜客,food,浦口区,未覆盖,,,
+nj:overture-1d15405f-1fff-440f-bd6b-10e0324b818e,Starbucks - 南京弘阳广场店,food,浦口区,未覆盖,,,
+nj:overture-04258cc1-6a60-4cea-b329-9d08f18639d6,星巴克,food,浦口区,未覆盖,,,
+nj:overture-0d7306ff-4b1f-4fd8-915e-3ec96087c597,星巴克,food,浦口区,未覆盖,,,
+nj:overture-0d97bd3c-4523-4d7d-8053-7364a68b47e1,星巴克,food,浦口区,可纳入,"GCJ估算≈118.721,32.144匹配大桥北路48号弘阳广场；360地图/本地宝证实星巴克弘阳购物中心店在此。",,2026-12-01
+nj:overture-33d6f8c1-4692-4bcf-a9e0-fe052d68fc20,星巴克,food,浦口区,可纳入,"GCJ估算≈118.721,32.137匹配大桥北路58号新一城；360地图/本地宝证实星巴克新一城店在此。",,2026-12-01
+nj:overture-3b78b9fc-1e90-4dd6-8846-3f25a8781385,星巴克,food,浦口区,未覆盖,,,
+nj:overture-4b6375b7-1bd8-4e37-8d1a-1a2d35a68b32,星巴克,food,浦口区,未覆盖,,,
+nj:overture-573d7037-3a2f-4cba-9f36-03bb3c66315b,星巴克,food,浦口区,未覆盖,,,
+nj:overture-5e9bd1a8-769b-44ec-ad8f-0ba088b7c818,星巴克,food,浦口区,未覆盖,,,
+nj:overture-6bd40cf5-9bd7-4ae2-b484-8cfcd48c1797,星巴克,food,浦口区,未覆盖,,,
+nj:overture-73687a4f-b6af-4a10-88dd-f837338c3ced,星巴克,food,浦口区,未覆盖,,,
+nj:overture-79340e8d-fc62-4b9a-b673-a204f420b9f2,星巴克,food,浦口区,未覆盖,,,
+nj:overture-83d08fee-93d4-4426-8505-208882f0f596,星巴克,food,浦口区,未覆盖,,,
+nj:overture-8713a02b-f6c4-4a0a-99bf-94ffbd06b2ce,星巴克,food,浦口区,未覆盖,,,
+nj:overture-90003273-8e9b-4242-ad4e-75df2a25830d,星巴克,food,浦口区,未覆盖,,,
+nj:overture-9810083a-88d1-4a46-ab0a-732d622f2b66,星巴克,food,浦口区,未覆盖,,,
+nj:overture-b83357a5-a381-4e0a-85d5-b4c59f387977,星巴克,food,浦口区,未覆盖,,,
+nj:overture-bc23fefd-292c-4364-9704-4bb53873de4a,星巴克,food,浦口区,未覆盖,,,
+nj:overture-d996cadf-e4b3-47d7-afdb-aa2456a9fa5a,星巴克,food,浦口区,未覆盖,,,
+nj:overture-e1b1468e-e528-4685-b064-a4d6d3e580e8,星巴克,food,浦口区,未覆盖,,,
+nj:overture-e53f1795-54eb-41de-9780-d4fc7bcd2157,星巴克,food,浦口区,未覆盖,,,
+nj:overture-f1bb5496-9c4c-47fa-ab5e-74fa4fcb90c0,星巴克,food,浦口区,未覆盖,,,
+nj:overture-f3cf77ef-a568-4b30-894d-f33562a2f5e4,星巴克,food,浦口区,未覆盖,,,
+nj:overture-f7cb695c-c845-4bdd-8474-a8b52732f967,星巴克,food,浦口区,未覆盖,,,
+nj:overture-fed8370e-aacc-454d-ba46-5efa66db935c,星巴克,food,浦口区,未覆盖,,,
+nj:overture-bb3fcf38-3bac-4d97-84dc-cfa33802ecfa,欢乐牧场烧烤涮时尚自助餐厅（大华店）,food,浦口区,未覆盖,,,
+nj:overture-1714401b-2060-45d7-8247-61efe974fe19,汉堡王,food,浦口区,未覆盖,,,
+nj:overture-1b5904ed-f8b5-47f4-8052-6f9aa3c41401,汉堡王,food,浦口区,未覆盖,,,
+nj:overture-36a525dd-7868-4e6e-ae48-25421e6c4b51,汉堡王,food,浦口区,未覆盖,,,
+nj:overture-48188e85-7ab4-432f-bf31-ea50d104c93b,汉堡王,food,浦口区,未覆盖,,,
+nj:overture-950db09b-ef60-4d6b-bdbe-3fb5a7e7db11,汉堡王,food,浦口区,未覆盖,,,
+nj:overture-c111b147-9c05-4b00-8483-e05288c432f8,汉堡王,food,浦口区,未覆盖,,,
+nj:overture-dcee1799-8d06-4507-9072-7762c3999c66,汉堡王,food,浦口区,未覆盖,,,
+nj:overture-f1187426-dc88-4aaa-8f24-f17ae1c052c5,汉堡王,food,浦口区,未覆盖,,,
+nj:overture-8923bc4e-67ae-4205-9ff4-d77ae4733e05,清真餐厅 Halal-Muslim Restaurant,food,浦口区,未覆盖,,,
+nj:overture-1c5e5706-5c14-43f5-9ade-f8ee9029b744,萨莉亚,food,浦口区,未覆盖,,,
+nj:overture-2e0ba810-518b-4db7-913e-df2989537cb6,萨莉亚,food,浦口区,未覆盖,,,
+nj:overture-4bae9831-b045-4449-b517-6cc01b405e04,萨莉亚,food,浦口区,未覆盖,,,
+nj:overture-ebd2e48a-07ff-4386-b5ac-0dc1a01b3e86,萨莉亚,food,浦口区,未覆盖,,,
+nj:overture-a758aad5-95f3-4f9d-b297-20ffbca13f5d,褚记北京烤鸭,food,浦口区,未覆盖,,,
+nj:overture-046b3e62-5721-474a-9713-400102f989c8,Axis Mexican Cantina & Grill,food,栖霞区,未覆盖,,,
+nj:overture-aa7ae26f-a017-4b47-9ded-bd326b8c8024,BREAKFAST BUFFET,food,栖霞区,未覆盖,,,
+nj:overture-3c3b0cdc-596a-49fe-9578-ff943f5c21f8,Burger King (汉堡王),food,栖霞区,未覆盖,,,
+nj:overture-19c63c5f-f804-4499-ae86-1755226678fe,CHAGEE 霸王茶姬,food,栖霞区,未覆盖,,,
+nj:overture-3cf102fd-60a2-43c3-95ad-b4c1772ea1cb,Costa Coffee 咖世家,food,栖霞区,未覆盖,,,
+nj:overture-b4f84fc2-024a-4506-b7aa-48f2114dcd83,Hey Tea 喜茶,food,栖霞区,未覆盖,,,
+nj:overture-1cbd4b28-52db-48ba-83cd-fba133dee5aa,KFC 肯德基,food,栖霞区,未覆盖,,,
+nj:overture-2efecb4d-8b79-4d90-bc31-34d92b63407d,KFC 肯德基,food,栖霞区,未覆盖,,,
+nj:overture-7d288d7e-49fc-4831-acd0-11d6a5ed05ff,KFC 肯德基,food,栖霞区,未覆盖,,,
+nj:overture-7f296097-43ae-4819-9e12-a0cac9a355e8,KFC 肯德基,food,栖霞区,待核验,"GCJ估算≈118.857,32.114（尧化门/仙林西），候选KFC金源百货餐厅(迈尧路379号)偏差约600米，未精确匹配。",,2026-12-01
+nj:overture-0aaf2652-81d2-4ad2-b5fd-0dad86e56299,Masala Kitchen,food,栖霞区,未覆盖,,,
+nj:overture-21c31c03-813e-4e32-965c-5b1e0508162f,McDonald's (麦当劳),food,栖霞区,可纳入,"GCJ估算≈118.899,32.052精确匹配中山门大街699号马群花园城；百度地图/360地图证实麦当劳招商花园城餐厅在此。",,2026-12-01
+nj:overture-3bb39159-d038-4322-8340-388cd564a959,McDonald's (麦当劳),food,栖霞区,未覆盖,,,
+nj:overture-3f97f59d-f777-40ba-86c9-51e79fe8a4ce,McDonald's (麦当劳),food,栖霞区,未覆盖,,,
+nj:overture-acbacc99-23fa-45c3-a8c8-d81e5429e473,McDonald's (麦当劳),food,栖霞区,未覆盖,,,
+nj:overture-d43aaa82-1445-4b6c-88d5-4fa00c102ff7,McDonald's (麦当劳),food,栖霞区,未覆盖,,,
+nj:overture-061cb3d9-c1c6-43e8-bccb-c20e83d665c0,Pizza Hut 必胜客,food,栖霞区,未覆盖,,,
+nj:overture-dd5ff735-47a5-4328-9e4f-8aec6b6aa8ce,Pizza Hut 必胜客,food,栖霞区,可纳入,"GCJ估算≈118.908,32.101匹配仙林大道181号万达茂；必胜客万达茂餐厅在此（仙林金鹰学海路1号 nearby）。",,2026-12-01
+nj:overture-ac95b276-f95b-474b-99f9-4f932e529e33,Starbucks - 南京花园城店,food,栖霞区,未覆盖,,,
+nj:overture-81e55e46-dce1-42c6-a796-148bb45cd61b,Starbucks 星巴克,food,栖霞区,未覆盖,,,
+nj:overture-be8caba8-7e3f-4a5f-9190-70e5b5b5d2ba,Summer 菊次郎の夏居酒屋,food,栖霞区,未覆盖,,,
+nj:overture-07c4e974-ed88-463b-a5a4-9952a7929db4,Turkish Doner & Kebab,food,栖霞区,未覆盖,,,
+nj:overture-8b16b2a3-7b2f-4032-833a-ea46a7c3fb6c,东北炖(仙林金鹰天地店) Northeast Dun,food,栖霞区,未覆盖,,,
+nj:overture-55dc5f55-a4cc-40b1-b8bf-7938bdea3a5f,南京中醫藥大學,food,栖霞区,排除,"官网njucm.edu.cn证实仙林校区栖霞区仙林大道138号为大学而非餐厅；坐标118.939,32.104在大学城，original_category=chinese_restaurant系类别错误，应排除。",,2026-12-01
+nj:overture-d0be8436-9c79-49e2-82f2-a8ee59c1f793,南京中醫藥大學,food,栖霞区,排除,"同7938bdea3a5f，南京中医药大学仙林校区为大学非餐厅，坐标118.938,32.100在大学城，类别错误应排除。",,2026-12-01
+nj:overture-08e149cf-06b9-48da-a98e-5eb7d107b016,星巴克,food,栖霞区,未覆盖,,,
+nj:overture-299c9e64-70d2-4884-ab4d-b832dc682487,星巴克,food,栖霞区,未覆盖,,,
+nj:overture-35526485-66fc-4f7c-b1a7-987976f48e27,星巴克,food,栖霞区,未覆盖,,,
+nj:overture-3d88e651-74b5-48e5-8726-b2218a533356,星巴克,food,栖霞区,未覆盖,,,
+nj:overture-3e2d6518-6bf6-47ab-9fda-cf30db61ba9e,星巴克,food,栖霞区,未覆盖,,,
+nj:overture-3efad222-82f7-4ac5-b052-abc067745430,星巴克,food,栖霞区,未覆盖,,,
+nj:overture-56bb982a-c7f1-4547-8fd1-d38b29d0b8ba,星巴克,food,栖霞区,未覆盖,,,
+nj:overture-5fbfb3d1-c45d-4905-9fbf-e9179b067299,星巴克,food,栖霞区,未覆盖,,,
+nj:overture-6247d349-4e7a-4ac2-8f90-98679e4f2d17,星巴克,food,栖霞区,未覆盖,,,
+nj:overture-81e5a706-39a3-4159-a66c-5b0f8090e4fd,星巴克,food,栖霞区,未覆盖,,,
+nj:overture-8606d34b-4d78-4763-88a1-cdc65e25fdd8,星巴克,food,栖霞区,未覆盖,,,
+nj:overture-abd6a354-7873-4945-8c42-cc8703d9b0d5,星巴克,food,栖霞区,未覆盖,,,
+nj:overture-b84fc248-e303-4969-976c-fdaf6da719e2,星巴克,food,栖霞区,未覆盖,,,
+nj:overture-d0d9f5fb-04cf-4192-a0b7-5a9a3c705d9c,星巴克,food,栖霞区,未覆盖,,,
+nj:overture-e165a8f6-ebbf-420c-87ac-e9d0df99534c,星巴克,food,栖霞区,未覆盖,,,
+nj:overture-e55bb7b0-e4ce-440f-9b86-6c253b9268da,星巴克,food,栖霞区,未覆盖,,,
+nj:overture-e60be057-b846-4506-9093-712dcadc4cb3,星巴克,food,栖霞区,未覆盖,,,
+nj:overture-ebc80b92-2387-4df5-8052-95f28aa5083a,星巴克,food,栖霞区,待核验,"GCJ估算≈118.987,32.125（栖霞山/红枫街），未找到该点星巴克直接证据；已知栖霞店为花园城/仙林金鹰/万达茂/万谷慧，均偏西较远。",,2026-12-01
+nj:overture-ede38fd1-8454-4bcd-ba6e-62ad9d6a6e48,星巴克,food,栖霞区,未覆盖,,,
+nj:overture-191bc374-31b2-4de0-a004-3591c36710ae,汉堡王,food,栖霞区,未覆盖,,,
+nj:overture-2206ca82-1d01-4155-a946-fafe907c3c68,汉堡王,food,栖霞区,未覆盖,,,
+nj:overture-4cff4656-03c9-4332-8bf1-60f5f0d63ef7,汉堡王,food,栖霞区,未覆盖,,,
+nj:overture-6941ba25-2bf3-4355-aa3e-58a0857cf60c,汉堡王,food,栖霞区,未覆盖,,,
+nj:overture-a17df501-d0bb-4b57-af9f-94fc938d4272,汉堡王,food,栖霞区,未覆盖,,,
+nj:overture-d3c87224-a409-4b5f-b76e-63a445a93465,汉堡王,food,栖霞区,未覆盖,,,
+nj:overture-25f82d7c-fb45-4029-84a6-466849a3ce0a,萨莉亚,food,栖霞区,未覆盖,,,
+nj:overture-3febc184-43be-4c80-9a79-11a8dc0f41f5,萨莉亚,food,栖霞区,未覆盖,,,
+nj:overture-ae87a8a9-f3df-4c6a-85a5-9f9cca655c59,萨莉亚,food,栖霞区,未覆盖,,,
+nj:overture-ec4d5487-6af7-475f-bdc2-96648de35bb8,萨莉亚,food,栖霞区,未覆盖,,,
+nj:overture-ec88ebf6-88e1-4962-8254-9f4b92c0adfe,賀記鍋貼店,food,栖霞区,待核验,"未找到""贺记锅贴""直接页；发现""贺家锅贴店(迈皋桥店)进取村154-42号""（宜春街与迈化路交汇），距主表坐标约200米，名差一字（贺记/贺家），主表地址""悅客假日酒店对面""待证。",,2026-12-01
+nj:overture-31e7b826-8ca0-4d29-9dd1-dc45aeaabe1d,Ajisen Ramen 味千拉麵,food,雨花台区,未覆盖,,,
+nj:overture-1c025d1a-b69b-4c9a-91ac-3a510a1a5a06,Burger King 汉堡王,food,雨花台区,未覆盖,,,
+nj:overture-3daf79ac-c26e-4881-8132-69cea6e15dbc,CHAGEE 霸王茶姬,food,雨花台区,未覆盖,,,
+nj:overture-cbe4f5cf-9d1c-4f1a-b2c1-9b76b4f51038,Costa Coffee 咖世家,food,雨花台区,未覆盖,,,
+nj:overture-7c60b109-552c-4127-99b2-a1641d9a0298,Honeymoon Desert (满记甜品),food,雨花台区,未覆盖,,,
+nj:overture-cab04454-56a6-4c03-bc45-c0bfb7169da3,Häagen-Dazs 哈根达斯,food,雨花台区,未覆盖,,,
+nj:overture-9b9ce360-0121-4063-91d3-ecd2b8feb1cf,KFC 肯德基,food,雨花台区,未覆盖,,,
+nj:overture-b1d73af5-6be5-43c9-b07c-e884a19ea45a,KFC 肯德基,food,雨花台区,未覆盖,,,
+nj:overture-ccf3beb6-10a9-4aac-af1f-5bafcc815971,KFC 肯德基,food,雨花台区,未覆盖,,,
+nj:overture-fdf2ead5-dad6-4109-9555-199605173ee1,KFC 肯德基,food,雨花台区,未覆盖,,,
+nj:overture-41e126d0-6b3b-4916-861e-f61b2f6e142c,Luckin Coffee 瑞幸咖啡,food,雨花台区,未覆盖,,,
+nj:overture-5b872153-29dc-4424-863c-e16b78383a93,McDonald's (麦当劳),food,雨花台区,未覆盖,,,
+nj:overture-eb52ba21-6dfa-41cd-ba98-b8a3c46bff0f,McDonald's (麦当劳),food,雨花台区,未覆盖,,,
+nj:overture-011f78c5-4e64-4ac6-aa4e-32e7d3660c42,McDonald’s 麦当劳,food,雨花台区,未覆盖,,,
+nj:overture-a5aa511d-f5d4-4987-ade6-200e058a22e2,McDonald’s 麦当劳,food,雨花台区,待核验,"GCJ估算≈118.743,31.984（安德门/雨花南路），候选麦当劳虹悦城餐厅(应天大街619号)偏东约1.6公里，未精确匹配。",,2026-12-01
+nj:overture-c11d36c4-bba1-4172-a6ec-ff437938ea4b,McDonald’s 麦当劳,food,雨花台区,待核验,"GCJ估算≈118.767,31.973（西善桥/龙淮路），候选麦当劳西善桥陇淮路餐厅(龙淮路善水湾)接近，待精确证实。",,2026-12-01
+nj:overture-0a6f9a2f-92be-4d49-ba9c-d19b306b9c26,Yonghe King 永和大王,food,雨花台区,未覆盖,,,
+nj:overture-d3154998-f55c-4f51-a070-b38661f657d2,南京市 楚翘城,food,雨花台区,未覆盖,,,
+nj:overture-a4e4480c-0f1b-4c9d-bf2d-21e0e323fc2f,南京绿茶餐厅,food,雨花台区,未覆盖,,,
+nj:overture-84b493b0-b15e-4fc5-b224-629b88e4e68d,南京虹悅城,food,雨花台区,未覆盖,,,
+nj:overture-afb0e712-0c78-4d3e-b3bd-fa7f259179fb,吉祥餛飩,food,雨花台区,待核验,"无吉祥馄饨南京南站店证据（""南站1店""实为北京南站）；南京南站二楼为""如意馄饨""(不同品牌)；吉祥南京已知店为南大店汉口路38号/长途东站店花园路24号/南农大店童卫路7号/南方花园店双龙大街829号。疑品牌混淆或歇业。",,2026-12-01
+nj:overture-42ac24ef-a53d-409f-9072-dae5b5a6bcf5,大渝火锅,food,雨花台区,可纳入,360地图证实安德门大街楚翘城2层大渝火锅，主表57号与61号为同一商场，坐标安德门相符。,,2026-12-01
+nj:overture-5d7dec31-1ee8-41a9-a342-4b507afc5146,文莱风情山庄,food,雨花台区,未覆盖,,,
+nj:overture-065e0023-7ee2-4326-b0ea-d6aa18ee0ab2,星巴克,food,雨花台区,未覆盖,,,
+nj:overture-154cb50b-5b4f-4153-803e-0d9d4fcac85a,星巴克,food,雨花台区,未覆盖,,,
+nj:overture-1fe7cadf-106e-43f2-94b1-a1280af204f9,星巴克,food,雨花台区,未覆盖,,,
+nj:overture-2f6a2533-7d52-4d77-9448-0ca6cd15459f,星巴克,food,雨花台区,未覆盖,,,
+nj:overture-4839bc77-c596-4fa6-bd6f-38261298cb9b,星巴克,food,雨花台区,未覆盖,,,
+nj:overture-4d2be77c-28cb-426c-a1ad-1aa438264491,星巴克,food,雨花台区,未覆盖,,,
+nj:overture-5d1f29a7-dc36-4d78-b0c0-07c149c71579,星巴克,food,雨花台区,未覆盖,,,
+nj:overture-70644afe-3fc0-41c3-9778-7388d791b7f0,星巴克,food,雨花台区,未覆盖,,,
+nj:overture-81808c33-2625-4736-b9dc-4eed45c4ba6d,星巴克,food,雨花台区,未覆盖,,,
+nj:overture-a0abf9fa-4089-40d4-b1aa-d5d3a7751ffc,星巴克,food,雨花台区,未覆盖,,,
+nj:overture-a839c23c-f6be-45b7-b62a-4d92c2203f0c,星巴克,food,雨花台区,未覆盖,,,
+nj:overture-aa2872a3-3348-4547-92dd-cc4e11d06e2c,星巴克,food,雨花台区,未覆盖,,,
+nj:overture-b7d4cbf2-75d6-40ca-bfac-9f7b4898e5f4,星巴克,food,雨花台区,未覆盖,,,
+nj:overture-d1ab4dae-70bb-4f87-9217-781ebf62d48e,星巴克,food,雨花台区,未覆盖,,,
+nj:overture-d8a61a51-bc04-42ae-becb-1aaae4165159,星巴克,food,雨花台区,未覆盖,,,
+nj:overture-f901dbbb-46f3-4ffb-b287-7a86036cc657,星巴克,food,雨花台区,未覆盖,,,
+nj:overture-158d237f-d6ae-4736-9a48-8504c71e4d13,星巴克(南京南站北夹层店),food,雨花台区,未覆盖,,,
+nj:overture-011d09bc-1973-4fc7-b491-5d742c53fc67,汉堡王,food,雨花台区,未覆盖,,,
+nj:overture-622f03dc-afac-4ece-9475-0c0dbe457c11,汉堡王,food,雨花台区,未覆盖,,,
+nj:overture-4a41e6a1-2239-4b2a-a215-354cd06d4c7b,洞子口重庆火锅,food,雨花台区,可纳入,360百科/大众点评必吃榜证实长虹南路415号洞子口重庆火锅虹悦后街店，地址与主表一致。,,2026-12-01
+nj:overture-31161517-1dd8-4ea7-adb8-72aa5177e749,萨莉亚,food,雨花台区,未覆盖,,,
+nj:overture-5b6b4d77-0cfa-4fc6-8a23-1a07eac63bbb,萨莉亚,food,雨花台区,未覆盖,,,
+nj:overture-9c80c405-a100-4158-be7a-32ede2017155,萨莉亚,food,雨花台区,未覆盖,,,
+nj:overture-bcf58c07-f80c-43b6-b2ee-0c190bf1b947,赤坂亭,food,雨花台区,未覆盖,,,
+nj:overture-b54be810-2047-46d7-b161-f4d21d743fdd,酵墅手感烘焙 Villabrot Bakery,food,雨花台区,未覆盖,,,
+nj:overture-72292f7e-f185-4d24-9501-941b091957c7,청계천,food,雨花台区,未覆盖,,,
+nj:overture-d83ff60d-b91e-4575-b804-d9e3e8667585,Ajisen Ramen 味千拉麵,food,江宁区,未覆盖,,,
+nj:overture-6cdb9c42-3ff8-4eb2-a7dd-95ed3824a588,Blue Frog 蓝蛙,food,江宁区,未覆盖,,,
+nj:overture-725883c7-7963-4cff-a9de-438cb3d6c319,Burger King 汉堡王,food,江宁区,未覆盖,,,
+nj:overture-9129abbc-8b7e-4634-8df7-35687af6b4ad,Burger King 汉堡王,food,江宁区,未覆盖,,,
+nj:overture-95e45ea1-a85d-4a91-9658-d0967d225ce2,Burger King 汉堡王,food,江宁区,未覆盖,,,
+nj:overture-f4c7228d-0815-4bda-9822-569dd9dd3637,Burger King 汉堡王,food,江宁区,可纳入,"GCJ估算≈119.054,32.033匹配汤山圣汤大道99号百联奥特莱斯；汉堡王汤山百联店在此（星巴克百联奥特莱斯店同址）。",,2026-12-01
+nj:overture-f923b3f8-e254-48fe-af36-84068ce6f6d1,Burger King 汉堡王,food,江宁区,待核验,"GCJ估算≈118.811,31.916（百家湖/双龙大道南），候选汉堡王21世纪太阳城店(双龙大道1539号)偏东约1.8公里、景枫大厦店(天元东路288号)约1.6公里，均未精确匹配。",,2026-12-01
+nj:overture-4c996b5c-b52f-4d99-b5e9-700e528e3fd2,CHAGEE 霸王茶姬,food,江宁区,待核验,"GCJ估算≈118.849,31.953（东山/文靖路），未找到该点霸王茶姬直接证据；已知江宁店为金鹰江宁店(双龙大道1688号)/绿地花茂广场店(滨江)，均不匹配。",,2026-12-01
+nj:overture-dd1bf560-d729-4566-beb5-db50dfaee611,CHAGEE 霸王茶姬,food,江宁区,未覆盖,,,
+nj:overture-8e69fc3e-ef2d-4bd4-b63e-d55cc972cd08,HEYTEA 喜茶,food,江宁区,未覆盖,,,
+nj:overture-576a5eae-4ae0-47bf-a290-36e7d967a6fe,KFC 肯德基,food,江宁区,待核验,"GCJ估算≈118.905,31.914（江宁东部淳化/青龙山），未找到该点KFC直接证据。",,2026-12-01
+nj:overture-6a77dca0-8d06-4541-a597-c144b031c76d,KFC 肯德基,food,江宁区,可纳入,"GCJ估算≈118.881,31.733匹配禄口机场；夸克百科/360地图/工商名录证实KFC禄口机场餐厅(候机楼111号标段,06:00-23:00)及禄口机场新站楼餐厅(T2国内出发,存续)。与赛百味/永和大王禄口T2店同机场簇。",,2026-12-01
+nj:overture-e4e1594e-95e2-4659-b751-563dc1ed0516,KFC 肯德基,food,江宁区,待核验,"GCJ估算≈118.816,31.934（百家湖/双龙大道），候选KFC同曦万尚餐厅(双龙大道1351号)偏东约400米或21世纪餐厅(双龙大道1539号)约1.2公里，未精确匹配。",,2026-12-01
+nj:overture-e6f96da9-0176-4609-b860-553d4c7b3368,KFC 肯德基,food,江宁区,未覆盖,,,
+nj:overture-f3f9cfd3-4313-408f-bfc7-aa4c1abbe442,KFC 肯德基,food,江宁区,未覆盖,,,
+nj:overture-4c119dc1-198e-46f0-bfaf-99d06f8ecde8,McDonald's (麦当劳),food,江宁区,未覆盖,,,
+nj:overture-5c36f9ff-f893-4326-8a6a-99b670454362,McDonald's (麦当劳),food,江宁区,待核验,"GCJ估算≈118.899,31.918（江宁东部淳化），未找到该点麦当劳直接证据。",,2026-12-01
+nj:overture-71d9476b-0c0f-44ab-a48c-fdfa05a1e564,McDonald's (麦当劳),food,江宁区,待核验,"GCJ估算≈118.863,31.941（东山/竹山路东），候选麦当劳大市口餐厅(土山路1号)偏西约1公里，未精确匹配。",,2026-12-01
+nj:overture-76a95d5a-c6c3-471f-a21f-1256c26d38bb,McDonald's (麦当劳),food,江宁区,可纳入,"GCJ估算≈118.845,31.936匹配竹山路68号江宁万达；360地图证实麦当劳江宁万达餐厅在此（星巴克江宁万达店同址）。",,2026-12-01
+nj:overture-99a4f762-5c4c-4aca-b608-f5323812b454,McDonald's (麦当劳),food,江宁区,待核验,"GCJ估算≈118.826,31.932（百家湖/双龙大道），候选麦当劳21世纪太阳城/景枫一带偏差约500米，未精确匹配具体门店。",,2026-12-01
+nj:overture-be04d424-49a3-4f3f-81fc-dbaaa72b7b32,McDonald’s 麦当劳,food,江宁区,未覆盖,,,
+nj:overture-5ef99eb4-95bf-412c-97e5-c954eac59e17,Pizza Hut 必胜客,food,江宁区,待核验,"GCJ估算≈118.844,31.944（东山/上元大街），候选必胜客城市之光店(天元东路388号)偏南约400米或欧尚店(秦淮路11号)约600米，未精确匹配。",,2026-12-01
+nj:overture-da8b8946-5680-4af1-8d10-135f48381e0c,Pizza Hut 必胜客,food,江宁区,待核验,"GCJ估算≈118.820,31.956（百家湖/天元路北），候选必胜客景枫中心店(双龙大道1698号F4)偏南约3公里，未精确匹配。",,2026-12-01
+nj:overture-e252bd3d-0c46-4965-9b85-933e665cc668,Red Room,food,江宁区,未覆盖,,,
+nj:overture-c370fda4-881a-4d59-850e-734288cbb126,SUBWAY 赛百味,food,江宁区,未覆盖,,,
+nj:overture-dd40fe85-5335-47f1-a55e-adec0b1a0aee,SUBWAY 赛百味,food,江宁区,可纳入,"GCJ估算≈118.877,31.734匹配禄口机场T2；赛百味禄口机场T2航站楼店(经四路T2禁区内国内出发3层)在此，与KFC/永和大王禄口店同机场簇。",,2026-12-01
+nj:overture-de044519-6fa3-4fa9-a03d-559b659f1745,Shanghai Min,food,江宁区,未覆盖,,,
+nj:overture-3abf2876-e241-45a2-b350-3ef9ce095833,Starbucks - 南京砂之船店,food,江宁区,未覆盖,,,
+nj:overture-2fa0e4b8-c77d-4ae3-b9c6-280741ebaa03,Starbucks - 南京禄口机场T2航站楼国内出发店,food,江宁区,未覆盖,,,
+nj:overture-eca70ed9-d472-4bf8-9e33-fb96c2e17bee,Starbucks - 南京禄口机场T2航站楼国内出发店,food,江宁区,未覆盖,,,
+nj:overture-1553dc32-7076-4a0a-ae26-ee82a1d27083,Starbucks - 南京禄口机场交通中心店,food,江宁区,未覆盖,,,
+nj:overture-a6bd23ed-6b65-4ff8-b636-b60ecf1ad173,Yonghe King 永和大王,food,江宁区,可纳入,"GCJ估算≈118.875,31.735匹配禄口机场T2到达层；360地图/360百科证实永和大王禄口机场店(T2到达层)在此。",,2026-12-01
+nj:overture-cd736b4b-3695-469b-9c0c-958504b45f04,Yonghe King 永和大王,food,江宁区,待核验,"GCJ估算≈118.786,31.947（江宁西/谷里/将军大道），候选永和大王将军大道店(将军大道9号)偏差约1公里，未精确匹配。",,2026-12-01
+nj:overture-86c5e405-0b11-4253-8350-e7fd1dbe6885,uniuni coffee,food,江宁区,未覆盖,,,
+nj:overture-bd7cc51a-2a7c-4ddd-a044-7d0eff20d4ca,全聚德,food,江宁区,未覆盖,,,
+nj:overture-fa8d00de-8c16-4c67-9ac6-bc37521ad077,南京大排檔,food,江宁区,未覆盖,,,
+nj:overture-0af468fd-2c2a-42bb-b8a3-f9ed186956cd,外婆家 GrandMa's Home,food,江宁区,未覆盖,,,
+nj:overture-03319270-f7b7-4f28-b32e-a8bafd49172a,夫子庙小吃   FuZiMiao Snack,food,江宁区,未覆盖,,,
+nj:overture-64deb6c2-f10a-4fb2-988c-986d6cca4c19,小南国 百家湖,food,江宁区,未覆盖,,,
+nj:overture-0da88eac-d319-48e4-b031-4231cad9ec17,小厨娘,food,江宁区,未覆盖,,,
+nj:overture-3c7bcf28-1ea2-44f9-9a13-afcb84b5080a,小秦淮食府,food,江宁区,未覆盖,,,
+nj:overture-a6799b3d-f38b-4218-9a4d-d06965f30b33,小秦淮食府,food,江宁区,未覆盖,,,
+nj:overture-789c692c-3f42-4101-8883-7ef734b1deda,尚德佳捞派火锅,food,江宁区,可纳入,安居客商业信息证实殷巷汇金九龙商业街1幢尚德佳捞派火锅，地址与主表一致，坐标殷巷相符；营业状态未单独证实。,,2026-12-01
+nj:overture-fd873b73-a085-4466-abaa-a013d74e59eb,新旺茶餐厅,food,江宁区,未覆盖,,,
+nj:overture-1becd88f-b26d-418f-a28e-45bf54c0af85,星巴克,food,江宁区,未覆盖,,,
+nj:overture-26970f05-cee2-4ce0-ba63-4a52e7b47738,星巴克,food,江宁区,未覆盖,,,
+nj:overture-2b7fc496-c42d-4316-a042-b3499f478b4b,星巴克,food,江宁区,未覆盖,,,
+nj:overture-5212518d-1b14-4e3b-92dd-a57d15c71908,星巴克,food,江宁区,未覆盖,,,
+nj:overture-52478e4e-53ff-4340-92a4-c4582c0c2666,星巴克,food,江宁区,未覆盖,,,
+nj:overture-53d1a2d0-f4bc-4d7f-966a-f1448604347f,星巴克,food,江宁区,未覆盖,,,
+nj:overture-55759ea9-f029-4f07-b451-9a21fb5476af,星巴克,food,江宁区,未覆盖,,,
+nj:overture-56ec3fa2-a7d2-4c3a-a2c5-24b877adf056,星巴克,food,江宁区,未覆盖,,,
+nj:overture-5dff968b-0213-4105-8f44-70ca1b9a2b18,星巴克,food,江宁区,可纳入,"GCJ估算≈119.053,32.032匹配汤山圣汤大道99号百联奥特莱斯；360地图证实星巴克百联奥特莱斯店在此（汉堡王汤山百联店同址）。",,2026-12-01
+nj:overture-65e64ea7-62d4-4593-889d-a0c20feb0175,星巴克,food,江宁区,未覆盖,,,
+nj:overture-75014873-7dbc-4c08-a97c-d987ed2f8114,星巴克,food,江宁区,未覆盖,,,
+nj:overture-7d26d987-9e04-4764-89d7-7be6a8b83321,星巴克,food,江宁区,未覆盖,,,
+nj:overture-8de46dd0-8027-4728-a7ae-4477773ffd60,星巴克,food,江宁区,未覆盖,,,
+nj:overture-8ee68cac-b38b-40a4-abae-717b3dcddb5a,星巴克,food,江宁区,未覆盖,,,
+nj:overture-90cdee26-078f-4d46-b261-2ab533d39038,星巴克,food,江宁区,未覆盖,,,
+nj:overture-92b26343-aad1-4d87-b956-5315d040ed31,星巴克,food,江宁区,未覆盖,,,
+nj:overture-93485b0a-d17c-4145-9b41-0fd281a6b8f1,星巴克,food,江宁区,未覆盖,,,
+nj:overture-9ab42558-90db-4fee-8478-6bd49dd4ddb4,星巴克,food,江宁区,未覆盖,,,
+nj:overture-9ab8af4b-4cde-477f-b899-f9d2085ade44,星巴克,food,江宁区,未覆盖,,,
+nj:overture-a05fb482-52ab-4934-a0a1-8fe8826518bf,星巴克,food,江宁区,未覆盖,,,
+nj:overture-a5f33a00-d088-443d-b815-8b5ca1bf9743,星巴克,food,江宁区,未覆盖,,,
+nj:overture-baba2e2b-c7ca-4599-a465-20c9fd2ecd57,星巴克,food,江宁区,未覆盖,,,
+nj:overture-c23231a8-a641-40ce-8682-4747fca00b95,星巴克,food,江宁区,未覆盖,,,
+nj:overture-c9b58127-51de-486c-9f2a-4ae219f6e6f7,星巴克,food,江宁区,未覆盖,,,
+nj:overture-d47bebab-eb64-4802-9fb9-11ed6d7b7d2c,星巴克,food,江宁区,未覆盖,,,
+nj:overture-d97555f6-5a8c-470b-b64b-b80b9bd66195,星巴克,food,江宁区,待核验,"GCJ估算≈118.844,31.954（东山/上元大街），候选星巴克江宁欧尚店(秦淮路11号)偏南约800米，未精确匹配。",,2026-12-01
+nj:overture-e3248d72-0841-41f0-bc7b-cffbda5b9245,星巴克,food,江宁区,未覆盖,,,
+nj:overture-e355efde-37f4-4f19-a46a-d931e94bd1e0,星巴克,food,江宁区,未覆盖,,,
+nj:overture-e684df42-6941-426c-ad59-8c0c81f6ff35,星巴克,food,江宁区,未覆盖,,,
+nj:overture-f337aa1b-0130-49b3-a7e1-31d0de6a50fa,星巴克,food,江宁区,未覆盖,,,
+nj:overture-f4be7a50-94d5-4347-ac59-2855b536e24a,星巴克,food,江宁区,未覆盖,,,
+nj:overture-f58634c7-1cbc-46ab-890a-f3ed63cfa587,星巴克,food,江宁区,未覆盖,,,
+nj:overture-f6308bf5-db9c-47f6-82a1-e9c48a6b1520,星巴克,food,江宁区,未覆盖,,,
+nj:overture-f6ea4b7a-2af7-4c71-b96c-8d676af38361,星巴克,food,江宁区,未覆盖,,,
+nj:overture-f4c58ea5-8125-4ccc-82f2-0966939a2f39,星巴克咖啡 南京江寧歐尚店,food,江宁区,未覆盖,,,
+nj:overture-a2267c4a-8b43-465c-a6c6-0587e77dc995,星巴克咖啡 南京百家湖1912店,food,江宁区,未覆盖,,,
+nj:overture-538e946e-7e39-4d8e-9dbf-890318cbf2b4,曹家土菜馆,food,江宁区,未覆盖,,,
+nj:overture-2659af2e-317d-4cc9-9482-7f03c4242c3b,汉堡王,food,江宁区,未覆盖,,,
+nj:overture-302208ee-d804-4ea5-9c27-9e9684472896,汉堡王,food,江宁区,未覆盖,,,
+nj:overture-47b70796-653d-4652-832b-49094a4786c9,汉堡王,food,江宁区,未覆盖,,,
+nj:overture-54c00583-ac82-4a43-b4f7-92aaa3012561,汉堡王,food,江宁区,未覆盖,,,
+nj:overture-57fc8da8-60d0-4069-9af8-39458f9fb378,汉堡王,food,江宁区,未覆盖,,,
+nj:overture-7a6d3692-c10a-4ca9-89f4-bd3e13853942,汉堡王,food,江宁区,未覆盖,,,
+nj:overture-8b1e1088-7309-4956-9962-19ebc09a18c1,汉堡王,food,江宁区,未覆盖,,,
+nj:overture-a09ad939-6bd2-4f3e-8b55-753938966e64,汉堡王,food,江宁区,未覆盖,,,
+nj:overture-a4d762df-1c1d-4f85-b58e-cde476afbdad,汉堡王,food,江宁区,未覆盖,,,
+nj:overture-acce70c2-982d-4c74-85ef-c47272d8d59b,汉堡王,food,江宁区,未覆盖,,,
+nj:overture-bc7e10e4-43c5-42aa-bac1-e58a637eaf6d,汉堡王,food,江宁区,未覆盖,,,
+nj:overture-e715f960-00d2-4b9d-87d3-573246eb5a03,汉堡王,food,江宁区,未覆盖,,,
+nj:overture-20f63c30-d710-4f06-91d8-da11840c84f1,汤山百联奥特莱斯,food,江宁区,未覆盖,,,
+nj:overture-859c3823-3bd8-4f3b-a9fd-a316d00a3bc1,汤山百联奥特莱斯,food,江宁区,未覆盖,,,
+nj:overture-cd1b8c1b-3f8f-4b6b-a49f-30d76cffb927,王品台塑牛排,food,江宁区,未覆盖,,,
+nj:overture-2ff5db10-a007-4d81-b524-a2086bc3edcf,胡家花园,food,江宁区,未覆盖,,,
+nj:overture-3033ce2c-55f2-4505-a6da-efc1ad979944,萨莉亚,food,江宁区,未覆盖,,,
+nj:overture-a13b9f1a-e884-4b66-bada-4fe4ccb7e7b3,萨莉亚,food,江宁区,未覆盖,,,
+nj:overture-d222ffa8-abd1-4b05-b413-2bfd27d6541f,萨莉亚,food,江宁区,未覆盖,,,
+nj:overture-6e983e05-254e-4ae8-b81a-3f7d3a1aa3bf,藍槍魚 Blue Marlin Bar&Restaurant,food,江宁区,未覆盖,,,
+nj:overture-5f8059c2-9283-4381-9b8a-b542017515b4,虹料理,food,江宁区,未覆盖,,,
+nj:overture-74081831-6876-4181-9d4c-d2246462fcc4,虹料理,food,江宁区,未覆盖,,,
+nj:overture-56832b6f-b776-4f17-b970-50917d0b51fc,KFC 肯德基,food,六合区,未覆盖,,,
+nj:overture-9a524790-6e3e-4789-af55-5aaf5ba5e5f9,KFC 肯德基,food,六合区,可纳入,"GCJ估算≈118.842,32.345匹配六合龙津路紫晶广场；百度百科证实KFC六合紫晶餐厅(龙津路10-8号紫晶广场一区1层,24h)在此（附近欢乐港店龙津路52号）。",,2026-12-01
+nj:overture-b01a1a7a-35f7-411e-9e41-981250674001,McDonald's (麦当劳),food,六合区,可纳入,"GCJ估算≈118.842,32.343精确匹配六合专诸巷28号；麦当劳官网2020名单/360地图证实麦当劳龙津路餐厅(专诸巷28号)在此。",,2026-12-01
+nj:overture-ddfa6002-6817-42bd-8fdb-80d9f46bdc20,McDonald's (麦当劳),food,六合区,未覆盖,,,
+nj:overture-a7a07981-94da-4994-9a20-1c3d2cc7de06,壮蒙肥羊馆第一分店,food,六合区,未覆盖,,,
+nj:overture-18883921-9d8c-4147-800f-20ef3cdef84c,星巴克,food,六合区,未覆盖,,,
+nj:overture-1a079211-bcd8-4072-843f-18a9c147d8a9,星巴克,food,六合区,未覆盖,,,
+nj:overture-30002c9c-3668-443b-8182-5d7c5a8c16f2,星巴克,food,六合区,未覆盖,,,
+nj:overture-9ce6c260-f498-434c-901d-50bab89de7e4,星巴克,food,六合区,未覆盖,,,
+nj:overture-ac8f4ce2-7acb-4884-a5fc-c211693540db,星巴克,food,六合区,未覆盖,,,
+nj:overture-c5c23859-8308-4176-9f23-8abed5bf74ce,星巴克,food,六合区,未覆盖,,,
+nj:overture-cbfbf2b3-72d2-41ac-9aa4-e16e3d99b04b,星巴克,food,六合区,未覆盖,,,
+nj:overture-66371b2f-4d23-4a51-80c7-a191be57190b,汉堡王,food,六合区,未覆盖,,,
+nj:overture-9657b096-add0-4979-8346-3f3c93f238f3,汉堡王,food,六合区,未覆盖,,,
+nj:overture-ef6a3eec-dbcf-4e95-a23c-18bae7c7fc74,汉堡王,food,六合区,未覆盖,,,
+nj:overture-aa9a363a-1fe1-4a2e-b01e-354b320c5dce,萨莉亚,food,六合区,未覆盖,,,
+nj:overture-83c2789a-8836-494f-8b4b-d0eee8eafa9b,KFC 肯徳基,food,溧水区,未覆盖,,,
+nj:overture-efff1109-18e3-42b1-b5b7-7d720b201e28,KFC 肯德基,food,溧水区,未覆盖,,,
+nj:overture-1586302b-3ca2-4432-b222-53715206f314,星巴克,food,溧水区,未覆盖,,,
+nj:overture-6b8363a4-3248-4596-952b-feb087af990d,星巴克,food,溧水区,未覆盖,,,
+nj:overture-ebfff063-ae1b-4edf-b798-86eea93e13a4,星巴克,food,溧水区,未覆盖,,,
+nj:overture-6e157304-dcc2-4de3-bac4-f87a809bf96c,汉堡王,food,溧水区,未覆盖,,,
+nj:overture-ae6fa97f-f29d-4d54-abce-5fea2ceff8b9,KFC 肯德基,food,高淳区,未覆盖,,,
+nj:overture-beaf7ea1-c7cf-4ae5-ae75-820f4fd7f494,星巴克,food,高淳区,未覆盖,,,
+nj:overture-bfe646e6-ba6c-46ce-953e-b9647ec64065,星巴克,food,高淳区,未覆盖,,,
+nj:overture-eac0e1b3-f1e6-452f-a09d-3aacb8eddf35,星巴克,food,高淳区,未覆盖,,,
+nj:overture-16c1be56-c354-4f8c-8576-e379306cc2f1,汉堡王,food,高淳区,未覆盖,,,
+nj:overture-33eef294-b11e-4d39-b860-3b74721a9e79,汉堡王,food,高淳区,未覆盖,,,
+nj:overture-8708e4fa-6c46-4673-a038-0490a47368c7,Deji Art Museum,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-590526dd-25a4-4927-8dc0-a05644955a04,Former President's Hall of ROC,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-be452082-ebc0-480c-b3bc-292c87956e40,Hongshan Forest Zoo,play,玄武区,可纳入,"官方「红山森林动物园」AAAA 玄武区和燕路168号，坐标(118.79826,32.0941)一致。",,2026-12-01
+nj:overture-0816f837-fb44-4e52-b691-6d49d394022e,Jiming Temple,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-a84f5d9f-556a-4200-ac98-135f515e998a,John Rabe House,play,玄武区,疑似重复,与鼓楼区 John Rabe House(idx137) 同实体，Overture 置信度完全相同(0.7921813726)为同源重复；官方博物馆名录「南京大学拉贝与国际安全区纪念馆」属鼓楼区，本条玄武区区属错位。保留鼓楼条。,nj:overture-d6e28c5a-265e-492d-8b0a-e74bda86e610,2026-12-01
+nj:overture-9cb3bc04-0ce7-4627-b4b9-a4563f226eee,Linggu Temple,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-9f370aef-0de7-4eb5-9f17-681268c070ce,Ming Xiaoling Mausoleum,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-46e8905c-58b5-4344-9d87-807b53bd8ffc,Mundo submarino de Nankín,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-7a4ea5a2-9f6c-44d9-bcda-72f6289fe927,"Nanjing Botanical Garden, Memorial Sun Yat-Sen",play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-c40b23a8-d44c-4112-bbbf-438e456abb49,Nanjing Museum,play,玄武区,可纳入,"南京博物院，官方名录玄武区中山东路321号，坐标(118.82001,32.0426)一致。",,2026-12-01
+nj:overture-169b8197-2f34-4753-82bb-a756e63a56c9,Presidential Palace,play,玄武区,可纳入,"官方「南京中国近代史遗址博物馆（总统府景区）」玄武区长江路292号，坐标(118.79222,32.04528)一致。",,2026-12-01
+nj:overture-2e470f26-e786-45d3-9bf9-e9c99dc5bfcb,Xu Garden,play,玄武区,疑似重复,Xu Garden 即煦园，位于总统府院内，与总统府本体相距29米，不单独售票；与繁简条idx53同实体。归入总统府本体。,nj:overture-169b8197-2f34-4753-82bb-a756e63a56c9,2026-12-01
+nj:overture-5f04c2ce-50e3-48d4-89e6-0f77347e6528,Xuanwu Lake Park | 玄武湖公园,play,玄武区,疑似重复,Xuanwu Lake Park|玄武湖公园 与玄武湖公园(idx54)同实体中英异名，同区相距886米（公园范围大）。官方玄武湖景区玄武区。保留idx54。,nj:overture-b17e3794-4bbe-40fa-970b-1d2181d7b034,2026-12-01
+nj:overture-21915fe6-4afb-4549-b018-dbfbf5fbf7c7,Zhongshan Mountain National Park,play,玄武区,疑似重复,Zhongshan Mountain National Park 与钟山风景名胜区(idx60)同景区，相距1393米。保留idx60。,nj:overture-6ea36f1a-ef48-47a5-b926-5441e9a07f42,2026-12-01
+nj:overture-3406f0b4-a91a-4cb5-a15f-70e49322a10c,Zhongshan Tomb,play,玄武区,可纳入,"Zhongshan Tomb 即中山陵，钟山景区内可独立访问子点（免费预约），坐标(118.84827,32.06442)与中山陵位置一致。",,2026-12-01
+nj:overture-3fedf6e2-f0f6-4ef7-ae4b-ec203cfbb894,下马坊遗址公园 Xia Mafang Yizhi Park,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-12724a19-93af-44b9-937f-569d29c7607f,中山植物园桥世界,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-2d1733c9-c8f2-4f3c-aa00-0385847792e4,九華山玄奘寺,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-217c9ada-3020-46fd-98d3-45823a12339d,南京 神策门,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-2d06a4f9-c7bf-41fa-a32d-61f95e32b31b,南京人民大会堂,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-edd72aef-9c8c-44e7-9da3-69e4da64eee4,南京十朝历史文化园,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-ada2d28d-9203-425f-85da-fa71de80633c,南京古林公园， Gulin Park Nanjing,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-54939081-989c-46f7-a6da-75d04baff09b,南京古生物博物館,play,玄武区,可纳入,"官方「南京古生物博物馆」玄武区，坐标(118.79054,32.06207)位于北京东路39号一带，一致；注意与古鸡鸣寺(idx23)坐标仅22米，需复核两者相对位置。",,2026-12-01
+nj:overture-e4a5226b-4d09-483d-bdc3-a079c398680b,南京古雞鳴寺,play,玄武区,待核验,"南京古雞鳴寺坐标(118.79051,32.06226)与南京古生物博物馆(idx22)重合(22米)；古鸡鸣寺实际寺址在鸡鸣寺路1号，应在博物馆东北约150米，坐标需复核。",,2026-12-01
+nj:overture-ea9ea023-550b-40cc-bb6f-9cd5aa1fb337,南京市白馬公園,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-c4b91cea-7099-4d93-a2b3-9f5346f2f29d,南京毗盧禪寺,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-ac11a7a8-7f83-4053-82c3-b851cf5ab38c,南京海底世界,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-3064dfcf-4336-4141-85f8-ac9169d228c0,南京紫金山中山陵,play,玄武区,疑似重复,"南京紫金山中山陵与 Zhongshan Tomb(idx14) 同指中山陵，坐标偏东约1.3公里(118.86078,32.05988)，疑紫金山其他点位误标。保留idx14。",nj:overture-3406f0b4-a91a-4cb5-a15f-70e49322a10c,2026-12-01
+nj:overture-ba592ff2-64c1-4566-a669-a7caafeb5b6e,台城（明城垣史博物馆）,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-63aebc27-1e65-4128-ba77-b76084e75e81,和平公园,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-2796f977-b55f-45fc-ad21-31bf6073df79,四牌楼,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-26d37a01-389d-4b43-80fd-9521a1ae6061,国民革命军阵亡将士公墓,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-522f8b5c-90e2-4407-bc63-22e132dc727f,國民政府國防部舊址,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-cb401a62-38f5-4b05-894a-74f666c99e4f,太平门,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-1616e718-5843-42e7-bce2-bddd84dfe7ec,头陀岭景区,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-7f10541b-7ad9-4e8f-860f-91d75c32f3be,宋美龄别墅 Song Meiling Villa,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-5bbfb409-65cf-4996-8456-b8c7e2bb499f,德基美术馆,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-064df446-4dba-4ae4-a0ce-362c2bf4284c,情侣园,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-f734a88b-a7bc-4d90-9410-1413832d2016,文化艺术中心,play,玄武区,待核验,"文化艺术中心名称泛化，玄武区坐标(118.78291,32.0464)，无法确认具体场馆；原匹配「溧水白马如意文化艺术中心（周园）」为误配（周园在溧水区），已剔除。",,2026-12-01
+nj:overture-f5f25d5c-0b94-475d-bf26-11669365d92a,新街口 Deji Plaza,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-0b712641-a508-4af0-ad84-8cad475287a1,明南京古城牆,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-c2dacb8e-9f22-4846-9b1f-8d060d247413,明孝陵,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-724bb909-c1ec-4e47-8a62-e7b684853314,明孝陵博物舘 Ming Xiaoling Mausoleum Museum,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-5958dca2-5aaf-4de4-b3be-03ab66650267,明故宮遺址公園 Relics of Ming Dynasty Palace,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-e23a54bf-01c5-4bce-ad70-0ac81a03411d,東吳大帝孫權紀念館,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-c7ded025-5f07-4d18-9e2e-aa66e72a0a4b,梅园新村纪念馆,play,玄武区,可纳入,官方「梅园新村纪念馆」AAAA 玄武区汉府街18-1号（博物馆名录「中国共产党代表团梅园新村纪念馆」），坐标一致。,,2026-12-01
+nj:overture-f022a9e8-5d7f-423e-bfb6-3a871d1f8c67,毗盧寺,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-5142049e-7e06-4d9b-9863-127097460b61,江宁织造博物馆,play,玄武区,可纳入,"江宁织造博物馆，官方名录玄武区，坐标(118.79402,32.04449)位于长江路一带，与官方一致。",,2026-12-01
+nj:overture-2aa866fd-5642-4576-aa74-e4745c6b4c7a,江宁织造博物馆 Jiangning Imperial Silk Manufacturing Museum,play,玄武区,疑似重复,与江宁织造博物馆(idx47)同实体中英异名，相距453米；官方名录仅一条。保留idx47。,nj:overture-5142049e-7e06-4d9b-9863-127097460b61,2026-12-01
+nj:overture-48132652-75c4-4ad1-924a-c07f9912804c,江寧織造博物館,play,玄武区,疑似重复,江寧織造博物館繁简条，与idx48坐标重合(11米)，同实体。保留idx47。,nj:overture-5142049e-7e06-4d9b-9863-127097460b61,2026-12-01
+nj:overture-e444ec72-aafa-48a3-930b-fa0d612e2392,江苏省美术馆 Jiangsu Art Museum,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-d23e7350-5edf-46ca-b74a-63295331bb8c,江蘇省美術館,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-1e560a5a-d272-4f49-82f6-156785d91217,法國駐華使館舊址 Ruins of  French Embassy,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-6b642f85-bd15-4bf8-9265-f935f8ce95a4,煦園,play,玄武区,疑似重复,煦園与 Xu Garden(idx11) 同实体（繁简异名），同在总统府院内(距本体21米)，归入总统府本体。,nj:overture-169b8197-2f34-4753-82bb-a756e63a56c9,2026-12-01
+nj:overture-b17e3794-4bbe-40fa-970b-1d2181d7b034,玄武湖公园,play,玄武区,可纳入,"玄武湖公园，官方「玄武湖景区」玄武区玄武巷1号，坐标(118.77911,32.07281)位于湖域，一致。",,2026-12-01
+nj:overture-e503fc80-3287-4407-a614-1558be9a82c4,玄武門,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-c170cfc7-d9c1-4983-b822-34081fb3ec93,石象路神道,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-22261bd5-614d-4ca6-b261-419bee362263,紅山動物園,play,玄武区,疑似重复,紅山動物園繁简条，与 Hongshan Forest Zoo(idx2) 同实体同区相距约190米。保留idx2。,nj:overture-be452082-ebc0-480c-b3bc-292c87956e40,2026-12-01
+nj:overture-0da6e918-106f-4983-8868-df77a61beb8a,美龄宫（小红山官邸舊址）Chiang Kai-shek Villa,play,玄武区,可纳入,"美龄宫（小红山官邸旧址），钟山景区内可独立访问子点，坐标(118.84153,32.0476)与小红山位置一致。",,2026-12-01
+nj:overture-794f93d0-fdbe-44fe-9ca1-84ed823fc3cf,钟山风景区   Zhongshan Mountain Scenic Area,play,玄武区,疑似重复,钟山风景区 Zhongshan Mountain Scenic Area 与钟山风景名胜区(idx60)同景区异名，相距900米。保留idx60。,nj:overture-6ea36f1a-ef48-47a5-b926-5441e9a07f42,2026-12-01
+nj:overture-6ea36f1a-ef48-47a5-b926-5441e9a07f42,钟山风景名胜区,play,玄武区,可纳入,官方「钟山风景名胜区-中山陵园风景区」AAAAA 玄武区中山门外石象路7号，本条为景区本体。,,2026-12-01
+nj:overture-b992428a-d66f-4973-9476-9bdc0b921796,靈谷寺,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-b0d346ab-7bf7-457b-992a-ab1e8e8214a9,鸡鸣寺,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-104a5316-8a68-4091-8aa4-e3769be62237,鼓楼广场 Gulou Plaza,play,玄武区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-c0ecc67d-922d-418d-a15a-7c09d51d2f67,Chaotian Palace,play,秦淮区,可纳入,匹配官方名录「南京市博物馆（朝天宫景区）」，区属秦淮区与记录一致。,,2026-12-01
+nj:overture-f75d8de9-a278-4964-9329-8f55064fdc55,China Gate Castle Park,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-5813fdfe-05a0-41f7-bcab-3bcbdf80f139,Grand Baoen Pagoda,play,秦淮区,可纳入,"Grand Baoen Pagoda 大报恩塔，大报恩寺遗址公园内可独立访问子点，坐标(118.77655,32.01149)位于遗址公园内。",,2026-12-01
+nj:overture-4a0340b3-b0ad-41f6-9cb2-c9ec6342b07f,Jiangnan Examination Hall,play,秦淮区,可纳入,"Jiangnan Examination Hall 江南贡院，秦淮区坐标(118.79038,32.0219)与贡院遗址一致；与中国科举博物馆(idx79)同址（博物馆建于贡院遗址）。",,2026-12-01
+nj:overture-a17b32bb-1ab5-4734-aec2-901eac116faf,"Laomendong, Nanjing, China",play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-a7504583-2865-417c-869d-4aad82ec81b2,Lumière Pavilions 卢米埃南京金鹰新街口影城,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-b52bf0e3-9e7f-4814-82c5-f4c33e00e0f7,Menara Porselen Nanjing,play,秦淮区,疑似重复,Menara Porselen Nanjing（马来语「南京瓷塔」）即大报恩寺琉璃塔，与大报恩寺(idx93)相距120米同址，外语异名重复。保留idx93。,nj:overture-3c42c6df-f09f-46c3-9272-29ad010b7522,2026-12-01
+nj:overture-d1f19473-ec1e-430f-9695-a132093e6a8e,Ming Palace,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-af24bb27-2bee-48df-b9ef-0d0d19df5985,Nanjing Ancient City Wall,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-43001ecc-b4e5-4f96-bb87-29e22497c6b5,Nanjing Fuzimiao,play,秦淮区,疑似重复,"Nanjing Fuzimiao 与南京夫子庙(idx85)坐标完全重合(0米,118.789,32.0205)，同实体中英异名。保留idx85。",nj:overture-2db5fb7c-0d77-4cef-8383-2b459aa1b378,2026-12-01
+nj:overture-d016c1f0-5495-4819-a151-b5bee2db1d81,New Century Plaza (Nanjing),play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-d8c0e9de-7c3c-44c9-9ab8-bc076b9cc85d,Taiping Heavenly Kingdom History Museum,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-8d7be8cf-a88a-43af-a34a-8481fdc373f8,Zhan Garden,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-781e88e6-0d80-4bc3-9f4f-dc73c90a33b9,nanjing art museum,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-1b9ecce9-c991-47bc-bfa0-497d8570e3dc,七桥瓮生态湿地公园 Qiqiaoweng Wetland Park,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-5435eb75-61f7-4b0e-8d2f-a164e13ece59,中國科舉博物館,play,秦淮区,可纳入,"中國科舉博物館，官方「南京中国科举博物馆」秦淮区，坐标(118.78548,32.02291)位于贡院遗址一带，一致。",,2026-12-01
+nj:overture-0ba1d8a2-f4bf-4e21-b72c-cfd8a3d7df1c,中山门  Zhongshan Gate,play,秦淮区,可纳入,"中山门为明城墙独立城门，坐标(118.82207,32.04064)与中山门位置一致，位于玄武/秦淮交界；原别名匹配「钟山风景名胜区」为误配，已剔除。区属交界需人工确认。",,2026-12-01
+nj:overture-e419d1b4-a5a1-4e21-a229-46a162c3688e,六朝博物館,play,秦淮区,待核验,"六朝博物館官方名录属玄武区（长江路302号，总统府旁），本条秦淮区坐标(118.81438,32.02538)与月牙湖公園(idx103)重合(18米)，距真实馆址约3公里，区属与坐标均错位，需重新定位。",,2026-12-01
+nj:overture-fd6f95c2-900e-4225-8032-33ec47d93108,利濟巷“慰安所”（ いあんじょ）舊址 Ruins of  the Comfort Women Centers,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-9c15fb22-9878-45d1-bbcc-7291957eb7e2,南京中華門,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-201b379d-680f-45e6-b647-fc227a1372d6,南京古城墙 Ancient Nankin City Wall,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-2db5fb7c-0d77-4cef-8383-2b459aa1b378,南京夫子庙,play,秦淮区,可纳入,"南京夫子庙，官方「夫子庙—秦淮风光带景区」AAAAA 秦淮区贡院西街53号，坐标(118.789,32.0205)一致。",,2026-12-01
+nj:overture-cfed345c-e77b-431e-bc19-f87661a9950f,南京市博物館,play,秦淮区,可纳入,"官方「南京市博物馆（朝天宫景区）」AAAA 秦淮区朝天宫4号，坐标(118.77058,32.03719)一致，置信度0.968。",,2026-12-01
+nj:overture-ad279978-f6c3-467e-bf2b-81eeb34c84c6,南京市民俗博物馆 Nanjing Folklore Museum,play,秦淮区,可纳入,"官方「南京市民俗博物馆」秦淮区，坐标(118.7765,32.02763)位于甘熙宅第一带，一致。",,2026-12-01
+nj:overture-5c9011e7-e77d-44bd-a4b8-fd0955086d79,南京美术馆 Nanjing Art Gallery,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-faa51c9b-c880-4fe8-94cf-f9f2bfcc14ca,南京达摩古洞,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-f3d49e91-32fb-494a-b2eb-7a0563fcfed1,國民黨中央監察委員會舊址,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-b6bc5aa2-6ac9-4306-a0b2-8709ce1a5362,大华大戏院,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-bd51b515-0db1-4701-8ade-03f9927a1ee8,大報恩寺,play,秦淮区,疑似重复,大報恩寺繁简条，与大报恩寺(idx93)同区相距296米，疑同一景区不同点位。保留idx93。,nj:overture-3c42c6df-f09f-46c3-9272-29ad010b7522,2026-12-01
+nj:overture-3c42c6df-f09f-46c3-9272-29ad010b7522,大报恩寺,play,秦淮区,可纳入,"官方「大报恩寺遗址公园景区」AAAA 秦淮区雨花路1号，坐标(118.77904,32.01119)一致。",,2026-12-01
+nj:overture-d9797738-377a-44f8-bec8-155c02f6b77e,大華戲院,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-21391e93-347a-4a73-9e64-9d7ea29bed6e,太平天国历史陈列馆,play,秦淮区,疑似重复,太平天国历史陈列馆与太平天國歷史博物館(idx96)同址异名（均在瞻园内，相距约40米）。保留idx96。,nj:overture-6e370476-81f9-482f-8a7f-cc69daa9afe2,2026-12-01
+nj:overture-6e370476-81f9-482f-8a7f-cc69daa9afe2,太平天國歷史博物館,play,秦淮区,可纳入,"官方「太平天国历史博物馆」秦淮区，坐标(118.77985,32.02256)位于瞻园内，一致。",,2026-12-01
+nj:overture-ac903273-c54a-4f09-a661-4d80d6f7f42b,夫子庙,play,秦淮区,疑似重复,"夫子庙泛称条，置信度低(0.627)，坐标(118.78387,32.02243)偏离夫子庙本体约500米，疑景区内其他点位误标。保留idx85。",nj:overture-2db5fb7c-0d77-4cef-8383-2b459aa1b378,2026-12-01
+nj:overture-9f940afb-751c-4e73-ac7a-ee0fb625a514,孔夫子廟,play,秦淮区,待核验,"孔夫子廟 public_plaza，坐标(118.78392,32.02178)位于夫子庙景区西侧，可能为景区内广场子点，需确认是否独立统计单位。",,2026-12-01
+nj:overture-c81d93d9-7bf4-4175-8f10-ffc29057187e,寶華山隆昌寺,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-654e350c-cba5-4d78-88f6-97b7afed6320,建初寺,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-8d1498ab-c4ce-414c-ad17-e853a5c5d0aa,愚园,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-a86c870a-7993-444e-9f16-194dfd01632f,月牙湖公园,play,秦淮区,可纳入,"月牙湖公园秦淮区，坐标(118.82171,32.03009)位于月牙湖一带，位置合理（未匹配官方名录）。",,2026-12-01
+nj:overture-78b757ca-618a-47b9-8ca2-252dbe4fda71,月牙湖公園,play,秦淮区,疑似重复,"月牙湖公園繁简条，坐标(118.81424,32.02528)与六朝博物館(idx81)错位点重合(18米)，偏离月牙湖本体约883米。保留idx102。",nj:overture-a86c870a-7993-444e-9f16-194dfd01632f,2026-12-01
+nj:overture-22836921-f6c2-4c6c-b41c-396d3201e34d,朝天宮 Chao Tian Palace,play,秦淮区,疑似重复,朝天宮 Chao Tian Palace 与南京市博物館(idx86)同址（朝天宫即南京市博物馆所在），相距约200米。保留idx86。,nj:overture-cfed345c-e77b-431e-bc19-f87661a9950f,2026-12-01
+nj:overture-e732de78-1ab9-454f-9aae-70f4a41317ab,東水關,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-d0741892-1144-4610-87c1-f97b445bf309,桃叶渡文化艺术馆,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-f39fdb56-decf-4645-8854-5e17aeee865c,横店国际影城 Hengdian Int'l Cinema,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-dca77fa4-e079-4333-98eb-f081a1bf097c,民俗博物馆,play,秦淮区,疑似重复,民俗博物馆泛称条，置信度低(0.610)，与南京市民俗博物馆(idx87)同区相距518米，疑同实体误配。保留idx87。,nj:overture-ad279978-f6c3-467e-bf2b-81eeb34c84c6,2026-12-01
+nj:overture-7a964b17-47f8-4fb0-bf6b-2e63256adac9,汉中门,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-f587c704-c220-40d8-9478-203d599cfaad,江南貢院,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-f285cc8a-2e43-4412-a375-a8b1539846ed,甘熙故居,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-8d823891-e0d1-4351-bfbf-9f6baa749cbc,白鹭洲公园,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-ccf7c08c-9842-43f7-bff2-c11a8bd2ca04,瞻園,play,秦淮区,可纳入,"瞻園，坐标(118.77995,32.02297)与太平天国历史博物馆同院址（博物馆设于瞻园内），为园林本体，与博物馆非重复而是同址不同统计单位。",,2026-12-01
+nj:overture-4e8319fe-ecdd-46d4-a0f6-16b1b796c750,郑和公园,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-9857d1c6-09a0-43e0-8dcf-32c7e81e17f9,鹫峰禅寺,play,秦淮区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-c097f8af-a306-475e-9d5a-8f654c771315,Binjiang Park 滨江公园,play,建邺区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-f1c17081-0bce-4960-826c-189cd97086b8,Jiangsu Centre for the Performing Arts,play,建邺区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-37b5930b-9f44-406d-ac73-65a7a01d9eb8,Nanjing International Youth Cultural Centre,play,建邺区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-c9c9b4e9-cdb4-48da-8869-b44b2b865874,Nanjing Poly Grand Theatre,play,建邺区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-3e8bd1fe-1f9b-4d21-a3d9-f4f80ff56af4,Wang Hanzhou residence,play,建邺区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-ca4f59e4-d6a1-461d-8b6b-b5415a5d646f,万景园,play,建邺区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-e421c2af-b071-4db7-b1ee-37612cd25a91,万达金街,play,建邺区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-3e16d1b3-eb67-4050-8c43-c2f7a8b0914f,中影 国际影城,play,建邺区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-efb4b7b4-74e9-4e91-9628-c4988d858337,南京河西河濱公園,play,建邺区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-d2b07c9f-6ff2-429a-93d8-e87eb160656e,南京河西生態公園,play,建邺区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-0c96cec4-d25b-4c9f-a1a5-c1c80b920ad0,南京滨江公园,play,建邺区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-3594d57a-8a78-4941-b078-0f8f72729e3b,南京雲錦博物館,play,建邺区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-0c038ad6-c6df-4cd4-9554-82fd9f7e2c1b,南湖公园 Nanhu Park,play,建邺区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-0f3a8da0-51b6-4f94-b098-5ff056a547c6,江蘇大劇院,play,建邺区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-e6f5eed2-2fff-4ac4-a3c7-c6243987d45d,河西中央公园,play,建邺区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-4ca99d96-c291-4984-b8e9-bdf1d1ce3cf7,盧米埃南京金鷹河西影城,play,建邺区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-4f251208-1cb7-4763-beb2-9c2be8759832,Grabstätte der Familie Wang am Xiangshan-Berg,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-547dc372-765f-40ac-94cc-3bff624bcb23,Gulin Park,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-c6e8959b-054e-48f1-a136-816c18689037,Ink.j Gallery,play,鼓楼区,待核验,"Ink.j Gallery 坐标(118.76713,32.04998)与老门东、南京博物院鼓楼条重合于异常聚集点(12米内)，坐标不可信，需重新定位并确认场馆实体。",,2026-12-01
+nj:overture-75c585c1-c486-442e-a57f-2bfec28b3ad7,Jiangsu Nanjing TV Tower,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-93c7bc49-3d35-457f-b4f3-33f9614796a4,Jinghai Temple,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-d6e28c5a-265e-492d-8b0a-e74bda86e610,John Rabe House,play,鼓楼区,可纳入,"拉贝故居，官方名录区属鼓楼区，坐标(118.77827,32.05246)位于南京大学鼓楼校区小粉园一带，与官方一致。",,2026-12-01
+nj:overture-0f6094ba-32e9-4248-b707-fe1f7ef0f707,"Laomendong, Nanjing, China",play,鼓楼区,疑似重复,"老门东鼓楼区条，坐标(118.767,32.05)与南京博物院鼓楼条重合(0米)；老门东实际位于秦淮区( idx68 坐标118.78231,32.0139)。区属与坐标错位，保留秦淮条。",nj:overture-a17b32bb-1ab5-4734-aec2-901eac116faf,2026-12-01
+nj:overture-dd3b6315-17c2-4017-92fc-cc98f3e80256,Nanjing Museum,play,鼓楼区,疑似重复,"与玄武区 Nanjing Museum(idx9) 同名；本条鼓楼区坐标(118.76598,32.04978)与老门东(idx138)、Ink.j Gallery(idx134)三点重合于118.767,32.05异常聚集点，距真实院址约5公里，区属与坐标均错位。保留玄武条。",nj:overture-c40b23a8-d44c-4112-bbbf-438e456abb49,2026-12-01
+nj:overture-29d0b921-2505-4371-b2f3-68b8a7a882a3,Porcelain Tower of Nanjing,play,鼓楼区,疑似重复,"Porcelain Tower of Nanjing 鼓楼区条，坐标(118.73022,32.08035)与大報恩寺鼓楼条(idx159)完全重合(0米)，距真实遗址约8.7公里，区属与坐标错位。保留秦淮本体idx93。",nj:overture-3c42c6df-f09f-46c3-9272-29ad010b7522,2026-12-01
+nj:overture-dbe588be-6a4b-404c-a658-e83b47ad3cfa,Qingliang Park (Nanjing),play,鼓楼区,疑似重复,Qingliang Park (Nanjing) 与清凉山公园(idx167)同实体中英异名，相距约130米。保留idx167。,nj:overture-054399fe-0821-4e3b-8099-5c5ae8ea3153,2026-12-01
+nj:overture-7105d413-25e3-46fc-ac1f-0b010d2ca593,Xiuqiu Park 绣球公园,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-03368f8f-fe62-42b9-acc2-8d18a29e6a13,Zifeng Tower,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-e2744a4b-6e6e-447d-8b3c-ad039c00bbc5,上影国际影城 SFG Int'l Cinema City,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-fc6e7aa7-56ef-4d5d-89b9-61a18137c520,下關長江港口客運站舊址,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-141e29c4-6cb9-4c7a-93fa-924012fee5e1,乌龙潭公园 Wulongtan Park,play,鼓楼区,可纳入,"官方「乌龙潭公园」AAA 鼓楼区广州215-1号，坐标(118.75995,32.04706)一致。",,2026-12-01
+nj:overture-7d802f76-b752-49b6-8568-e80e36040172,侵華日軍憲兵司令部舊址,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-5eed5412-fb15-489a-b9ac-7d18866458ff,南京UME国际影城,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-e1936e2f-5fa6-4ba8-9c40-3bcc4aadb0f2,南京博物院,play,鼓楼区,疑似重复,"南京博物院鼓楼区条，坐标(118.767,32.05)与老门东鼓楼条完全重合(0米)，属异常坐标聚集；官方院址在玄武区中山东路321号。保留玄武条idx9。",nj:overture-c40b23a8-d44c-4112-bbbf-438e456abb49,2026-12-01
+nj:overture-f9df3a33-575a-4692-ae10-4403a2918ad6,南京国防园 Military Park,play,鼓楼区,可纳入,"南京国防园，官方「清凉山—国防园景区」组成部分，坐标(118.74931,32.05761)位于虎踞北路国防园，与清凉山为同景区不同园区。",,2026-12-01
+nj:overture-f3e2d3eb-3d79-42f4-b067-caa3f009644e,南京大学校史博物馆,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-3e69fa63-8923-4eaa-a080-b4e8681ec849,南京石头城遗址公园 Stone City Ruins Park of Nanjing,play,鼓楼区,可纳入,"官方「石头城遗址公园」AAA 鼓楼区石头城路1号，坐标(118.74736,32.0529)一致。",,2026-12-01
+nj:overture-2e673eb9-4ace-4223-9a79-11a2f1c103f6,南京石頭城,play,鼓楼区,疑似重复,南京石頭城与石头城遗址公园(idx152)同实体繁简异名，相距约190米。保留idx152。,nj:overture-3e69fa63-8923-4eaa-a080-b4e8681ec849,2026-12-01
+nj:overture-ec3ff79b-806e-42b1-8c66-98f1a126a5b4,南京靜海寺,play,鼓楼区,可纳入,"官方「南京静海寺纪念馆」鼓楼区，坐标(118.74962,32.09503)位于阅江楼附近静海寺，一致。",,2026-12-01
+nj:overture-4fa4f6dd-283b-45c8-8de1-910c3bbb064c,古林公园 Gulin Park,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-f5e205d6-1c00-4e53-be62-aea1d5132393,国民政府最高法院旧址,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-3e1883c4-c2ed-4868-bb1b-93b841d9fd23,國民政府外交部舊址,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-52912f05-41ee-4a80-84a5-c948876a366b,國民政府行政院舊址,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-5deae8c1-cd2b-44e9-926a-16d97827574e,大報恩寺,play,鼓楼区,疑似重复,"大報恩寺鼓楼区条，坐标(118.73022,32.08035)与 Porcelain Tower(idx140)重合，距真实遗址约8.7公里，错位。保留秦淮本体idx93。",nj:overture-3c42c6df-f09f-46c3-9272-29ad010b7522,2026-12-01
+nj:overture-eca2b55f-2f39-4d59-840e-0cdebecc4188,大桥公园,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-074a6947-5958-4d18-b60c-e4b558e32ba2,大钟亭,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-f45831b7-cd0b-4881-836d-a66a3706d327,寶船遗址公園 Ming Dynasty Shipyard Heritage Park,play,鼓楼区,可纳入,"官方「宝船厂遗址景区」AAA 鼓楼区漓江路57号，坐标(118.72921,32.06363)一致。",,2026-12-01
+nj:overture-ab9db1c1-b6d1-4f5a-ad5d-ffa4d5d3789c,栖霞山,play,鼓楼区,待核验,"栖霞山官方「栖霞山风景区」AAAA 栖霞区栖霞街88号（约118.96,32.15），本条鼓楼区坐标(118.77865,32.07502)落在玄武湖/红山附近，偏差约20公里，区属与坐标严重错位，需重新定位。",,2026-12-01
+nj:overture-7929501a-e2fd-4078-aa19-70688916164b,江南水师学堂遗址,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-5ee17154-a398-4414-8e52-2aac7f324c08,江苏南京广播电视塔,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-3b051f36-bd34-4fad-9c3d-ac4d10925898,汪精衛 Wang Ching-wei 公館舊址,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-054399fe-0821-4e3b-8099-5c5ae8ea3153,清凉山公园,play,鼓楼区,可纳入,"官方「清凉山—国防园景区」AAA 鼓楼区虎踞北路87号，清凉山公园坐标(118.75633,32.05077)一致。",,2026-12-01
+nj:overture-2f391c65-1549-478d-b34e-f564193717d1,清凉山石头城,play,鼓楼区,待核验,"清凉山石头城名称混合「清凉山」与「石头城」两个相邻但独立实体，坐标(118.755,32.05194)介于两园之间，需拆分确认归属。",,2026-12-01
+nj:overture-04c88a7e-21fa-4e2b-b8ea-1434f6cfe9f6,玄武湖公园,play,鼓楼区,疑似重复,玄武湖公园鼓楼区条，同名跨区相距2296米；官方名录区属玄武区。疑为西侧入口点位或区属错位，保留玄武条；若确为独立入口需另证。,nj:overture-b17e3794-4bbe-40fa-970b-1d2181d7b034,2026-12-01
+nj:overture-661608b0-7a33-49e7-a01a-a0c6ac6803e5,秣陵,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-c209b06a-a96b-4fee-b22a-bbe212311ca4,荷蘭駐華使館舊址 Ruins of Dutch Embassy,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-d76f7ed8-cf51-4503-b41d-4148c5359734,辰龙广场 ChenLong Plaza,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-fe6a0fcb-808e-4cc8-b108-ffa628d2fbe0,达美影城,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-adaf2a74-2926-4a3b-915f-36f23d40c2fd,金陵女子神學院舊址 Bible Teachers' Training School for Women,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-d3d70fff-f6ff-439c-be04-a358c69547d2,阅江楼,play,鼓楼区,可纳入,"官方「阅江楼景区」AAAA 鼓楼区建宁路202号，坐标(118.741,32.0963)位于狮子山，一致。（维基「阅江楼」为消歧义页，改用官方名录地址。）",,2026-12-01
+nj:overture-bb34e578-57a5-4f18-8ae7-c08725ffab98,陶谷公園toku PARK,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-cadcf890-fd5d-4b62-8bd1-7769a33f56bc,颐和路公馆,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-d16cbf8e-8ef3-4210-a4f9-1064a06f1a37,首都電廠下關發電所舊址,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-e15613f7-4593-430c-ac24-61470a7131aa,鼓楼公园 Drum Tower Park,play,鼓楼区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-2cedd16c-ec16-4ef1-8d7c-cf2a223ff286,"Linshan, Wuxi, Jiangsu, China",play,浦口区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-6419c299-342f-4046-bcd5-43370357fdf2,Lumiere Pavilions,play,浦口区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-9b3e1848-2334-41b5-b8ce-daeff73a5968,Nanjing Laoshan National Forest Park,play,浦口区,可纳入,"官方「老山森林公园景区」AAA 浦口区黄山岭路90号，坐标(118.64087,32.08215)一致。",,2026-12-01
+nj:overture-f68a67dc-9ad8-4278-aa01-7763b2cff0e2,Sifang Art Museum,play,浦口区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-bb4133e4-4e57-4b84-830b-aef1d209ed7c,南京定山寺,play,浦口区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-6e31b371-28d5-42f5-adcd-2b4f23d3d090,南京老山不老村,play,浦口区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-870c6597-05d3-4dcf-9a8e-e2d47fa34b46,南京老山森林遊樂區,play,浦口区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-63b1fe2a-d758-4077-b399-684e78f62ab1,南京青奧體育公園體育館,play,浦口区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-b68d6560-b12a-4ae8-abf1-7d46d6c0f4d3,古惠濟寺,play,浦口区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-0a59a61f-0349-4929-ae5d-bd286235720e,弘陽廣場,play,浦口区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-e92efc55-3d52-43f4-8e05-6dd5bb33f707,求雨山文化名人纪念馆,play,浦口区,可纳入,"官方「求雨山文化名人纪念馆」AAA 浦口区江浦街道雨山路1号，坐标(118.61408,32.05832)一致。景区名录属浦口区，博物馆名录同一馆列江北新区（浦口/江北新区管理范围重叠），以景区名录浦口区为准。",,2026-12-01
+nj:overture-6b198ff7-d8f8-4b04-9ebc-bd630c4114a1,繡球公園,play,浦口区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-51e55950-b70c-4dc2-b6ad-0025bece5f69,老山国家森林公园,play,浦口区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-22385b3b-a2ab-43e2-9f09-a13488a7a470,青奥体育公园   YOG Sports Park,play,浦口区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-80fb361b-6bce-4ef5-b6eb-b92141f405f8,Fourth Nanjing Yangtze Bridge,play,栖霞区,待核验,"Fourth Nanjing Yangtze Bridge（长江四桥）坐标(118.93983,32.17527)与四桥位置一致，但桥梁是否属游玩点需口径确认；与南京长江第五大桥(idx200)坐标完全重合。",,2026-12-01
+nj:overture-2af862e6-b8e1-40ab-a5c5-2b2f15c86ccd,"Golden Eagle, Nanjing, China",play,栖霞区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-8f316734-8fd1-4bf2-a9b0-b8280b00be53,Qixia Temple,play,栖霞区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-1dbe8189-8c97-4ebf-a495-e204148645d5,Wanda Theme Park 万达乐园,play,栖霞区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-a0d3e32b-b550-425c-bfbf-9fc15195dfda,南京蕭宏石刻公園,play,栖霞区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-89520c7a-bd35-4edd-916e-eeb58aa46723,南京長江二橋,play,栖霞区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-8d71057c-20ad-443b-ae4b-d825301a8b0e,南京长江第五大桥,play,栖霞区,待核验,"南京长江第五大桥实际位于江宁/浦口交界（约118.63,32.03），本条栖霞区坐标(118.93983,32.17527)与长江四桥(idx194)完全重合(0米)，错位约30公里，需重新定位；桥梁是否属游玩点需口径确认。",,2026-12-01
+nj:overture-744caf0a-d0da-49c8-bad6-56dd545fa24d,幸福蓝海国际影城,play,栖霞区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-a932f274-b86b-46f1-a5bf-964f8258c63f,栖霞寺 Qixia Naos,play,栖霞区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-c5ec0e41-4ca2-43cd-8e67-067bf72bf681,燕子矶公园 Swallow Rock Park,play,栖霞区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-d9bed0c2-beac-44ff-9ad6-9ffef7c8ed63,红叶谷,play,栖霞区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-94fcbe06-1cad-4929-9549-ec15a0aab2ef,羊山公园 Yangshan Park,play,栖霞区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-cfe01841-d892-4a32-b9a5-34917336fe2f,鍾山,play,栖霞区,待核验,"鍾山栖霞区条(118.89267,32.06875)，钟山主体在玄武区，本条位于东麓栖霞区境内，需确认是否独立子点或区属错位。",,2026-12-01
+nj:overture-3d2e3607-fd78-48d4-ace4-21480343120e,Dashengguan Yangtze River Bridge,play,雨花台区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-daa86eaa-e1f5-4e8a-995a-9e5ac4c6e24b,Tomb of the King of Boni,play,雨花台区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-e3aba78f-8ba8-43b9-bc32-2c8af81b146c,佛頂宮,play,雨花台区,疑似重复,佛頂宮雨花台区条，与江宁条(idx225)相距148米，位于区界附近；官方牛首山文化旅游区属江宁区。保留江宁条。,nj:overture-745419bd-a6ec-483d-ac15-58789c53ef66,2026-12-01
+nj:overture-b681fda7-afe4-4500-8871-aa3e7e1092df,南京雨花台,play,雨花台区,疑似重复,南京雨花台与雨花台風景區(idx215)同实体，相距约65米。保留idx215。,nj:overture-4d4dbbbf-a84d-441d-b5e4-2a4d0ef613c2,2026-12-01
+nj:overture-b25c429e-d3c5-45d9-a5a5-3a35b08cdcb2,天隆寺,play,雨花台区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-8b350415-abb2-4f0c-a434-39eba68e1da0,海上国际影城 Premiere International Cinema,play,雨花台区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-7f51003a-5dfd-41ef-9dbe-770665f31d00,菊花台公园,play,雨花台区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-e2c542e5-0acb-40c2-a718-e3069ba9cbb3,雨花台烈士纪念碑,play,雨花台区,可纳入,"雨花台烈士纪念碑，雨花台风景区内可独立访问子点，坐标(118.7795,32.00112)位于纪念碑广场，一致。",,2026-12-01
+nj:overture-4d4dbbbf-a84d-441d-b5e4-2a4d0ef613c2,雨花台風景區,play,雨花台区,可纳入,"官方「雨花台风景区」AAAA 雨花台区雨花路215号，坐标(118.7752,31.99963)一致。",,2026-12-01
+nj:overture-fc77c28d-95ee-4d0b-a0d0-7d3fde7c691b,雨花台风景区 Rain Flower Terrace Scenic Area,play,雨花台区,疑似重复,雨花台风景区 Rain Flower Terrace Scenic Area 与雨花台風景區(idx215)同景区中英异名，相距约500米。保留idx215。,nj:overture-4d4dbbbf-a84d-441d-b5e4-2a4d0ef613c2,2026-12-01
+nj:overture-115c2919-762f-4628-89c5-e6079ae76dfa,雨花西善橋舊集市,play,雨花台区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-bc54cc30-9136-4f56-aeda-831dd87a60f0,Fangshan Scenic Area   方山地质公园,play,江宁区,可纳入,"官方「方山风景区」AAA 江宁区诚信大道2211号，坐标(118.87198,31.90317)一致。",,2026-12-01
+nj:overture-02be4b3b-3b64-48ae-a592-4c6cffb8f842,Hajji Mahmud Shams,play,江宁区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-987f17dc-4628-4079-a986-b028061daacc,Jiangnan Examination Hall,play,江宁区,疑似重复,Jiangnan Examination Hall 江宁区条，与秦淮条(idx67) Overture 置信度完全相同(0.7984227538)为同源重复，相距9140米，区属与坐标严重错位。保留秦淮条。,nj:overture-4a0340b3-b0ad-41f6-9cb2-c9ec6342b07f,2026-12-01
+nj:overture-2bd2f5a2-5f98-4a65-89d1-47c01132e6cd,Niushou Mountain Park,play,江宁区,可纳入,"官方「牛首山文化旅游区」AAAA 江宁区宁丹大道18号，Niushou Mountain Park 坐标(118.7542,31.91011)一致。",,2026-12-01
+nj:overture-187c7810-9819-4221-af98-26a8fdedc0b0,Sun Plaza Wanda Cinema,play,江宁区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-1d3494ab-27f0-49e9-b429-ef387193fd0a,Yangshan Quarry,play,江宁区,可纳入,"官方「南京市明文化村（阳山碑材）景区」AAAA 江宁区汤山街道，坐标(119.0,32.0675)位于汤山阳山，一致。",,2026-12-01
+nj:overture-de138080-3ad7-4a78-af18-6d6ad67685d8,万达影城（太阳城店）,play,江宁区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-745419bd-a6ec-483d-ac15-58789c53ef66,佛頂宮,play,江宁区,可纳入,"佛頂宮江宁区条，牛首山景区内可独立访问子点，坐标(118.73609,31.91458)位于牛首山，官方牛首山属江宁区。",,2026-12-01
+nj:overture-8d22859f-7c6f-4e62-a7c8-9436355b3a43,佛顶寺,play,江宁区,可纳入,"佛顶寺，牛首山景区内可独立访问子点，江宁区坐标(118.74599,31.91187)位于牛首山一带。",,2026-12-01
+nj:overture-218fc135-afd1-42ec-9b32-70b310069146,南京市江宁区博物馆,play,江宁区,可纳入,"官方「南京市江宁区博物馆」江宁区，坐标(118.83937,31.95062)一致。",,2026-12-01
+nj:overture-149c1140-00f9-49b3-9dbf-8685ca000251,南京市雞鳴寺,play,江宁区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-33d83944-1f14-4515-a8c2-2dcc855903ca,南京江寧區楊柳村,play,江宁区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-f9dcc340-3d40-4597-ad17-8bff84249f62,南京银杏湖乐园,play,江宁区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-38ed521a-fa58-41bd-86c2-0c9dd48725ed,大塘金香草谷,play,江宁区,可纳入,"官方「大塘金香草谷」AAA 江宁区谷里街道正方中路520号，坐标(118.72526,31.85199)一致。",,2026-12-01
+nj:overture-04a2afac-243f-4a53-863b-2bfa06ad1061,方山定林寺,play,江宁区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-fe6a7f10-a8da-4e93-aae9-006d69a7dd4b,江宁大学城商贸中心星河国际影城,play,江宁区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-66551d60-1b97-4483-b6ec-46dd18db4f77,秣陵杏花村,play,江宁区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-3e23b6be-dee6-45ae-9722-2d1a073cdf9e,翠屏山,play,江宁区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-64eb20c6-2b94-45cd-8129-e13a9b7f37d8,銀杏湖高爾夫球場,play,江宁区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-8540a29c-972e-424b-9551-ecba0906121d,银杏湖休闲度假景区,play,江宁区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-56df5e83-93bb-4719-8af8-9ecb16cc30a2,"Chu He (vattendrag i Kina, Jiangsu)",play,六合区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-94f7d8b2-915b-453c-82ef-51ff6bf2b718,太子山公园 Taizishan Park,play,六合区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-3d279ca9-d98f-404e-a050-dc79d0717c40,幸福蓝海国际影城 Omnijoi International Cinema,play,六合区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-f5280ba5-73dd-4eeb-ba77-6e34b24ea6a5,金牛湖风景区 Jinniu Lake,play,六合区,可纳入,"官方「金牛湖景区」AAAA 六合区金牛湖街道，坐标(118.96678,32.47214)一致。",,2026-12-01
+nj:overture-e99e754f-1edd-460c-a527-b4946d127fb1,南京周園,play,溧水区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-fff6e69e-4c99-4d79-875f-6b44af63971f,天生桥,play,溧水区,可纳入,"官方「天生桥景区」AAAA 溧水区天生桥大道500号，坐标(118.99809,31.64257)一致。",,2026-12-01
+nj:overture-456d542a-2042-45cb-820c-dffe9e9c2d2e,遇园,play,溧水区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
+nj:overture-9edef633-a464-4b9c-adb9-125c8b38d9d9,南京高淳固城湖,play,高淳区,待核验,未匹配官方景区/博物馆名录；本轮优先核对重点景区与场馆，该点未做逐点外部核验，名称与坐标待第二来源确认。,,2026-12-01
