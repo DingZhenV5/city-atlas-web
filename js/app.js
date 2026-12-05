@@ -13,7 +13,9 @@
     cmpExtent: 'core',
   };
 
-  const hasSubcat = c => c.byType.food.some(r => r.food_subcategory);
+  // “逐店复核细类（11）”及其复核日期只适用于杭州交接数据。
+  // 南京的少量 food_subcategory 字段不代表同一套逐店复核口径。
+  const hasSubcat = c => c.key === 'hangzhou' && c.byType.food.some(r => r.food_subcategory);
 
   /* ---------------- 地图初始化 ---------------- */
   const map = L.map('map', { zoomControl: true, preferCanvas: true, attributionControl: true });
