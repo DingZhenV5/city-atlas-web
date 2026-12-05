@@ -1,12 +1,12 @@
 # 三城文旅资源可视化图册
 
-本工作区在项目 `8d09037` 的基础上接入杭州、南京和徐州交接数据，提供交互网页、三城比较图、报告及视频。南京采用用户指定的 `handoff/nanjing/public_sources/` 开放候选主表，原样保留 1,074 条。补检指出疑似重复、错位和待核记录，图表只描述该候选样本，不作为精确定位或城市资源全量的依据。
+本工作区在项目 `8d09037` 的基础上接入杭州、南京和徐州交接数据，提供交互网页、三城比较图和报告。南京采用用户指定的 `handoff/nanjing/public_sources/` 开放候选主表，原样保留 1,074 条。补检指出疑似重复、错位和待核记录，图表只描述该候选样本，不作为精确定位或城市资源全量的依据。
 
 ## 主要文件
 
 - `index.html`：离线交互图册。浏览器可直接打开；高德在线底图需要网络，选择“仅区界”可离线查看。可按城市、区县、类别筛选，导出 PNG/SVG；南京点位详情显示已有补检标记。
 - `report/杭州南京徐州_文旅资源可视化研究报告.docx`：报告 Word 版；同名 PDF 为排版预览。
-- `three_city_results/`：南京专题图、三城比较图、统计表、输入文件 SHA-256、南京逐条补检标记及敏感性对账、系统配音的作品介绍视频和讲稿。视频为幻灯片讲解，未录制实际网页操作。
+- `three_city_results/`：南京专题图、三城比较图、统计表、输入文件 SHA-256、南京逐条补检标记及敏感性对账。
 - `handoff/hangzhou/`：杭州交接数据与说明。`handoff/nanjing/public_sources/`：南京开放候选主表、说明、区界与许可；`handoff/nanjing/supplement_20261201/`：既有补检文件。`handoff/xuzhou/`：徐州五区交接数据及城市专题。
 - `stage_hz_xz/`：先前制作的杭州、徐州阶段图和徐州特色点 1 km 统计表，完整三城报告仍引用其中的徐州图。
 - 汇报演示文稿保存在 Spaces，可在那里查看和导出 PPTX。地图数据点和比较图表保留可编辑对象。
@@ -39,9 +39,7 @@
 
 `prepare_review_data.py` 不修改交接原件；若网页数据已存在且与即将生成的非样例内容不同，脚本会中止，只有备份并核对后使用 `--force` 才覆盖。`build_data.py` 只读南京与徐州网页数据，默认构建三城，`--two-cities` 可构建先前阶段版。`--require-confirmed` 会拒绝未标记为已确认的数据；南京目前仍是候选数据。
 
-原版 `scripts/plot_figures.py` 写死了样例数字；现在它调用 `three_city_analysis.py` 和 `nanjing_figures.py` 生成当前图表，并同步 `compare_figures/` 中的图 6.1—6.3。旧版基于占位数据的其他比较图被保存在 `compare_figures/旧占位图_仅作参考/`，不能用于提交。报告脚本会核对图表输入 SHA-256，数据变化后应先更新统计图及报告，再同步演示和视频。
-
-视频重建使用 `scripts/build_three_city_video.py`、`three_city_results/slide_frames/`、macOS `say` 和 FFmpeg。若编辑了 Spaces 演示文稿，先重新渲染并更新九张帧图，再重建视频。
+原版 `scripts/plot_figures.py` 写死了样例数字；现在它调用 `three_city_analysis.py` 和 `nanjing_figures.py` 生成当前图表，并同步 `compare_figures/` 中的图 6.1—6.3。旧版基于占位数据的其他比较图被保存在 `compare_figures/旧占位图_仅作参考/`，不能用于提交。报告脚本会核对图表输入 SHA-256，数据变化后应先更新统计图及报告，再同步汇报演示文稿。
 
 ## 署名
 
