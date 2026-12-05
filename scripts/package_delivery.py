@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""打包课程项目交付材料，不包含 Git 元数据和旧占位图。"""
+"""打包三城比较、报告、数据和复现材料，不包含视频及旧占位图。"""
 from pathlib import Path
 import csv,hashlib,io,zipfile
 ROOT=Path(__file__).resolve().parent.parent
@@ -18,7 +18,12 @@ for name in ['图5-4_徐州周边美食样本.png','图5-4_徐州周边美食样
  files.append(ROOT/'stage_hz_xz'/name)
 for p in (ROOT/'compare_figures').glob('*'):
  if p.is_file():files.append(p)
-files=sorted(set(files));manifest=[]
+files=sorted(p for p in set(files)
+             if p.suffix.lower() not in {'.mp4', '.mov', '.m4v'}
+             and 'slide_frames' not in p.parts
+             and 'video' not in p.name.lower()
+             and '视频' not in p.name)
+manifest=[]
 with zipfile.ZipFile(DEST,'x',compression=zipfile.ZIP_DEFLATED,compresslevel=6) as z:
  for p in files:
   rel=p.relative_to(ROOT).as_posix();z.write(p,rel)
