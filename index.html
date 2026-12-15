@@ -6,6 +6,25 @@
 <title>三城文旅图册 · 杭州 南京 徐州</title>
 <link rel="stylesheet" href="lib/leaflet.css">
 <link rel="stylesheet" href="css/style.css?v=atlas-interaction-1">
+<style>
+  .cmp-sources { margin-bottom:16px; padding:10px 18px; font-size:13px; }
+  #view-compare summary { color:var(--play); cursor:pointer; font-weight:600; }
+  #view-compare details[open] > summary { margin-bottom:12px; }
+  .cmp-grid { align-items:stretch; }
+  .cmp-plate { display:flex; flex-direction:column; }
+  .cmp-plate .card-head { flex-wrap:nowrap; }
+  .cmp-plate .card-tools { flex-shrink:0; }
+  .cmp-plate .ex { text-decoration:none; }
+  .cmp-graphic { display:block; margin:auto; width:100%; max-width:930px; }
+  .cmp-graphic img { display:block; width:100%; height:auto; }
+  .cmp-plate figcaption { font-size:12px; }
+  .cmp-plate summary { margin-top:10px; font-size:12px; }
+  .cmp-plate details .card { border:0; padding:8px 0; }
+  .cmp-plate .chart, #card-src { overflow-x:auto; }
+  #view-compare .chart svg { min-width:575px; }
+  @media (max-width:1050px) { .cmp-grid > * { grid-column:span 12; } }
+  @media (max-width:580px) { .cmp-plate .card-head { flex-wrap:wrap; } }
+</style>
 </head>
 <body>
 <header class="masthead">
@@ -164,18 +183,21 @@
     <div class="city-head">
       <div>
         <div class="eyebrow">第 6 章 · 横向比较</div>
-        <h2>城市样本比较</h2>
-        <p>按杭州、南京、徐州顺序展示。比较的是<b>项目样本</b>；南京使用开放候选数据，存在待核记录，差异需结合各城来源与范围解读。</p>
+        <h2>三城游玩与美食</h2>
+        <p>杭州、南京和徐州的样本各有哪些特点？从类别构成读到街区分布，再比较从游玩点找餐馆和从餐馆找游玩点的距离。</p>
       </div>
     </div>
-    <div class="ph-banner" id="cmp-banner"></div>
+    <div class="ph-banner" id="cmp-banner" hidden></div>
+    <details class="card cmp-sources">
+      <summary>数据来源与样本范围</summary>
+      <div id="card-src"></div>
+    </details>
     <div class="cmp-grid">
-      <div class="card span-12" id="card-src"></div>
-      <figure class="span-5" id="card-comp"></figure>
-      <figure class="span-7" id="card-matrix"></figure>
-      <figure class="span-12" id="card-tri"></figure>
+      <figure class="span-6" id="card-comp"></figure>
+      <figure class="span-6" id="card-matrix"></figure>
+      <figure class="span-6" id="card-tri"></figure>
       <figure class="span-6" id="card-lorenz"></figure>
-      <figure class="span-6" id="card-near"></figure>
+      <figure class="span-12" id="card-near"></figure>
     </div>
   </section>
 
@@ -199,6 +221,6 @@
 <script src="data/atlas.js"></script>
 <script src="js/core.js?v=hide-empty-categories"></script>
 <script src="js/charts.js?v=hide-empty-categories"></script>
-<script src="js/app.js?v=hide-empty-categories"></script>
+<script src="js/app.js?v=dec15-comparison"></script>
 </body>
 </html>
