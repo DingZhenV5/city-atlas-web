@@ -330,7 +330,7 @@
     });
 
     legend.innerHTML = `
-      <div class="row"><span class="dot" style="width:11px;height:11px"></span><span>徐州交接专题地点（${rows.length} 处）</span></div>
+      <div class="row"><span class="dot" style="width:11px;height:11px"></span><span>徐州专题地点（${rows.length} 处）</span></div>
       <div class="row"><span class="ring"></span><span>1 km 直线缓冲圈</span></div>
       <div class="row"><span class="dia"></span><span>圈内美食门店（高亮显示）</span></div>
       <div class="muted">仅表示已收录样本；采集覆盖未知。各缓冲圈可能重叠。</div>
@@ -470,7 +470,7 @@
             ? `${c.city}游玩以${topP.label}为主（${pct(topP.share)}），美食中${topF.label}占 ${pct(topF.share)}`
             : `${c.city}游玩与美食类别构成`,
           sub: '点击任意横条在左侧地图高亮对应点位；杭州可切换「美食复核细类(11)」查看逐店复核结果。',
-          caption: `<b>口径</b>：${c.label}主表（游玩 n = ${c.byType.play.length}，美食 n = ${c.byType.food.length}），比例 = 类别条数 ÷ 本城该资源类型样本量。${c.key === 'hangzhou' ? '杭州原分类仅正餐(83)/小吃(52)，经 2026-11-29 逐店复核拆分为 11 个细分类。' : ''} 版本：${A.version}。`,
+          caption: `<b>口径</b>：${c.label}主表（游玩 n = ${c.byType.play.length}，美食 n = ${c.byType.food.length}），比例 = 类别条数 ÷ 本城该资源类型样本量。${c.key === 'hangzhou' ? '杭州原分类仅正餐(83)/小吃(52)，经 2026-11-29 逐店复核拆分为 11 个细分类。' : ''} `,
           file: `fig_${c.chapter}_2_${c.key}_category_${mode}`,
         };
       },
@@ -813,47 +813,30 @@
   /* ---------------- 第 6 章 横向比较 ---------------- */
   function initCompareView() {
     const phCities = A.cities.filter(c => c.placeholder).map(c => c.city);
-    const pendingCities = A.cities.filter(c => c.review_status === 'pending').map(c => c.city);
-    const b = document.getElementById('cmp-banner');
-    if (phCities.length || pendingCities.length) {
-      b.hidden = false;
-      b.innerHTML = `<b>数据质量说明</b>${phCities.length ? `${esc(phCities.join('、'))}为占位样本。` : ''}${pendingCities.length ? `${esc(pendingCities.join('、'))}采用指定的开放候选主表，部分点位存在待核记录。` : ''} 各城来源、采样范围和时间不同，结果只描述各自样本。`;
-    } else {
-      b.hidden = true;
-    }
-
+    const sources = {
+      hangzhou: '游玩目的地、高德烟火小店与必吃榜',
+      nanjing: 'Overture Places，按南京 11 区边界筛选',
+      xuzhou: '旅行地图及高德榜单，限五个市辖区',
+    };
     document.getElementById('card-src').innerHTML = `
-      <div class="card-head"><div class="card-titles">
-        <div class="kicker">表 6.0 · 样本来源与口径对照</div>
-        <h3>跨城比较之前：选点来源与覆盖差异</h3>
-        <p class="sub">比较结果反映「项目样本」而非城市全量；不同榜单与采集边界会直接影响游玩/美食比例与品类缺口。</p>
-      </div></div>
       <table class="tbl">
-        <thead><tr><th>城市</th><th>状态</th><th>坐标系</th><th class="n">游玩</th><th class="n">美食</th><th class="n">有记录区县</th><th>选点来源说明</th></tr></thead>
-        <tbody>${A.cities.map(c => `
-          <tr class="${c.placeholder ? 'ph' : ''}">
-            <td><b>${esc(c.city)}</b>（${c.owner}）</td>
-            <td>${c.placeholder ? '<span class="warn">占位样例</span>' : c.review_status === 'pending' ? '<span class="warn">待负责人确认</span>' : '<span class="ok">交接数据</span>'}</td>
-            <td><code>${esc(c.coordinate_system)}</code></td>
-            <td class="n">${c.byType.play.length}</td>
-            <td class="n">${c.byType.food.length}</td>
-            <td class="n">${new Set(c.records.map(r => r.district).filter(Boolean)).size} / ${c.districtNames.length}</td>
-            <td>${esc(c.source_note)}</td>
-          </tr>`).join('')}
-        </tbody>
+        <thead><tr><th>城市</th><th>来源与选点范围</th><th class="n">游玩</th><th class="n">美食</th><th class="n">合计</th><th class="n">有记录区县数</th></tr></thead>
+        <tbody>${A.cities.map(c => `<tr><td><b>${esc(c.city)}</b></td>
+          <td>${esc(sources[c.key])}</td><td class="n">${c.byType.play.length}</td><td class="n">${c.byType.food.length}</td>
+          <td class="n">${c.records.length}</td><td class="n">${new Set(c.records.map(r => r.district).filter(Boolean)).size}</td></tr>`).join('')}</tbody>
       </table>
-    `;
+      <p class="note">三城样本来源和选点范围不同。南京开放地点可能有重名、重复和定位偏差。地图采用 GCJ-02 坐标，南京点位由 WGS84 近似转换。区界来自 DataV。</p>`;
 
     cmpCards.push(chartCard(document.getElementById('card-comp'), {
       render: (el, W) => {
         const rows = A.cities.map(c => ({ label: c.city, play: c.byType.play.length, food: c.byType.food.length, placeholder: c.placeholder }));
-        stacked100(el, W, { rows });
+        stacked100(el, Math.max(W, 575), { rows });
         const hz = rows[0];
         return {
           kicker: '图 6.1 · 资源构成',
           title: '已收录样本中的游玩与美食构成',
-          sub: '100% 堆叠条，虚线标出 50%；斜纹覆盖表示占位样本。',
-          caption: `<b>口径</b>：分母为各城纳入主表的 play + food（${rows.map(r => `${esc(r.label)} ${r.play + r.food}`).join('，')}）。`,
+          sub: '100% 堆叠条，虚线标出 50%。',
+          caption: `<b>口径</b>：分母为各城游玩与美食样本总数（${rows.map(r => `${esc(r.label)} ${r.play + r.food}`).join('，')}）。`,
           file: 'fig_6_1_composition',
         };
       },
@@ -882,7 +865,7 @@
             },
           };
         };
-        heatmapPanels(el, W, {
+        heatmapPanels(el, Math.max(W, 575), {
           max: 0.65,
           cellH: 26,
           legend: '同色标占比',
@@ -893,7 +876,7 @@
           kicker: '图 6.2 · 类别结构热力矩阵',
           title: '各城已收录样本的统一类别构成',
           sub: '游玩与美食两面板共用同一百分比色标；各城市的来源和覆盖范围不同。',
-          caption: `<b>口径</b>：每格 = 本城该统一大类条数 ÷ 本城该资源类型样本量；0 表示该样本中未见记录，不表示实际资源为零，斜纹为未采样。${phCities.length ? `${phCities.join('、')}为占位样本。` : '各城来源与采集范围不同。'}`,
+          caption: `<b>口径</b>：各格为该类别占本城同类资源的比例；0 表示该样本中未见记录，不表示实际资源为零，斜纹为未采样。${phCities.length ? `${phCities.join('、')}为占位样本。` : '各城来源与采集范围不同。'}`,
           file: 'fig_6_2_category_matrix',
         };
       },
@@ -905,12 +888,12 @@
         segBind(fig, '#seg-tri', v => { S.cmpExtent = v; card.render(); });
       },
       render: (el, W) => {
-        triMaps(el, W, { cities: A.cities, extent: S.cmpExtent });
+        triMaps(el, Math.max(W, 575), { cities: A.cities.map(c => ({...c, label:c.city})), extent: S.cmpExtent });
         return {
           kicker: '图 6.3 · 样本总体分布',
           title: '游玩与美食样本的点位分布',
           sub: `顺序：${A.cities.map(c => c.city).join('、')}；游玩蓝圆、美食橙菱形，各图独立比例尺。`,
-          caption: `<b>口径</b>：仅绘制填写了 GCJ-02 坐标的记录，各面板标出坐标数量；南京原点有待核错位，不作为导航依据；边界来源 DataV。`,
+          caption: `<b>口径</b>：仅绘制填写了 GCJ-02 坐标的记录，各面板标出坐标数量；南京部分点位可能存在偏差，不作为导航依据；边界来源 DataV。`,
           file: 'fig_6_3_tri_maps',
         };
       },
@@ -932,10 +915,10 @@
           });
           return { label: c.city, placeholder: c.placeholder, k: activeD.length, series, gini: g, top20 };
         });
-        lorenzPanels(el, W, { cities: data });
+        lorenzPanels(el, Math.max(W, 575), { cities: data });
         const hz = data[0];
         return {
-          kicker: '图 6.4 · 空间集聚（区县洛伦兹曲线）',
+          kicker: '图 6.4 补充 · 区县累计曲线',
           title: `杭州游玩区县集中度高于美食（基尼系数 ${hz.gini.play.toFixed(2)} vs ${hz.gini.food.toFixed(2)}）`,
           sub: '横轴为按样本量降序累计的区县比例，纵轴为累计样本占比；曲线越凸向左上越集中。',
           caption: `<b>方法说明</b>：仅计入有记录区县，反映收录样本在这些区县内的分配；城市覆盖与选点不同，结果不能解释为真实资源集中度或跨城排名。`,
@@ -959,19 +942,65 @@
           });
           return { city: c.city, placeholder: c.placeholder, d };
         });
-        stripDist(el, W, { rows });
+        stripDist(el, Math.max(W, 575), { rows });
         const hz = rows[0];
         const hzMed = d3.median(hz.d, d => d.m);
         const hz1k = hz.d.filter(d => d.m <= 1000).length / hz.d.length;
         return {
-          kicker: '图 6.5 · 游玩与美食空间关联（最近邻距离）',
+          kicker: '图 6.5 补充 · 游玩点到门店的距离',
           title: `杭州游玩点到最近美食样本的中位距离为 ${fmtDist(hzMed)}（${pct(hz1k, 0)} 在 1 km 内）`,
           sub: '每个蓝点为一个游玩地点，横轴为到本城最近一家美食样本的直线距离（对数刻度），竖黑线为中位数。',
-          caption: `<b>口径</b>：仅计算收录样本间的近邻距离；南京原始候选点位存在待核错位。覆盖不明和选点差异会影响距离，不能推断真实门店配套或城市间可达性。`,
+          caption: `<b>口径</b>：仅计算收录样本间的近邻距离；南京部分坐标可能存在偏差。覆盖不明和选点差异会影响距离，不能推断真实门店配套或城市间可达性。`,
           file: 'fig_6_5_nearest_food',
         };
       },
     }));
+
+    // The report graphics use the same three-city snapshot as the interactive views.
+    // Keep the original views available for filtering, inspection and export.
+    const current = A.cities.map(c => [c.key, c.byType.play.length, c.byType.food.length].join('/')).join(',');
+    if (phCities.length || current !== 'hangzhou/122/135,nanjing/246/828,xuzhou/30/60') {
+      const banner = document.getElementById('cmp-banner');
+      banner.hidden = false;
+      banner.textContent = phCities.length ? '部分城市使用演示数据，结果仅供展示。' : '样本数量发生变化，下图按当前数据计算。';
+      return;
+    }
+    const plates = [
+      ['composition','样本构成','杭州两类样本数量接近，南京和徐州的餐饮记录更多',
+       '带宽表示记录数，左侧比例以各城样本总数为分母。三城共收录 398 条游玩记录和 1,023 条餐饮记录。','按各城 100% 对齐比较'],
+      ['profile','类别构成','杭州、南京的历史文化占比最高，徐州以自然景观居首',
+       '各列按本城游玩或美食总数归一化。色带连接同一类别。杭州未单列饮品甜品和其他餐饮，徐州的 0.0% 表示样本中没有该类记录。','查看热力矩阵和各类数量'],
+      ['maps','空间分布','从市域分布看主城区的游玩与美食点位',
+       '上排虚框对应下排放大范围，蓝圆为游玩点，橙菱形为美食门店。各图使用独立比例尺，徐州样本限五区。','切换主城视窗与市域全境'],
+      ['districts','区县份额差','西湖区游玩份额高出 14.8 个百分点，云龙区美食份额高出 8.3 个百分点',
+       '各区县游玩份额减去美食份额，单位为百分点。总变差为各区县份额差绝对值之和的一半，衡量两类样本在区县间的分布差异。','查看区县累计曲线与基尼系数'],
+      ['neighbors','双向最近邻','以 1 千米为界，徐州从门店出发的覆盖率更高',
+       '横轴为直线距离阈值（千米），纵轴为能找到另一类样本的起点比例。虚线标出 1 和 3 千米。蓝线以游玩点为起点，橙线以门店为起点。','逐个查看游玩点与最近门店的距离'],
+    ];
+    cmpCards.forEach((card, index) => {
+      const [file, topic, title, caption, action] = plates[index];
+      const src = 'compare_figures/ch6-' + file;
+      const panel = document.createElement('article');
+      panel.className = 'card cmp-plate ' + (index === 4 ? 'span-12' : 'span-6');
+      panel.innerHTML = `<div class="card-head">
+        <div class="card-titles"><div class="kicker">图 6.${index+1} · ${topic}</div><h3>${title}</h3></div>
+        <div class="card-tools"><a class="ex" href="${src}.svg" download aria-label="下载${topic} SVG">SVG</a>
+        <a class="ex" href="${src}.png" download aria-label="下载${topic} PNG">PNG</a></div></div>
+        <figure style="margin:auto 0;display:flex;flex-direction:column;flex:1">
+          <a class="cmp-graphic" href="${src}.svg" target="_blank" rel="noopener" title="放大查看${topic}">
+            <img src="${src}.svg" alt="${title}。点击放大查看${topic}"></a>
+          <figcaption>${caption}</figcaption>
+        </figure><details><summary>${action}</summary></details>`;
+      const details = panel.querySelector('details');
+      card.fig.replaceWith(panel);
+      details.append(card.fig);
+      details.addEventListener('toggle', () => { if (details.open) card.render(); });
+      panel.querySelector('img').addEventListener('error', () => {
+        panel.querySelector('figure').hidden = true;
+        panel.querySelector('figure').style.display = 'none';
+        details.open = true;
+      });
+    });
   }
 
   /* ---------------- 第 2 章 数据与方法（完整合并交接包） ---------------- */
@@ -1183,7 +1212,7 @@
     window.scrollTo({ top: 0, behavior: 'instant' });
   }
 
-  document.getElementById('version').innerHTML = `<div>${esc(A.version)}</div><span class="pill">${esc(A.cities.map(c => `${c.city}：${c.placeholder ? '演示样例' : (c.review_status === 'pending' ? '待确认' : '已收录数据')}`).join(' · '))}</span>`;
+  document.getElementById('version').textContent = A.cities.map(c => c.city + ' ' + c.records.length.toLocaleString() + ' 条').join(' · ');
   document.querySelectorAll('#tabs a[data-view]').forEach(a => {
     if (['hangzhou', 'nanjing', 'xuzhou'].includes(a.dataset.view) && !A.byKey[a.dataset.view]) { a.hidden = true; a.style.display = 'none'; }
   });
