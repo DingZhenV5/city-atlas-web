@@ -1,19 +1,59 @@
-# 三城文旅资源可视化图册
+# 杭州 · 南京 · 徐州｜三城文旅资源可视化图册
 
-本工作区在项目 `8d09037` 的基础上接入杭州、南京和徐州交接数据，提供交互网页、三城比较图和报告。南京采用用户指定的 `handoff/nanjing/public_sources/` 开放候选主表，原样保留 1,074 条。补检指出疑似重复、错位和待核记录，图表只描述该候选样本，不作为精确定位或城市资源全量的依据。
+来到一座城市，可以去哪里玩，沿途又能吃到什么？图册把游玩地点、特色餐厅和游览路线放在同一张地图上，并从区县分布、品类构成和就餐距离三个角度比较三座城市。
 
-## 主要文件
+**[下载交付包](https://github.com/DingZhenV5/city-atlas-web/raw/refs/heads/main/三城文旅资源可视化_交付包.zip)** · [研究报告](report/杭州南京徐州_文旅资源可视化研究报告.pdf) · [三城比较图](compare_figures/) · [杭州去哪儿地图](https://dingzhenv5.github.io/hangzhou-atlas/)
 
-- `index.html`：离线交互图册。浏览器可直接打开；高德在线底图需要网络，选择“仅区界”可离线查看。可按城市、区县、类别筛选，导出 PNG/SVG；南京点位详情显示已有补检标记。
-- `report/杭州南京徐州_文旅资源可视化研究报告.docx`：报告 Word 版；同名 PDF 为排版预览。
-- `three_city_results/`：南京专题图、三城比较图、统计表、输入文件 SHA-256、南京逐条补检标记及敏感性对账。
-- `handoff/hangzhou/`：杭州交接数据与说明。`handoff/nanjing/public_sources/`：南京开放候选主表、说明、区界与许可；`handoff/nanjing/supplement_20261201/`：既有补检文件。`handoff/xuzhou/`：徐州五区交接数据及城市专题。
-- `stage_hz_xz/`：先前制作的杭州、徐州阶段图和徐州特色点 1 km 统计表，完整三城报告仍引用其中的徐州图。
-- 汇报演示文稿保存在 Spaces，可在那里查看和导出 PPTX。地图数据点和比较图表保留可编辑对象。
+解压交付包后，用浏览器打开根目录的 `index.html`。请保留同级资源目录。图表和点位可离线浏览，高德底图与外部来源链接需要联网。
 
-## 数据口径
+[![西湖周边的游玩与餐饮热点](hangzhou_figures/interactive/3-3.svg)](hangzhou_figures/interactive/3-3.svg)
 
-杭州主表含游玩 122 条、美食 135 条；南京候选表含游玩 246 条、美食 828 条；徐州五区主表含游玩 30 条、美食 60 条。各城来源、区域与选点规则不同，比例只描述各自样本。南京 246 条游玩和 101 条餐饮记录有既有补检标记；其余 727 条餐饮未在该重点补检中覆盖。
+## 杭州专题 · 山水与烟火
+
+杭州专题覆盖 13 个区县，共 211 个游玩点、244 家门店和 42 条路线。[查看专题插图](hangzhou_figures/interactive/) 或在图 3.7 搜索地点。地图之外的九张图都能从网页导出 PNG 和 SVG。
+
+| 图号 | 探索内容 |
+| --- | --- |
+| 3.1–3.3 | 比较区县份额，调整就餐半径，切换西湖热点图的核密度带宽 |
+| 3.4–3.6 | 从游玩类型追踪最近一餐，按榜单筛选风味，按区县比较类别构成 |
+| 3.7–3.8 | 在地图查看附近餐厅，点击共站图中的站名切换线路 |
+| 3.9–3.10 | 选中聚类片区查看地点，沿山脊图移动指针并点击锁定最近门店 |
+
+[![杭州路线共站图](hangzhou_figures/interactive/3-8.svg)](hangzhou_figures/interactive/3-8.svg)
+
+## 数据版本
+
+**第三章与第六章使用不同版本的杭州样本。** 第三章读取 [杭州专题快照](data/hz_chapter.js)，共 455 个点位。第六章和现有报告沿用下表的交接数据。引用图表时请同时注明章节和样本量，路线单独计数。
+
+| 三城比较用表 | 游玩地点 | 美食门店 | 合计 |
+| --- | ---: | ---: | ---: |
+| [杭州](data/hangzhou_poi.json) | 122 | 135 | 257 |
+| [南京](data/nanjing_poi.json) | 246 | 828 | 1,074 |
+| [徐州五区](data/xuzhou_poi.json) | 30 | 60 | 90 |
+
+距离采用球面直线距离。图 3.9 先以 800 米、至少 5 个点进行全市 DBSCAN 聚类，再以 600 米、至少 6 个点细分西湖周边的 82 个点。两级统计包含相同地点，不能相加。
+
+## 四人协作
+
+以 [main](https://github.com/DingZhenV5/city-atlas-web/tree/main) 为共同版本。旧分支 `hqk-comparison-report` 的图册更新已并入主线。已有本地修改时先提交或暂存，再同步。
+
+```bash
+git switch main
+git pull --ff-only origin main
+```
+
+小改动可直接提交到主线。多人同时改入口页或公共脚本时，建议从最新主线开短期分支，通过 PR 合并。提交前打开三个城市和横向比较页，核对数据、图号、交互和导出结果。更新图册后，在干净的项目副本中运行 `python scripts/package_delivery.py`，核验上一级目录生成的交付包后替换仓库内同名文件。
+
+## 文件与复现
+
+- [杭州专题代码](js/hz.js) 和 [专题样式](css/hz.css) 独立维护。运行 `python scripts/hz_standalone.py hangzhou.html` 可从仓库快照生成杭州单页。重新采集后才需要运行 `python scripts/hz_chapter.py 审查目录`，该目录需包含对应版本的 `hangzhou_poi.json` 和 `inputs/routes.json`。
+- [第六章制图说明](compare_figures/README.md) 列出五张比较图的指标和生成命令。
+- [Word 报告](report/杭州南京徐州_文旅资源可视化研究报告.docx) 与 PDF 保留原报告版本。
+- [交接资料](handoff/) 保存各城市的采集说明与来源信息。[三城分析结果](three_city_results/) 保存统计表、输入校验值及南京补检记录。
+
+### 三城数据核查
+
+南京采用开放候选表，保留 1,074 条记录。南京 246 条游玩和 101 条餐饮记录有既有补检标记；其余 727 条餐饮未在该重点补检中覆盖。
 
 三城主结果保留南京原表。敏感性表仅临时去掉补检标记的 30 条疑似重复游玩点和 7 条疑似重复或建议排除的餐饮记录，得到 1,037 条；这不代表其余记录均已核实。南京原点为 WGS84，静态图使用其同版 WGS84 区界；网页显示副本转换为 GCJ-02，并保留原始坐标。转换只解决坐标参考匹配，不能修正原始点位错位。
 
@@ -21,25 +61,25 @@
 
 共同采集覆盖范围未知，行政边界不等同于完整采样边界。徐州 1 km 图只统计交接表内的美食样本，不代表附近全部门店；不同缓冲圈可能重叠。
 
-## 复现
+### 三城统计与报告
 
-本机按用户要求使用 `/Users/whizi/process/.venv/bin/python3.14`。统计和图表依赖 Matplotlib、NumPy；地图边界简化脚本还依赖 Shapely，Word 报告依赖 python-docx。
+统计和图表依赖 Matplotlib、NumPy；地图边界简化脚本还依赖 Shapely，Word 报告依赖 python-docx。
 
 ```bash
-/Users/whizi/process/.venv/bin/python3.14 scripts/audit_nanjing.py
-/Users/whizi/process/.venv/bin/python3.14 scripts/verify_nanjing_key_records.py
-/Users/whizi/process/.venv/bin/python3.14 scripts/prepare_review_data.py
-/Users/whizi/process/.venv/bin/python3.14 scripts/validate_handoff.py data/hangzhou_poi.json data/nanjing_poi.json data/xuzhou_poi.json
-/Users/whizi/process/.venv/bin/python3.14 scripts/build_data.py
-/Users/whizi/process/.venv/bin/python3.14 scripts/three_city_analysis.py
-/Users/whizi/process/.venv/bin/python3.14 scripts/nanjing_figures.py
-/Users/whizi/process/.venv/bin/python3.14 scripts/two_city_analysis.py
-/Users/whizi/process/.venv/bin/python3.14 scripts/build_three_city_report.py
+python scripts/audit_nanjing.py
+python scripts/verify_nanjing_key_records.py
+python scripts/prepare_review_data.py
+python scripts/validate_handoff.py data/hangzhou_poi.json data/nanjing_poi.json data/xuzhou_poi.json
+python scripts/build_data.py
+python scripts/three_city_analysis.py
+python scripts/nanjing_figures.py
+python scripts/two_city_analysis.py
+python scripts/build_three_city_report.py
 ```
 
 `prepare_review_data.py` 不修改交接原件；若网页数据已存在且与即将生成的非样例内容不同，脚本会中止，只有备份并核对后使用 `--force` 才覆盖。`build_data.py` 只读南京与徐州网页数据，默认构建三城，`--two-cities` 可构建先前阶段版。`--require-confirmed` 会拒绝未标记为已确认的数据；南京目前仍是候选数据。
 
-原版 `scripts/plot_figures.py` 写死了样例数字；现在它调用 `three_city_analysis.py` 和 `nanjing_figures.py` 生成当前图表，并同步 `compare_figures/` 中的图 6.1—6.3。旧版基于占位数据的其他比较图被保存在 `compare_figures/旧占位图_仅作参考/`，不能用于提交。报告脚本会核对图表输入 SHA-256，数据变化后应先更新统计图及报告，再同步汇报演示文稿。
+当前比较页使用 `compare_figures/ch6-*`。更新三城数据后运行 `python compare_figures/chapter6.py` 并核对统计表和报告。
 
 ## 署名
 
