@@ -1199,7 +1199,11 @@
       if (selected) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');
     });
-    const isCity = ['hangzhou', 'nanjing', 'xuzhou'].includes(v);
+    const isCity = ['nanjing', 'xuzhou'].includes(v);
+    const hz = v === 'hangzhou';
+    document.getElementById('hz').classList.toggle('on', hz);
+    document.getElementById('version').hidden = hz;
+    if (hz) window.openHangzhou();
     document.getElementById('view-city').classList.toggle('on', isCity);
     document.getElementById('view-compare').classList.toggle('on', v === 'compare');
     document.getElementById('view-method').classList.toggle('on', v === 'method');
