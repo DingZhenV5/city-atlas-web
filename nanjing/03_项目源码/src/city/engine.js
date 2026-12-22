@@ -128,6 +128,7 @@ function visibility(){
  loading=true;setTimeout(()=>{construct(next);loading=false;visibility()},12)
  }}
 function project(x,z,y=0){
+ if(planar)return [W/2+(x-view.x)*scale2D(),focusY()+(z-view.z)*scale2D()]
  let q=v3.set(x,alt(x,z)*exag+y,z).project(cam)
  return q.z<1&&q.z>-1?[(q.x+1)*W/2,(1-q.y)*H/2]:[-1e5,-1e5]
 }
