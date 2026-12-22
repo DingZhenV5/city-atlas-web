@@ -1,4 +1,4 @@
-"""从旅途册当前 data/atlas.js 生成第六章插图。Python 3 + numpy + matplotlib，需安装中文字体。"""
+"""从 data/comparison.js 和 data/atlas.js 区界 生成第六章插图。Python 3 + numpy + matplotlib，需安装中文字体。"""
 from pathlib import Path
 from collections import Counter
 import json
@@ -15,6 +15,10 @@ OUT = Path(__file__).resolve().parent
 source = (OUT.parent / 'data/atlas.js').read_text(encoding='utf-8')
 atlas = json.loads(source.split('window.ATLAS = ', 1)[1].strip().rstrip(';'))
 cities = [next(c for c in atlas['cities'] if c['key'] == k) for k in ['hangzhou','nanjing','xuzhou']]
+snapshot=json.loads((OUT.parent/'data/comparison.js').read_text(encoding='utf8').split('=',1)[1].strip().rstrip(';'))
+for c in cities:
+    c['records']=snapshot[c['key']]
+    assert {r['district'] for r in c['records']} <= {f['properties']['name'] for f in c['geo']['features']}
 ink, sub, grid, paper = '#172B35', '#526975', '#DCE4E5', '#FFFDF9'
 blue, orange, teal, purple = '#246795', '#C65C30', '#247B79', '#735885'
 fonts = {f.name for f in fm.fontManager.ttflist}
@@ -51,7 +55,7 @@ def analyse(c):
     assert all(r['district'] and r['standard_category'] and r['latitude'] and r['longitude'] for r in rs)
     pc,fc=[Counter(r['district'] for r in k) for k in (p,f)]
     gap={d:100*(pc[d]/len(p)-fc[d]/len(f)) for d in sorted(pc.keys()|fc.keys())}
-    a,b=[np.radians([[r['longitude'],r['latitude']] for r in k]) for k in (p,f)]
+    a,b=[np.radians([[r['longitude'],r['latitude']] for r in k if r['distance_ok']]) for k in (p,f)]
     dx,dy=np.moveaxis(a[:,None,:]-b[None,:,:],-1,0)
     d=12742.0176*np.arcsin(np.sqrt(np.sin(dy/2)**2+np.cos(a[:,1,None])*np.cos(b[:,1])*np.sin(dx/2)**2))
     c.update(p=p,f=f,pc=pc,fc=fc,gap=gap,tv=sum(map(abs,gap.values()))/2,dist=[d.min(1),d.min(0)])
@@ -67,11 +71,11 @@ def composition():
     label(ax,774,23,'三城合计',11,sub,'right')
     line(ax,16,43,782,43)
     # 城市块间留空。左侧标签独立排列，窄流带仍按原始记录数绘制。
-    starts=[77,159,427-len(cities[2]["records"])*unit]
+    starts=[77+20*i+unit*sum(len(t['records']) for t in cities[:i]) for i in range(3)]
     ends=[72,427-totals[1]*unit]
     for i,(c,y) in enumerate(zip(cities,starts)):
         n=len(c['records'])
-        lab=[105,276,407][i]
+        lab=y+n*unit/2
         label(ax,16,lab-12,c['city'],15,ink,strong=True)
         label(ax,16,lab+13,f'{n:,} 条',10.6,sub)
         for j,(k,col) in enumerate(zip(('p','f'),(blue,orange))):
@@ -92,8 +96,8 @@ def profile():
     fig,ax=canvas(461)
     panels=[('p','游玩地点',['历史文化','自然景观','博物馆与展览','公园与休闲','商业与娱乐'],
              [blue,teal,'#9581AC','#8BB6AB','#D19D4E']),
-            ('f','美食门店',['正餐门店','小吃门店','饮品甜品门店','其他餐饮门店'],
-             ['#A34B2D','#DD8552','#E6B45B','#947E9B'])]
+            ('f','美食门店',['正餐门店','小吃门店','饮品甜品门店','其他餐饮门店','未分类'],
+             ['#A34B2D','#DD8552','#E6B45B','#947E9B','#9CA9AD'])]
     for j,(k,title,cats,colors) in enumerate(panels):
         x=12+400*j
         label(ax,x+4,23,title,13,colors[0],strong=True)
@@ -119,37 +123,32 @@ def profile():
             rect(ax,x+5,y-6,12,12,col)
             label(ax,x+24,y,cat.replace('门店',''),10.3)
             for i,c in enumerate(cities):
-                skip=i==0 and j and z>=2
+                skip=i==0 and j and z in (2,3)
                 val=based[i][cat]/len(c[k])
                 label(ax,x+153+89*i,y,'未单列' if skip else f'{val:.1%}',10.4,sub if skip else ink,'center',val==max(based[i].values())/len(c[k]))
     line(ax,399,10,399,445,'#E5DED4')
     save(fig,'ch6-profile')
 
 def districts():
-    fig,ax=canvas(485)
+    fig,ax=canvas(514)
     label(ax,400,21,'美食份额较高       ←       0       →       游玩份额较高',11.3,sub,'center')
     for i,c in enumerate(cities):
         x=6+i*265
         label(ax,x+8,66,c['city'],14,ink,strong=True)
         label(ax,x+251,66,f"总变差  {c['tv']:.1f}%",10.5,sub,'right')
         line(ax,x+8,88,x+253,88)
-        gap=sorted(c['gap'].items(),key=lambda kv:-kv[1]); zero=x+139
+        gap=sorted(c['gap'].items(),key=lambda kv:-kv[1]); zero=x+144
         for z in (-10,0,10):
-            pos=zero+z*4.7
+            pos=zero+z*2.75
             line(ax,pos,123,pos,123+len(gap)*29,sub if z==0 else grid,.8 if z==0 else .5)
             label(ax,pos,106,str(z) if z<=0 else '+10',9.5,sub,'center')
         for j,(district,value) in enumerate(gap):
             y=137+j*29
             col=orange if value<0 else blue if value>0 else sub
             label(ax,x+7,y,district,9.8,ink)
-            w=value*4.7
+            w=value*2.75
             rect(ax,zero+min(w,0),y-7,abs(w),14,col)
             label(ax,zero+w+(5 if w>=0 else -5),y,f'{value:+.1f}' if value else '0.0',9.6,col,'left' if w>=0 else 'right',True)
-        if i==2:
-            label(ax,x+7,321,'云龙区',11.5,ink,strong=True)
-            label(ax,x+7,349,f"游玩  {c['pc']['云龙区']} / {len(c['p'])}     美食  {c['fc']['云龙区']} / {len(c['f'])}",10.6,sub)
-            label(ax,x+7,375,f"美食份额高出 {-c['gap']['云龙区']:.1f} 个百分点",10.4,orange)
-            line(ax,x+7,301,x+250,301)
     save(fig,'ch6-districts')
 
 def proximity():
@@ -159,6 +158,7 @@ def proximity():
     for i,c in enumerate(cities):
         x=53+i*259
         label(ax,x,65,c['city'],13,ink,strong=True)
+        label(ax,x+205,65,'起点 %d / %d'%tuple(map(len,c['dist'])),9.5,sub,'right')
         for v in [0,25,50,75,100]:
             y=263-1.72*v
             line(ax,x,y,x+205,y,grid,.65)

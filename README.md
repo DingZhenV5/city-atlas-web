@@ -2,7 +2,7 @@
 
 来到一座城市，可以去哪里玩，沿途又能吃到什么？图册把游玩地点、特色餐厅和游览路线放在同一张地图上，并从区县分布、品类构成和就餐距离三个角度比较三座城市。
 
-**[下载交付包](https://github.com/DingZhenV5/city-atlas-web/raw/refs/heads/main/三城文旅资源可视化_交付包.zip)** · [研究报告](report/杭州南京徐州_文旅资源可视化研究报告.pdf) · [三城比较图](compare_figures/) · [杭州去哪儿地图](https://dingzhenv5.github.io/hangzhou-atlas/)
+**[下载交付包](https://github.com/DingZhenV5/city-atlas-web/raw/refs/heads/main/三城文旅资源可视化_交付包.zip)** · [下载杭州、横向比较与南京插图包](https://github.com/DingZhenV5/city-atlas-web/raw/refs/heads/main/atlas-figures.zip) · [研究报告](report/杭州南京徐州_文旅资源可视化研究报告.pdf) · [三城比较图](compare_figures/) · [杭州去哪儿地图](https://dingzhenv5.github.io/hangzhou-atlas/)
 
 解压交付包后，用浏览器打开根目录的 `index.html`。请保留同级资源目录。图表和点位可离线浏览，高德底图与外部来源链接需要联网。
 
@@ -12,7 +12,7 @@
 
 [打开三维地图](https://ys-do-better.github.io/nanjing/jinling/) · [九张交互统计图](https://ys-do-better.github.io/nanjing/jinling/#stats) · [南京专题目录与复算说明](nanjing/) · [下载图表](nanjing/02_网页与录屏/三组专题图/)
 
-解压交付包后打开首页“南京”即可使用新版专题。专题收录 195 个游玩地点、202 家门店，另附 42 条公开路线。下方三城横向比较使用独立的原版南京样本，复现入口为 `index.html#nanjing-compare`。
+解压交付包后打开首页“南京”即可使用新版专题。专题收录 195 个游玩地点、202 家门店，另附 42 条公开路线。第六章使用同一批点位。历史版南京开放样本入口为 `index.html#nanjing-compare`。
 
 [![南京景食交织](nanjing/02_网页与录屏/三组专题图/03_景食交织_空间关联.png)](nanjing/02_网页与录屏/三组专题图/03_景食交织_空间关联.svg)
 
@@ -31,13 +31,13 @@
 
 ## 数据版本
 
-**第三章与第六章使用不同版本的杭州样本。** 第三章读取 [杭州专题快照](data/hz_chapter.js)，共 455 个点位。第六章和现有报告沿用下表的交接数据。引用图表时请同时注明章节和样本量，路线单独计数。
+第六章共 1,005 个点位。[三城比较明细](data/comparison.csv) 记录原编号、类别、区县、坐标及是否纳入距离计算。现有 Word、PDF 与徐州第五章保留早期交接版本。
 
-| 三城比较用表 | 游玩地点 | 美食门店 | 合计 |
+| 数据来源 | 游玩 | 美食 | 合计 |
 | --- | ---: | ---: | ---: |
-| [杭州](data/hangzhou_poi.json) | 122 | 135 | 257 |
-| [南京](data/nanjing_poi.json) | 246 | 828 | 1,074 |
-| [徐州五区](data/xuzhou_poi.json) | 30 | 60 | 90 |
+| [杭州专题](data/hz_chapter.js) | 211 | 244 | 455 |
+| [南京金陵四景](nanjing/04_研究数据/01_点位与核验/) | 195 | 202 | 397 |
+| [徐州十区县市](data/xuzhou_comparison.json) | 59 | 94 | 153 |
 
 距离采用球面直线距离。图 3.9 先以 800 米、至少 5 个点进行全市 DBSCAN 聚类，再以 600 米、至少 6 个点细分西湖周边的 82 个点。两级统计包含相同地点，不能相加。
 
@@ -59,7 +59,7 @@ git pull --ff-only origin main
 - [Word 报告](report/杭州南京徐州_文旅资源可视化研究报告.docx) 与 PDF 保留原报告版本。
 - [交接资料](handoff/) 保存各城市的采集说明与来源信息。[三城分析结果](three_city_results/) 保存统计表、输入校验值及南京补检记录。
 
-### 三城数据核查
+### 早期交接数据核查（报告版）
 
 南京采用开放候选表，保留 1,074 条记录。南京 246 条游玩和 101 条餐饮记录有既有补检标记；其余 727 条餐饮未在该重点补检中覆盖。
 
