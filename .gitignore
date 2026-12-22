@@ -1,3 +1,6 @@
 
 __pycache__/
 *.pyc
+
+/nanjing/03_项目源码/dist/
+/nanjing/04_研究数据/01_点位与核验/复算/南京坐标交付/

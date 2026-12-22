@@ -6,12 +6,12 @@ ROOT=Path(__file__).resolve().parent.parent
 DEST=ROOT.parent/'三城文旅资源可视化_交付包.zip'
 if DEST.exists():
  raise FileExistsError(f'交付包已存在，请先备份或改名：{DEST}')
-roots=['README.md','index.html','css','js','lib','data','geo','raw','handoff','scripts','hangzhou_figures','three_city_results']
+roots=['nanjing','README.md','index.html','css','js','lib','data','geo','raw','handoff','scripts','hangzhou_figures','three_city_results']
 files=[]
 for name in roots:
  p=ROOT/name
  if p.is_file():files.append(p)
- elif p.is_dir():files.extend(x for x in p.rglob('*') if x.is_file() and '__pycache__' not in x.parts and x.suffix!='.pyc')
+ elif p.is_dir():files.extend(x for x in p.rglob('*') if x.is_file() and x.name!='.DS_Store' and not {'dist','南京坐标交付'}.intersection(x.parts) and '__pycache__' not in x.parts and x.suffix!='.pyc')
 for name in ['杭州南京徐州_文旅资源可视化研究报告.docx','杭州南京徐州_文旅资源可视化研究报告.pdf']:
  files.append(ROOT/'report'/name)
 for name in ['图5-4_徐州周边美食样本.png','图5-4_徐州周边美食样本.svg','表5-4_徐州特色点1公里样本数.csv','输入版本与校验值.csv']:

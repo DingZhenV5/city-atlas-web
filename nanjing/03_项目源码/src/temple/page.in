@@ -1,0 +1,103 @@
+<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>一塔三时 · 灯火｜南京大报恩寺</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10262c;color:#fff5dc;font:15px/1.7 -apple-system,"PingFang SC",sans-serif;--g:#f3cb83;--s:"Songti SC","STSong","Noto Serif CJK SC",serif}
+button{border:0;color:inherit;font:inherit;background:none;cursor:pointer;padding:6px 12px;border-radius:4px;transition:background .25s}button:hover,button[aria-pressed=true]{background:#efc67827;color:var(--g)}button:focus-visible,input:focus-visible{outline:2px solid var(--g)}main{height:calc(100dvh - 137px);position:relative;overflow:hidden;min-height:440px;background:radial-gradient(circle at 76% 44%,#fff7d2 0 3.7%,#ffdf9d99 3.9%,transparent 20%),linear-gradient(#346075,#9dbabe 36%,#f3dbb0 64%,#32515a)}
+#mount{position:absolute;inset:0;width:100%;height:100%}#scene{touch-action:none;position:absolute;inset:0 0 0 20%;cursor:grab}#scene:active{cursor:grabbing}
+#scene canvas{display:block;width:100%;height:100%}main:after{content:"";pointer-events:none;position:absolute;inset:0;background:linear-gradient(90deg,#0b2028 0%,#0b222af0 17%,#10272f99 30%,transparent 46%),linear-gradient(#091e2c70,transparent 17%,transparent 81%,#10262cbb)}
+header,article,aside,#scale{position:absolute;z-index:2}header{top:4%;left:4%;right:3%;display:flex;align-items:center;gap:14px;font-family:var(--s);letter-spacing:.18em;pointer-events:none}header b{font-size:clamp(22px,2.4vw,40px);font-weight:500}header i{font:15px var(--s);padding:3px 4px;background:#ad4831;border:1px solid #e99267;writing-mode:vertical-rl}header button{margin-left:auto;border:1px solid #ffefd177;letter-spacing:.1em;pointer-events:auto;background:#10262c77;font:14px sans-serif}
+article{left:4%;top:49%;transform:translateY(-45%);width:24%;max-width:340px}#date{color:var(--g);letter-spacing:.16em;font:18px var(--s)}h1{font:500 clamp(29px,3.6vw,62px)/1.3 var(--s);letter-spacing:.12em;margin:14px 0 22px}#info{line-height:2;min-height:6em;color:#f1eddf;font-size:clamp(14px,1.2vw,18px);text-align:justify}#num{font:24px var(--s);border-top:1px solid #dfc59555;padding-top:18px;color:var(--g);margin:21px 0}#note{color:#cdcec7;font-size:13px;letter-spacing:.03em}
+aside{bottom:5%;right:3%;display:flex;gap:4px;padding:4px;background:#0c212bce;border:1px solid #e4e0d046;border-radius:6px;font-size:14px}#scale{left:4%;bottom:5%;color:#ccdad9;font-size:13px}footer{display:flex;align-items:center;gap:3%;padding:18px 4%;height:137px;border-top:1px solid #edd3a532;background:linear-gradient(135deg,#122d35,#0b1c24)}
+#play{border:1px solid var(--g);font-size:15px;background:#f1cd90;color:#182a2c;min-width:112px;padding:10px 14px}#play:hover{background:#ffdfa7}#track{flex:1;position:relative}nav{display:grid;grid-template-columns:repeat(6,1fr);gap:5px}nav button{color:#b9cdcb;font:17px var(--s);letter-spacing:.12em}nav button span{display:block;font:12px system-ui;letter-spacing:.07em;opacity:.84;margin-top:5px}
+input{appearance:none;width:100%;margin:0;height:22px;background:linear-gradient(to right,var(--g) var(--p),#ffffff45 var(--p)) center / 100% 2px no-repeat;cursor:ew-resize}input::-webkit-slider-thumb{appearance:none;width:14px;height:14px;border-radius:50%;border:2px solid #fff2c8;background:#d99842;box-shadow:0 0 0 5px #eac68822}dialog{background:#132e34;color:#ede6d6;border:1px solid #987b4a;width:min(570px,93vw);padding:26px;line-height:1.9}dialog::backdrop{background:#031016b8}dialog button{float:right;border:1px solid #ffffff55}dialog a{color:var(--g)}dialog h2{font-family:var(--s);margin:0}dialog li{margin:8px 0}dialog ul{padding-left:20px}#err{position:absolute;top:40%;left:36%;background:#11262b;z-index:6}
+@media(max-width:940px){article{width:29%}#scale{display:none}#num{font-size:19px}aside{font-size:13px}nav button{padding:5px}}
+@media(max-width:700px){
+main{height:calc(100dvh - 147px);min-height:525px}header{top:1.4%;gap:6px;font-size:11px}header b{font-size:20px}header i{font-size:11px}header button{font-size:12px;padding:5px 8px}#scene{inset:6% 0 175px}main:after{background:linear-gradient(#10262c88,transparent 12%,transparent 53%,#10262c 77%)}article{left:5%;right:5%;top:auto;bottom:5px;width:auto;max-width:none;transform:none;height:143px}#date{font-size:13px;letter-spacing:.05em}h1{font-size:24px;margin:3px 0}#info{min-height:0;line-height:1.6;font-size:13px;margin:6px 0}#num{position:absolute;right:0;top:29px;border:none;padding:0;margin:0;font-size:16px}#note{font-size:11px}aside{bottom:154px;left:50%;right:auto;transform:translateX(-50%);white-space:nowrap;font-size:12px;padding:1px}aside button{padding:5px 10px}footer{display:grid;gap:3px;height:147px;padding:10px 3%}#play{padding:5px;font-size:14px;justify-self:center}nav{gap:0}nav button{font-size:14px;letter-spacing:0}nav button span{font-size:10px;letter-spacing:0}#track{min-width:0}}
+main[data-state=pit]{background:radial-gradient(ellipse at 60% 50%,#705e49,#0d222b 70%)}
+main[data-state=pit] #mount{opacity:.06}
+main[data-state=pair]{background:linear-gradient(#294754,#7d9fa4 50%,#f0d8a5)}
+@media(max-width:700px){#num{font-size:14px}#info{font-size:12.5px}article{bottom:1px}#date{font-size:12px}}
+section{text-align:center}section div{display:flex;justify-content:space-between;font-size:13px;color:#d8ceb7}section div button{padding:4px 8px}
+@media(max-width:700px){section{display:flex;align-items:center;justify-content:center;gap:12px}section div{gap:7px}}
+#marks{position:absolute;inset:0 0 0 20%;z-index:2;pointer-events:none;overflow:hidden}
+ #marks button{position:absolute;transform:translate(-50%,-100%);pointer-events:auto;color:#ffe7b4;background:#10242de8;border:1px solid #ccad6eaa;font-size:13px;font-family:var(--s);padding:3px 8px;white-space:nowrap}
+ #marks button:after{content:"";display:block;position:absolute;left:50%;width:1px;height:18px;background:var(--g);top:100%}
+ #marks button:hover{background:#823e28}
+ #guide{position:absolute;z-index:3;right:3%;top:14%;background:#122c32d9;border:1px solid #ffe4ad66;border-radius:4px;color:var(--g)}
+ #guide button{font-size:14px}
+ #guide button:first-child,#guide button:last-child{font:22px Georgia}
+ main[data-state=court]{background:linear-gradient(158deg,#12323c,#657f7e 50%,#c1b99f)}
+ main[data-state=court] #mount{opacity:.25}
+ main[data-state=court]:after{background:linear-gradient(90deg,#091e27 0%,#0f2530ed 15%,#0e252b9e 28%,transparent 43%)}
+ #info{min-height:5em}#num{font-size:clamp(15px,1.53vw,24px)}
+ @media(max-width:700px){
+ #marks{inset:6% 0 175px}#marks button{font-size:11px;padding:3px 5px}
+ #guide{top:8%;right:4%}#guide button{font-size:12px;padding:3px 9px}
+ aside button{padding:5px 8px}#num{font-size:12px;margin:0}#info{min-height:0}
+ main[data-state=court]:after{background:linear-gradient(#10262c88,transparent 12%,transparent 55%,#10262c 77%)}
+ }
+ #raking{position:absolute;right:3%;top:14%;z-index:3;line-height:30px;color:var(--g);background:#10262ce6;border:1px solid #e4e0d052;border-radius:5px;font-size:13px;padding:4px 9px}
+ #light{vertical-align:middle;width:118px;margin:0 10px;--p:69%}#plain{padding:3px 8px}
+ #marks button:after{height:var(--lead,18px)}
+ @media(max-width:700px){#raking{top:8%;font-size:12px;padding:0 5px}#light{width:85px}#marks button{font-family:sans-serif}}
+ #sky{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+ #moon{position:absolute;top:24%;left:78%;width:clamp(32px,4.25vw,78px);aspect-ratio:1;border-radius:50%;opacity:var(--moon);background:radial-gradient(circle at 30% 35%,#fffade,#e6ddba);box-shadow:0 0 30px #f8e5c18a,0 0 90px #d4dcec88}
+ #actions{margin-left:auto;display:flex;gap:7px;letter-spacing:0;pointer-events:auto}
+ #actions button,#ref{margin:0;font-size:14px;letter-spacing:.025em;line-height:1.6;background:#081d2dd9;border:1px solid #98a39e77}
+ #actions #walk,#actions #leave,#tour{background:#edce91;color:#1d2b31;border-color:#ffe3af}
+ #actions button:hover,#ref:hover{filter:brightness(1.17)}
+ #hud,#leave,.walking #walk,.walking article,.walking aside,.walking footer,.walking #scale,.walking #raking,.walking #guide,.walking #marks{display:none}
+ .walking main{height:100dvh;min-height:0}
+ .walking #scene{inset:0}
+ .walking main:after{background:linear-gradient(#06101a99,transparent 18%,transparent 76%,#03101cb0)}
+ .walking #hud,.walking #leave{display:block}
+ #hud>div{position:absolute;z-index:3}
+ #locator,#walktip,#pad,#walkbar{border:1px solid #ffe6ad40;background:#07131ed6;border-radius:8px}
+ #locator{top:15%;left:3%;padding:12px;text-align:center;color:#e9e5d7;pointer-events:none;font-size:12px}
+ #where{font:20px var(--s);letter-spacing:.09em;color:var(--g)}#map{display:block;width:105px;height:auto;margin-top:6px}
+ #walktip{right:3%;top:14%;padding:6px 10px;font-size:12px;pointer-events:none}
+ #walkbar{bottom:5%;left:50%;transform:translateX(-50%);padding:6px;white-space:nowrap;display:flex;align-items:center;gap:6px}
+ #pad{left:3%;bottom:5%;display:grid;grid-template-columns:repeat(3,44px);padding:6px;touch-action:none;user-select:none;-webkit-user-select:none}
+ #pad button{font-size:21px;line-height:32px;touch-action:none;color:var(--g)}
+ #pad button:active{background:#f6d08659}#pad button:first-child{grid-column:2}#pad button:nth-child(2){grid-column:1}
+ @media(max-width:940px){header span{display:none}#walkbar button{padding:6px 8px;font-size:13px}}
+ @media(max-width:700px){
+ header{gap:4px;left:2%;right:2%}#actions{gap:3px}header i,header span{display:none}header b{font-size:17px;letter-spacing:.04em}
+ #actions button,#ref{padding:4px 6px;font-size:11px;letter-spacing:0}
+ #locator{top:10%;padding:6px;font-size:10px}#map{width:64px}#where{font-size:15px}
+ #walkbar{bottom:2%;gap:3px;padding:4px}#walkbar button{padding:6px 5px;font-size:12px}
+ #pad{bottom:13%}#walktip{top:10%;font-size:0;padding:5px 8px}#walktip:after{content:"按住方向键移动 · 滑动环顾";font-size:11px}
+ }
+ @media(max-height:510px){#map,#walktip{display:none}#locator{top:22%}#pad{grid-template-columns:repeat(3,36px);bottom:5%}#walkbar{left:auto;right:2%;transform:none}}
+ </style>
+<main><canvas id="mount" width="1800" height="900"></canvas><canvas id="sky" width="1800" height="900"></canvas><div id="moon"></div><div id="scene" aria-label="可拖动旋转的三维场景"></div>
+<header><i>金陵</i><b>一塔三时</b> <span>南京 · 大报恩寺</span><div id="actions"><button id="walk">入寺漫游</button><button id="leave">退出漫游</button><button id="dusk">☀ 日景</button><button id="relight">重燃</button></div><button id="ref">史料与建模 ↗</button></header>
+<article><div id="date"></div><h1 id="head"></h1><p id="info"></p><div id="num"></div><div id="note">分期演示 · 工序与倒塌过程为艺术示意</div></article>
+<aside><button id="full">全景</button><button id="court">寺院</button><button id="glaze">釉面</button><button id="detail">檐下</button><button id="spire">塔刹</button><button id="compare">古今同尺</button></aside>
+<div id="raking" hidden><label for="light">侧光</label><input id="light" min="-95" max="95" value="36" type="range" aria-label="日光方位"><button id="plain">关贴图</button></div>
+<div id="marks" hidden></div>
+ <div id="guide" hidden><button id="prev" aria-label="上一处">‹</button><button id="overview">全院鸟瞰</button><button id="next" aria-label="下一处">›</button></div>
+ <div id="hud">
+ <div id="locator"><strong id="where"></strong><div id="meters"></div><canvas id="map" width="256" height="422" aria-label="寺院步行位置图"></canvas></div>
+ <div id="walktip">WASD 行走　拖动环顾　方向键转向　Esc 退出</div>
+ <div id="walkbar"><button id="tour">自动导览</button><div id="stops"></div></div>
+ <div id="pad"><button data-key="KeyW" aria-label="前进">↑</button><button data-key="KeyA" aria-label="左移">←</button><button data-key="KeyS" aria-label="后退">↓</button><button data-key="KeyD" aria-label="右移">→</button></div>
+ </div>
+<div id="scale">拖动旋转　滚轮缩放　空格播放或暂停</div><div id="err" hidden>请使用支持 WebGL 的浏览器打开。</div></main>
+<footer><section><button id="play">▶ 播放全程</button><div><button id="replay" aria-label="从头播放">↺ 重播</button><button id="speed" title="切换播放速度">1×</button></div></section><div id="track"><input type="range" id="time" aria-label="历史分期进度" min="0" max="60" value="0" step=".01"><nav></nav></div></footer>
+<dialog id="refs"><button onclick="this.parentNode.close()">关闭</button><h2>史料与建模</h2>
+<p>本作根据公开文字、复原影像与实景照片自行编程建模。两塔以塔基为共同零点，高度取公开资料，部分殿宇采用公开尺度，其余开间、屋顶、院落间距及南区排布为示意。材质按实物照片手工设定釉色与纹理参数，程序生成色彩、法线、粗糙度与金属度贴图。未使用官方模型或测绘点云。</p>
+<p>燃灯采用<a href="https://www.ctdsb.net/c1664_202306/1798364.html">《江苏文库》介绍《金陵大报恩寺塔志》的报道</a>中 146 盏的说法。另有<a href="https://art.people.com.cn/GB/n1/2018/0207/c226026-29810511.html">144 盏</a>和<a href="https://news.sina.com.cn/c/2010-06-12/122020465165.shtml">140 盏</a>的记述。九层八面各设一对灯，首层门旁再设两盏。位置、点亮顺序、院内灯具与行走路线均为创作设计。史料记有昼夜长明，日夜对比用于展示光照差异。</p>
+<p>入寺后可以自由行走或选择自动导览，点底栏地名可到达相应位置。自动导览从主路线最近点继续，移动或拖动会暂停。行走高度与地图距离基于模型，主要开放北区院落。</p><ul>
+<li><a href="https://njmuseumadmin.com/en/Article/show_kg/id/62">南京市博物总馆 · 北区考古发掘</a> · 中轴次序、两座御碑亭和廊庑遗迹。</li>
+<li><a href="https://news.sina.com.cn/o/2009-05-18/073815641400s.shtml">考古现场访谈</a> · 大殿尺度。<a href="https://jg-static.eeo.com.cn/article/info?id=c2106e6976a740bbbd54f01b42dc3acc">经济观察报访古</a> · 西向格局、天王殿台基与南北分区。</li>
+<li><a href="https://www.sxdaily.com.cn/2025-04/30/content_11160865.html">现代快报 · 回归的釉砖</a> · 白釉瓷砖及彩釉构件。细微开片、基色与磨损为美术推测。</li>
+<li><a href="https://www.ourjiangsu.com/a/20230611/1686441148845.shtml">央视复原影像与琉璃实物</a> · 塔身收分、白墙、彩釉风格及 1856 年毁于战火的记载。</li>
+<li><a href="https://www.njmuseumadmin.com/en/Antique/antishow/id/143">南京市博物总馆</a> · 八面九层、塔高约 78 米及琉璃构件。</li>
+<li><a href="https://paper.people.com.cn/rmrbhwb/pad/content/202512/09/content_30119212.html">人民日报海外版</a> · 敕建、相轮、铁索与风铃。<a href="https://tour.jschina.com.cn/lyzx/202312/t20231205_3328578.shtml">中国江苏网</a> · 寺院营建年代。</li>
+<li><a href="https://news.seu.edu.cn/2015/1221/c5485a139226/page.htm">东大转载的考古与工程报道</a> · 宋代长干寺地宫、现代塔高和材料。<a href="https://www.seu.edu.cn/2015/1217/c124a138723/page.htm">东南大学</a> · 保护设计与方案调整。</li>
+<li><a href="https://you.ctrip.com/sight/nanjing9/1790736.html">景区实景照片</a> · 现代塔玻璃翼片、层间挑台与塔顶轮廓。</li></ul>
+<p>时间轴按叙事分段，时长不代表年份跨度。施工顺序、碎块轨迹与烟尘属于动画设计。现代保护塔为新建建筑。点击分期可跳转，拖动进度条可回看。外部资料需联网阅读。</p></dialog>
+<script>LIBRARY</script>
+<script>try{
+PROGRAM
+}catch(e){document.getElementById('err').hidden=false;throw e}</script></html>

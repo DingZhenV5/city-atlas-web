@@ -217,3 +217,18 @@ table.tbl { border-collapse: collapse; width: 100%; font-size: 12.5px; }
   .cmp-grid .card, .method-grid .card { overflow-x: auto; }
   .tbl { min-width: 620px; }
 }
+
+/* 南京独立专题 */
+.nj-intro,.nj-actions {display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.nj-intro {justify-content:space-between;margin-bottom:16px}
+.nj-intro h2,.nj-intro p {margin:0}
+.nj-intro p,#nj-atlas>p {color:var(--sub);margin-top:6px}
+#nj-full {color:white;background:var(--play);padding:8px 15px;text-decoration:none;border-radius:5px}
+#nj-map {display:block;width:100%;height:clamp(630px,80vh,1020px);border:0;border-radius:8px;background:#091f2d}
+.nj-sheets {display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
+.nj-sheets img {display:block;width:100%;margin:6px 0}
+@media(max-width:780px){
+ .nj-sheets {grid-template-columns:1fr}
+ #nj-map {height:83dvh;min-height:500px}
+ .nj-intro h2 {font-size:20px}
+}

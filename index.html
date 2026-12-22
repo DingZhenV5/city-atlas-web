@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>三城文旅图册 · 杭州 南京 徐州</title>
 <link rel="stylesheet" href="lib/leaflet.css">
-<link rel="stylesheet" href="css/style.css?v=atlas-interaction-1">
+<link rel="stylesheet" href="css/style.css?v=nj8610aa8">
 <style>
   .cmp-sources { margin-bottom:16px; padding:10px 18px; font-size:13px; }
   #view-compare summary { color:var(--play); cursor:pointer; font-weight:600; }
@@ -46,8 +46,26 @@
 
 <main>
   <section id="hz" class="view" aria-label="杭州专题"></section>
+  <section class="view" id="nj-atlas" aria-label="南京专题">
+    <div class="nj-intro">
+      <div><h2>金陵四景 · 南京文旅三维图谱</h2>
+      <p>闫石　195 处游玩地点 · 202 家餐饮门店 · 42 条公开路线</p></div>
+      <div class="nj-actions">
+        <a id="nj-full" href="nanjing/02_网页与录屏/金陵四景·城境.html" target="_blank" rel="noopener">独立打开 ↗</a>
+        <a href="#nanjing-compare">查看三城比较样本</a>
+      </div>
+    </div>
+    <iframe id="nj-map" title="南京三维沙盘、九张统计图与大报恩寺漫游" allowfullscreen></iframe>
+    <p>点击沙盘顶部的“统计分析”探索三个专题。距离分析保留 195 家门店，排除 7 家仅定位到街区的记录。横向比较沿用原版 1,074 条开放地点样本。</p>
+    <div class="nj-sheets">
+      <a href="nanjing/02_网页与录屏/三组专题图/01_金陵城势_空间格局.svg"><img loading="lazy" src="nanjing/02_网页与录屏/三组专题图/01_金陵城势_空间格局.png" alt="金陵城势 · 空间格局">金陵城势 · 空间格局 ↗</a>
+      <a href="nanjing/02_网页与录屏/三组专题图/02_金陵百味_餐饮结构.svg"><img loading="lazy" src="nanjing/02_网页与录屏/三组专题图/02_金陵百味_餐饮结构.png" alt="金陵百味 · 餐饮结构">金陵百味 · 餐饮结构 ↗</a>
+      <a href="nanjing/02_网页与录屏/三组专题图/03_景食交织_空间关联.svg"><img loading="lazy" src="nanjing/02_网页与录屏/三组专题图/03_景食交织_空间关联.png" alt="景食交织 · 空间关联">景食交织 · 空间关联 ↗</a>
+    </div>
+  </section>
   <!-- ============ 城市专题（第 3–5 章共用模板） ============ -->
   <section id="view-city" class="view">
+    <p id="nj-return" hidden><a href="#nanjing">← 返回金陵四景</a>　此页为三城比较使用的南京开放地点样本，共 1,074 条。</p>
     <div class="city-head">
       <div>
         <div class="eyebrow" id="city-chapter"></div>
@@ -225,6 +243,6 @@
 <script src="js/charts.js?v=hide-empty-categories"></script>
 <script src="data/hz_chapter.js?v=1217b"></script>
 <script src="js/hz.js?v=1217d"></script>
-<script src="js/app.js?v=hz456"></script>
+<script src="js/app.js?v=nj8610aa8"></script>
 </body>
 </html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang="zh"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>金陵四景 · 景食坐标合图</title>
+<style>
+*{box-sizing:border-box}body{background:#f8f5ed;color:#143834;font:15px/1.6 system-ui;margin:0}main{max-width:1320px;margin:auto;padding:2% 4%}h1,h2,b{font-family:Georgia,'Songti SC',serif;margin:0}h1{font-size:clamp(24px,3vw,40px)}h2{font-size:21px}b{font-size:26px}header,nav,.line{display:flex;align-items:center;flex-wrap:wrap;gap:10px}header,.line{justify-content:space-between}nav{margin:16px 0}button,select,input{font:inherit;padding:6px 11px;background:#fffef9;color:inherit;border:1px solid #bfcac2;border-radius:6px;max-width:100%}button,select{cursor:pointer}button:hover{background:#e0efe7}#bao{background:#174c46;color:white}small,footer{font-size:13px;color:#536761}section,aside{padding:15px;background:#fffef9;border:1px solid #d6dbd1;border-radius:10px;min-width:0}article{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(310px,1fr);gap:14px}canvas{width:100%;height:56vh;min-height:390px;background:#edf2ec;display:block;cursor:crosshair;touch-action:none;margin:10px 0;border-radius:6px}#detail{padding:8px 0 14px;border-bottom:2px solid #174c46;min-height:182px}#list{height:34vh;overflow:auto}#list button{border:none;border-top:1px solid #e1e3da;text-align:left;display:block;width:100%;font-size:14px}a{color:#11685c}footer{margin-top:14px}#legend{display:flex;align-items:center;gap:16px;flex-wrap:wrap}#legend span:first-child{color:#9d4222}#legend span:nth-child(2){color:#12635f}#counts{display:flex;gap:20px;align-items:center}.active{background:#e8f0e8}#sub{margin:10px 0 5px}@media(max-width:790px){article{grid-template-columns:1fr}main{padding:14px 3%}section,aside{padding:9px}canvas{height:46vh;min-height:300px}#counts{gap:10px}nav{gap:6px}button,input,select{font-size:14px}#legend{gap:7px}}
+</style>
+<main><header><div><small>金陵四景　／　南京 · 闫石　 2026.12.19</small><h1>景点与美食 <span style="color:#ac512c">·</span> 坐标合图</h1></div><div id="counts"></div></header>
+<nav><button id="bao">看大报恩寺周边</button><select id="scope" aria-label="图层"><option>景点与门店</option><option>仅门店</option><option>仅景点</option><option>本轮新增门店</option></select><select id="district" aria-label="区县"><option value="">全部区县</option></select><input id="search" placeholder="查店名、景点或编号" aria-label="检索"><label><input id="strict" type="checkbox">排除街区参考点</label><button id="reset">重置</button></nav>
+<article><section><div class="line"><div id="legend"><span>● 门店</span><span>◆ 景点</span><span>○ 街区参考</span></div><div><button id="minus">−</button> <button id="plus">＋</button> <button id="fit">全览</button></div></div><canvas id="map" aria-label="可缩放的南京11区坐标核验图"></canvas><small>向上为北 · WGS84 近似投影。拖动平移，滚轮缩放。点击密集点可在列表中逐一查看。</small></section>
+<aside><div id="detail"></div><div class="line" id="sub"><strong id="head"></strong><button id="back">筛选结果</button></div><div id="list"></div></aside></article>
+<footer>只显示已匹配的门店和景点代表点。周边距离按代表点直线估算，未计步行路网与入口。门店样本来自高德、大众点评与携程，地址与营业信息可能变化。区界来自 Overture Maps Foundation 及 <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap 贡献者</a>，仅供课程核查。</footer></main>
+<script>
+const [all,D]=DATAHERE,$=s=>document.getElementById(s),C=$('map'),ctx=C.getContext('2d'),esc=s=>String(s||'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),X=x=>(x-118.78)*94.36,Y=y=>(32.03-y)*111.1
+let data=[],pick,scale,cx,cy,W,H,grab,subset
+const food=a=>a.编号[0]=='F',approx=a=>a.位置用途==='街区参考',px=x=>(x-cx)*scale+W/2,py=y=>(y-cy)*scale+H/2,dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y)
+for(let a of all){a.x=X(a.WGS84经度);a.y=Y(a.WGS84纬度)}
+for(let k of Object.keys(D))$('district').add(new Option(k,k))
+function size(){W=C.clientWidth;H=C.clientHeight;let d=window.devicePixelRatio;C.width=W*d;C.height=H*d;ctx.setTransform(d,0,0,d,0,0)}
+function draw(){
+ ctx.clearRect(0,0,W,H)
+ for(let [name,polys] of Object.entries(D)){
+ ctx.beginPath()
+ for(let p of polys)for(let r of p){for(let i=0;i<r.length;i++)ctx[i?'lineTo':'moveTo'](px(X(r[i][0])),py(Y(r[i][1])));ctx.closePath()}
+ ctx.fillStyle=name===$('district').value?'#f6ebd7':'#fffdf5';ctx.strokeStyle='#bdcec2';ctx.lineWidth=1;ctx.fill('evenodd');ctx.stroke()}
+ function marker(a){
+ let x=px(a.x),y=py(a.y);ctx.beginPath()
+ if(food(a))ctx.arc(x,y,4,0,2*Math.PI)
+ else {ctx.moveTo(x,y-5);ctx.lineTo(x+5,y);ctx.lineTo(x,y+5);ctx.lineTo(x-5,y);ctx.closePath()}
+ ctx.fillStyle=approx(a)?'#fff':food(a)?'#bd572d':'#127c74';ctx.fill();ctx.strokeStyle=approx(a)?'#bd572d':'#fff';ctx.lineWidth=approx(a)?2:1;ctx.stroke()}
+ data.forEach(marker)
+ if(pick){let x=px(pick.x),y=py(pick.y);if(!food(pick)&&scale>22){for(let d of [.5,1]){ctx.strokeStyle='#14645b98';ctx.setLineDash([4,4]);ctx.beginPath();ctx.arc(x,y,d*scale,0,7);ctx.stroke();ctx.setLineDash([])}}
+ marker(pick);ctx.beginPath();ctx.arc(x,y,10,0,2*Math.PI);ctx.strokeStyle='#172a32';ctx.lineWidth=2;ctx.stroke()}
+ let s=[.05,.1,.2,.5,1,2,5,10,20,50].find(n=>n*scale>40)||50
+ ctx.fillStyle='#fffef9e6';ctx.fillRect(9,H-43,s*scale+24,36);ctx.fillStyle='#143834';ctx.fillRect(20,H-17,s*scale,2);ctx.font='12px system-ui';ctx.fillText(s>=1?s+' km':s*1000+' m',20,H-23)
+}
+function fit(){let x=data.map(a=>a.x),y=data.map(a=>a.y),min=Math.min,max=Math.max
+ if(data.length){cx=(max(...x)+min(...x))/2;cy=(max(...y)+min(...y))/2;scale=min((W-38)/max(3,max(...x)-min(...x)),(H-44)/max(3,max(...y)-min(...y)))}
+ else{cx=cy=0;scale=3}
+ draw()}
+function list(items,label){$('head').textContent=label+' · '+items.length;$('list').replaceChildren()
+ for(let a of items){let b=document.createElement('button');b.className=a===pick?'active':'';b.textContent=a.编号+'　'+a.名称;b.onclick=()=>focusOne(a,true);$('list').append(b)}$('list').scrollTop=0}
+function focusOne(a,zoom,near){
+ pick=a
+ if(a&&zoom){cx=a.x;cy=a.y;scale=Math.min(W,H)/2.9}
+ if(!a){$('detail').textContent='没有匹配项，请调整筛选条件。';list([],'结果');draw();return}
+ let link=a.坐标依据,txt='<small>'+a.编号+'　'+a.落区+'　'+a.来源+'　'+a.位置用途+'</small><h2>'+esc(a.名称)+'</h2>'+esc(a.取点地址||a.核查说明)+'<br><small>GCJ-02　'+a.GCJ02经度+', '+a.GCJ02纬度+'<br>WGS84　'+a.WGS84经度+', '+a.WGS84纬度+'</small><br>'
+ if(food(a))txt+='<small>'+esc(a.核查说明)+'</small><br>'
+ txt+='<a target="_blank" rel="noopener" href="'+esc(link)+'">坐标来源 ↗</a>'
+ let around=data.filter(b=>food(b)!==food(a)&&dist(a,b)<=1).sort((u,v)=>dist(a,u)-dist(a,v))
+ if(around.length||(!food(a)&&!$('search').value))txt+='　<small>筛选内 500 m 有 '+around.filter(b=>dist(a,b)<=.5).length+' 个，1 km 有 '+around.length+' 个</small>'
+ $('detail').innerHTML=txt
+ if(near?.length>1)list(near,'点击范围内')
+ else if(zoom&&around.length)list(around,food(a)?'1 km 内景点':'1 km 内门店')
+ else list(data,'当前筛选')
+ draw()
+}
+function update(){let i=$('scope').selectedIndex,d=$('district').value,s=$('search').value.toLowerCase().trim()
+ data=all.filter(a=>(!d||a.落区===d)&&(!s||(a.编号+a.名称+a.取点名称).toLowerCase().includes(s))&&(!$('strict').checked||!approx(a))&&[true,food(a),!food(a),a.新增主图==='是'][i])
+ let n=data.filter(food).length;$('counts').innerHTML='<span><b>'+n+'</b> 家门店</span><span><b>'+ (data.length-n)+'</b> 个景点</span>'
+ fit();focusOne(data[0],false)}
+function reset(){for(let id of ['scope','district'])$(id).selectedIndex=0;$('search').value='';$('strict').checked=false;update()}
+$('bao').onclick=()=>{let checked=$('strict').checked;reset();$('strict').checked=checked;update();focusOne(data.find(a=>a.编号==='P010'),true)}
+$('back').onclick=()=>list(data,'当前筛选')
+$('reset').onclick=reset;$('fit').onclick=fit
+for(let id of ['scope','district','search','strict'])$(id).oninput=update
+function zoom(f,x=W/2,y=H/2){let old=scale;scale=Math.max(1.5,Math.min(1200,old*f));cx+=(x-W/2)*(1/old-1/scale);cy+=(y-H/2)*(1/old-1/scale);draw()}
+$('plus').onclick=()=>zoom(2);$('minus').onclick=()=>zoom(.5)
+C.onwheel=e=>{e.preventDefault();zoom(e.deltaY>0?.8:1.25,e.offsetX,e.offsetY)}
+C.onpointerdown=e=>{C.setPointerCapture(e.pointerId);grab=[e.offsetX,e.offsetY,cx,cy]}
+C.onpointermove=e=>{if(grab){cx=grab[2]-(e.offsetX-grab[0])/scale;cy=grab[3]-(e.offsetY-grab[1])/scale;draw()}}
+C.onpointercancel=()=>grab=null
+C.onpointerup=e=>{let g=grab;grab=null;if(!g||Math.hypot(e.offsetX-g[0],e.offsetY-g[1])>5)return
+ let r=a=>Math.hypot(px(a.x)-e.offsetX,py(a.y)-e.offsetY),near=data.filter(a=>r(a)<10).sort((a,b)=>r(a)-r(b));if(near.length)focusOne(near[0],false,near)}
+window.onresize=()=>{size();draw()};size();update()
+</script></html>

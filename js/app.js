@@ -1191,6 +1191,20 @@
 
   /* ---------------- 路由与事件 ---------------- */
   function switchView(v) {
+    const njCompare = v === 'nanjing-compare';
+    if (njCompare) v = 'nanjing';
+    const njAtlas = v === 'nanjing' && !njCompare;
+    const frame = document.getElementById('nj-map');
+    document.getElementById('nj-atlas').classList.toggle('on', njAtlas);
+    document.getElementById('nj-return').hidden = !njCompare;
+    if (njAtlas && !frame.hasAttribute('src')) {
+      const path = location.protocol === 'file:'
+        ? 'nanjing/02_网页与录屏/金陵四景·城境.html'
+        : 'nanjing/03_项目源码/jinling/';
+      frame.src = document.getElementById('nj-full').href = path;
+    } else if (!njAtlas && frame.hasAttribute('src')) {
+      frame.removeAttribute('src');
+    }
     if (!['compare', 'method'].includes(v) && !A.byKey[v]) v = 'hangzhou';
     S.view = v;
     document.querySelectorAll('#tabs a').forEach(a => {
@@ -1199,10 +1213,10 @@
       if (selected) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');
     });
-    const isCity = ['nanjing', 'xuzhou'].includes(v);
+    const isCity = njCompare || v === 'xuzhou';
     const hz = v === 'hangzhou';
     document.getElementById('hz').classList.toggle('on', hz);
-    document.getElementById('version').hidden = hz;
+    document.getElementById('version').hidden = hz || njAtlas;
     if (hz) window.openHangzhou();
     document.getElementById('view-city').classList.toggle('on', isCity);
     document.getElementById('view-compare').classList.toggle('on', v === 'compare');

@@ -8,6 +8,14 @@
 
 [![西湖周边的游玩与餐饮热点](hangzhou_figures/interactive/3-3.svg)](hangzhou_figures/interactive/3-3.svg)
 
+## 南京专题 · 金陵四景
+
+[打开三维地图](https://ys-do-better.github.io/nanjing/jinling/) · [九张交互统计图](https://ys-do-better.github.io/nanjing/jinling/#stats) · [南京专题目录与复算说明](nanjing/) · [下载图表](nanjing/02_网页与录屏/三组专题图/)
+
+解压交付包后打开首页“南京”即可使用新版专题。专题收录 195 个游玩地点、202 家门店，另附 42 条公开路线。下方三城横向比较使用独立的原版南京样本，复现入口为 `index.html#nanjing-compare`。
+
+[![南京景食交织](nanjing/02_网页与录屏/三组专题图/03_景食交织_空间关联.png)](nanjing/02_网页与录屏/三组专题图/03_景食交织_空间关联.svg)
+
 ## 杭州专题 · 山水与烟火
 
 杭州专题覆盖 13 个区县，共 211 个游玩点、244 家门店和 42 条路线。[查看专题插图](hangzhou_figures/interactive/) 或在图 3.7 搜索地点。地图之外的九张图都能从网页导出 PNG 和 SVG。
