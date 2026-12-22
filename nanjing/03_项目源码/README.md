@@ -6,11 +6,11 @@
 
 ## 二维与三维切换
 
-[二维景食地图](https://ys-do-better.github.io/nanjing/jinling/#2d) · [三维沙盘](https://ys-do-better.github.io/nanjing/jinling/#3d) · [原版金陵漫游](https://ys-do-better.github.io/nanjing/)
+[高德地图与导览](https://ys-do-better.github.io/nanjing/jinling/#2d) · [三维沙盘](https://ys-do-better.github.io/nanjing/jinling/#3d) · [原版金陵漫游](https://ys-do-better.github.io/nanjing/)
 
-在地图右侧点 2D 或 3D。两种视图共用 397 个点位、地图中心、缩放距离、筛选、选择与周边半径。二维图固定北向上，空心橙点为仅供街区展示的门店。三维模式需要 WebGL。两种主视图可离线演示。
+点 2D 进入原版金陵漫游（需联网），点“景点与路线”查看推荐游线和宝藏景点。个人标记与分析样本独立。
 
-在二维视图右上角点“金陵漫游”进入原版在线地图。原版的高德底图、推荐游线、个人标记与攻略单独运行，需联网，数据和地图中心独立。点“返回景食地图”恢复当前分析。
+点“返回 3D”恢复沙盘，或用“离线分析”查看与三维共享的 397 个点位及筛选。
 
 ## 打开与修改
 

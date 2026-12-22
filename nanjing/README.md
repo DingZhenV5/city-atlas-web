@@ -2,7 +2,7 @@
 
 闫石 · 南京专题
 
-[直接打开二维地图](https://ys-do-better.github.io/nanjing/jinling/#2d)。右侧 2D / 3D 切换保留选点、筛选、距离与半径。二维图右上角的“金陵漫游”进入独立的原版联网地图。
+[直接打开二维地图](https://ys-do-better.github.io/nanjing/jinling/#2d)。点 2D 打开高德地图，点“景点与路线”查看推荐游线。离线分析与三维沙盘共享筛选。
 
 打开仓库根目录的 `index.html#nanjing`，或下载后双击 [离线网页](02_网页与录屏/金陵四景·城境.html)。线上可访问 [三维沙盘](https://ys-do-better.github.io/nanjing/jinling/)、[金陵城势](https://ys-do-better.github.io/nanjing/jinling/#stats)、[金陵百味](https://ys-do-better.github.io/nanjing/jinling/#flavors) 和 [景食交织](https://ys-do-better.github.io/nanjing/jinling/#links)。
 
