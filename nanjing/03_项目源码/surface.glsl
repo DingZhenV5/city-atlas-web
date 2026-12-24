@@ -1,0 +1,65 @@
+ if(naturalNJ>.5&&trial<1.5&&far<23.){
+   vec3 N=normalize(cross(dFdx(wp),dFdy(wp)));
+   vec3 eye=normalize(cameraPosition-wp);
+   float elev=max(0.,(wp.y-f.x*gain)*1000.);
+   float randNJ=noise2(vec2(seed*51.,seed));
+   float lightNJ=max(dot(N,dayDir),0.);
+   float flavor=noise2(vec2(seed,seed*3.17));
+   float shadow=occlusion(wp+N*.0016);
+   vec3 tint=mix(vec3(.79,.76,.67),vec3(.50,.58,.63),flavor);
+   vec3 dayNJ,nightNJ;
+   if(roof>.5){
+    vec2 r=wp.xz*1000.;
+    vec2 coord=r/vec2(8.,6.)+seed*71.;
+    vec2 gap=abs(fract(coord)-.5);
+    float ac=step(.58,noise2(floor(coord)))*(1.-smoothstep(.10,.18,gap.x))*(1.-smoothstep(.18,.28,gap.y));
+    float seam=smoothstep(.44,.50,max(gap.x,gap.y));
+    float close=1.-smoothstep(.75,5.,far);
+    vec3 concrete=mix(vec3(.52,.53,.51),vec3(.81,.80,.73),randNJ);
+    if(flavor<.10)concrete=mix(concrete,vec3(.57,.32,.23),.7);
+    dayNJ=concrete*(.78+.28*lightNJ)+close*((texture2D(stoneD,r/14.).r-.52)*.21-.085*seam+ac*.12);
+    vec2 unitRoof=fract(coord)-.5;
+    float vent=step(.58,noise2(floor(coord)))*close;
+    float shadowBox=1.-smoothstep(.13,.23,length((unitRoof+dayDir.xz*.153)*vec2(1.,.69)));
+    float fan=1.-smoothstep(.048,.091,length(unitRoof*vec2(1.,.83)));
+    dayNJ*=1.-.28*vent*shadowBox;
+    dayNJ+=vent*ac*(.102-.36*fan-.115*step(.10,unitRoof.y));
+    nightNJ=concrete*vec3(.12,.17,.24);
+   }else{
+    vec2 facadeNJ=vec2(dot(wp.xz*1000.,vec2(N.z,-N.x))+seed*773.,elev);
+    float commercial=lab.y==1.||lab.y==6.?1.:0.;
+    float windowW=mix(2.9+randNJ*.66,1.72,commercial);
+    vec2 uvNJ=facadeNJ/vec2(windowW,mix(3.12,3.89,commercial));
+    vec2 aa=min(fwidth(uvNJ)*.54,.48),unit=fract(uvNJ);
+    vec2 edge=abs(unit-.5);
+    vec2 span=mix(vec2(.313,.276),vec2(.466,.397),commercial);
+    vec2 opening=1.-smoothstep(span-aa-.005,span+aa+.005,edge);
+    float sharpNJ=1.-smoothstep(.22,.475,max(aa.x,aa.y));
+    float windowNJ=mix(span.x*span.y*4.,opening.x*opening.y,sharpNJ);
+    float litNJ=noise2(floor(uvNJ)+seed*4.);
+    vec3 R=reflect(-eye,N);
+    float horizon=smoothstep(-.69,.23,R.y+.03*litNJ);
+    vec3 glass=mix(vec3(.105,.176,.211),vec3(.53,.69,.78),horizon);
+    float fres=pow(1.-abs(dot(N,eye)),4.);
+    glass+=vec3(.16,.19,.19)*fres;
+    float zone=floor((R.x+R.z*.71)*18.+seed*8.);
+    float skyline=.12+.52*noise2(vec2(zone,seed));
+    float reflected=1.-smoothstep(skyline-.05,skyline+.06,elev*.004-R.y);
+    float closeNJ=1.-smoothstep(1.6,5.,far);
+    glass=mix(glass,vec3(.12,.225,.27)+.11*litNJ,reflected*closeNJ*.48);
+    glass+=vec3(.055,.061,.065)*sin(R.x*12.+R.z*7.+R.y*5.)*closeNJ;
+    glass*=.94+sharpNJ*(litNJ-.5)*.26;
+    glass+=vec3(.90,.62,.33)*pow(max(dot(R,dayDir),0.),42.)*.83;
+    float ledge=smoothstep(.405,.46,edge.y)*sharpNJ;
+    vec3 stucco=tint*(1.-.21*ledge)+.045*sharpNJ*step(.88,unit.y);
+    dayNJ=mix(stucco,glass,windowNJ)*(.68+.46*lightNJ);
+    float fins=sharpNJ*closeNJ;
+    dayNJ*=1.-fins*(.19*(1.-smoothstep(.04,.13,unit.y))+.13*step(.91,unit.x));
+    dayNJ+=fins*.067*lightNJ*step(.94,unit.y);
+    dayNJ*=.72+.28*smoothstep(0.,8.,elev);
+    float lamps=mix(.085,step(.79+.12*randNJ,litNJ),sharpNJ)*windowNJ;
+    nightNJ=vec3(.055,.093,.14)*(.65+.64*side)+mix(vec3(1.,.66,.29),vec3(.65,.85,1.),step(.78,randNJ))*lamps*.93;
+   }
+   dayNJ*=mix(vec3(1.),vec3(.56,.66,.79),shadow);
+   c=mix(nightNJ,dayNJ,sun);
+ }

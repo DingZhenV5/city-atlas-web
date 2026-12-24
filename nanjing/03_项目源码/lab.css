@@ -1,0 +1,52 @@
+#research,#studyBar,#studyCue,#studyCard,#studyExit{position:fixed;z-index:6}
+#research,#studyBar,#studyCue{left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:5px;white-space:nowrap}
+#research{top:85px;padding:4px;border-radius:22px;background:#0a2536f5}
+#research button,#studyCard button,#studyBar button,#studyCue button,#studyExit{font:600 13px system-ui;padding:8px 13px;color:#c0dedf;border-radius:20px;background:transparent;border:0}
+#research button.active,#studyCard button[aria-pressed=true],#studyBar button[aria-pressed=true]{background:#94e8dc;color:#0c303c}
+#research #brief,#studyBar button,#studyCue button{color:#f5ce8c}
+#research button:hover,#studyBar button:hover,#studyExit:hover,#studyCard button:hover{box-shadow:inset 0 0 0 1px #79dcd6}
+#studyBar[hidden],#studyCue[hidden],#studyCard[hidden],#studyExit[hidden],body.pure #research,body:has(#box:not([hidden])):not(.studying) #research,body:has(#temple:not([hidden])) #research{display:none}
+body.studying :is(#switch,#filters,#tools,#cb,#fly,#scenes,#right,#compare,#hint,#legend,#releaseNJ,#backNJ){display:none!important}
+.studying #research{top:25px}.studying #view{filter:saturate(.79) brightness(.83)}
+#studyExit{top:28px;right:30px;background:#132d3a;color:white;padding:11px 17px}
+#studyCard{right:26px;top:106px;width:278px;padding:18px 20px;max-height:calc(100dvh - 196px);overflow:auto;background:linear-gradient(150deg,#102e40f5,#081b2df7);border-color:#8bc6cf44;font-size:13px}
+#studyCard h2{font:600 23px var(--font);letter-spacing:1px;margin:7px 0 17px}
+#studyCard .sKicker{color:#9bc2c6;letter-spacing:2px;font-size:11px}
+#studyCard label{display:block;margin:18px 0}
+#studyCard label b{float:right;color:#ffdb9e}
+#studyCard input{width:100%;accent-color:#84e6d3;margin:9px 0}
+#studyCard select{max-width:100%;width:100%;padding:9px;background:#14364a;color:white;font-size:13px;border:1px solid #95c7cc47;border-radius:7px}
+#studyCard small{display:block;color:#a6c6cf;line-height:1.7;margin-top:9px;font-size:12px}
+#studyCard .sTabs{display:flex;gap:4px;margin:12px 0;padding:3px;background:#03162488;border-radius:18px}
+#studyCard .sTabs button{flex:1;padding:7px 3px;font-size:12px;white-space:nowrap}
+.sNumber,.sCompare{color:#fdd79e;font:500 37px Georgia;margin:14px 0 6px;font-variant-numeric:tabular-nums}
+.sNumber em{font:13px system-ui;color:#c1e1e3}.sCompare{display:flex;gap:25px}.sCompare>div+div{color:#9ff1cb}
+#studyCard .sList{max-height:156px;overflow:auto;margin:10px 0}
+#studyCard .rankNJ{max-height:42vh}
+#studyCard .sList button{width:100%;display:block;text-align:left;font-size:12px;border-radius:6px;padding:8px 6px;border-bottom:1px solid #bad8d41a}
+#ratioNJ{color:#ffdc96;font-size:12px}
+#studyBar{bottom:38px;gap:12px;padding:6px 14px;font-size:12px}
+.sRamp{width:110px;height:8px;border-radius:3px;background:linear-gradient(90deg,#0e477a,#21d5ca,#ffd967,#ff5634)}
+#studyCue{top:82px;background:#092336fa;padding:7px 14px;color:#ffe1b1;border-radius:12px}
+body:not(.studying) #studyCue{top:139px}
+@media(max-width:1100px){#research{top:81px}#studyCard{width:244px;right:14px;padding:13px}.studying .brand small{display:none}}
+@media(max-width:820px){
+ #research,.studying #research{top:112px;max-width:98vw;gap:1px;padding:3px}
+ #research button{font-size:12px;padding:7px 8px}
+ .studying #research{top:57px}.studying .brand{display:block}
+ #studyExit{right:10px;top:10px;padding:8px 12px}
+ #studyCard{top:auto;bottom:8px;left:8px;width:calc(100% - 16px);max-height:32dvh;padding:12px 16px}
+ #studyCard .sKicker,.studying #scale,.studying #foot{display:none}
+ #studyCard h2{font-size:18px;margin:0 0 8px}
+ #studyCard .sTabs{margin:5px 0}.sNumber,.sCompare{font-size:25px;margin:5px 0}
+ #studyBar{bottom:calc(32dvh + 14px);font-size:11px;gap:6px;padding:4px 8px;max-width:99vw}
+ #studyBar button{padding:6px;font-size:11px}.sRamp{width:56px}
+ #studyCue,body:not(.studying) #studyCue{top:100px;font-size:11px;gap:1px;padding:5px}
+ body:not(.studying) #studyCue{top:152px}#studyCue button{font-size:11px;padding:5px}
+}
+body.studying #quickNJ{display:none!important}
+body.studying #studyCard{scrollbar-width:thin}
+#studyCard #peakNJ button{background:#164355;padding:6px 10px}
+#studyCard .sList button[aria-pressed=true]{color:#0b2d36}
+#studyCard button[data-lab=route]:not([aria-pressed=true]){color:#e1eae8}
+@media(max-width:820px){body:not(.studying) #research{top:auto;bottom:94px}body:not(.studying):has(#legend:not([hidden])) #research{display:none}}

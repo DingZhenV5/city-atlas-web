@@ -2,11 +2,11 @@
 
 闫石 · 南京专题
 
-默认展示主城景食点位。顶部进入资源集聚、景食关联和统计分析，右上角「地标光影」展开近景工具。「点楼核验」默认关闭，「景食点位」恢复主城。离线请保留 02_网页与录屏 下的 tiles 目录并完整解压。三城包内若有 restore.py，可先在南京目录运行 python3 restore.py 还原被去重的源码文件。
+轻简版保留 397 个点位。顶部可进入游览路线、空间分析和统计图。选择「看实景」切换机位。详见[操作说明](02_网页与录屏/阅读说明.md)。离线使用请完整解压，保留网页旁的 assets 和 tiles。三城包运行网页无需还原，复算源码前请在南京目录运行 python3 restore.py。
 
 [近景技术说明](02_网页与录屏/数据版技术说明.md) · [实拍纹理署名](02_网页与录屏/照片与许可.md)。建筑数据为 Zheng 等 [CBMF v2](https://zenodo.org/records/18595960)，CC BY 4.0，南京范围裁剪、分级及简化。道路及地标轮廓来自 © OpenStreetMap contributors，ODbL 1.0。含修改的 Copernicus Sentinel 数据（2026）。高度、用途、地标、植被和光影含模拟成分。
 
-[直接打开二维地图](https://ys-do-better.github.io/nanjing/jinling/#2d)。点 2D 打开高德地图，点“景点与路线”查看推荐游线。二维与三维沙盘共享筛选。
+[直接打开二维地图](https://ys-do-better.github.io/nanjing/jinling/#2d)。点 2D 打开高德地图，点“游览路线”查看推荐游线。二维与三维沙盘共享筛选。
 
 打开仓库根目录的 `index.html#nanjing`，或下载后双击 [离线网页](02_网页与录屏/金陵四景·城境.html)。线上可访问 [三维沙盘](https://ys-do-better.github.io/nanjing/jinling/)、[金陵城势](https://ys-do-better.github.io/nanjing/jinling/#stats)、[金陵百味](https://ys-do-better.github.io/nanjing/jinling/#flavors) 和 [景食交织](https://ys-do-better.github.io/nanjing/jinling/#links)。
 
