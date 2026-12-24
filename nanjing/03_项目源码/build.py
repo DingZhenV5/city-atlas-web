@@ -6,4 +6,4 @@ offline=root.parent/'02_网页与录屏'
 Path('assets').mkdir(exist_ok=True)
 runpy.run_path('make.py')
 for file in Path('assets').glob('*.js'):shutil.copy2(file,offline/'assets'/file.name)
-shutil.copy2('金陵四景·秦淮.html',offline/'金陵四景·城境.html')
+shutil.copy2('金陵四景·钟山.html',offline/'金陵四景·城境.html')

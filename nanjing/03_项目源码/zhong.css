@@ -1,0 +1,16 @@
+body.mtn>:not(#mountView,script,style),#mountView[hidden]{display:none!important}
+#mountView{position:fixed;inset:0;z-index:3500;background:#244039;color:#fff9e9;isolation:isolate}
+#mountView canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+#mountView header,#mountView footer{position:absolute;left:0;right:0;display:flex;align-items:center;pointer-events:none;gap:9px}
+#mountView header{top:0;padding:24px 3% 64px;background:linear-gradient(#0b2329ba,transparent)}
+#mountView h2{margin:0;font:600 27px serif;letter-spacing:.15em;color:white}
+#mountView header div{flex:1;text-shadow:0 1px 6px #162c30}
+#mountView small{display:block;margin-top:6px;font:12px system-ui;letter-spacing:.08em;color:#fff1cc}
+#mountView button{pointer-events:auto;cursor:pointer;font:500 14px system-ui;border:0;color:#fff9e9;border-radius:24px;background:#112d31df;padding:10px 16px}
+#mountView footer{bottom:0;flex-direction:column;padding:54px 4px 11px;background:linear-gradient(transparent,#081a20ac)}
+#mountView nav{display:flex;gap:3px;border-radius:28px;background:#112b30ed;padding:5px;box-shadow:0 0 0 1px #fcdfa966}
+#mountView nav button{background:transparent}
+#mountView button:hover,#mountView button.sel{color:#173234;background:#ffdfa5}
+#mountView footer small{font-size:11px;margin:0;color:#fff}
+#scenes [data-v="4"]{color:#b4efcb}
+@media(max-width:720px){#mountView header{padding:16px 10px 40px;align-items:start;gap:4px}#mountView button{font-size:12px;padding:9px 10px}#mountView nav{display:grid;grid-template-columns:repeat(3,1fr);border-radius:20px}#mountView h2{font-size:19px}#mountView small{font-size:10px;max-width:160px}#mountView footer small{font-size:9px;max-width:none;letter-spacing:0}}
