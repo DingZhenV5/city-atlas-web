@@ -72,24 +72,16 @@ e=replace(e,'sun*occlusion(wp));float edge=', 'sun*occlusion(wp)*(1.-lakeAtten*.
 a=replace(a,'setup();realisticNJ()', 'setup();realisticNJ();lakeFrame()')
 a=replace(a,'if(lab.mode){inkStudy();return}', 'if(parkState.active){parkInk();return} if(lab.mode){inkStudy();return}')
 a=replace(a,'(p.n+p.i+p.a+p.typ+p.cat)',"(p.n+p.i+p.a+p.typ+p.cat+(p.i==='P011'?'玄武湖公园':''))")
-a=replace(a,' gallery(p);walkPanel(p)', ''' if(R&&['P011','P071','P136','P143'].includes(p.i)){
- box.querySelector('h2').insertAdjacentHTML('afterend','<button id="parkGo" class="action">探索玄武湖五洲 ↗</button>')
- $('parkGo').onclick=enterLake
- }
- gallery(p);walkPanel(p)''')
-a=replace(a,'function setScene(i,manual=true){','function setScene(i,manual=true){if(parkState.active)exitLake(false);')
 
-a=replace(a,'if(document.hidden||!',"if(document.body.classList.contains('mtn')||document.body.classList.contains('qMode')||document.hidden||!")
-a=replace(a,' gallery(p);walkPanel(p)',""" if(R&&['P007','P008','P017','P023','P035','P070'].includes(p.i)){
- box.querySelector('h2').insertAdjacentHTML('afterend','<button id="qinGo" class="action">夫子庙 · 秦淮夜游 ↗</button>')
- $('qinGo').onclick=()=>window.enterQin()
- }
- gallery(p);walkPanel(p)""")
-a=replace(a,' gallery(p);walkPanel(p)',""" if(R&&['P002','P003','P009','P050','P086','P090','P169','P173'].includes(p.i)){
- box.querySelector('h2').insertAdjacentHTML('afterend','<button id="mountGo" class="action">钟山双陵 · 三维近观 ↗</button>')
- $('mountGo').onclick=()=>window.mountNJ(['P002','P169','P173','P050'].includes(p.i)?3:p.i==='P090'?2:0)
- }
- gallery(p);walkPanel(p)""")
+e=e.replace('uniform float richNJ;',P('direct.glsl').read_text()+'uniform float richNJ;')
+for mark in ['vec2 uv=wp.xz;', 'float seed=abs(f.w)']:
+ e=replace(e,mark,'if(inSite(wp.xz))discard;'+mark)
+a=replace(a,'traceSun();updateGlass();R.render(scene,cam)','traceSun();updateGlass();renderSites(t)')
+a=replace(a,' go({x:p.p[0],z:p.p[1],pitch:.76',' if(focusSite(p.i))return; go({x:p.p[0],z:p.p[1],pitch:.76')
+a=replace(a,'update();go({x,z,dist,angle,pitch},manual?', "update();if(manual&&focusSite(({4:'P009',5:'P007'})[i]))return;go({x,z,dist,angle,pitch},manual?")
+a=replace(a,'function setScene(i,manual=true){','function setScene(i,manual=true){if(parkState.active)exitLake(false);')
+e=replace(e,'const U={','const U={sites:{value:[new T.Vector4(),new T.Vector4(),new T.Vector4()]},')
+e=replace(e,'h=alt(x,z)*exag+(view.lift','h=siteHeight(x,z)+(view.lift')
 assets='const DATA='+code('city.json')+', DEM="'+enc('ground.bin')+'",BLOCK="",TILES='+json.dumps(['data:image/webp;base64,'+enc(n+'.webp')for n in ['all','core']])+';'
 assert 'unpack(BLOCK)' not in e+a
 P('assets/temple.js').write_text('window.showTempleNJ("'+enc('temple.html')+'")')
@@ -97,9 +89,10 @@ a=replace(a,"$('inside').srcdoc=new TextDecoder().decode(unpack(TEMPLE))","""win
 js=assets+e+'\n/*'+code('D3-LICENSE.txt')+'*/\n'+code('d3.min.js')+';\n'+a+'\n'+code('stats.js')+'\n'+code('atlas.js')+'\n'+P('pure.js').read_text()+'\n'+P('park.js').read_text().replace('PARK_SOURCE',P('park.json').read_text())
 js+='\n'+P('qin.js').read_text().replace('QIN_DATA',P('qin.json').read_text())
 js+='\n'+P('zhong.js').read_text().replace('RELIEF_DATA',P('relief.json').read_text())
+js+='\n'+P('direct.js').read_text()
 html=code('index.in').replace('</style>',code('stats.css')+code('atlas.css')+code('explore.css')+P('lab.css').read_text()+P('pure.css').read_text()+P('park.css').read_text()+P('qin.css').read_text()+P('zhong.css').read_text()+'</style>').replace('@@PDF@@',enc('Copernicus.pdf')).replace('/*THREE*/',code('three.min.js')).replace('/*APP*/',js).replace('@@NOTICE@@',code('NOTICE.txt')).replace('@@LICENSE@@',code('THREE-LICENSE.txt'))
-P('金陵四景·钟山.html').write_text(html)
-web=html.replace('<script>'+code('three.min.js')+'</script>','<script src="./three.min.js"></script>').replace('<script>'+js+'</script>','<script src="./map.js?v=zhong397v1"></script>')
-assert len(web)<350000 and 'zhong397v1' in web
+P('金陵四景·主图.html').write_text(html)
+web=html.replace('<script>'+code('three.min.js')+'</script>','<script src="./three.min.js"></script>').replace('<script>'+js+'</script>','<script src="./map.js?v=direct397v1"></script>')
+assert len(web)<350000 and 'direct397v1' in web
 P('jinling/index.html').write_text(web)
 P('jinling/map.js').write_text(js)

@@ -1,36 +1,7 @@
-;(()=>{
+function riverSite(){
+ const gl=R,mirror=new T.PerspectiveCamera(),sc=new T.Scene()
+ let night=false
 const geo=QIN_DATA
-const dock=document.createElement('section')
-dock.id='qinStage';dock.hidden=true;document.body.append(dock)
-dock.innerHTML='<header><div><strong>灯影秦淮</strong><small>夫子庙 · 文德桥　/　拖动环看，滚轮缩放</small></div><button>返回地图 ×</button></header><nav>'+['画舫巡游','文德桥','双龙照壁','俯瞰河街','切换日景','暂停'].map(n=>'<button>'+n+'</button>').join('')+'</nav><footer>© OpenStreetMap contributors　·　建筑与灯影为示意复原，游船为模拟</footer>'
-let tick=0;let opened=false,ready=false,night=true,playing=!reduce,idx=0,clock=0,prev=0,yaw=0,pitch=0,zoom=1,drag=null,renderQ,resizeQ,lightQ
-const keys=[...dock.querySelectorAll('nav button')]
-function preset(i){idx=i;yaw=pitch=0;zoom=1;keys.forEach((e,j)=>e.classList.toggle('on',j===i))}
-function exitQ(){cancelAnimationFrame(tick);opened=false;dock.hidden=true;document.body.classList.remove('qMode');dirty=1;prev=0}
-function loopQ(t){if(!opened)return;tick=requestAnimationFrame(loopQ);if(document.hidden||t-prev<31)return;if(playing)clock+=Math.min(.065,(t-prev)/1000);prev=t;renderQ()}
-function enterQ(){
- if(opened||!R)return
- stop();if(!$('cb').querySelector('section').hidden)$('cbFold').click()
- if(!ready){init();ready=true}
- dock.hidden=false;document.body.classList.add('qMode');opened=true;clock=0;night=true;resizeQ();preset(0);lightQ();tick=requestAnimationFrame(loopQ)
-}
-dock.querySelector('header button').onclick=exitQ
- const jump=document.createElement('button');jump.textContent='秦淮地图';jump.id='qinMap'
- dock.querySelector('header').append(jump)
- jump.onclick=()=>{exitQ();close();setScene(5)}
-keys.forEach((b,i)=>b.onclick=()=>{if(i<4)preset(i);if(i===4){night=!night;lightQ()}if(i===5){playing=!playing;b.textContent=playing?'暂停':'继续'}})
-keys[5].textContent=playing?'暂停':'继续'
-addEventListener('keydown',e=>{if(opened){if(e.key==='Escape')exitQ();e.stopImmediatePropagation()}},true)
-window.enterQin=enterQ
-if(R){
- const b=document.querySelector('#scenes [data-v="5"]')
- b.lastChild.textContent='夫子庙';b.title='夫子庙 · 秦淮河夜游'
- b.onclick=e=>{e.stopPropagation();enterQ()}
-}
-function init(){
- const gl=new T.WebGLRenderer({antialias:true,alpha:false}),cv=gl.domElement
- dock.prepend(cv)
- const sc=new T.Scene(),cam=new T.PerspectiveCamera(53,1,.12,720),mirror=cam.clone()
  const rt=new T.WebGLRenderTarget(800,450,{depthBuffer:true})
  const hemi=new T.HemisphereLight(0xd8ecff,0x997562,1),sun=new T.DirectionalLight(0xffdfb4,1)
  sun.position.set(-75,100,50);sc.add(hemi,sun)
@@ -138,7 +109,7 @@ function init(){
  for(let i=1;i<geo.banks.length;i++){
  let [x]=geo.banks[i],a=bank(x-2,s),b=bank(x,s)
  const u=x-1,z=(a+b)/2
- block(u,.2,z+s*64,2.02,1.95,128,0x817b70)
+ block(u,.2,(z+s*90)/2,2.02,1.95,90-s*z,0x817b70)
  beam([x-2,1.17,a],[x,1.17,b],.35,0xbcb39c)
  beam([x-2,1.92,a],[x,1.92,b],.12,0xab8a68)
  block(u,1.55,z,.18,1,.18,white)
@@ -336,7 +307,7 @@ for(let i=-12;i<=12;i++){
  gl_FragColor=vec4(finalCol,1.);
  #include <colorspace_fragment>
  }`})
- const plane=new T.Mesh(new T.PlaneGeometry(480,340),waterMat);plane.rotation.x=-PI/2;plane.position.x=44;sc.add(plane)
+ const plane=new T.Mesh(new T.PlaneGeometry(362,180),waterMat);plane.rotation.x=-PI/2;plane.position.x=49;sc.add(plane)
  sc.fog=new T.FogExp2(0x102039,.0062)
  const moon=new T.Mesh(new T.SphereGeometry(5.1,32,18),new T.MeshBasicMaterial({color:0xffefcc,fog:false}));moon.position.set(266,86,-88);sc.add(moon)
  const shine=new T.Sprite(glowMat);shine.position.copy(moon.position);shine.scale.setScalar(55);sc.add(shine)
@@ -344,27 +315,20 @@ for(let i=-12;i<=12;i++){
  float h=pow(clamp(abs(yy)*1.9,0.,1.),.56);vec3 tint=mix(mix(vec3(.116,.18,.274),vec3(.008,.018,.058),h),mix(vec3(.95,.88,.75),vec3(.25,.56,.84),h),day);
  gl_FragColor=vec4(tint,1.);}`}))
  sc.add(sky)
- lightQ=()=>{
- moon.visible=shine.visible=night;uniforms.day.value=night?0:1;keys[4].textContent=night?'切换日景':'切换夜景'
+sc.fog.density=.0006
+ const lightQ=()=>{
+ moon.visible=shine.visible=night;uniforms.day.value=night?0:1
  hemi.intensity=night?.84:1.83;sun.intensity=night?.54:2.05
  sc.fog.color.set(night?0x152439:0xc5d6dc)
  glowMat.opacity=night?.8:.09;lit.color.set(night?0xffffff:0x9f8873)
  gold.color.set(night?0xffe5bd:0x86786b)
  }
- resizeQ=()=>{
- const w=innerWidth,h=innerHeight;gl.setPixelRatio(Math.min(devicePixelRatio,1.35,Math.sqrt(1760000/(w*h))))
- gl.setSize(w,h,false);gl.getDrawingBufferSize(uniforms.size.value)
- const scale=Math.min(1,900/w)
- rt.setSize(Math.round(w*scale),Math.round(h*scale))
- cam.aspect=w/h;cam.fov=w<h?70:53;cam.updateProjectionMatrix()
- }
- addEventListener('resize',()=>{if(opened)resizeQ()})
- cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,yaw,pitch]}
- cv.onpointermove=e=>{if(drag){yaw=drag[2]+(e.clientX-drag[0])*.005;pitch=clamp(drag[3]+(e.clientY-drag[1])*.003,-.26,.4)}}
- cv.onpointerup=cv.onpointercancel=()=>drag=null
- cv.onwheel=e=>{e.preventDefault();zoom=clamp(zoom*Math.exp(e.deltaY*.001),.52,1.45)}
  const target=new T.Vector3(),dir=new T.Vector3()
- renderQ=()=>{
+
+ return {sc,ox:391,oz:2077,base:alt(.435,2.04)*1000+.5,theta:Math.atan2(.617,.787),prepare(cam,t){
+ const clock=reduce?0:t*.001
+ night=U.sun.value<.48;lightQ()
+ gl.getDrawingBufferSize(uniforms.size.value)
  boats.forEach((boat,k)=>{
  let phase=clock*.037+[1.98,3.55,5.77][k],x=57+37*Math.cos(phase),z=-6+12*Math.sin(phase)
  let angle=Math.atan2(-12*Math.cos(phase),-37*Math.sin(phase))
@@ -372,14 +336,10 @@ for(let i=-12;i<=12;i++){
  uniforms.ships.value[k].set(x,z,Math.cos(angle),-Math.sin(angle))
  })
  uniforms.time.value=clock
- const [x,y,z,u,v,w]=[[23,5.8,14,80,5,-16],[31,4,-21,0,3.5,-7],[57,4,-30,57,5,23],[32,68,65,56,0,-10]][idx]
- cam.position.set(x,y,z);target.set(u,v,w)
- dir.copy(target).sub(cam.position).normalize().applyAxisAngle(new T.Vector3(0,1,0),yaw)
- dir.y+=pitch;target.copy(cam.position).add(dir)
- cam.zoom=1/zoom;cam.updateProjectionMatrix();cam.lookAt(target)
+cam.getWorldDirection(target);target.add(cam.position)
+ sky.visible=true
  mirror.copy(cam);mirror.position.y=-cam.position.y;mirror.lookAt(target.x,-target.y,target.z)
  plane.visible=false;gl.setRenderTarget(rt);gl.render(sc,mirror);plane.visible=true
- gl.setRenderTarget(null);gl.render(sc,cam)
- }
+gl.setRenderTarget(null);sky.visible=moon.visible=shine.visible=false
+ }}
 }
-})()

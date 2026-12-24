@@ -1,48 +1,6 @@
-;(()=>{
-if(!R)return
-const data=RELIEF_DATA,stage=document.createElement('section')
-stage.id='mountView';stage.hidden=true;document.body.append(stage)
-stage.innerHTML='<header><div><h2>钟山 · 双陵</h2><small></small></div><button>切换秋色</button><button>钟山地图</button><button>返回 ×</button></header><footer><nav>'+['中山陵','祭堂近观','陵门碑亭','明孝陵','方城明楼','宝城山林'].map(x=>'<button>'+x+'</button>').join('')+'</nav><small>© OpenStreetMap · Copernicus DEM　｜　建筑与林相为示意复原</small></footer>'
-const menu=[...stage.querySelectorAll('nav button')],actions=stage.querySelectorAll('header button')
-let gl,sc,cam,shadow,hemi,active=false,autumn=false,site=-1,slotM=0,drag,task,req,woodland=[]
-const views=[[17,40,122,0,3,29],[-5,7,51,0,8,3],[3,-29,304,0,-38,237],[55,51,112,0,11,10],[3,8,87,0,17,0],[144,215,298,0,32,-65]]
-const captions=['392 级石阶与十个平台 · 拖动环看','蓝瓦祭堂 · 四柱三拱门','天下为公 · 沿轴向北望','方城、明楼与独龙阜','青石拱券 · 红墙黄瓦','宝城围合的山林 · 滚轮缩放']
-const focus=new T.Vector3(),orbit=new T.Spherical()
-function draw(){
- if(!active)return
- cam.position.copy(focus).add(new T.Vector3().setFromSpherical(orbit))
- cam.lookAt(focus);gl.render(sc,cam)
-}
-function paint(){cancelAnimationFrame(req);req=requestAnimationFrame(draw)}
-function angle(i){
- slotM=i;let [x,y,z,u,v,w]=views[i]
- focus.set(u,v,w);orbit.setFromVector3(new T.Vector3(x-u,y-v,z-w))
- if(innerWidth<innerHeight)orbit.radius*=Math.max(1.43,innerHeight/innerWidth*.81)
- menu.forEach((b,j)=>b.classList.toggle('sel',i===j))
- stage.querySelector('h2').textContent=i<3?'钟山 · 中山陵':'钟山 · 明孝陵'
- stage.querySelector('header small').textContent=captions[i]
-}
-function resize(){
- if(!active)return
- const w=innerWidth,h=innerHeight
- gl.setPixelRatio(Math.min(devicePixelRatio,1.55,Math.sqrt(2380000/w/h)))
- gl.setSize(w,h,false);cam.aspect=w/h;cam.fov=w<h?61:46;cam.updateProjectionMatrix();paint()
-}
-function init(){
- gl=new T.WebGLRenderer({antialias:true});gl.shadowMap.enabled=true;gl.shadowMap.type=T.PCFSoftShadowMap;gl.shadowMap.autoUpdate=false
- const cv=gl.domElement;stage.prepend(cv);cam=new T.PerspectiveCamera(46,1,.42,4600)
- const fingers=new Map()
- cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);fingers.set(e.pointerId,[e.clientX,e.clientY]);drag=null}
- cv.onpointermove=e=>{
- if(!fingers.has(e.pointerId))return
- let [x,y]=fingers.get(e.pointerId);fingers.set(e.pointerId,[e.clientX,e.clientY])
- if(fingers.size===2){const [a,b]=[...fingers.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(drag&&d>5)orbit.radius=clamp(orbit.radius*drag/d,30,620);drag=d}
- else{orbit.theta=clamp(orbit.theta-(e.clientX-x)*.005,-1.28,1.28);orbit.phi=clamp(orbit.phi-(e.clientY-y)*.004,.14,1.55)}
- paint()}
- cv.onpointerup=cv.onpointercancel=e=>{fingers.delete(e.pointerId);drag=null}
- cv.onwheel=e=>{e.preventDefault();orbit.radius=clamp(orbit.radius*Math.exp(e.deltaY*.001),30,620);paint()}
- window.addEventListener('resize',resize)
-}
+function mountSite(isM){
+ const data=mountData,sc=new T.Scene()
+ let hemi,shadow
 function center(id){
  let p=data.osm[id][1];if(p.length>1)p=p.slice(0,-1)
  return [0,1].map(i=>p.reduce((s,a)=>s+a[i],0)/p.length)
@@ -51,11 +9,6 @@ function height(x,z){
  let a=clamp((x-data.x)/data.dx,0,data.h[0].length-1.01),b=clamp((z-data.z)/data.dz,0,data.h.length-1.01),u=Math.floor(a),v=Math.floor(b),h=data.h
  return .1*mix(mix(h[v][u],h[v][u+1],a-u),mix(h[v+1][u],h[v+1][u+1],a-u),b-v)
 }
-function build(isM){
- if(sc){shadow.shadow.dispose();const mats=new Set();sc.traverse(o=>{if(o.isInstancedMesh)o.dispose();o.geometry?.dispose();if(o.material)mats.add(o.material)});for(const m of mats){m.map?.dispose();m.dispose()}}
- site=+isM;woodland=[];sc=new T.Scene()
- sc.fog=new T.FogExp2(0xc7d4cc,.00143)
- sc.background=new T.Color(0xbfd4df)
  const [ox,oz]=center(isM?380923042:483693967),[tx,tz]=center(isM?743687351:12345226894)
  const theta=Math.atan2(tx-ox,tz-oz),co=Math.cos(theta),si=Math.sin(theta)
  const base=height(ox,oz)- (isM?6:3)
@@ -67,9 +20,6 @@ function build(isM){
  shadow=new T.DirectionalLight(0xfff1d4,2.32);shadow.position.set(-98,140,76);sc.add(shadow,shadow.target);shadow.castShadow=true
  shadow.shadow.mapSize.set(mobile?1024:2048,mobile?1024:2048)
  Object.assign(shadow.shadow.camera,{left:-105,right:105,top:112,bottom:-112,near:1,far:440});shadow.shadow.camera.updateProjectionMatrix()
- shadow.shadow.bias=-.00022;shadow.shadow.normalBias=.065
- const sky=new T.Mesh(new T.SphereGeometry(3500,36,20),new T.ShaderMaterial({side:T.BackSide,vertexShader:'varying vec3 p;void main(){p=position;gl_Position=projectionMatrix*viewMatrix*vec4(p,1.);}',fragmentShader:`varying vec3 p;void main(){vec3 d=normalize(p);float m=smoothstep(-.08,.61,d.y);vec3 c=mix(vec3(.85,.89,.86),vec3(.31,.61,.82),m);float v=d.x*18.+d.y*81.+5.*sin(d.z*15.)+2.*sin(d.x*62.+d.y*51.);c+=.029*smoothstep(.0,1.,sin(v)+sin(v*.43))*m;c+=vec3(.23,.17,.085)*pow(max(0.,dot(d,normalize(vec3(-.6,.63,-.62)))),16.);gl_FragColor=vec4(c,1.);}`}))
- sc.add(sky)
  const steps=[44,44,44,44,44,44,44,44,40]
  function axis(z){
  if(isM)return -Math.max(0,z-21)*.047
@@ -82,18 +32,22 @@ function build(isM){
  const span=isM?32:Math.abs(z)<31?23:11
  const blend=clamp(Math.max((Math.abs(x)-span)/33,(-z-16)/36,(z-(isM?402:630))/50),0,1)
  const wild=raw+(.87*Math.sin(x*.093+z*.16)+.66*Math.cos(x*.16-z*.12)+.19*Math.sin(z*.57+x*.53))
- return mix(axis(z)-.58,wild,blend*blend*(3-2*blend))
+ const blendEdge=clamp(Math.min(294-Math.abs(x),z+299,669-z)/62,0,1);return mix(alt((ox+x*co+z*si)/1000,(oz+z*co-x*si)/1000)*1000-base+1,mix(axis(z)-.58,wild,blend*blend*(3-2*blend)),blendEdge)
  }
- const g=new T.PlaneGeometry(1,1,280,280);g.rotateX(-PI/2)
- const pos=g.attributes.position,colors=[],range=u=>Math.sign(u)*(Math.abs(u)*318+Math.abs(u)**5*1640)
+ const g=new T.PlaneGeometry(1,1,196,340);g.rotateX(-PI/2)
+ const pos=g.attributes.position,colors=[],range=u=>Math.sign(u)*(Math.abs(u)*215+Math.abs(u)**3*80)
  for(let i=0;i<pos.count;i++){
- let x=range(pos.getX(i)*2),z=range(pos.getZ(i)*2),y=ground(x,z)
+ let x=range(pos.getX(i)*2),z=pos.getZ(i)*970+185,y=ground(x,z)
  pos.setXYZ(i,x,y,z)
  const l=.65+.22*rand()+.11*Math.sin(z*.07+x*.086)
  colors.push(.125*l,.238*l,.084*l)
  }
  g.setAttribute('color',new T.Float32BufferAttribute(colors,3));g.computeVertexNormals()
- const floor=new T.Mesh(g,new T.MeshLambertMaterial({vertexColors:true}));floor.receiveShadow=true;sc.add(floor)
+ const floor=new T.Mesh(g,new T.MeshLambertMaterial({vertexColors:true}));floor.material.onBeforeCompile=shader=>{
+ shader.vertexShader='varying vec2 localPt;\n'+shader.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nlocalPt=position.xz;')
+ shader.fragmentShader='varying vec2 localPt;float siteBorder(vec2 p){return length((p-vec2(0.,185.))/vec2(270.,468.))+.034*sin(p.x*.052+p.y*.04)+.019*cos(p.y*.085);}\n'+shader.fragmentShader.replace('#include <clipping_planes_fragment>','if(siteBorder(localPt)>.94) discard;')
+ }
+ floor.receiveShadow=true;sc.add(floor)
  const batches=new Map(),boxG=new T.BoxGeometry(),poleG=new T.CylinderGeometry(1,1,1,14),ballG=new T.SphereGeometry(1,9,7)
  const tex=document.createElement('canvas');tex.width=tex.height=256
  const ctxt=tex.getContext('2d'),img=ctxt.createImageData(256,256)
@@ -362,12 +316,13 @@ function build(isM){
  if(near)post(x,y+h*.22,z,h*.012,h*.52,0x51402c)
  }
  const avoid=(x,z)=>Math.abs(x)<(isM?(z<65?31:11):(z<33?27:z>pin-19&&z<gate+22?20:13))&&z>-(isM?22:18)&&z<665
- for(let i=0;i<(mobile?21400:37800);i++){
+ for(let i=0;i<(mobile?6400:11600);i++){
  let r=i<4800?11+Math.sqrt(rand())*200:i<18200?150+rand()*420:490+rand()*940,t=rand()*PI*2
- let x=Math.sin(t)*r,z=Math.cos(t)*r
+ let x=(rand()-.5)*560,z=rand()*915-280;r=Math.hypot(x,z)
  if(isM&&z<18&&Math.abs(x)<34&&z>-32)continue; if(avoid(x,z)||Math.abs(x)<8&&z>0&&z<400)continue
  const h=(r<180?7:r<335?9:r<550?13:19)*(1+rand()*.95)
- tree(x,z,h,rand()<.23,r<180)
+ const fade=clamp((1-Math.hypot(x/280,(z-180)/480)+.06*Math.sin(x*.052+z*.04)) * 3.7,0,1)
+ if(rand()<fade)tree(x,z,h*(.42+.58*fade),rand()<.23,r<180)
  }
  for(let s of [-1,1])for(let z=40;z<(isM?392:635);z+=5.6){
  if(!isM&&z>pin-18&&z<gate+24||isM&&z<76)continue
@@ -377,42 +332,10 @@ function build(isM){
  const m=new T.InstancedMesh(geo,mat,items.length)
  items.forEach(([a,c],i)=>{m.setMatrixAt(i,a);m.setColorAt(i,c)})
  m.castShadow=true;m.receiveShadow=true;m.frustumCulled=false;sc.add(m)
- if(greens.includes(mat))woodland.push([m,items])
+ 
  })
- season()
+return {sc,ground,ox,oz,base,theta,prepare(c,t){
+ hemi.intensity=.38+.94*white;shadow.intensity=.24+2.08*white
+ }}
 }
-function season(){
- for(const [m,items] of woodland){
- items.forEach(([a,c],i)=>{
- const p=a.elements,u=Math.sin(p[12]*.085+p[14]*.041)+.56*Math.sin(p[14]*.35)
- let col=c
- if(autumn&&u>-.65)col=new T.Color().setHSL(.082+.051*Math.sin(u*3.6+i*.005),.65,.41+.105*Math.sin(p[12]))
- m.setColorAt(i,col)
- });m.instanceColor.needsUpdate=true}
- actions[0].textContent=autumn?'切换夏色':'切换秋色'
- shadow.color.set(autumn?0xffd299:0xfff1d4)
- gl.shadowMap.needsUpdate=true;paint()
-}
-function select(i){
- const changed=site!==+(i>=3)
- if(changed)build(i>=3)
- angle(i)
- const dz=i===2?233:0
- shadow.position.set(-98,140,76+dz);shadow.target.position.set(0,i===2?-40:0,dz)
- shadow.target.updateMatrixWorld()
- gl.shadowMap.needsUpdate=true;paint()
-}
-function open(i=0){
- stop();if(!gl)init()
- active=true;stage.hidden=false;document.body.classList.add('mtn');resize();select(i)
-}
-function end(){active=false;stage.hidden=true;document.body.classList.remove('mtn');dirty=1}
-menu.forEach((b,i)=>b.onclick=()=>select(i))
-actions[0].onclick=()=>{autumn=!autumn;season()}
-actions[1].onclick=()=>{end();close();setScene(4)}
-actions[2].onclick=end
-document.addEventListener('keydown',e=>{if(active){e.stopImmediatePropagation();if(e.key==='Escape')end()}},true)
-window.mountNJ=open
-const entry=document.querySelector('#scenes [data-v="4"]')
-entry.title='中山陵与明孝陵';entry.onclick=e=>{e.stopPropagation();open()}
-})()
+const mountData=RELIEF_DATA
