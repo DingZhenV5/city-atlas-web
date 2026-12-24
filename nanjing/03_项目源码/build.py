@@ -1,3 +1,4 @@
+import base64
 import os,sys,subprocess,shutil
 from pathlib import Path as P
 root=P(__file__).resolve().parent
@@ -9,8 +10,9 @@ for k in ['all.webp','core.webp','ground.bin','blocks.bin','city.json','three.mi
 subprocess.run([sys.executable,'build.py'],cwd=root/'src/temple',check=True)
 def read(n):
  text=(g/n).read_text()
- if n=='index.in':return text.replace('</style>',read('stats.css')+read('atlas.css')+'</style>')
- if n=='app.js':return '/*'+read('D3-LICENSE.txt')+'*/\n'+read('d3.min.js')+';\n'+text+'\n'+read('stats.js')+'\n'+read('atlas.js')
+ if n=='explore.js':return text.replace('WALK_DATA',read('walk.json')).replace('TOWER_BINARY',base64.b64encode((g/'tower.glb').read_bytes()).decode())
+ if n=='index.in':return text.replace('</style>',read('stats.css')+read('atlas.css')+read('explore.css')+'</style>')
+ if n=='app.js':return '/*'+read('D3-LICENSE.txt')+'*/\n'+read('d3.min.js')+';\n'+text.replace('/*EXPLORE*/',read('explore.js'))+'\n'+read('stats.js')+'\n'+read('atlas.js')
  return text
 html=read('index.in').replace('data:application/pdf;base64,@@PDF@@','./Copernicus.pdf').replace('@@NOTICE@@',(pub/'NOTICE.txt').read_text()).replace('@@LICENSE@@',(pub/'THREE-LICENSE.txt').read_text()).replace('<script>/*THREE*/</script><script>/*APP*/</script>','<script src="./three.min.js"></script><script src="./map.js"></script>').replace('</head>','<link rel="preload" as="image" href="./all.webp"><link rel="preload" as="image" href="./core.webp"><link rel="icon" href="data:,"></head>')
 (pub/'index.html').write_text(html)

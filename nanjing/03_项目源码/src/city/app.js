@@ -48,6 +48,7 @@ $('tools').insertAdjacentHTML('afterbegin','<button class="glass caps" id="walkM
 const guideData=[{"title":"中华门 · 大报恩寺 · 老门东","spots":[{"name":"中华门地铁站","lat":32.006748,"lng":118.774447,"tip":"下车起点"},{"name":"大报恩寺遗址公园","lat":32.009204,"lng":118.78301,"tip":"琉璃塔遗址，重现千年地标"},{"name":"秦淮河外环游船","lat":32.0128,"lng":118.78182,"tip":"水上观金陵，桨声灯影"},{"name":"中华门城墙","lat":32.0128,"lng":118.781821,"tip":"现存最大瓮城，夜间灯光秀"},{"name":"城墙博物馆","lat":32.012551,"lng":118.783016,"tip":"了解明城墙营建史"},{"name":"先锋书店(老门东店)","lat":32.011452,"lng":118.785259,"tip":"文艺打卡"},{"name":"老门东","lat":32.011604,"lng":118.787645,"tip":"金陵传统民居聚集地，美食非遗"}]},{"title":"大行宫 · 总统府 · 六朝博物馆","spots":[{"name":"大行宫地铁站","lat":32.041737,"lng":118.794787,"tip":"下车起点"},{"name":"总统府","lat":32.044228,"lng":118.797398,"tip":"近代史遗址，民国建筑群"},{"name":"1912街区","lat":32.044777,"lng":118.795778,"tip":"民国风情休闲街区"},{"name":"六朝博物馆","lat":32.04284,"lng":118.799124,"tip":"宝藏博物馆，体验感很好"},{"name":"江宁织造博物馆","lat":32.042136,"lng":118.794071,"tip":"红楼梦爱好者强推"},{"name":"毗卢寺","lat":32.042875,"lng":118.803341,"tip":"求事业，秋天银杏叶很美"},{"name":"科巷美食街","lat":32.039046,"lng":118.79637,"tip":"本地人美食街，性价比高"}]},{"title":"明故宫 · 南博 · 新街口","spots":[{"name":"明故宫地铁站","lat":32.039218,"lng":118.819746,"tip":"下车起点"},{"name":"南京博物院","lat":32.040802,"lng":118.825064,"tip":"需预约，一院六馆，预计2万步"},{"name":"新街口","lat":32.0415,"lng":118.788055,"tip":"晚饭+逛街，中华第一商圈"}]},{"title":"鸡鸣寺 · 玄武湖 · 颐和路","spots":[{"name":"鸡鸣寺地铁站","lat":32.057266,"lng":118.798082,"tip":"下车起点"},{"name":"鸡鸣寺","lat":32.061061,"lng":118.795246,"tip":"南朝四百八十寺之首，1-2小时"},{"name":"明城墙(台城段)","lat":32.061269,"lng":118.803085,"tip":"登城望玄武湖"},{"name":"玄武湖游船","lat":32.065487,"lng":118.810685,"tip":"五洲风光"},{"name":"颐和路","lat":32.063603,"lng":118.767072,"tip":"民国公馆区，梧桐漫步"}]},{"title":"红山动物园 · 长江轮渡 · 浦口火车站","spots":[{"name":"红山动物园地铁站","lat":32.095774,"lng":118.802053,"tip":"下车起点"},{"name":"红山森林动物园","lat":32.091808,"lng":118.802932,"tip":"中国最美动物园之一，爬山较累"},{"name":"中山码头","lat":32.087671,"lng":118.733456,"tip":"乘坐长江轮渡，2元过江"},{"name":"浦口火车站","lat":32.09675,"lng":118.72012,"tip":"《背影》原型地点，民国风情"},{"name":"南京长江大桥","lat":32.116067,"lng":118.738835,"tip":"步行上桥观长江"}]},{"title":"夫子庙 · 科举博物馆 · 白鹭洲灯会","spots":[{"name":"夫子庙地铁站","lat":32.023567,"lng":118.791072,"tip":"下车起点"},{"name":"夫子庙商业街","lat":32.020414,"lng":118.789464,"tip":"逛即可，不推荐进夫子庙，有点小贵"},{"name":"科举博物馆(江南贡院)","lat":32.020795,"lng":118.790669,"tip":"地下4-5层，沉浸式体验"},{"name":"瞻园","lat":32.021034,"lng":118.785163,"tip":"金陵名园，类似苏州园林"},{"name":"愚园(胡家花园)","lat":32.015967,"lng":118.773568,"tip":"小众园林"},{"name":"南京万象天地","lat":32.021543,"lng":118.779988,"tip":"河西新商业地标"},{"name":"白鹭洲公园","lat":32.017888,"lng":118.79513,"tip":"灯会(12-5月)，秦淮夜景"}]},{"title":"莫愁湖 · 南湖东路 · 鱼嘴湿地日落","spots":[{"name":"莫愁湖地铁站","lat":32.037428,"lng":118.759568,"tip":"下车起点"},{"name":"莫愁湖公园","lat":32.03383,"lng":118.759541,"tip":"胜棋楼、郁金堂"},{"name":"南湖东路","lat":32.027664,"lng":118.75698,"tip":"citywalk，八十年代老街+美食"},{"name":"河西CBD有轨列车","lat":32.00502,"lng":118.72868,"tip":"体验河西有轨电车"},{"name":"鱼嘴湿地公园","lat":31.974255,"lng":118.666004,"tip":"长江日落绝佳地"}]},{"title":"绿博园 · 遇难同胞纪念馆","spots":[{"name":"绿博园地铁站","lat":32.024161,"lng":118.716735,"tip":"下车起点"},{"name":"绿博园","lat":32.019739,"lng":118.709711,"tip":"荷兰园很美，春天成片郁金香"},{"name":"侵华日军南京大屠杀遇难同胞纪念馆","lat":32.035217,"lng":118.742372,"tip":"需预约，保持肃穆"}]},{"title":"牛首山 · 金陵小城","spots":[{"name":"牛首山","lat":31.903309,"lng":118.74415,"tip":"佛顶宫，文化旅游区"},{"name":"金陵小城","lat":31.899529,"lng":118.721906,"tip":"夜景很美，六朝风韵"}]},{"title":"其他推荐景点","spots":[{"name":"明孝陵","lat":32.051926,"lng":118.840463,"tip":"明太祖陵寝，世界遗产"},{"name":"中山陵","lat":32.054508,"lng":118.854097,"tip":"孙中山陵寝，免费"},{"name":"美龄宫","lat":32.045458,"lng":118.846557,"tip":"宋美龄旧居，空中俯瞰似项链"},{"name":"音乐台","lat":32.055096,"lng":118.855382,"tip":"中山陵旁，白鸽飞舞"},{"name":"梧桐大道","lat":32.04605,"lng":118.841586,"tip":"陵园路梧桐隧道，拍照圣地"},{"name":"中山植物园","lat":32.0554,"lng":118.831762,"tip":"最好租一个电动车"},{"name":"紫金山日出","lat":32.070427,"lng":118.853276,"tip":"头陀岭看日出"},{"name":"银杏湖乐园","lat":31.803904,"lng":118.714608,"tip":"主题乐园"},{"name":"石臼湖","lat":31.46746,"lng":118.882541,"tip":"天空之镜、宫崎骏海上列车"}]}]
 
 const offsets=pts.filter(p=>+p.g?.[0]>118&&+p.g[0]<120&&Math.abs(p.g[0]-p.lng)<.012&&Math.abs(p.g[1]-p.lat)<.01)
+/*EXPLORE*/
 function shiftAt(lon,lat){
  let a=0,b=0,t=0
  for(const p of offsets){
@@ -97,7 +98,8 @@ function guidePanel(id=-1,k=-1){
  const row=(i,label,sub)=>'<button class="item" data-guide="'+i+'"><span class="name">'+esc(label)+'</span><small>'+esc(sub)+'</small></button>'
  panelHTML('guide','金陵漫游 · 景点与路线',route?
  '<button class="action" id="guideAll">← 全部路线</button><h2>'+esc(route.title)+'</h2><p>'+(id===9?'独立景点，点击定位':'按站点顺序连线，仅示意游览顺序')+'</p>'+route.spots.map((p,i)=>row(i,(i+1)+'　'+p.name,i===k?'当前':'定位')+(i===k?'<p>'+esc(p.tip||'')+'</p>':'')).join(''):
- '<h2>九条金陵游线</h2><p>原版导览 · 不计入统计样本</p>'+guideData.map((v,i)=>row(i,v.title,v.spots.length+' 处')).join(''))
+ '<button class="action" id="trip">城南六站 · 路网巡游 ↗</button><h2>九条金陵游线</h2><p>原版导览 · 不计入统计样本</p>'+guideData.map((v,i)=>row(i,v.title,v.spots.length+' 处')).join(''))
+ if($('trip'))$('trip').onclick=()=>travel()
  if(route){
   $('guideAll').onclick=()=>guidePanel()
   const a=(k<0?route.spots:[route.spots[k]]).map(guideXY),xs=a.map(p=>p[0]),ys=a.map(p=>p[1])
@@ -112,7 +114,7 @@ function guidePanel(id=-1,k=-1){
  })
 }
 function routeInk(){
- if(!planar||panel!=='guide'||routeIndex<0)return
+ if(panel!=='guide'||routeIndex<0)return
  const a=guideData[routeIndex].spots.map(p=>project(...guideXY(p)))
  C.save()
  if(routeIndex!==9){path(a,'white',6);path(a,'#91482e',3)}
@@ -124,7 +126,7 @@ $('walkMap').onclick=()=>guidePanel()
 $('scale').insertAdjacentHTML('beforeend','<span id="mapSource"></span>')
 function syncMode(){
  $('mapSource').hidden=!planar
- if(!planar&&panel==='guide')close()
+
  document.body.classList.toggle('hasPlan',planar)
  sheet.hidden=!planar
  $('modelMode').disabled=!R
@@ -202,7 +204,7 @@ function planarHex(g,x,y,r){
 }
 
 function tip(t,d=3400){clearTimeout(tipTimer);$('hint').textContent=t;$('hint').hidden=false;tipTimer=setTimeout(()=>$('hint').hidden=true,d)}
-function close(){box.hidden=true;panel='';hover=null;$('hover').hidden=true;dirty=1}
+function close(){pairMap=false;minutes=0;box.hidden=true;panel='';hover=null;$('hover').hidden=true;dirty=1}
 function panelHTML(id,t,body){
  panel=id;box.hidden=false;box.scrollTop=0;box.innerHTML='<div class="row between"><span class="over">'+t+'</span><button class="x" aria-label="关闭">×</button></div>'+body;box.querySelector('.x').onclick=()=>{if(panel==='detail')selected=null;close()};dirty=1
 }
@@ -276,13 +278,15 @@ function gallery(p){
 function detail(){
  if(!selected)return
  let p=selected,items=nearby(range),f=isF(p)
- panelHTML('detail',p.i+'　'+p.d+' · '+(f?'美食门店':'景点代表点'),'<h2>'+esc(p.n)+'</h2><p>'+esc([p.typ,p.a].filter(Boolean).join(' · '))+'</p><div class="muted">'+p.s+'　<a href="'+esc(p.u)+'" target="_blank" rel="noopener">坐标来源 ↗</a><br>WGS84　'+p.lng.toFixed(5)+'，'+p.lat.toFixed(5)+'</div>'+(p.low?'<p style="color:var(--gold)">仅作街区参考，门牌或分店仍待核实。</p>':'')+(p.i==='P010'?'<button id="enter" class="action">进入「一塔三时」 · 3D 漫游 ↗</button>':'')+'<h3>附近'+(f?'景点':'门店')+'　'+items.length+'</h3><div class="chips"><button data-r=".5">500 米</button><button data-r="1">1 公里</button>'+(range>1?'<button data-r="'+range+'">'+range+' 公里</button>':'')+'</div><p>按当前筛选估算直线距离，步行需另查路线。</p>'+list(items,true))
- box.querySelectorAll('[data-r]').forEach(b=>{b.classList.toggle('on',+b.dataset.r===range);b.onclick=()=>{range=+b.dataset.r;detail();if(view.dist<range*3.8)go({dist:range*4});dirty=1}})
- gallery(p)
+ panelHTML('detail',p.i+'　'+p.d+' · '+(f?'美食门店':'景点代表点'),'<h2>'+esc(p.n)+'</h2><p>'+esc([p.typ,p.a].filter(Boolean).join(' · '))+'</p><div class="muted">'+p.s+'　<a href="'+esc(p.u)+'" target="_blank" rel="noopener">坐标来源 ↗</a><br>WGS84　'+p.lng.toFixed(5)+'，'+p.lat.toFixed(5)+'</div>'+(p.low?'<p style="color:var(--gold)">仅作街区参考，门牌或分店仍待核实。</p>':'')+(p.i==='P010'?'<button id="enter" class="action">进入「一塔三时」 · 3D 漫游 ↗</button>':'')+'<h3>附近'+(f?'景点':'门店')+'　'+items.length+'</h3><div class="chips"><button data-r=".5">500 米</button><button data-r="1">1 公里</button>'+(range>1?'<button data-r="'+range+'">'+range+' 公里</button>':'')+'</div><p>下表为直线距离。连线示邻近，青色不足 500 米，橙色更远，粒子不代表客流。启用步行后连线按路网筛选。</p>'+list(items,true))
+ box.querySelectorAll('[data-r]').forEach(b=>{b.classList.toggle('on',+b.dataset.r===range);b.onclick=()=>{range=+b.dataset.r;minutes=0;detail();if(view.dist<range*3.8)go({dist:range*4});dirty=1}})
+ gallery(p);walkPanel(p)
+ box.insertAdjacentHTML('beforeend','<button id="networkNJ" class="action">全市景食网络 ↗</button>');$('networkNJ').onclick=allLinks
  if($('enter'))$('enter').onclick=()=>{stop();$('temple').hidden=false;$('inside').srcdoc=new TextDecoder().decode(unpack(TEMPLE))}
 }
 $('leave').onclick=()=>{$('temple').hidden=true;$('inside').removeAttribute('srcdoc');dirty=1}
 function choose(p){
+ minutes=0;if(subset&&!subset.has(p))subset=null
  stop();if(!points.includes(p)){zone='';strict=false;food=places=true;update()}
  if(mode==='hex')mode='poi'
  selected=p;slot=p.i==='P010'?6:-1;update();detail()
@@ -290,11 +294,13 @@ function choose(p){
 }
 function settings(){
  panelHTML('layers','图层与高度','<h2>山水与街巷</h2>'+[['build','建筑轮廓',build],['unknown','显示地表差值估高建筑',unknown],['water','水系',water],['road','路网',road],['border','区县边界',border],['labels','地名与路名',annotations],['strict','排除街区参考点',strict]].map(([k,t,v])=>'<label>'+t+'<input type="checkbox" data-layer="'+k+'" '+(v?'checked':'')+'></label>').join('')+'<label>纵向倍率 <span id="ratio">'+exag+'×</span><input type="range" min="1" max="5" step=".1" id="factor" value="'+exag+'"></label><p>1× 还原等比地形和建筑。默认地形放大 3.4 倍，建筑约 2.85 倍。远景自动隐藏建筑体块。原始高度与按层估算建筑在关闭地表估高后保留。</p>')
+ box.insertAdjacentHTML('beforeend','<button class="action" id="studioNJ">光影 · 巡游 · 框选统计</button>');$('studioNJ').onclick=studio
  box.querySelectorAll('input[data-layer]').forEach(el=>el.onchange=()=>{let c=el.checked;switch(el.dataset.layer){case'build':build=c;break;case'unknown':unknown=c;break;case'water':water=c;break;case'road':road=c;break;case'border':border=c;break;case'labels':annotations=c;break;case'strict':strict=c;break}update()})
  $('factor').oninput=e=>{exag=+e.target.value;$('ratio').textContent=exag+'×';if(mode==='hex')makeHex();dirty=1}
 }
-function info(){panelHTML('info','金陵四景　 /　南京专题','<h2>如何读这张图</h2><p>三维远景显示行政区，拉近显示街区、主干道及地标。点击当前样本的地名可查看详情。在图层中可关闭地名。右侧 2D 和 3D 切换共享地点与筛选。二维图中空心橙点为街区参考店。联网时使用高德底图，断网或关闭道路、水系时使用本地底图。景点与路线提供原版导览。拖动平移，滚轮缩放。右键或按住 Shift 拖动可旋转和改变俯角。双指缩放、转动或同向上下滑动。双击空白处放大，按 Esc 收起面板。</p><h3>397 个文旅样本</h3><p>195 个景点代表点，202 家去重门店，含 7 个街区参考点。来自高德、点评与携程，核查于 2026 年 12 月。计数随筛选变化，不代表南京全部商户或客流。坐标统一至近似 WGS84，按南京局部平面投影展示。</p><p>沙盘按屏幕距离合并密集点，点击可展开。资源集聚以固定六边形统计样本。景食关联围绕选中地点显示异类样本，连线表示直线邻近，不表示步行可达。</p><h3>地形、水系与建筑</h3><p>Copernicus GLO-30 地表模型经平滑去峰，仍包含地物。OSM 江苏快照提供水面、河线和桥梁，河线宽度示意。道路及建筑来自 Overture Maps 2026-12-16.0。场景选取主城及样本附近的 99,862 个轮廓，随视距加载。其中 10,095 个有高度字段，1,970 个按每层 3.2 米估算，87,797 个用地表与局部低值差近似。灯光、窗格与配色为视觉设计。</p><p>三维作品　闫石　·　课堂展示版</p><details><summary>数据署名与许可</summary>'+$('license').innerHTML+'</details>')}
+function info(){panelHTML('info','金陵四景　 /　南京专题','<h2>如何读这张图</h2><p>三维远景显示行政区，拉近显示街区、主干道及地标。点击当前样本的地名可查看详情。在图层中可关闭地名。右侧 2D 和 3D 切换共享地点与筛选。二维图中空心橙点为街区参考店。联网时使用高德底图，断网或关闭道路、水系时使用本地底图。景点与路线提供原版导览。拖动平移，滚轮缩放。右键或按住 Shift 拖动可旋转和改变俯角。双指缩放、转动或同向上下滑动。双击空白处放大，按 Esc 收起面板。</p><h3>397 个文旅样本</h3><p>195 个景点代表点，202 家去重门店，含 7 个街区参考点。来自高德、点评与携程，核查于 2026 年 12 月。计数随筛选变化，不代表南京全部商户或客流。坐标统一至近似 WGS84，按南京局部平面投影展示。</p><p>沙盘按屏幕距离合并密集点，点击可展开。资源集聚可调整六边形边长与颜色指标。全市网络按直线 1 公里统计 988 对。青色不足 500 米，橙色更远。连线与粒子不表示客流。</p><h3>探索 · 巡游与步行</h3><p>进入探索可切换时刻、近览地标、框选统计、巡游城南六站。点选地点后切换步行时长。367 个起点支持 OSM 双向路网最短路，速度 80 米/分，接入道路上限 150 米，40 米栅格仅示意。未计门禁及等候，不用于导航。</p><h3>地形、水系与建筑</h3><p>Copernicus GLO-30 地表模型经平滑去峰，仍包含地物。OSM 江苏快照提供水面、河线和桥梁，河线宽度示意。道路及建筑来自 Overture Maps 2026-12-16.0。场景选取主城及样本附近的 99,862 个轮廓，随视距加载。其中 10,095 个有高度字段，1,970 个按每层 3.2 米估算，87,797 个用地表与局部低值差近似。灯光、窗格与配色为视觉设计。</p><p>三维作品　闫石　·　课堂展示版</p><details><summary>数据署名与许可</summary>'+$('license').innerHTML+'</details>')}
 function setScene(i,manual=true){
+ subset=null
  $('hint').hidden=true;if(manual)stop();slot=i;close();selected=null;zone='';$('areas').value='';mode='poi';let [,x,z,dist,angle,pitch]=views[i]
  if(i===0){dist=Math.max(316,147*H/W);z=mobile?1:18;pitch=1.565}
  else if(i!==1&&mobile)dist*=1.42
@@ -317,7 +323,8 @@ function rankDistricts(){
  compare.innerHTML='<div class="row between"><span class="over">区县样本分布</span><span>'+points.length+' 条</span></div><div class="parts"><span><i class="pin"></i>景点</span><span><i class="pin eat"></i>门店</span></div>'+rows.map(({d,n,f,s})=>'<button data-zone="'+d+'" title="'+d+' · 景点 '+s+' · 门店 '+f+'">'+d+'<span><i style="width:'+s*k+'%;background:var(--teal)"></i><i style="width:'+f*k+'%;background:var(--peach)"></i></span><b>'+n+'</b></button>').join('')+'<small>选择区县，查看区内样本分布 ↗</small>'
 }
 function update(){
- points=pts.filter(p=>(!zone||zone===p.d)&&(isF(p)?food:places)&&(!strict||!p.low));if(selected&&!points.includes(selected)){selected=null;if(panel==='detail')close()}
+ pairMap=false
+ $('releaseNJ').hidden=!subset;points=pts.filter(p=>(!subset||subset.has(p))&&(!zone||zone===p.d)&&(isF(p)?food:places)&&(!strict||!p.low));if(selected&&!points.includes(selected)){selected=null;if(panel==='detail')close()}
  let n=points.filter(isF).length
  $('np').textContent=points.length-n;$('nf').textContent=n;$('number').textContent=points.length
  $('areas').value=zone;$('playF').classList.toggle('off',!food);$('playP').classList.toggle('off',!places)
@@ -331,19 +338,21 @@ $('switch').onclick=e=>{
  let k=e.target.closest('[data-mode]')?.dataset.mode;if(!k)return
  stop();close();mode=k
  if(k==='pair'){
-  places=food=true;update();if(!points.length){zone='';update()}range=1;choose(selected||points.find(p=>p.i==='P010')||points[0]);tip('点击景点或门店，切换周边关联')
+  places=food=true;update();if(!points.length){zone='';subset=null;update()}range=1;choose(selected||points.find(p=>p.i==='P010')||points[0]);tip('点击景点或门店，切换周边关联')
  }else{selected=null;update();if(k==='hex'){if(planar||view.pitch<.84)go({pitch:.88,dist:Math.max(9,view.dist)});if(!mobile)tip('点选六边形，查看格内样本')}}
 }
 $('scenes').onclick=e=>{let b=e.target.closest('button');if(b)setScene(+b.dataset.v)}
 $('playP').onclick=()=>{places=!places;if(!places)food=true;update()}
 $('playF').onclick=()=>{food=!food;if(!food)places=true;update()}
 $('areas').onchange=e=>{
- stop();close();zone=e.target.value;selected=null;slot=-1;update()
+ stop();close();subset=null;zone=e.target.value;selected=null;slot=-1;update()
  if(!zone){setScene(0);return}
  let a=dists[zone].flat(),x=a.map(p=>p[0]),z=a.map(p=>p[1]),m=Math.min,M=Math.max
  go({x:(m(...x)+M(...x))/2,z:(m(...z)+M(...z))/2,dist:M((M(...x)-m(...x))*1.86*H/W,(M(...z)-m(...z))*1.76),angle:0,pitch:1.36},1050)
 }
-$('day').onclick=()=>{night=!night;$('day').innerHTML=icon(night?'sun':'moon');dirty=1}
+$('day').textContent='探索';$('day').title='光影 · 巡游 · 框选';$('day').setAttribute('aria-label','探索');$('day').onclick=studio
+$('backNJ').onclick=()=>{document.body.classList.remove('pure');dirty=1}
+$('releaseNJ').onclick=()=>setScene(1)
 $('full').onclick=()=>{if(document.fullscreenElement)document.exitFullscreen();else document.documentElement.requestFullscreen?.().catch(()=>tip('请使用浏览器全屏模式'))}
 $('plus').onclick=()=>{stop();go({dist:view.dist*.62})};$('minus').onclick=()=>{stop();go({dist:view.dist*1.62})}
 $('tilt').onclick=()=>{stop();go({pitch:view.pitch>1.26?.55:1.565})}
@@ -373,17 +382,14 @@ function makeHex(){
   groups.get(id).arr.push(p)
  }
  clusters=[...groups.values()];let max=Math.max(1,...clusters.map(g=>g.arr.length))
- $('legend').innerHTML='六边形边长 550 m<br><div style="width:118px;background:linear-gradient(90deg,#269dc0,#76e1d2,#ffc974,#e56b38);height:6px;border-radius:4px;margin:7px 0"></div>1 <span style="float:right">'+max+' 条</span>'
- if(clusters.length){
-  $('legend').innerHTML+='<button id="hottest" style="display:block;border-top:1px solid var(--edge);margin-top:8px;padding-top:7px;width:100%;color:var(--gold)">查看最高值网格 ↗</button>'
-  $('hottest').onclick=()=>{let g=clusters.find(g=>g.arr.length===max);if(max>1){go({x:g.x,z:g.z,dist:9,pitch:1.02});openGroup(g)}else choose(g.arr[0])}
- }else $('legend').textContent='当前区域无样本'
+ clusters.forEach(score);hexLegend()
+ const high=metric===1||metric===3?1:Math.max(.001,...clusters.map(g=>g.value))
  let v=[],col=[],ix=[]
  for(let g of clusters){
-  let a=Math.sqrt(g.arr.length/max),q=clamp((a-.12)*3.41,0,2.999),j=Math.floor(q)
+  let a=Math.sqrt(metric===2?g.kinds/5:g.arr.length/max),q=clamp(g.value/high*3,0,2.999),j=Math.floor(q)
   let colors=[[.065,.52,.68],[.28,.875,.77],[1,.76,.42],[1,.36,.16]]
   let rgb=colors[j].map((r,i)=>mix(r,colors[j+1][i],q-j)),n=v.length/3
-  g.fill2D='rgb('+rgb.map(v=>Math.round(v*255)).join(',')+')';g.h=.14+1.65*a;g.y=alt(g.x,g.z)*exag+g.h
+  g.fill2D='rgb('+rgb.map(v=>Math.round(v*255)).join(',')+')';g.h=(.08+1.32*a)*Math.min(1,hexSize/.55);g.y=alt(g.x,g.z)*exag+g.h
   for(let k=0;k<6;k++){
    let x=g.x+s*.91*Math.cos(PI*k/3),z=g.z+s*.91*Math.sin(PI*k/3)
    v.push(x,-.12,z,x,g.y,z);col.push(...rgb.map(c=>c*.26),...rgb.map(c=>c*.84))
@@ -417,6 +423,15 @@ const namedSites={
 }
 const geoKeys=Object.keys(namedSites)
 let nameTargets=[]
+const fadeSeen=new Map()
+function fadeName(name){
+ if(reduce)return
+ const now=performance.now(),v=fadeSeen.get(name)
+ const start=v&&now-v.last<450?v.start:now
+ fadeSeen.set(name,{start,last:now})
+ C.globalAlpha=.42+.58*clamp((now-start)/200,0,1)
+ if(now-start<200)animUntil=now+45
+}
 function drawNames(blocks){
  if(planar||!annotations)return
  const far=view.dist>53,hex=mode==='hex'
@@ -446,6 +461,7 @@ function drawNames(blocks){
    if(hits.some(h=>Math.abs(h.x-a)<hw+Math.min(h.rad,hex?16:18)&&Math.abs(h.y-b)<12+Math.min(h.rad,hex?16:18)))continue
    const ink=waterName?'#a2ecfa':type===4?'#b8e5d5':area?'#ffe6ac':type===1?'#ffe4ac':'#f5fbfc'
    C.save()
+   fadeName(name)
    if(dx||dy){
     const cover=hits.find(g=>Math.hypot(x-g.x,y-g.y)<g.rad+2)
     const angle=Math.atan2(dy,dx)
@@ -486,7 +502,8 @@ function drawNames(blocks){
       const [u,v]=project(x+.03*Math.cos(t),z+.03*Math.sin(t),.006)
       let angle=Math.atan2(v-b,u-a)
       if(Math.abs(angle)>Math.PI/2)angle-=Math.sign(angle)*Math.PI
-      const size=mobile?12:13,dx=Math.abs(Math.cos(angle)),dy=Math.abs(Math.sin(angle))
+      if(Math.abs(angle)>1.21)angle=0
+      const size=mobile?13:14,dx=Math.abs(Math.cos(angle)),dy=Math.abs(Math.sin(angle))
       const hw=dx*name.length*size/2+11,hh=dy*name.length*size/2+11
       if(avoid.some(r=>a+hw>r.left&&a-hw<r.right&&b+hh>r.top&&b-hh<r.bottom))continue
       if(blocks.some(([cx,cy,w])=>Math.abs(a-cx)<hw+w/2&&Math.abs(b-cy)<hh+15))continue
@@ -495,7 +512,7 @@ function drawNames(blocks){
      }
      if(!best)continue
      const {a,b,angle,size,hw,hh}=best
-     C.save();C.translate(a,b);C.rotate(angle)
+     C.save();fadeName(name);C.translate(a,b);C.rotate(angle)
      lit(0,0,size,'#ffedc8',true)(name);C.restore()
      streets.push([a,b]);quota--
      blocks.push([a,b,hw*2])
@@ -521,6 +538,9 @@ function drawNames(blocks){
 function overlayDraw(){
  nameTargets=[]
  compare.hidden=!(slot===0&&mode==='poi'&&!panelOpen()&&W>=1050&&H>=615&&view.dist>112);hits=[];C.clearRect(0,0,W,H)
+ if(document.body.classList.contains('pure'))return
+ if(panel==='tour'){inkTour();return}
+ if(pairMap){pairInk();return}
  let far=view.dist>56,pad=mobile?11:19
  if(border||zone||far||planar&&view.dist>20){
   for(let [d,polys]of Object.entries(dists))for(let poly of polys){
@@ -548,24 +568,29 @@ function overlayDraw(){
    if(((view.x-g.x)*Math.sin(view.angle)+(view.z-g.z)*Math.cos(view.angle))*Math.cos(view.pitch)>view.dist*.88)continue
    let [x,y]=project(g.x,g.z,g.h)
    if(!avail(x,y))continue
-   let rad=clamp(ratio*.48,7,55)
+   let rad=clamp(ratio*hexSize*.88,7,55)
    if(planar&&ratio*.5>=6){planarHex(g,x,y,ratio*hexSize*.94);if(ratio*.5>12)lit(x,y,13,'#fff',true)(g.arr.length)}
    else if(!R||planar||rad<10)dot(x,y,6,g.arr.length>=5?'#ffae63':'#56e6cf')
    if(!planar&&(rad>=13||g.arr.length>=6)&&(!R||rad<10||hexUnder(x,y)===g)&&!hits.some(a=>Math.abs(a.x-x)<21&&Math.abs(a.y-y)<15))lit(x,y,13,'#fff',true)(g.arr.length)
-   hits.push({x,y,rad,arr:g.arr,label:g.arr.length+' 条样本 · 点击查看'})
+   hits.push({x,y,rad,arr:g.arr,caption:g.caption,label:g.caption+' · '+g.arr.length+' 条样本 · 点击查看'})
   }drawNames([]);return
  }
  const col=p=>planar?(isF(p)?'#bf542b':'#116e72'):isF(p)?'#ffb069':'#81f3eb'
- let related=selected?nearby(range):[],pairs=new Set(related),lim=selected&&mode==='pair'
+ let related=selected?(minutes&&walks[selected.i]?points.filter(q=>isF(q)!==isF(selected)&&walks[selected.i][1][q.i]<=80*minutes):nearby(range)):[],pairs=new Set(related),lim=selected&&mode==='pair'
  if(selected){
   let [x,y]=pointAt(selected)
+  walkInk(selected)
   let ring=Array.from({length:85},(_,i)=>project(selected.p[0]+range*Math.cos(i*PI/42),selected.p[1]+range*Math.sin(i*PI/42),.011))
-  C.setLineDash([5,4]);path(ring,planar?'#17615e':'#ffe0a0c9',1.6,'#57dbda12');C.setLineDash([])
+  if(!minutes){C.setLineDash([5,4]);path(ring,planar?'#17615e':'#ffe0a0c9',1.6,'#57dbda12');C.setLineDash([])}
   for(let p of related){
    let [a,b]=pointAt(p)
    C.beginPath();C.moveTo(x,y);C.quadraticCurveTo((a+x)/2,Math.min(y,b)-Math.hypot(x-a,y-b)*.27,a,b)
    C.strokeStyle=planar?'#fff9edcc':'#05203290';C.lineWidth=4;C.stroke()
-   C.strokeStyle=col(p);C.globalAlpha=.92;C.lineWidth=2;C.stroke();C.globalAlpha=1
+   C.strokeStyle=dist(p,selected)<.5?(planar?'#008177':'#73eee3'):'#ffae63';C.globalAlpha=.92;C.lineWidth=2;C.stroke();C.globalAlpha=1
+   if(!reduce){
+    const u=(performance.now()/2450+Number(p.i.slice(1))*.137)%1,v=1-u
+    dot(mix(x,a,u),v*v*y+2*v*u*(Math.min(y,b)-Math.hypot(x-a,y-b)*.27)+u*u*b,2.6,'#fff4ca')
+   }
   }
  }
  let groups=[],labelBlocks=[],limit=mobile?4:9
@@ -632,25 +657,26 @@ function hexUnder(x,y){
  return h?clusters[Math.floor(h.faceIndex/16)]:null
 }
 function lookup(x,y){
+ if(document.body.classList.contains("pure"))return null
  if(planar&&mode==='hex'&&scale2D()*.5>=6){
   const r=scale2D()*hexSize*.94
   const g=clusters.find(g=>{
    const [u,v]=project(g.x,g.z),dx=Math.abs(u-x),dy=Math.abs(v-y)
    return dy<=r*Math.sqrt(3)/2&&dx+dy/Math.sqrt(3)<=r
   })
-  return g?{arr:g.arr,label:g.arr.length+' 条样本 · 点击查看'}:null
+  return g?{arr:g.arr,caption:g.caption,label:g.caption+' · '+g.arr.length+' 条样本 · 点击查看'}:null
  }
  if(mode==='hex'&&R&&!planar&&mesh){
   let g=hexUnder(x,y)
-  if(g)return {arr:g.arr,label:g.arr.length+' 条样本 · 点击查看'}
+  if(g)return {arr:g.arr,caption:g.caption,label:g.caption+' · '+g.arr.length+' 条样本 · 点击查看'}
   if(view.dist<45)return null
  }
  if(!planar&&annotations){const t=nameTargets.find(o=>Math.abs(o.x-x)<o.hw&&Math.abs(o.y-y)<12);if(t)return t}
  let pick=null,best=1e6;for(let g of hits){let d=Math.hypot(x-g.x,y-g.y);if(d<g.rad&&d<best){best=d;pick=g}}return pick}
 function openGroup(g){
- if(g.arr.length===1)return choose(g.arr[0])
+ if(mode!=="hex"&&g.arr.length===1)return choose(g.arr[0])
  stop();let n=g.arr.filter(isF).length
- panelHTML('group',mode==='hex'?'六边形 · 边长 550 米':'附近样本','<h2>'+g.arr.length+' 个位置记录</h2><p>'+(g.arr.length-n)+' 个景点 · '+n+' 家门店</p><button class="action" id="expand">放大这一带</button>'+list(g.arr))
+ panelHTML('group',mode==='hex'?g.caption+' · '+hexSize*1000+' 米':'附近样本','<h2>'+g.arr.length+' 个位置记录</h2><p>'+(g.arr.length-n)+' 个景点 · '+n+' 家门店</p><button class="action" id="expand">放大这一带</button>'+list(g.arr))
  $('expand').onclick=()=>{close();mode='poi';selected=null;slot=-1;update();go({x:g.arr[0].p[0],z:g.arr[0].p[1],dist:Math.max(1.1,view.dist*.34),pitch:.91})}
 }
 const pointers=new Map()
@@ -680,8 +706,8 @@ overlay.onpointermove=e=>{
 overlay.onpointerup=e=>{
  pointers.delete(e.pointerId)
  if(pointers.size){origin=finger();drag=true;return}
- if(!drag&&e.button===0){
-  let g=lookup(e.clientX,e.clientY);if(g)openGroup(g);else{close();selected=null;if(mode==='pair'){mode='poi';update()}}
+ if(!drag&&e.button===0&&panel!=="tour"&&!document.body.classList.contains("pure")){
+  let g=lookup(e.clientX,e.clientY);if(g){if(mode!=='hex'&&g.arr.length>1&&view.dist>3)go({x:g.arr[0].p[0],z:g.arr[0].p[1],dist:view.dist*.43});else openGroup(g)}else{close();selected=null;if(mode==='pair'){mode='poi';update()}}
  }
 }
 overlay.onpointercancel=()=>{pointers.clear();drag=false}
@@ -699,12 +725,13 @@ async function start(){
  resize();window.addEventListener('resize',resize)
  const [a,b]=await Promise.all(TILES.map(texture))
  U.allMap.value=a;U.coreMap.value=b
- if(R){initLand();construct=collect();scene.background=new T.Color(0x143440)}
+ if(R){buildCity();initLand();construct=collect();scene.background=new T.Color(0x143440)}
  else tip('当前设备使用二维地图',5000)
  update();stop();ready=true;dirty=1;loop()
  $('start').style.opacity='0';setTimeout(()=>$('start').hidden=true,450)
  if(R&&!planar)tip(mobile?'单指平移 · 双指缩放与旋转':'拖动平移　·　右键旋转　·　滚轮缩放　·　点选查看',4500)
 }
+let lastInk=0
 function loop(t=0){
  requestAnimationFrame(loop)
  if(document.hidden||!$('temple').hidden)return
@@ -716,7 +743,12 @@ function loop(t=0){
   if(u>=1)flight=null
   dirty=1
  }else if(rotate||auto){view.angle+=dt*(auto?.000053:.000117);dirty=1}
- if(white!==+!night){white=clamp(white+(night?-1:1)*dt*.002,0,1);U.sun.value=white;dirty=1}
+ track(dt)
+ if(t<animUntil)dirty=1
+ const daylight=clamp(Math.min(hour-5,20-hour)/2.5,0,1)
+ if(white!==daylight){white+=clamp(daylight-white,-dt*.002,dt*.002);if(Math.abs(white-daylight)<.001)white=daylight;U.sun.value=white;dirty=1}
+ if((selected||pairMap)&&!reduce&&!dirty&&!flight&&t-flightClock<175){if(t-lastInk>50){overlayDraw();lastInk=t}return}
+ if((selected||pairMap)&&!reduce&&t-flightClock>56)dirty=1
  if(!dirty&&(planar||!R||t-flightClock<175||reduce||!water||view.dist>48))return
  let changed=dirty;dirty=0;flightClock=t
  if(planar){
@@ -727,7 +759,7 @@ function loop(t=0){
    return
  }
  setup()
- if(R){visibility();U.tm.value=t*.001;scene.background.setRGB(.08+.79*white,.19+.712*white,.24+.62*white,T.SRGBColorSpace);R.render(scene,cam)}
+ if(R){environment();visibility();U.tm.value=t*.001;scene.background.setRGB(.08+.79*white,.19+.712*white,.24+.62*white,T.SRGBColorSpace);scene.background.lerp(new T.Color(0xff995f),U.dusk.value*.45);R.render(scene,cam)}
  if(changed)overlayDraw()
 }
 start().catch(e=>{$('loading').textContent='场景未能加载，请尝试用新版 Chrome 打开';console.error(e)})

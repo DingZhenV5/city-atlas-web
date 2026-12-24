@@ -268,8 +268,9 @@ function render(){
 function showInfo(){
  const [value,phrase,guide]=notes[subject]
  const info=$('atInfo')
- info.innerHTML=chosen?`<div><b>${esc(chosen.dataset.tip).replaceAll('\n',' · ')}</b><small>联动高亮包含相同地点的图形，图内数字保留原值。</small></div><button id="aOpen">查看地点 (${new Set(chosen.rows).size}) ↗</button><button data-reset>清除</button>`:
+ info.innerHTML=chosen?`<div><b>${esc(chosen.dataset.tip).replaceAll('\n',' · ')}</b><small>联动高亮包含相同地点的图形，图内数字保留原值。</small></div><button id="atlasMap">地图联动 ↗</button><button id="aOpen">查看地点 (${new Set(chosen.rows).size}) ↗</button><button data-reset>清除</button>`:
  `<div class="aMetric">${value}</div><div><b>${phrase}</b><small>${guide}</small></div>`
+ if(chosen)$('atlasMap').onclick=()=>{const rows=[...new Set(chosen.rows)];atlas.close();groupFocus(rows)}
  if(chosen)$('aOpen').onclick=()=>showPlaces()
 }
 function highlight(node){
