@@ -66,14 +66,27 @@ a=a.replace("let panel=''","let hexLift=.82;let panel=''").replace("(.035+.82*a)
  $('indicator').value=metric""").replace("['景食网络','link',allLinks]", "['景食网络','link',()=>switchStudy('arcs')]")
 from real import adapt
 e,a=adapt(e,a)
+e=replace(e,'uniform sampler2D groundAtlas,stoneD;', 'uniform sampler2D xuanLake,groundAtlas,stoneD;')
+e=replace(e,' if(detailOn>.5',P('park.glsl').read_text()+' if(detailOn>.5')
+e=replace(e,'sun*occlusion(wp));float edge=', 'sun*occlusion(wp)*(1.-lakeAtten*.82));float edge=')
+a=replace(a,'setup();realisticNJ()', 'setup();realisticNJ();lakeFrame()')
+a=replace(a,'if(lab.mode){inkStudy();return}', 'if(parkState.active){parkInk();return} if(lab.mode){inkStudy();return}')
+a=replace(a,'(p.n+p.i+p.a+p.typ+p.cat)',"(p.n+p.i+p.a+p.typ+p.cat+(p.i==='P011'?'玄武湖公园':''))")
+a=replace(a,' gallery(p);walkPanel(p)', ''' if(R&&['P011','P071','P136','P143'].includes(p.i)){
+ box.querySelector('h2').insertAdjacentHTML('afterend','<button id="parkGo" class="action">探索玄武湖五洲 ↗</button>')
+ $('parkGo').onclick=enterLake
+ }
+ gallery(p);walkPanel(p)''')
+a=replace(a,'function setScene(i,manual=true){','function setScene(i,manual=true){if(parkState.active)exitLake(false);')
+
 assets='const DATA='+code('city.json')+', DEM="'+enc('ground.bin')+'",BLOCK="",TILES='+json.dumps(['data:image/webp;base64,'+enc(n+'.webp')for n in ['all','core']])+';'
 assert 'unpack(BLOCK)' not in e+a
 P('assets/temple.js').write_text('window.showTempleNJ("'+enc('temple.html')+'")')
 a=replace(a,"$('inside').srcdoc=new TextDecoder().decode(unpack(TEMPLE))","""window.showTempleNJ=t=>{window.towerPage=t;$('inside').srcdoc=new TextDecoder().decode(unpack(t))};if(window.towerPage)window.showTempleNJ(window.towerPage);else{const el=document.createElement('script');el.src='assets/temple.js';document.head.append(el)}""")
-js=assets+e+'\n/*'+code('D3-LICENSE.txt')+'*/\n'+code('d3.min.js')+';\n'+a+'\n'+code('stats.js')+'\n'+code('atlas.js')+'\n'+P('pure.js').read_text()
-html=code('index.in').replace('</style>',code('stats.css')+code('atlas.css')+code('explore.css')+P('lab.css').read_text()+P('pure.css').read_text()+'</style>').replace('@@PDF@@',enc('Copernicus.pdf')).replace('/*THREE*/',code('three.min.js')).replace('/*APP*/',js).replace('@@NOTICE@@',code('NOTICE.txt')).replace('@@LICENSE@@',code('THREE-LICENSE.txt'))
-P('金陵四景·轻简.html').write_text(html)
-web=html.replace('<script>'+code('three.min.js')+'</script>','<script src="./three.min.js"></script>').replace('<script>'+js+'</script>','<script src="./map.js?v=pure397"></script>')
-assert len(web)<350000 and 'pure397' in web
+js=assets+e+'\n/*'+code('D3-LICENSE.txt')+'*/\n'+code('d3.min.js')+';\n'+a+'\n'+code('stats.js')+'\n'+code('atlas.js')+'\n'+P('pure.js').read_text()+'\n'+P('park.js').read_text().replace('PARK_SOURCE',P('park.json').read_text())
+html=code('index.in').replace('</style>',code('stats.css')+code('atlas.css')+code('explore.css')+P('lab.css').read_text()+P('pure.css').read_text()+P('park.css').read_text()+'</style>').replace('@@PDF@@',enc('Copernicus.pdf')).replace('/*THREE*/',code('three.min.js')).replace('/*APP*/',js).replace('@@NOTICE@@',code('NOTICE.txt')).replace('@@LICENSE@@',code('THREE-LICENSE.txt'))
+P('金陵四景·玄武湖.html').write_text(html)
+web=html.replace('<script>'+code('three.min.js')+'</script>','<script src="./three.min.js"></script>').replace('<script>'+js+'</script>','<script src="./map.js?v=xuanwu397v1"></script>')
+assert len(web)<350000 and 'xuanwu397v1' in web
 P('jinling/index.html').write_text(web)
 P('jinling/map.js').write_text(js)
