@@ -1,6 +1,6 @@
 // Walking model in metres, 80 m/min. Raster and graph counts use distinct data.
 const [walks,legs,walls]=WALK_DATA
-let minutes=0,metric=0,subset=null,hour=19.5,landmarks=[],brush=null,cruise=null
+let minutes=0,metric=0,subset=null,hour=16.75,landmarks=[],brush=null,cruise=null
 const bands=['#4ddbc2','#f2cd6c','#fa8953'],metricNames=['样本密度','餐饮占比','业态多样性','景食均衡度']
 const kind=p=>isF(p)?p.cat||'餐饮待核':'游玩景点'
 function score(g){
@@ -127,7 +127,7 @@ function enterTower(){stop();$('temple').hidden=false;$('inside').srcdoc=new Tex
 function studio(){
  stop();minutes=0;pairMap=false;
  panelHTML('studio','金陵 · 地图工具','<h2>山水光影</h2><p id="clockNJ"></p><input aria-label="场景时刻" id="hours" type="range" min="5" max="23" step=".25" value="'+hour+'"><div class="chips">'+['晨曦','日间','日落','夜泊'].map((s,i)=>'<button data-hour="'+[6,12,18,21][i]+'">'+s+'</button>').join('')+'</div><p>三维场景艺术光照，时刻仅示意。</p><button class="action" id="trip">城南六站 · 步行巡游 ↗</button><button class="action" id="pairNJ">全市景食网络 ↗</button><button class="action" id="rectNJ">框选地图 · 即时统计</button><button class="action" id="pure">纯地图模式</button><h3>地标近览</h3><div class="chips">'+sites.map(([n],i)=>'<button data-building="'+i+'">'+n+'</button>').join('')+'</div><p>大报恩寺使用项目保护塔模型，其余地标为简化示意。位置取项目代表点或近似中心，比例为展示优化。</p>')
- const setHour=v=>{if(v!==hour&&planar&&R)setPlan(false);hour=+v;night=hour<6||hour>=19;$('hours').value=v;$('clockNJ').textContent=String(Math.floor(hour)).padStart(2,'0')+':'+String(Math.round(hour%1*60)).padStart(2,'0')+'　南京 · 模拟光照';dirty=1}
+ const setHour=v=>{if(v!==hour&&planar&&R)setPlan(false);hour=+v;document.querySelectorAll('#times button').forEach((el,i)=>el.classList.toggle('chosen',[7.3,16.75,21][i]===hour));night=hour<6||hour>=19;$('hours').value=v;$('clockNJ').textContent=String(Math.floor(hour)).padStart(2,'0')+':'+String(Math.round(hour%1*60)).padStart(2,'0')+'　南京 · 模拟光照';dirty=1}
  setHour(hour);$('hours').oninput=e=>setHour(e.target.value)
  box.querySelectorAll('[data-hour]').forEach(b=>b.onclick=()=>setHour(b.dataset.hour))
  $('trip').onclick=()=>travel();$('pairNJ').onclick=allLinks;$('rectNJ').onclick=selectArea
@@ -147,17 +147,24 @@ function loadTower(group){
   return new T.BufferAttribute(new V(bytes.buffer,28+size+(b.byteOffset||0)+(a.byteOffset||0),a.count*n),n)
  }
  const mat=new T.MeshStandardMaterial({vertexColors:true,roughness:.31,metalness:.26,emissive:0x785021})
+ const world=[]
+ function walkNJ(idx,parent){
+  const n=doc.nodes[idx],w=parent.clone().multiply(new T.Matrix4().fromArray(n.matrix))
+  if(n.mesh!==undefined)world[n.mesh]=w
+  for(const child of n.children||[])walkNJ(child,w)
+ }
+ for(const idx of doc.scenes[doc.scene||0].nodes)walkNJ(idx,new T.Matrix4())
  for(const m of doc.meshes){
   const p=m.primitives[0],geo=new T.BufferGeometry()
   for(const [key,k] of [['position','POSITION'],['normal','NORMAL'],['color','COLOR_0']])geo.setAttribute(key,read(p.attributes[k]))
-  geo.setIndex(read(p.indices));group.add(new T.Mesh(geo,mat))
+  geo.setIndex(read(p.indices));const obj=new T.Mesh(geo,mat);obj.applyMatrix4(world[doc.meshes.indexOf(m)]);group.add(obj)
  }
- group.scale.set(.0025,.002103,.0025)
+ group.scale.set(.00165,.00149,.00165)
 }
 const lightNJ=new T.DirectionalLight(0xffdda3,2)
 function buildCity(){
  scene.add(lightNJ,new T.HemisphereLight(0xc6edff,0x806347,1.75))
- const steel=0x66a7bb,ivory=0xe6d5b1,gold=0xffb750,red=0xba5033,blue=0x276798
+ const steel=0x66a7bb,ivory=0xe6d5b1,gold=0xd9ac66,red=0xba5033,blue=0x276798
  sites.forEach(([name,x,z],i)=>{
   const root=new T.Group(),fine=new T.Group();root.add(fine);scene.add(root);landmarks.push(root)
   const mats=new Map()
@@ -168,6 +175,81 @@ function buildCity(){
   const cube=(a,b,d,w,h,l,c,det=false)=>add(new T.BoxGeometry(w,h,l),c,a,b,d,det)
   const oct=(b,r,s,h,c,det=false)=>add(new T.CylinderGeometry(s,r,h,8),c,0,b,0,det)
   const curve=(coords,r,c)=>add(new T.TubeGeometry(new T.CatmullRomCurve3(coords.map(p=>new T.Vector3(...p))),36,r,7,false),c,0,0,0)
+  // Repeated architectural parts share geometry and draw calls.
+  function parts(c,items){
+   const m=new T.InstancedMesh(new T.BoxGeometry(),new T.MeshStandardMaterial({color:c,roughness:.46,metalness:.24,emissive:c===gold?0xbb651a:0x080d0e}),items.length),dummy=new T.Object3D()
+   items.forEach(([x,y,z,w,h,l,rz=0,ry=0,rx=0],j)=>{
+    dummy.position.set(x,y,z);dummy.scale.set(w,h,l);dummy.rotation.set(rx,ry,rz);dummy.updateMatrix();m.setMatrixAt(j,dummy.matrix)
+   });fine.add(m)
+  }
+  if(i===0){
+   const rails=[],ribs=[]
+   for(let j=1;j<77;j++){
+    const y=j*.00426,r=.0535-.009*y/.33
+    for(let k=0;k<8;k++){
+     const a=(k+.5)*PI/4
+     rails.push([.924*r*Math.sin(a),y,.924*r*Math.cos(a),r*.769,j%14?.00048:.00165,.00095,0,a])
+    }
+   }
+   for(let j=0;j<8;j++){
+    const a=j*PI/4
+    ribs.push([.0485*Math.sin(a),.165,.0485*Math.cos(a),.0018,.33,.002,0,a,.027])
+   }
+   parts(0x607d88,rails);parts(0xb1d4d9,ribs)
+   for(let j=0;j<5;j++)cube(.014+j*.004,.359,0,.002,.073-j*.005,.034-j*.003,0x7396a2,true)
+   for(let s of [-1,1])cube(.038,.181,s*.012,.0016,.36,.0018,gold,true)
+   cube(-.03,.015,.036,.093,.03,.076,0x40586c,true)
+   for(let j=0;j<6;j++)cube(-.03,.006+j*.0047,.036,.095,.0009,.078,ivory,true)
+  }
+  if(i===3){
+   const masonry=new T.ShaderMaterial({uniforms:U,vertexShader:`
+   varying vec3 pos,nn;void main(){pos=(modelMatrix*vec4(position,1.)).xyz;nn=normal;gl_Position=projectionMatrix*viewMatrix*vec4(pos,1.);}`,
+   fragmentShader:`uniform sampler2D brickD,brickN;uniform vec3 dayDir;uniform float sun;varying vec3 pos,nn;
+   void main(){vec2 uv=abs(nn.y)>.5?pos.xz:vec2(pos.x+pos.z,pos.y*.62);
+   vec3 tex=texture2D(brickD,uv*181.).rgb;
+   float grain=dot(tex,vec3(.32,.48,.2));vec3 b=texture2D(brickN,uv*181.).rgb-.5;
+   float nd=max(0.,dot(normalize(nn+b*.6),dayDir));
+   vec3 stone=vec3(.41,.438,.425)*(.46+grain*1.55)*(.76+.48*nd);
+   gl_FragColor=vec4(stone*mix(vec3(.53,.41,.31),vec3(1.,.97,.89),sun),1.);}`})
+   mats.set(0x8a8478,masonry);mats.set(ivory,masonry)
+   const teeth=[],tiles=[],doors=[],wood=[]
+   for(let j=0;j<4;j++){
+    const z=.045-j*.03
+    for(let k=-18;k<=18;k++)teeth.push([k*.003,.0308,z+.0058,.0019,.003,.002])
+    if(!j)for(let k=-14;k<=14;k++){
+     const x=k*.00187,tip=Math.pow(Math.abs(k)/14,5)*.0036
+     for(const s of [-1,1])tiles.push([x,.045+tip,z+s*.005,.002,.0022,.013,0,0,s*.41])
+    }
+    if(!j)for(let k=-5;k<=5;k++)wood.push([k*.0039,.036,z+.0063,.00085,.012,.001])
+    for(let k=0;k<12;k++){
+     const a=PI*(k+.5)/12
+     doors.push([Math.cos(a)*.008,.014+Math.sin(a)*.008,z+.0069,.0021,.0027,.0013,a])
+    }
+    for(const side of [-1,1])cube(side*.008,.007,z+.0069,.002,.014,.001,0xaca591,true)
+    cube(0,.0003,z,.013,.0006,.031,0x7b766c,true)
+   }
+   parts(0x9d9381,teeth);parts(0x354b50,tiles);parts(0xa75431,wood);parts(0xc7b492,doors)
+  }
+  if(i===6){
+   const lights=[],bars=[]
+   for(let j=-50;j<=50;j++)for(const s of [-1,1]){
+    lights.push([j*.006,.037,s*.010,.0012,.002,.0012])
+    bars.push([j*.006,.036,s*.010,.0006,.004,.0006])
+   }
+   parts(gold,lights);parts(ivory,bars)
+   for(const s of [-1,1]){
+    cube(0,.038,s*.01,.61,.0008,.001,ivory,true)
+    for(const a of [-1,1]){
+     for(let j=0;j<12;j++){
+      const x=.035+.015*j
+      const p=new T.Vector3(s*.127,.132,a*.043),q=new T.Vector3(s*x,.035,a*.009)
+      const cable=add(new T.CylinderGeometry(.00049,.00049,p.distanceTo(q),5),ivory,0,0,0,true)
+      cable.position.lerpVectors(p,q,.5);cable.quaternion.setFromUnitVectors(new T.Vector3(0,1,0),p.sub(q).normalize())
+     }
+    }
+    cube(.125*s,.009,0,.022,.045,.035,0xaac0bc,true)
+   }
+  }
   if(![1,6].includes(i)){
    const shadow=new T.Mesh(new T.PlaneGeometry(1,1),new T.MeshBasicMaterial({color:0x142535,transparent:true,depthWrite:false,opacity:.23}))
    shadow.rotation.x=-Math.PI/2;scene.add(shadow);root.userData.shadow=shadow
@@ -179,12 +261,13 @@ function buildCity(){
     void main(){q=uv;n=normalMatrix*normal;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
     fragmentShader:`uniform float sun,dusk;varying vec2 q;varying vec3 n;
     void main(){
-     vec2 f=q*vec2(60.,57.);
+     vec2 f=q*vec2(32.,72.);
      float v=fract(sin(dot(floor(f),vec2(23.78,11.24)))*425.2);
      vec3 glass=mix(vec3(.015,.09,.14),vec3(.3,.73,.85),pow(abs(n.x),1.4));
      glass+=vec3(.81,.38,.13)*dusk*pow(max(.0,n.x),1.6);
      float frame=step(.91,fract(f.x))+step(.84,fract(f.y));
-     glass*=.82+.18*q.y;
+     glass=mix(glass,vec3(.18,.32,.38)+vec3(.32,.34,.33)*q.y+.12*n.x,sun*.85);
+     glass*=.78+.22*q.y;
      glass+=vec3(.11,.18,.21)*frame;
      glass+=step(.77,v)*(1.-sun)*vec3(.87,.49,.18)*(1.-min(1.,frame));
      gl_FragColor=vec4(glass,1.);
@@ -199,7 +282,7 @@ function buildCity(){
    for(const z of [-.041,.041])cube(.023,.163,z,.0028,.326,.003,gold,true)
    oct(.411,.005,.0016,.083,ivory);oct(.456,.003,.002,.008,gold)
    const lamp=new T.Sprite(new T.SpriteMaterial({map:haloTexture(),transparent:true,blending:T.AdditiveBlending,depthWrite:false}))
-   lamp.position.y=.459;lamp.scale.setScalar(.073);root.add(lamp)
+   lamp.position.y=.459;root.userData.beacon=lamp;lamp.scale.setScalar(.073);root.add(lamp)
   }else if(i===1){
    root.rotation.y=-.55
    for(const side of [-1,1])cube(0,.084,.022*side,1.97,.003,.003,gold)
@@ -217,13 +300,23 @@ function buildCity(){
    loadTower(fine);root.userData.proxy=oct(.092,.021,.005,.184,gold)
   }else if(i===3){
    for(let j=0;j<4;j++){
-    cube(0,.017,.045-j*.03,.115,.034,.013,0x8a8478)
-    cube(0,.039,.045-j*.03,.043,.009,.012,red,true)
-    cube(0,.046,.045-j*.03,.051,.006,.018,blue,true)
+    const face=new T.Shape()
+    face.moveTo(-.0575,0);face.lineTo(-.007,0);face.lineTo(-.007,.014)
+    face.absarc(0,.014,.007,PI,0,true);face.lineTo(.007,0);face.lineTo(.0575,0)
+    face.lineTo(.0575,.029);face.lineTo(-.0575,.029);face.closePath()
+    const vault=new T.ExtrudeGeometry(face,{depth:.013,bevelEnabled:false,curveSegments:16})
+    add(vault,0x8a8478,0,0,.0385-j*.03)
+    cube(0,.0293,.045-j*.03,.117,.0009,.014,0xaca58d,true)
+    if(!j){
+     cube(0,.036,.045,.043,.012,.012,red,true)
+     cube(0,.042,.045,.05,.002,.018,0x384347,true)
+     cube(0,.050,.045,.04,.0015,.0018,0x455e61,true)
+     cube(0,.025,.052,.011,.004,.0006,0x48443a,true)
+    }
    }
-   for(let s of [-1,1])cube(.06*s,.016,0,.012,.032,.103,ivory)
-   for(let k=0;k<21;k++)for(let s of [-1,1])cube(.06*s,.034,k*.005-.05,.012,.006,.0028,ivory,true)
-   for(let j=0;j<4;j++)cube(0,.012,.052-j*.03,.009,.026,.002,0x151e27,true)
+   for(let s of [-1,1])cube(.06*s,.0145,0,.012,.029,.103,ivory)
+   for(let k=0;k<21;k++)for(let s of [-1,1])cube(.06*s,.030,k*.005-.05,.012,.006,.0028,ivory,true)
+   cube(0,-.002,0,.135,.004,.11,0x908674,true)
   }else if(i===4){
    cube(0,.023,0,.064,.05,.048,ivory);cube(0,.054,0,.08,.013,.064,blue)
    for(let k=-2;k<=2;k++)cube(.012*k,.028,.024,.003,.032,.004,ivory,true)
@@ -237,7 +330,7 @@ function buildCity(){
   }else if(i===6){
    root.rotation.y=-.88;cube(0,.029,0,.61,.012,.02,ivory)
    for(let s of [-1,1])for(let a of [-1,1])curve([[s*.21,.03,a*.007],[s*.127,.133,a*.044],[s*.078,.067,a*.019],[0,.03,a*.007]],.005,ivory)
-   for(let a of [-1,1])for(let j=1;j<10;j++)curve([[a*.127,.125,.04],[a*.128,.08,.02],[a*(.025+j*.019),.032,0]],.00085,gold)
+   
   }else{
    const ring=add(new T.TorusGeometry(.115,.034,12,60),ivory,0,.034,0)
    ring.rotation.x=PI/2;ring.scale.y=1.26
@@ -265,7 +358,7 @@ function environment(){
   obj.visible&&=Math.hypot(x-view.x,z-view.z)<view.dist*1.48
   const shadow=obj.userData.shadow
   if(shadow){
-   shadow.visible=obj.visible&&white>.1
+   shadow.visible=!pretty&&obj.visible&&white>.1
    const h=[.6,0,.2,.07,.09,.18,0,.11][i],l=h*(.32+1.55*Math.abs(U.az.value))
    shadow.position.set(x-U.az.value*l*.5,obj.position.y+.002,z-l*.2)
    shadow.scale.set(l,sites[i][4]*1.3,1);shadow.rotation.order='YXZ';shadow.rotation.y=-Math.atan2(.4,U.az.value)
@@ -273,7 +366,8 @@ function environment(){
   }
   obj.children[0].visible=view.dist<8
   if(obj.userData.proxy)obj.userData.proxy.visible=view.dist>=8
-  if(i===0)obj.scale.x=obj.scale.z=1.55
+  if(i===0||i===6)obj.traverseVisible(m=>{if(m.material?.emissive&&m.material.color.getHex()===0xd9ac66){m.material.emissiveIntensity=.85-.78*white;m.material.color.setHex(0xd9ac66)}})
+  if(i===0)obj.userData.beacon.material.opacity=1.-.88*white; if(i===0)obj.scale.x=obj.scale.z=1.55
   obj.scale.y=i===1||i===6?1.3:i===2?1.07:i===0?1.46:Math.min(1.85,.55+.39*exag)
  })
 }
