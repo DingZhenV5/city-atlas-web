@@ -5,6 +5,7 @@ function siteAt(i){
 }
 function focusSite(id){
  if(!R||planar||mode!=='poi'||lab.mode)return false
+ if(id==="P010"){baoPose();return true}
  const i=({P007:0,P008:0,P023:0,P009:1,P090:1,P002:2,P169:2})[id]
  if(id==='P011'){go({x:1.34,z:-3.84,pitch:1.05,angle:-.25,dist:5.8},980);return true}
  if(id==='P003'){go({x:5.8,z:-2.24,dist:2.42,pitch:.68,angle:0},1100);return true}

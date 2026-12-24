@@ -85,14 +85,25 @@ e=replace(e,'h=alt(x,z)*exag+(view.lift','h=siteHeight(x,z)+(view.lift')
 assets='const DATA='+code('city.json')+', DEM="'+enc('ground.bin')+'",BLOCK="",TILES='+json.dumps(['data:image/webp;base64,'+enc(n+'.webp')for n in ['all','core']])+';'
 assert 'unpack(BLOCK)' not in e+a
 P('assets/temple.js').write_text('window.showTempleNJ("'+enc('temple.html')+'")')
-a=replace(a,"$('inside').srcdoc=new TextDecoder().decode(unpack(TEMPLE))","""window.showTempleNJ=t=>{window.towerPage=t;$('inside').srcdoc=new TextDecoder().decode(unpack(t))};if(window.towerPage)window.showTempleNJ(window.towerPage);else{const el=document.createElement('script');el.src='assets/temple.js';document.head.append(el)}""")
+a=a[:a.index('function showEra(){')]+P('bao.js').read_text()+a[a.index("$('lakeBtn').onclick="):]
+a=a[:a.index(" if($('enter'))")]+""" if($('enter'))$('enter').onclick=()=>openBao()
+"""+a[a.index("\n}",a.index(" if($('enter'))")):]
+a=replace(a,"if(i===6){selected=byId.P010;mode='pair';places=food=true;range=1}", "if(i===6&&manual&&!planar){places=food=true;build=true;update();baoPose();return}")
+a=replace(a,"if(planar){\n   view.pitch","if(planar){baoBar.hidden=true;\n   view.pitch")
+a=replace(a,'function pointAt(p){return project', '''function pointAt(p){
+ if(!planar&&oldTemple&&view.dist<.52&&p.i==='P010'){
+  const q=project(...p.p,.045)
+  q[0]-=Math.min(W*.19,Math.max(67,H*.029/view.dist))
+  return q
+ }
+ return project''')
 js=assets+e+'\n/*'+code('D3-LICENSE.txt')+'*/\n'+code('d3.min.js')+';\n'+a+'\n'+code('stats.js')+'\n'+code('atlas.js')+'\n'+P('pure.js').read_text()+'\n'+P('park.js').read_text().replace('PARK_SOURCE',P('park.json').read_text())
 js+='\n'+P('qin.js').read_text().replace('QIN_DATA',P('qin.json').read_text())
 js+='\n'+P('zhong.js').read_text().replace('RELIEF_DATA',P('relief.json').read_text())
 js+='\n'+P('direct.js').read_text()
-html=code('index.in').replace('</style>',code('stats.css')+code('atlas.css')+code('explore.css')+P('lab.css').read_text()+P('pure.css').read_text()+P('park.css').read_text()+P('qin.css').read_text()+P('zhong.css').read_text()+'</style>').replace('@@PDF@@',enc('Copernicus.pdf')).replace('/*THREE*/',code('three.min.js')).replace('/*APP*/',js).replace('@@NOTICE@@',code('NOTICE.txt')).replace('@@LICENSE@@',code('THREE-LICENSE.txt'))
+html=code('index.in').replace('</style>',code('stats.css')+code('atlas.css')+code('explore.css')+P('lab.css').read_text()+P('pure.css').read_text()+P('park.css').read_text()+P('qin.css').read_text()+P('zhong.css').read_text()+P('bao.css').read_text()+'</style>').replace('@@PDF@@',enc('Copernicus.pdf')).replace('/*THREE*/',code('three.min.js')).replace('/*APP*/',js).replace('@@NOTICE@@',code('NOTICE.txt')).replace('@@LICENSE@@',code('THREE-LICENSE.txt'))
 P('金陵四景·主图.html').write_text(html)
-web=html.replace('<script>'+code('three.min.js')+'</script>','<script src="./three.min.js"></script>').replace('<script>'+js+'</script>','<script src="./map.js?v=direct397v1"></script>')
-assert len(web)<350000 and 'direct397v1' in web
+web=html.replace('<script>'+code('three.min.js')+'</script>','<script src="./three.min.js"></script>').replace('<script>'+js+'</script>','<script src="./map.js?v=bao397v1"></script>')
+assert len(web)<350000 and 'bao397v1' in web
 P('jinling/index.html').write_text(web)
 P('jinling/map.js').write_text(js)
