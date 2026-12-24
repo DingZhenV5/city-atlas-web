@@ -41,7 +41,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:11px;color:#bbd0d6}
 #mapChoice button{width:40px;height:32px;font-weight:650;font-size:13px;border-radius:11px}
 #mapChoice button[aria-pressed=true]{background:var(--gold);color:#112c35}
 #mapChoice button:disabled{opacity:.4;cursor:not-allowed}
-#plan[hidden],body:not(.hasPlan) #walkMap,.hasPlan #day,.hasPlan #tilt,.hasPlan #orbit,.hasPlan .vignette,.hasPlan #fly{display:none}
+#plan[hidden],body:not(.hasPlan) #walkMap,.hasPlan #tilt,.hasPlan #orbit,.hasPlan .vignette,.hasPlan #fly{display:none}
 .hasPlan #walkMap{font-size:13px;width:auto;padding:6px 11px;color:var(--gold)}
 .hasPlan .brand,.hasPlan .brand small,.hasPlan #foot,.hasPlan #scale{color:#123941;text-shadow:0 1px 3px white}
 .hasPlan .brand h1,.hasPlan #foot button{color:#163941}

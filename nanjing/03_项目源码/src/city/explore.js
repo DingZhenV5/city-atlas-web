@@ -1,6 +1,6 @@
 // Walking model in metres, 80 m/min. Raster and graph counts use distinct data.
 const [walks,legs,walls]=WALK_DATA
-let minutes=0,metric=0,subset=null,hour=21,landmarks=[],brush=null,cruise=null
+let minutes=0,metric=0,subset=null,hour=19.5,landmarks=[],brush=null,cruise=null
 const bands=['#4ddbc2','#f2cd6c','#fa8953'],metricNames=['样本密度','餐饮占比','业态多样性','景食均衡度']
 const kind=p=>isF(p)?p.cat||'餐饮待核':'游玩景点'
 function score(g){
@@ -127,7 +127,7 @@ function enterTower(){stop();$('temple').hidden=false;$('inside').srcdoc=new Tex
 function studio(){
  stop();minutes=0;pairMap=false;
  panelHTML('studio','金陵 · 地图工具','<h2>山水光影</h2><p id="clockNJ"></p><input aria-label="场景时刻" id="hours" type="range" min="5" max="23" step=".25" value="'+hour+'"><div class="chips">'+['晨曦','日间','日落','夜泊'].map((s,i)=>'<button data-hour="'+[6,12,18,21][i]+'">'+s+'</button>').join('')+'</div><p>三维场景艺术光照，时刻仅示意。</p><button class="action" id="trip">城南六站 · 步行巡游 ↗</button><button class="action" id="pairNJ">全市景食网络 ↗</button><button class="action" id="rectNJ">框选地图 · 即时统计</button><button class="action" id="pure">纯地图模式</button><h3>地标近览</h3><div class="chips">'+sites.map(([n],i)=>'<button data-building="'+i+'">'+n+'</button>').join('')+'</div><p>大报恩寺使用项目保护塔模型，其余地标为简化示意。位置取项目代表点或近似中心，比例为展示优化。</p>')
- const setHour=v=>{hour=+v;night=hour<6||hour>=19;$('hours').value=v;$('clockNJ').textContent=String(Math.floor(hour)).padStart(2,'0')+':'+String(Math.round(hour%1*60)).padStart(2,'0')+'　南京 · 模拟光照';dirty=1}
+ const setHour=v=>{if(v!==hour&&planar&&R)setPlan(false);hour=+v;night=hour<6||hour>=19;$('hours').value=v;$('clockNJ').textContent=String(Math.floor(hour)).padStart(2,'0')+':'+String(Math.round(hour%1*60)).padStart(2,'0')+'　南京 · 模拟光照';dirty=1}
  setHour(hour);$('hours').oninput=e=>setHour(e.target.value)
  box.querySelectorAll('[data-hour]').forEach(b=>b.onclick=()=>setHour(b.dataset.hour))
  $('trip').onclick=()=>travel();$('pairNJ').onclick=allLinks;$('rectNJ').onclick=selectArea
@@ -173,15 +173,44 @@ function buildCity(){
    shadow.rotation.x=-Math.PI/2;scene.add(shadow);root.userData.shadow=shadow
   }
   if(i===0){
-   for(const [y,r,s,h] of [[.13,.054,.047,.26],[.31,.046,.035,.1],[.378,.032,.018,.036],[.423,.004,.002,.062]])oct(y,r,s,h,steel)
-   for(let j=0;j<34;j++)oct(.012+j*.01,.054-j*.00045,.054-j*.00045,.001,j%6?ivory:gold,true)
-   cube(.022,.195,0,.016,.39,.044,steel);oct(.455,.004,.001,.008,gold)
+   // Stepped curtain wall, illuminated crown and offset vertical spine.
+   const curtain=new T.ShaderMaterial({uniforms:U,vertexShader:`
+    varying vec2 q;varying vec3 n;
+    void main(){q=uv;n=normalMatrix*normal;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
+    fragmentShader:`uniform float sun,dusk;varying vec2 q;varying vec3 n;
+    void main(){
+     vec2 f=q*vec2(60.,57.);
+     float v=fract(sin(dot(floor(f),vec2(23.78,11.24)))*425.2);
+     vec3 glass=mix(vec3(.015,.09,.14),vec3(.3,.73,.85),pow(abs(n.x),1.4));
+     glass+=vec3(.81,.38,.13)*dusk*pow(max(.0,n.x),1.6);
+     float frame=step(.91,fract(f.x))+step(.84,fract(f.y));
+     glass*=.82+.18*q.y;
+     glass+=vec3(.11,.18,.21)*frame;
+     glass+=step(.77,v)*(1.-sun)*vec3(.87,.49,.18)*(1.-min(1.,frame));
+     gl_FragColor=vec4(glass,1.);
+    }`})
+   const body=oct(.165,.053,.044,.33,steel);body.material=curtain
+   for(const [y,r,t,h] of [[.052,.067,.064,.104],[.179,.056,.052,.15],[.339,.039,.031,.026],[.37,.027,.014,.044]]){
+    const tier=oct(y,r,t,h,steel);tier.scale.x=.71;tier.position.x=y>.32?.006:-.018;tier.material=curtain
+    const band=oct(y+h/2,t+.001,t+.001,.0026,gold);band.scale.x=.72;band.position.x=tier.position.x
+   }
+   for(let j=0;j<4;j++)oct(.327+j*.006,.045-j*.003,.045-j*.003,.002,gold)
+   cube(.019,.193,0,.021,.386,.03,steel)
+   for(const z of [-.041,.041])cube(.023,.163,z,.0028,.326,.003,gold,true)
+   oct(.411,.005,.0016,.083,ivory);oct(.456,.003,.002,.008,gold)
+   const lamp=new T.Sprite(new T.SpriteMaterial({map:haloTexture(),transparent:true,blending:T.AdditiveBlending,depthWrite:false}))
+   lamp.position.y=.459;lamp.scale.setScalar(.073);root.add(lamp)
   }else if(i===1){
    root.rotation.y=-.55
+   for(const side of [-1,1])cube(0,.084,.022*side,1.97,.003,.003,gold)
    for(const y of [.043,.076])cube(0,y,0,1.97,.012,.045,ivory)
    for(let j=-5;j<=5;j++){
     cube(j*.193,.013,0,.021,.07,.05,steel)
     if(Math.abs(j)===5)cube(j*.193,.099,0,.043,.083,.064,red)
+   }
+   for(const side of [-1,1]){
+    for(let k=0;k<3;k++)cube(side*(.941+k*.018),.137,0,.011,.038+k*.012,.058,ivory,true)
+    for(let j=0;j<=20;j++)cube(j*.0965-.965,.091,side*.022,.003,.017,.003,gold,true)
    }
    for(let j=0;j<100;j++)cube((j-49.5)*.0195,.06,0,.005,.039,.039,red,true).rotation.z=j%2?.57:-.57
   }else if(i===2){
@@ -193,15 +222,22 @@ function buildCity(){
     cube(0,.046,.045-j*.03,.051,.006,.018,blue,true)
    }
    for(let s of [-1,1])cube(.06*s,.016,0,.012,.032,.103,ivory)
+   for(let k=0;k<21;k++)for(let s of [-1,1])cube(.06*s,.034,k*.005-.05,.012,.006,.0028,ivory,true)
+   for(let j=0;j<4;j++)cube(0,.012,.052-j*.03,.009,.026,.002,0x151e27,true)
   }else if(i===4){
    cube(0,.023,0,.064,.05,.048,ivory);cube(0,.054,0,.08,.013,.064,blue)
+   for(let k=-2;k<=2;k++)cube(.012*k,.028,.024,.003,.032,.004,ivory,true)
+   for(let k=0;k<6;k++)cube(0,.061+.002*k,0,.078-.004*k,.002,.060-.009*k,blue,true)
    for(let j=0;j<28;j++)cube(0,.016-j*.003,.03+j*.005,.035,.008,.006,ivory,true)
   }else if(i===5){
    for(let j=0;j<7;j++){oct(.008+.016*j,.015-j*.001,.014-j*.001,.016,gold);oct(.016+.016*j,.024-j*.001,.009,.009,red)}
    oct(.124,.004,0,.025,gold)
+   oct(.137,.003,0,.016,gold)
+   for(let j=0;j<7;j++)oct(.013+.016*j,.023-j*.001,.023-j*.001,.0015,gold,true)
   }else if(i===6){
    root.rotation.y=-.88;cube(0,.029,0,.61,.012,.02,ivory)
    for(let s of [-1,1])for(let a of [-1,1])curve([[s*.21,.03,a*.007],[s*.127,.133,a*.044],[s*.078,.067,a*.019],[0,.03,a*.007]],.005,ivory)
+   for(let a of [-1,1])for(let j=1;j<10;j++)curve([[a*.127,.125,.04],[a*.128,.08,.02],[a*(.025+j*.019),.032,0]],.00085,gold)
   }else{
    const ring=add(new T.TorusGeometry(.115,.034,12,60),ivory,0,.034,0)
    ring.rotation.x=PI/2;ring.scale.y=1.26
@@ -219,7 +255,7 @@ function buildCity(){
  scene.add(battlements);landmarks.push(battlements)
 }
 function environment(){
- const angle=(hour-6)/12*PI,warm=Math.exp(-Math.pow((hour-18)/1.55,2))+.64*Math.exp(-Math.pow((hour-6)/1.4,2))
+ const angle=(hour-6)/12*PI,warm=Math.exp(-Math.pow((hour-18.5)/1.6,2))+.64*Math.exp(-Math.pow((hour-6)/1.4,2))
  U.dusk.value=warm;U.az.value=Math.cos(angle)
  lightNJ.position.set(Math.cos(angle)*10,Math.max(1,Math.sin(angle)*9),4);lightNJ.intensity=.55+white*2
  landmarks.forEach((obj,i)=>{
@@ -237,6 +273,7 @@ function environment(){
   }
   obj.children[0].visible=view.dist<8
   if(obj.userData.proxy)obj.userData.proxy.visible=view.dist>=8
+  if(i===0)obj.scale.x=obj.scale.z=1.55
   obj.scale.y=i===1||i===6?1.3:i===2?1.07:i===0?1.46:Math.min(1.85,.55+.39*exag)
  })
 }
@@ -275,4 +312,45 @@ function allLinks(){
  linksNJ=points.filter(p=>!isF(p)).flatMap(p=>foodPts.filter(f=>dist(p,f)<=1).map(f=>[p,f]))
  pairMap=true;go({x:.1,z:1.4,dist:mobile?12:8,angle:0,pitch:1.14})
  tip('全市 '+linksNJ.length+' 对 · 1 公里内空间邻近，不代表客流。点选查看局部。',6500)
+}
+
+function haloTexture(){
+ const cv=document.createElement('canvas');cv.width=cv.height=64
+ const c=cv.getContext('2d'),g=c.createRadialGradient(32,32,0,32,32,32)
+ for(const [r,col] of [[0,'#ffffea'],[.13,'#ffc774'],[.39,'#ffa74c65'],[1,'#ff772200']])g.addColorStop(r,col)
+ c.fillStyle=g;c.fillRect(0,0,64,64);return new T.CanvasTexture(cv)
+}
+function skyline(animate){
+ const pose={x:mobile?.07:.48,z:-3.14,dist:mobile?4.9:3.72,pitch:mobile?.44:.395,angle:-.68}
+ if(animate){
+  stop();close();selected=null;mode='poi';build=true;slot=-1
+  if(R)setPlan(false)
+  update();go(pose,1080)
+ }else{slot=-1;Object.assign(view,pose)}
+}
+const pinIds=new Set()
+function landmarkPins(blocks){
+ if(view.dist>15)return
+ const quick=$('quickNJ').getBoundingClientRect()
+ sites.forEach(([title,x,z],i)=>{
+  if(!landmarks[i]?.visible||view.dist>(i<2?15:5.5))return
+  const id=['P111','P034','P010','P028','P009','P015','P103',null][i]
+  const [u,v]=project(x,z,[.675,.14,.196,.091,.12,.265,.18,.18][i])
+  const a=Math.round(u),b=Math.round(v-29),hw=title.length*7+13
+  if(a<hw+10||a>W-hw-60||b<(mobile?233:100)||b>H-135||(!mobile&&a<245&&b<490))return
+  if(a>W-490&&panelOpen()||blocks.some(([x,y,w])=>Math.abs(x-a)<hw+w/2&&Math.abs(y-b)<34))return
+  if(a+hw>quick.left&&a-hw<quick.right&&b+15>quick.top&&b-15<quick.bottom)return
+  C.save();path([[a,b+11],[u,v]],'#ffd79d',1.4);dot(u,v,2.5,'#ffebba')
+  C.fillStyle='#ffe2ac';C.beginPath();C.roundRect(a-hw,b-13,hw*2,26,6);C.fill();lit(a,b,14,'#132637')(title);C.restore()
+  blocks.push([a,b,hw*2])
+  if(i===0)blocks.push([a,v+22,50],[a,v+48,50])
+  if(id){pinIds.add(id);if(points.includes(byId[id]))nameTargets.push({x:a,y:b,hw,arr:[byId[id]],label:title})}
+ })
+}
+$('filters').insertAdjacentHTML('afterend','<nav id="quickNJ" class="glass" aria-label="南京专题快捷入口"></nav>')
+const shortcuts=[['紫峰眺望','hex',()=>skyline(true)],['城南巡游','fly',()=>travel()],['景食网络','link',allLinks],['框选统计','settings',selectArea]]
+for(const [title,symbol,run] of shortcuts){
+ const b=document.createElement('button')
+ b.innerHTML=icon(symbol)+'<span>'+title+'</span>';b.onclick=run
+ $('quickNJ').append(b)
 }

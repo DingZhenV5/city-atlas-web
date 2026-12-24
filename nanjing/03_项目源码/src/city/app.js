@@ -350,7 +350,7 @@ $('areas').onchange=e=>{
  let a=dists[zone].flat(),x=a.map(p=>p[0]),z=a.map(p=>p[1]),m=Math.min,M=Math.max
  go({x:(m(...x)+M(...x))/2,z:(m(...z)+M(...z))/2,dist:M((M(...x)-m(...x))*1.86*H/W,(M(...z)-m(...z))*1.76),angle:0,pitch:1.36},1050)
 }
-$('day').textContent='探索';$('day').title='光影 · 巡游 · 框选';$('day').setAttribute('aria-label','探索');$('day').onclick=studio
+$('day').textContent='探索金陵';$('day').title='光影 · 巡游 · 框选';$('day').setAttribute('aria-label','探索金陵');$('day').onclick=studio
 $('backNJ').onclick=()=>{document.body.classList.remove('pure');dirty=1}
 $('releaseNJ').onclick=()=>setScene(1)
 $('full').onclick=()=>{if(document.fullscreenElement)document.exitFullscreen();else document.documentElement.requestFullscreen?.().catch(()=>tip('请使用浏览器全屏模式'))}
@@ -435,7 +435,7 @@ function fadeName(name){
 function drawNames(blocks){
  if(planar||!annotations)return
  const far=view.dist>53,hex=mode==='hex'
- const avoid=['filters','tools','right','switch','scenes','box','compare','legend','hint','scale','fly'].map(id=>$(id)).filter(e=>!e.hidden).map(e=>e.getBoundingClientRect()).filter(r=>r.width&&r.height)
+ const avoid=['filters','quickNJ','tools','right','switch','scenes','box','compare','legend','hint','scale','fly'].map(id=>$(id)).filter(e=>!e.hidden).map(e=>e.getBoundingClientRect()).filter(r=>r.width&&r.height)
  let quota=far?11:(mobile?8:Math.min(16,Math.floor(W/85)))*(selected ? .5 : 1)
  const put=(name,pos,type,id)=>{
   if(quota<=0||!pos)return
@@ -527,7 +527,7 @@ function drawNames(blocks){
   }
   for(const id of keys){
    if(detail&&id==="P020")continue
-   if(!byId[id]||id===selected?.i||Math.hypot(byId[id].p[0]-view.x,byId[id].p[1]-view.z)>view.dist*1.45)continue
+   if(pinIds.has(id)||!byId[id]||id===selected?.i||Math.hypot(byId[id].p[0]-view.x,byId[id].p[1]-view.z)>view.dist*1.45)continue
    const wet=['P011','P046','P118','P122'].includes(id)
    if(wet&&!water)continue
    put(namedSites[id],byId[id].p,wet?2:geoKeys.indexOf(id)<12?1:3,id)
@@ -536,7 +536,7 @@ function drawNames(blocks){
 }
 
 function overlayDraw(){
- nameTargets=[]
+ nameTargets=[];pinIds.clear()
  compare.hidden=!(slot===0&&mode==='poi'&&!panelOpen()&&W>=1050&&H>=615&&view.dist>112);hits=[];C.clearRect(0,0,W,H)
  if(document.body.classList.contains('pure'))return
  if(panel==='tour'){inkTour();return}
@@ -597,6 +597,10 @@ function overlayDraw(){
  for(let p of points){
   let [x,y]=pointAt(p)
   if(!avail(x,y)||p===selected)continue
+  if(!planar&&!selected&&build&&view.dist<6&&landmarks[0]?.visible){
+   const [,xx,zz]=sites[0],base=project(xx,zz),top=project(xx,zz,.675)
+   const gap=.14*(base[1]-top[1])+9; if(y<base[1]+9&&y>top[1]-12&&Math.abs(x-base[0])<gap){const u=base[0]+(x>=base[0]?gap:-gap);path([[x,y],[u,y]],"#ffdf9c90",1);x=u}
+  }
   let depth=(view.x-p.p[0])*Math.sin(view.angle)+(view.z-p.p[1])*Math.cos(view.angle)
   if(depth*Math.cos(view.pitch)>view.dist*.77&&!pairs.has(p))continue
   if(lim&&!pairs.has(p)){dot(x,y,2,col(p)+'69');continue}
@@ -638,6 +642,7 @@ function overlayDraw(){
   let [x,y]=pointAt(selected);if(planar)dot(x,y,13,'#14414a');dot(x,y,17,'#ffe4a33f');dot(x,y,10,'#ffc36d');dot(x,y,5,'#fff3d0')
   tag(x,y,selected,true);hits.push({x,y,rad:16,arr:[selected],label:selected.n})
  }
+ if(!planar&&build&&annotations&&!selected&&mode==="poi")landmarkPins(labelBlocks)
  drawNames(labelBlocks)
  if(!planar&&!selected)limit=Math.min(limit,Math.max(0,(mobile?7:15)-labelBlocks.length))
  if(annotations){
@@ -725,11 +730,12 @@ async function start(){
  resize();window.addEventListener('resize',resize)
  const [a,b]=await Promise.all(TILES.map(texture))
  U.allMap.value=a;U.coreMap.value=b
+ if(R&&!planar)skyline(false)
  if(R){buildCity();initLand();construct=collect();scene.background=new T.Color(0x143440)}
  else tip('当前设备使用二维地图',5000)
  update();stop();ready=true;dirty=1;loop()
  $('start').style.opacity='0';setTimeout(()=>$('start').hidden=true,450)
- if(R&&!planar)tip(mobile?'单指平移 · 双指缩放与旋转':'拖动平移　·　右键旋转　·　滚轮缩放　·　点选查看',4500)
+ if(R&&!planar)tip('紫峰眺望 · 点「主城」回到全景',3500)
 }
 let lastInk=0
 function loop(t=0){
